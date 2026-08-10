@@ -47,7 +47,16 @@ public class Translator {
             conf.load(inputStream);//通过读取配置文件来
             String userDir = conf.getProperty(VISUALVM_DEFAULT_USERDIR);
             Path appDataDir = Paths.get(System.getProperty("user.home"), "AppData", "Roaming", "VisualVM");
-            version = userDir.replace("${DEFAULT_USERDIR_ROOT}", "").replaceAll("[\"\\\\/]", "");
+            if (userDir == null || userDir.isBlank()) {
+                // Fallback for VisualVM 22+ where visualvm_default_userdir might be missing or empty
+                String dirName = vvmPath.getFileName().toString();
+                version = dirName.replace("visualvm_", "").replace("visualvm-", "").trim();
+                if (!version.matches("\\d+\\.\\d+")) {
+                    version = "22.0";
+                }
+            } else {
+                version = userDir.replace("${DEFAULT_USERDIR_ROOT}", "").replaceAll("[\"\\\\/]", "");
+            }
             vvmAppDataPath = appDataDir.resolve(version);
         }
     }
