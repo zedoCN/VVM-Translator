@@ -1,37 +1,4 @@
 {
   "schema": 1,
-  "releases": [
-    {
-      "visualvm": "2.2.2",
-      "locale": "de",
-      "name": "Deutsch",
-      "version": "1.0",
-      "url": "https://github.com/zedoCN/VVM-Translator/releases/download/v1.0.0/visualvm-2.2.2-de.vvm-lang",
-      "sha256": "0e7056923948aafad536af473b9f795a64c47319ac17e6532266186bcdb90fb0"
-    },
-    {
-      "visualvm": "2.2.2",
-      "locale": "ja",
-      "name": "日本語",
-      "version": "1.0",
-      "url": "https://github.com/zedoCN/VVM-Translator/releases/download/v1.0.0/visualvm-2.2.2-ja.vvm-lang",
-      "sha256": "c2292bdc726bdd075dbe5e4c9582881187d28e671412ebab0664a71198cee502"
-    },
-    {
-      "visualvm": "2.2.2",
-      "locale": "zh_CN",
-      "name": "简体中文",
-      "version": "1.0",
-      "url": "https://github.com/zedoCN/VVM-Translator/releases/download/v1.0.0/visualvm-2.2.2-zh_CN.vvm-lang",
-      "sha256": "fbe29236cc88807b4cc5ae756fa5b32173264e59c60b84a7d786e44fccef1316"
-    },
-    {
-      "visualvm": "2.2.2",
-      "locale": "zh_TW",
-      "name": "繁體中文",
-      "version": "1.0",
-      "url": "https://github.com/zedoCN/VVM-Translator/releases/download/v1.0.0/visualvm-2.2.2-zh_TW.vvm-lang",
-      "sha256": "f7786a9bbd72695a0eb5a2c4d887be813fd7c9e040c5023f69fe1b64ec1e2c20"
-    }
-  ]
+  "releases": []
 }

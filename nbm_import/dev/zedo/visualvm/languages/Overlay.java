@@ -145,13 +145,10 @@ final class Overlay {
             owned.put(name, zip(current));
         }
         String codeName = LocaleModules.codeName(locale);
-        if (available == 0) return new Import(codeName, 0, deferred);
+        if (available == 0 || (checksum == null && changes == 0)) return new Import(codeName, 0, deferred);
         Properties previous = installed.state(locale);
         Properties state = new Properties();
         if (checksum != null) state.setProperty("checksum", checksum);
-        else if (changes == 0 && previous.getProperty("checksum") != null) {
-            state.setProperty("checksum", previous.getProperty("checksum"));
-        }
         state.setProperty("deferred", String.join(",", deferred));
         if (changes > 0 || !state.equals(previous) || Files.notExists(installed.marker(locale))) {
             installed.writeNbm(output, locale, visualvmVersion(), manager.getProperty("core"), owned, state);

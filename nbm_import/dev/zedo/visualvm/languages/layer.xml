@@ -3,10 +3,6 @@
 <filesystem>
     <folder name="Menu">
         <folder name="Tools">
-            <file name="dev-zedo-visualvm-languages-ImportAction.instance">
-                <attr name="instanceClass" stringvalue="dev.zedo.visualvm.languages.ImportAction"/>
-                <attr name="position" intvalue="1700"/>
-            </file>
             <file name="dev-zedo-visualvm-languages-Settings.instance">
                 <attr name="instanceClass" stringvalue="dev.zedo.visualvm.languages.LanguageOptions$OpenAction"/>
                 <attr name="position" intvalue="1690"/>

@@ -6,13 +6,19 @@
 
 Bearbeite für Korrekturen den [deutschen Übersetzungskatalog](../translations/2.2.2/de) und öffne einen Pull Request. Einzelheiten findest du im [Leitfaden für Beiträge](../CONTRIBUTING.md).
 
-## Über die Plugin-Verwaltung installieren
+## Sprachen installieren und wechseln
 
-Öffne in VisualVM **Tools → Plugins → Downloaded**, füge die [`.nbm`](https://github.com/zedoCN/VVM-Translator/releases)-Datei der Sprachverwaltung hinzu, installiere sie und starte VisualVM neu. Importiere unter **Tools → Language Settings** eine lokale `.vvm-lang`-Datei, wähle die Sprache und bestätige mit **Apply**. Starte VisualVM anschließend wie gewohnt neu.
+1. Lade die Sprachverwaltung als `.nbm` für **VisualVM 2.2.2** von [Releases](https://github.com/zedoCN/VVM-Translator/releases) herunter. Füge sie unter **Tools → Plugins → Downloaded** hinzu, installiere sie und starte VisualVM neu.
+2. Wähle unter **Tools → Language Settings** den Punkt **Import Language File…** und öffne eine lokale `.vvm-lang`-Datei. Für einen Download aktiviere die Online-Downloads, wähle **Check for language updates** und klicke nach der Sprachwahl auf **Download and Install**.
+3. Öffne nach dem Neustart erneut die Spracheinstellungen, wähle die Startsprache und übernimm sie. Öffne VisualVM anschließend wie gewohnt. Du kannst die Systemsprache, Englisch oder eine installierte Sprache wählen. Ein beim Start ausdrücklich gesetztes `--locale` hat Vorrang.
 
-Online-Downloads sind standardmäßig deaktiviert. Wenn du sie aktivierst, kannst du die Index-URL und den Speicherort wählen und manuell nach Updates suchen. Der Standardordner ist `vvm-translator/packs` im VisualVM-Benutzerverzeichnis.
+Vor der Veröffentlichung kannst du das Artefakt `release-preview` aus **Language tests** unter [Actions](https://github.com/zedoCN/VVM-Translator/actions) ausprobieren.
 
-## Mit dem Skript übersetzen
+Online-Downloads sind standardmäßig deaktiviert. Die Index-URL und der Speicherort sind einstellbar. Der Standardordner ist `vvm-translator/packs` im VisualVM-Benutzerverzeichnis. Ein Teilpaket überschreibt die darin enthaltenen Einträge. Installierte Sprachen lassen sich unter **Tools → Plugins → Installed** einzeln entfernen.
+
+Die Pakete enthalten Übersetzungen für VisualVM und optionale Plugins. Wenn du später ein Plugin installierst, importiere dieselbe Datei erneut. Dabei wird der Ausgangstext geprüft und die Übersetzung installiert. Fest im Programm hinterlegte Texte und Beschreibungen aus dem Plugin-Center stammen weiterhin von den ursprünglichen Anbietern.
+
+## Ein Sprachpaket mit dem Skript erstellen
 
 Du brauchst Python 3.10 oder neuer, [uv](https://docs.astral.sh/uv/) und eine unveränderte Kopie von [VisualVM](https://visualvm.github.io/download.html). Gib das entpackte Installationsverzeichnis an. Unter macOS kannst du auch `VisualVM.app` verwenden.
 
@@ -25,21 +31,14 @@ uv run python vvm_translate.py extract "VISUALVM_PATH" work/de --locale de
 uv run python vvm_translate.py translate work/de --limit 12
 ```
 
-Prüfe die Übersetzungen in `work/de` und passe die `translation`-Felder bei Bedarf an. Übersetze danach die restlichen Einträge, erstelle das Paket und beende VisualVM vor der Installation.
+Prüfe die Übersetzungen in `work/de` und passe die `translation`-Felder bei Bedarf an. Übersetze danach die restlichen Einträge und erstelle das Sprachpaket.
 
 ```sh
 uv run python vvm_translate.py translate work/de
 uv run python vvm_translate.py build work/de dist/visualvm-de.vvm-lang
-uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-de.vvm-lang
 ```
 
-Starte VisualVM neu. Falls die Oberfläche in einer anderen Sprache erscheint, starte es mit `--locale de`. Wenn du beim Start `--userdir` oder `--cachedir` angibst, verwende bei der Installation und beim Entfernen dieselben Optionen. So aktualisiert das Skript den richtigen Ressourcen-Cache.
-
-Um das Sprachpaket zu entfernen, beende VisualVM und führe diesen Befehl aus.
-
-```sh
-uv run python vvm_translate.py uninstall "VISUALVM_PATH" --locale de
-```
+Importiere die erzeugte Datei unter **Tools → Language Settings → Import Language File…**. Mit `--allow-partial` kannst du einen teilweise übersetzten Katalog ausprobieren.
 
 ## In andere Sprachen übersetzen
 
@@ -52,3 +51,5 @@ Glossare sind für [vereinfachtes Chinesisch `zh_CN`](../prompts/visualvm-zh_CN.
 - **Modelleinstellungen.** Die API-URL kann auf `/responses` oder `/chat/completions` enden. [`.env.example`](../.env.example) beschreibt parallele Anfragen, die Reasoning-Stufe und eigene Prompts. Lass die Einstellungen für eigene Prompts leer, um das mitgelieferte Glossar zu verwenden.
 - **Fortsetzen und Vorschau.** Starte `translate` erneut, um die noch offenen Einträge zu übersetzen. `build --allow-partial` erstellt ein Vorschaupaket, in dem unübersetzte Einträge im Original angezeigt werden.
 - **Plugins und Upgrades.** `--plugins USERDIR` bezieht bei der Extraktion installierte Plugins ein. Mit `--reuse PREVIOUS_CATALOG_DIR` übernimmst du Übersetzungen, wenn Sprache, Ressourcenschlüssel und Ausgangstext übereinstimmen.
+
+Die Anleitung zum Erstellen und Veröffentlichen steht im [Release-Leitfaden](RELEASING.md). Siehe auch die [MIT-Lizenz](../LICENSE) und die [Quellen und Hinweise](../THIRD_PARTY_NOTICES.md).

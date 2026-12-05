@@ -99,8 +99,6 @@ class VisualVM:
     root: Path
     version: str
     clusters: tuple[Path, ...]
-    userdir_template: str
-    cachedir_template: str
 
     @classmethod
     def from_path(cls, path):
@@ -119,39 +117,7 @@ class VisualVM:
                 raise ValueError(f"Invalid or missing VisualVM cluster: {cluster!r}")
         roots = tuple(path / cluster for cluster in dict.fromkeys(clusters))
         version = product_version(roots, settings)
-        userdir = settings.get("visualvm_default_userdir") or f"${{DEFAULT_USERDIR_ROOT}}/{version}"
-        cachedir = settings.get("visualvm_default_cachedir") or f"${{DEFAULT_CACHEDIR_ROOT}}/{version}"
-        return cls(path, version, roots, userdir, cachedir)
-
-    def default_userdir(self):
-        import sys
-
-        if sys.platform == "darwin":
-            root = Path.home() / "Library/Application Support/VisualVM"
-        elif sys.platform == "win32":
-            root = Path(os.environ.get("APPDATA", Path.home() / "AppData/Roaming")) / "VisualVM"
-        else:
-            root = Path.home() / ".visualvm"
-        return self.launcher_directory(self.userdir_template, "userdir", root)
-
-    def default_cachedir(self):
-        import sys
-
-        if sys.platform == "darwin":
-            root = Path.home() / "Library/Caches/VisualVM"
-        elif sys.platform == "win32":
-            root = Path(os.environ.get("LOCALAPPDATA", Path.home() / "AppData/Local")) / "VisualVM/Cache"
-        else:
-            root = Path.home() / ".cache/visualvm"
-        return self.launcher_directory(self.cachedir_template, "cachedir", root)
-
-    @staticmethod
-    def launcher_directory(template, name, root):
-        value = template.replace(f"${{DEFAULT_{name.upper()}_ROOT}}", str(root)).replace("${HOME}", str(Path.home()))
-        path = Path(value).expanduser()
-        if not path.is_absolute():
-            raise ValueError(f"VisualVM's {name} is not absolute. Specify it using --{name}.")
-        return path
+        return cls(path, version, roots)
 
     def modules(self, userdir=None):
         clusters = (Path(userdir).expanduser(), *self.clusters) if userdir is not None else self.clusters

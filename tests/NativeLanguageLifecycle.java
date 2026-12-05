@@ -22,6 +22,8 @@ public final class NativeLanguageLifecycle {
         Path german = Paths.get(arguments[6]);
         Path optional = Paths.get(arguments[7]);
         Path changedOptional = Paths.get(arguments[8]);
+        Path partialGerman = Paths.get(arguments[9]);
+        Path overrideGerman = Paths.get(arguments[10]);
         Path update = profile.getParent().resolve("language-update.nbm");
 
         install(profile, manager);
@@ -55,6 +57,8 @@ public final class NativeLanguageLifecycle {
         require(Arrays.equals(germanBefore, Files.readAllBytes(germanModule)), "Manager replaced German");
         require(overlay.hasDownload("de", checksum), "Installed pack should be current");
 
+        Overlay.Import unchanged = overlay.prepare(partialGerman, update, null, null);
+        require(unchanged.changes == 0, "An unchanged partial import replaced the online pack state");
         Path plugin = profile.resolve(OPTIONAL);
         Files.copy(changedOptional, plugin);
         require(!overlay.hasDownload("de", checksum), "A newly present plugin should enable reimport");
@@ -70,7 +74,14 @@ public final class NativeLanguageLifecycle {
         install(profile, update);
         require(new Overlay(profile, clusters).hasDownload("de", checksum), "Language update did not become current");
         require(Arrays.equals(japaneseBefore, Files.readAllBytes(japaneseModule)), "Updating German changed Japanese");
-        System.out.println("Native manager installation and upgrade, optional plugin validation and independent updates passed.");
+        Path translatedPlugin = profile.resolve("modules/locale/review-optional_de.jar");
+        byte[] pluginTranslation = Files.readAllBytes(translatedPlugin);
+        overlay = new Overlay(profile, clusters);
+        require(overlay.prepare(overrideGerman, update, null, null).changes > 0, "Partial override did not apply");
+        install(profile, update);
+        require(Arrays.equals(pluginTranslation, Files.readAllBytes(translatedPlugin)), "Partial override lost plugin translations");
+        require(!new Overlay(profile, clusters).hasDownload("de", checksum), "A locally changed language looked up to date");
+        System.out.println("Native manager install and upgrade, optional plugin validation, and partial language updates passed.");
     }
 
     private static void install(Path profile, Path artifact) throws Exception {

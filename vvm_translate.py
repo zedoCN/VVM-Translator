@@ -22,7 +22,8 @@ from vvm_llm import (
     translate_batches,
 )
 from vvm_nbm import build_nbm
-from vvm_pack import apply_pack, build_pack, check_pack_sources, digest, read_pack
+from vvm_pack import build_pack, digest, read_pack
+from vvm_release import build_release
 from vvm_resources import (
     NON_LOCALIZABLE_KEYS, VisualVM, exclusive, extract, group_catalog_entries, normalize_locale, read_catalog, reuse,
     save_catalog_module, save_json, write_catalog,
@@ -144,14 +145,14 @@ def build_command(args):
 
 
 def build_nbm_command(args):
-    if args.language_manager and args.pack is not None:
-        raise ValueError("Build the manager separately and import a language after installation.")
-    if args.external and args.pack is None:
-        raise ValueError("Supply one .vvm-lang file to build a standalone language NBM.")
     vm = VisualVM.from_path(args.visualvm)
-    locale, jars = build_nbm(vm, args.output, args.version, pack=args.pack, plugins=args.plugins)
-    summary = f"{jars} locale JARs for {locale}" if locale else "language manager without bundled translations"
-    print(f"Built {args.output}: {summary}.")
+    build_nbm(vm, args.output, args.version)
+    print(f"Built {args.output}.")
+
+
+def build_release_command(args):
+    vm = VisualVM.from_path(args.visualvm)
+    build_release(vm, args.catalogs, args.output, args.version, args.plugins, args.preview)
 
 
 def build_language_index_command(args):
@@ -191,57 +192,6 @@ def build_language_index_command(args):
         releases.update(updates)
         save_json(args.output, {"schema": 1, "releases": [releases[key] for key in sorted(releases)]})
     print(f"Built {args.output}: {len(releases)} compatible language releases.")
-
-
-def install_command(args):
-    vm = VisualVM.from_path(args.visualvm)
-    userdir = profile_directory(vm, args.userdir)
-    cachedir = cache_directory(vm, userdir, args)
-    manifest, payloads = read_pack(args.pack)
-    if manifest["visualvm_version"] != vm.version:
-        raise ValueError(f"The pack targets VisualVM {manifest['visualvm_version']}; this install is {vm.version}.")
-    modules = vm.modules(userdir)
-    missing = {entry["module"] for entry in manifest["files"].values()
-               if not entry.get("optional") and entry["module"] not in modules}
-    if missing:
-        raise ValueError(f"Required modules are missing: {', '.join(sorted(missing))}")
-    available = {name: entry for name, entry in manifest["files"].items() if entry["module"] in modules}
-    deferred = {entry["module"] for name, entry in manifest["files"].items() if name not in available}
-    if deferred:
-        print(f"Deferred translations for {len(deferred)} optional modules. Reinstall this pack after adding them.")
-    if not available:
-        return
-    manifest["files"] = available
-    payloads = {name: payloads[name] for name in available}
-    check_pack_sources(vm, modules, manifest, payloads)
-    locale = manifest["locale"]
-    count = apply_pack(userdir, locale, manifest, payloads, cachedir=cachedir)
-    print(f"Installed {count} locale JARs for {locale} in {userdir}. Restart VisualVM.")
-
-
-def uninstall_command(args):
-    env, _ = settings(args)
-    locale = target_locale(args, env)
-    vm = VisualVM.from_path(args.visualvm)
-    userdir = profile_directory(vm, args.userdir)
-    cachedir = cache_directory(vm, userdir, args)
-    count = apply_pack(userdir, locale, cachedir=cachedir)
-    print(f"Removed {count} managed locale JARs for {locale} from {userdir}.")
-
-
-def profile_directory(vm, option):
-    path = (option or vm.default_userdir()).expanduser().resolve()
-    if path.is_relative_to(vm.root) or any(parent.suffix == ".app" for parent in (path, *path.parents)):
-        raise ValueError("Specify a user directory outside the VisualVM installation and app bundle.")
-    return path
-
-
-def cache_directory(vm, userdir, args):
-    default = userdir / "var/cache" if args.userdir else None
-    path = (args.cachedir or default or vm.default_cachedir()).expanduser().resolve()
-    if path == userdir or path.is_relative_to(vm.root) or any(parent.suffix == ".app" for parent in (path, *path.parents)):
-        raise ValueError("Specify a cache directory separate from the user directory and installation.")
-    return path
 
 
 def positive(value):
@@ -309,35 +259,27 @@ def build_parser():
     builder.add_argument("--allow-partial", action="store_true", help="Let untranslated entries fall back to VisualVM's defaults")
     builder.set_defaults(run=build_command)
 
-    nbm = commands.add_parser("build-nbm", help="Build an NBM for VisualVM's Plugin Manager")
+    nbm = commands.add_parser("build-nbm", help="Build the language manager NBM (requires a JDK)")
     nbm.add_argument("visualvm", type=Path)
     nbm.add_argument("output", type=Path)
-    nbm.add_argument("pack", type=Path, nargs="?", help="Language file for --external")
     nbm.add_argument("--version", default="1.0", help="NetBeans module version for updates")
-    nbm.add_argument("--plugins", type=Path, metavar="USERDIR", help="Verify sources of installed optional plugins")
-    mode = nbm.add_mutually_exclusive_group(required=True)
-    mode.add_argument("--external", action="store_true", help="Build a separately installable language")
-    mode.add_argument("--language-manager", action="store_true", help="Build the language manager (requires a JDK)")
     nbm.set_defaults(run=build_nbm_command)
+
+    release = commands.add_parser("build-release", help="Validate and stage a manager NBM, language packs, and checksums")
+    release.add_argument("visualvm", type=Path)
+    release.add_argument("catalogs", type=Path, help="Directory containing the per-language catalogs for this version")
+    release.add_argument("output", type=Path, help="A new output directory")
+    release.add_argument("--version", required=True, help="NetBeans manager module version")
+    sources = release.add_mutually_exclusive_group()
+    sources.add_argument("--plugins", type=Path, metavar="USERDIR", help="Profile containing the optional source plugins")
+    sources.add_argument("--preview", action="store_true", help="Validate bundled resources and allow absent optional plugins")
+    release.set_defaults(run=build_release_command)
 
     index = commands.add_parser("build-language-index", help="Index published language assets by VisualVM version and locale")
     index.add_argument("output", type=Path)
     index.add_argument("--asset", action="append", nargs=4, required=True, metavar=("PACK", "URL", "NAME", "VERSION"))
     index.set_defaults(run=build_language_index_command)
 
-    installer = commands.add_parser("install", help="Add a pack to a VisualVM user directory")
-    installer.add_argument("visualvm", type=Path)
-    installer.add_argument("pack", type=Path)
-    installer.add_argument("--userdir", type=Path, help="VisualVM profile (default: its standard versioned profile)")
-    installer.add_argument("--cachedir", type=Path, help="Same cache directory used to launch VisualVM")
-    installer.set_defaults(run=install_command)
-
-    uninstaller = commands.add_parser("uninstall", help="Remove this tool's locale JARs from a VisualVM profile")
-    uninstaller.add_argument("visualvm", type=Path)
-    uninstaller.add_argument("--locale")
-    uninstaller.add_argument("--userdir", type=Path, help="Same profile used for install")
-    uninstaller.add_argument("--cachedir", type=Path, help="Same cache directory used to launch VisualVM")
-    uninstaller.set_defaults(run=uninstall_command)
     return parser
 
 

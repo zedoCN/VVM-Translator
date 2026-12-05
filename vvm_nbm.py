@@ -1,4 +1,4 @@
-"""Build the VisualVM language manager or a standalone language NBM."""
+"""Build the VisualVM language manager NBM."""
 
 from io import BytesIO
 import os
@@ -12,7 +12,7 @@ from zipfile import ZipFile
 
 import javaproperties
 
-from vvm_pack import check_pack_sources, read_pack, write_member
+from vvm_pack import write_member
 from vvm_resources import VERSION, atomic_write
 
 MODULE_ID = "dev.zedo.visualvm.languages"
@@ -83,54 +83,33 @@ def import_plugin(vm):
     return assets, dependencies
 
 
-def build_nbm(vm, output, version, *, pack=None, plugins=None):
-    if output.suffix.lower() != ".nbm" or (pack is not None and pack.resolve() == output.resolve()):
+def build_nbm(vm, output, version):
+    if output.suffix.lower() != ".nbm":
         raise ValueError("Use a separate .nbm output file.")
     if not VERSION.fullmatch(version):
         raise ValueError("The NBM version must contain dot-separated numbers, such as 1.0.")
-    locale = None
-    resources = {}
-    if pack is not None:
-        modules = vm.modules(plugins)
-        manifest, payloads = read_pack(pack)
-        locale = manifest["locale"]
-        if manifest["visualvm_version"] != vm.version:
-            raise ValueError(f"{pack} targets VisualVM {manifest['visualvm_version']}, expected {vm.version}.")
-        files = manifest["files"]
-        missing = {entry["module"] for entry in files.values() if not entry.get("optional") and entry["module"] not in modules}
-        if missing:
-            raise ValueError(f"Required modules are missing: {', '.join(sorted(missing))}")
-        available = {name: entry for name, entry in files.items() if entry["module"] in modules}
-        check_pack_sources(vm, modules, {**manifest, "files": available}, payloads)
-        resources = {name: payloads[name] for name in available}
-        if not resources:
-            raise ValueError("The language file has no resources for installed modules.")
-
-    module = f"{MODULE_ID}.{locale.lower()}" if locale else MODULE_ID
-    name = module.replace(".", "-")
+    name = MODULE_ID.replace(".", "-")
     module_path = f"modules/{name}.jar"
     attributes = {
-        "OpenIDE-Module": module,
-        "OpenIDE-Module-Name": f"VisualVM Language Pack ({locale})" if locale else "VisualVM Languages",
+        "OpenIDE-Module": MODULE_ID,
+        "OpenIDE-Module-Name": "VisualVM Languages",
         "OpenIDE-Module-Display-Category": "Localization",
         "OpenIDE-Module-Specification-Version": version,
         "OpenIDE-Module-Module-Dependencies": core_dependency(vm),
         "OpenIDE-Module-Short-Description": f"VisualVM {vm.version} translations",
         "AutoUpdate-Show-In-Client": "true",
     }
-    assets = {}
-    if locale is None:
-        assets, dependencies = import_plugin(vm)
-        attributes["OpenIDE-Module-Layer"] = f"{IMPORT_PACKAGE}layer.xml"
-        manager = {"visualvm": vm.version, "core": attributes["OpenIDE-Module-Module-Dependencies"]}
-        assets[f"{IMPORT_PACKAGE}manager.properties"] = javaproperties.dumps(manager, timestamp=None).encode("ascii")
-        for notice in ("LICENSE", "THIRD_PARTY_NOTICES.md"):
-            assets[f"META-INF/{notice}"] = (IMPORT_SOURCE.parent / notice).read_bytes()
-        attributes["OpenIDE-Module-Module-Dependencies"] += f", {dependencies}"
-        attributes["OpenIDE-Module-Public-Packages"] = "-"
-    info = Element("module", codenamebase=module, distribution="", downloadsize="0", needsrestart="true", **{"global": "false"})
+    assets, dependencies = import_plugin(vm)
+    attributes["OpenIDE-Module-Layer"] = f"{IMPORT_PACKAGE}layer.xml"
+    manager = {"visualvm": vm.version, "core": attributes["OpenIDE-Module-Module-Dependencies"]}
+    assets[f"{IMPORT_PACKAGE}manager.properties"] = javaproperties.dumps(manager, timestamp=None).encode("ascii")
+    for notice in ("LICENSE", "THIRD_PARTY_NOTICES.md"):
+        assets[f"META-INF/{notice}"] = (IMPORT_SOURCE.parent / notice).read_bytes()
+    attributes["OpenIDE-Module-Module-Dependencies"] += f", {dependencies}"
+    attributes["OpenIDE-Module-Public-Packages"] = "-"
+    info = Element("module", codenamebase=MODULE_ID, distribution="", downloadsize="0", needsrestart="true", **{"global": "false"})
     SubElement(info, "manifest", attributes)
-    config = Element("module", name=module)
+    config = Element("module", name=MODULE_ID)
     for key, value in {"autoload": "false", "eager": "false", "enabled": "true", "jar": module_path,
                        "reloadable": "false"}.items():
         SubElement(config, "param", name=key).text = value
@@ -141,7 +120,4 @@ def build_nbm(vm, output, version, *, pack=None, plugins=None):
         write_member(nbm, "Info/info.xml", info_xml)
         write_member(nbm, f"netbeans/config/Modules/{name}.xml", config_xml)
         write_member(nbm, f"netbeans/{module_path}", module_jar(attributes, assets))
-        for path, payload in sorted(resources.items()):
-            write_member(nbm, f"netbeans/{path}", payload)
     atomic_write(output, result.getvalue())
-    return locale, len(resources)

@@ -20,8 +20,9 @@ from vvm_llm import (
     validate_translation,
 )
 from vvm_nbm import MODULE_ID, build_nbm
-from vvm_pack import apply_pack, build_pack, read_pack
-from vvm_resources import VisualVM, extract, read_catalog, reuse
+from vvm_pack import build_pack, digest, read_pack
+from vvm_release import build_release
+from vvm_resources import VisualVM, extract, read_catalog, reuse, write_catalog
 from vvm_translate import build_parser, system_prompt
 
 SCRIPT = Path(__file__).with_name("vvm_translate.py")
@@ -344,25 +345,15 @@ class TranslationTests(unittest.TestCase):
         build_pack(catalog, pack, allow_partial=True)
         return pack
 
-    def test_build_nbm_separates_manager_and_language_modules(self):
+    def test_build_nbm_contains_only_the_manager(self):
         with ZipFile(self.app / "visualvm/modules/org-graalvm-visualvm-core.jar", "w") as jar:
             jar.writestr("META-INF/MANIFEST.MF", "OpenIDE-Module: org.graalvm.visualvm.core/2\n"
                          "OpenIDE-Module-Implementation-Version: 260831\n")
         vm = VisualVM.from_path(self.app)
-        pack = self.build_file_menu_pack()
-        external = self.root / "external.nbm"
-        self.assertEqual(build_nbm(vm, external, "1.0", pack=pack), ("zh_CN", 1))
-        with ZipFile(external) as nbm:
-            self.assertIn(b'codenamebase="dev.zedo.visualvm.languages.zh_cn"', nbm.read("Info/info.xml"))
-            self.assertIn(b'needsrestart="true" global="false"', nbm.read("Info/info.xml"))
-            _, data = read_pack(pack)
-            for name, payload in data.items():
-                self.assertEqual(nbm.read(f"netbeans/{name}"), payload)
-
         output = self.root / "manager.nbm"
         assets = {"dev/zedo/visualvm/languages/layer.xml": b"<filesystem/>"}
         with patch("vvm_nbm.import_plugin", return_value=(assets, "org.openide.modules")):
-            self.assertEqual(build_nbm(vm, output, "1.0"), (None, 0))
+            build_nbm(vm, output, "1.0")
         marker = f"netbeans/modules/{MODULE_ID.replace('.', '-')}.jar"
         with ZipFile(output) as nbm, ZipFile(BytesIO(nbm.read(marker))) as jar:
             info = javaproperties.loads(jar.read("dev/zedo/visualvm/languages/manager.properties"))
@@ -370,22 +361,48 @@ class TranslationTests(unittest.TestCase):
             self.assertIn(b"OpenIDE-Module-Specification-Version: 1.0", jar.read("META-INF/MANIFEST.MF"))
             self.assertFalse(any("/locale/" in name for name in nbm.namelist()))
 
-    def test_legacy_nbm_and_import_entry_points_are_rejected(self):
+    def test_pack_requires_language_file_extension(self):
         pack = self.build_file_menu_pack()
-        output = self.root / "manager.nbm"
-        zip_path = pack.with_suffix(".zip")
-        zip_path.write_bytes(pack.read_bytes())
+        zip_path = pack.rename(pack.with_suffix(".zip"))
         with self.assertRaisesRegex(ValueError, r"\.vvm-lang"):
             read_pack(zip_path)
-        for args in (
-            ("build-nbm", self.app, output, "--import-zip"),
-            ("build-nbm", self.app, output, pack),
-            ("build-nbm", self.app, output, pack, pack, "--external"),
-            ("backup-legacy", self.app, self.root),
-        ):
-            with self.subTest(args=args):
-                self.run_cli(*args, expected=2)
-        self.run_cli("build-nbm", self.app, output, pack, "--language-manager", expected=1)
+
+    def test_release_validates_sources_and_optional_plugins_before_staging(self):
+        vm = VisualVM.from_path(self.app)
+        profile = self.root / "profile"
+        plugin = profile / "modules/plugin.jar"
+        plugin.parent.mkdir(parents=True)
+        with ZipFile(plugin, "w") as jar:
+            jar.writestr("plugin/Bundle.properties", "Export=Export\n")
+        values = {
+            "&File": "文件(&F)", "&Application": "应用(&A)", "VisualVM Profiler": "VisualVM 性能分析器",
+            "Overview": "概览", "Export": "导出", "Loaded {0} files in %s": "已加载 {0} 个文件，用时 %s",
+        }
+        catalog = extract(vm, "zh_CN", profile)
+        for entry in catalog["entries"]:
+            entry["translation"] = values[entry["source"]]
+        catalogs = self.root / "catalogs"
+        write_catalog(catalogs / "zh_CN", catalog)
+        output = self.root / "release"
+        with self.assertRaisesRegex(ValueError, "Optional source modules do not match"):
+            build_release(vm, catalogs, output, "1.0", None, False)
+
+        with patch("vvm_release.build_nbm", side_effect=lambda vm, path, version: path.write_bytes(b"manager")):
+            build_release(vm, catalogs, output, "1.0", profile, False)
+        rows = (output / "SHA256SUMS").read_text().splitlines()
+        self.assertEqual(len(rows), 2)
+        for row in rows:
+            checksum, filename = row.split("  ")
+            self.assertEqual(checksum, digest((output / filename).read_bytes()))
+
+        catalog["entries"] = [row for row in catalog["entries"] if row["source"] != "Overview"]
+        incomplete = self.root / "incomplete"
+        write_catalog(incomplete / "zh_CN", catalog)
+        rejected = self.root / "rejected"
+        for plugins, preview in ((profile, False), (None, True)):
+            with self.subTest(preview=preview), self.assertRaisesRegex(ValueError, "Missing source .*:previous"):
+                build_release(vm, incomplete, rejected, "1.0", plugins, preview)
+        self.assertFalse(rejected.exists())
 
     def test_build_language_index_identifies_published_assets_and_checksums(self):
         pack = self.build_file_menu_pack()
@@ -410,68 +427,7 @@ class TranslationTests(unittest.TestCase):
         self.run_cli("build-language-index", index, "--asset", pack, url, "简体中文", "1.0",
                      "--asset", pack, url, "简体中文", "1.1", expected=1)
 
-    def test_install_refuses_unowned_or_edited_files(self):
-        manifest, data = read_pack(self.build_file_menu_pack())
-        profile = self.root / "profile"
-        jar = profile / "modules/locale/platform-ui_zh_CN.jar"
-        jar.parent.mkdir(parents=True)
-        jar.write_bytes(b"unrelated")
-        with self.assertRaisesRegex(ValueError, "Unowned or modified"):
-            apply_pack(profile, "zh_CN", manifest, data)
-        self.assertEqual(jar.read_bytes(), b"unrelated")
-        jar.unlink()
-        self.assertEqual(apply_pack(profile, "zh_CN", manifest, data), 1)
-        jar.write_bytes(b"edited")
-        with self.assertRaisesRegex(ValueError, "Unowned or modified"):
-            apply_pack(profile, "zh_CN")
-        self.assertEqual(jar.read_bytes(), b"edited")
-        jar.write_bytes(data["modules/locale/platform-ui_zh_CN.jar"])
-        self.assertEqual(apply_pack(profile, "zh_CN"), 1)
-        self.assertFalse(jar.exists())
-
-    def test_install_recovers_after_an_abrupt_exit(self):
-        profile = self.root / "profile"
-        pack = self.build_file_menu_pack()
-        child = """
-import os
-import sys
-import vvm_pack as pack
-
-write = pack.write_or_delete
-def interrupted_write(path, contents):
-    write(path, contents)
-    if path.suffix == '.jar':
-        os._exit(89)
-
-pack.write_or_delete = interrupted_write
-if sys.argv[3] == 'install':
-    manifest, data = pack.read_pack(sys.argv[1])
-    pack.apply_pack(sys.argv[2], 'zh_CN', manifest, data)
-else:
-    pack.apply_pack(sys.argv[2], 'zh_CN')
-"""
-        interrupted = subprocess.run(
-            [sys.executable, "-c", child, str(pack), str(profile), "install"], cwd=SCRIPT.parent, check=False,
-        )
-        self.assertEqual(interrupted.returncode, 89)
-        jar = profile / "modules/locale/platform-ui_zh_CN.jar"
-        state = profile / ".vvm-translator/zh_CN.json"
-        pending = state.with_name("pending.json")
-        self.assertTrue(jar.is_file() and pending.is_file())
-        self.assertFalse(state.exists())
-        self.run_cli("install", self.app, pack, "--userdir", profile)
-        self.assertTrue(jar.is_file() and state.is_file())
-        self.assertFalse(pending.exists())
-        interrupted = subprocess.run(
-            [sys.executable, "-c", child, str(pack), str(profile), "uninstall"], cwd=SCRIPT.parent, check=False,
-        )
-        self.assertEqual(interrupted.returncode, 89)
-        self.assertTrue(state.is_file() and pending.is_file())
-        self.assertFalse(jar.exists())
-        self.run_cli("uninstall", self.app, "--userdir", profile)
-        self.assertFalse(jar.exists() or state.exists() or pending.exists())
-
-    def test_custom_profile_is_used_and_version_comes_from_branding(self):
+    def test_product_version_comes_from_branding(self):
         profile = self.root / "custom profile"
         (self.app / "etc/visualvm.conf").write_text(f'visualvm_default_userdir="{profile.as_posix()}"\n', encoding="utf-8")
         self.add_jar("visualvm/core/locale/core_visualvm.jar", "org/netbeans/core/startup/Bundle_visualvm.properties", {
@@ -479,108 +435,6 @@ else:
         })
         vm = VisualVM.from_path(self.app)
         self.assertEqual(vm.version, "2.2.2")
-        self.assertEqual(vm.default_userdir().resolve(), profile.resolve())
-        self.run_cli("install", self.app, self.build_file_menu_pack())
-        jar = profile / "modules/locale/platform-ui_zh_CN.jar"
-        self.assertTrue(jar.exists())
-        self.run_cli("uninstall", self.app)
-        self.assertFalse(jar.exists())
-
-    def test_install_and_uninstall_invalidate_only_the_selected_resource_cache(self):
-        default_profile = self.root / "default-profile"
-        other_profile = self.root / "other-profile"
-        default_cache = self.root / "default-cache"
-        other_cache = other_profile / "var/cache"
-        explicit_cache = self.root / "explicit-cache"
-        (self.app / "etc/visualvm.conf").write_text(
-            f'visualvm_default_userdir="{default_profile.as_posix()}"\n'
-            f'visualvm_default_cachedir="{default_cache.as_posix()}"\n', encoding="ascii",
-        )
-        self.add_jar("visualvm/core/locale/core_visualvm.jar", "org/netbeans/core/startup/Bundle_visualvm.properties", {
-            "currentVersion": "VisualVM 2.2.2",
-        })
-        pack = self.build_file_menu_pack()
-        generated = ("all-resources.dat", "all-files.dat", "all-modules.dat", "localeVariants")
-        for directory in (default_cache, other_cache, explicit_cache):
-            directory.mkdir(parents=True)
-            (directory / "catalog-cache").write_bytes(b"keep")
-
-        def seed(directory):
-            for name in generated:
-                (directory / name).write_bytes(b"stale")
-
-        for selected, options in (
-            (default_cache, ()),
-            (other_cache, ("--userdir", other_profile)),
-            (explicit_cache, ("--userdir", other_profile, "--cachedir", explicit_cache)),
-        ):
-            with self.subTest(selected=selected):
-                for directory in (default_cache, other_cache, explicit_cache):
-                    seed(directory)
-                self.run_cli("install", self.app, pack, *options)
-                self.assertFalse(any((selected / name).exists() for name in generated))
-                for command in (("install", self.app, pack), ("uninstall", self.app)):
-                    seed(selected)
-                    self.run_cli(*command, *options)
-                    self.assertFalse(any((selected / name).exists() for name in generated))
-                for directory in (default_cache, other_cache, explicit_cache):
-                    self.assertEqual((directory / "catalog-cache").read_bytes(), b"keep")
-                    if directory != selected:
-                        self.assertTrue(all((directory / name).exists() for name in generated))
-
-    def test_pack_rejects_a_changed_plugin_source(self):
-        profile = self.root / "profile"
-        plugin = profile / "modules/plugin.jar"
-        plugin.parent.mkdir(parents=True)
-
-        def write_plugin(values):
-            with ZipFile(plugin, "w") as jar:
-                jar.writestr("pkg/Bundle.properties", javaproperties.dumps(values, timestamp=None))
-
-        write_plugin({"export": "Export {0}", "other": "Original side label"})
-        catalog = extract(VisualVM.from_path(self.app), "zh_CN", profile)
-        entry = next(entry for entry in catalog["entries"] if entry["key"] == "export")
-        entry["translation"] = "导出 {0}"
-        pack = self.root / "plugin.vvm-lang"
-        build_pack(catalog, pack, allow_partial=True)
-        jar = profile / "modules/locale/plugin_zh_CN.jar"
-
-        write_plugin({"export": "Export {0} to {1}", "other": "New side label"})
-        result = self.run_cli("install", self.app, pack, "--userdir", profile, expected=1)
-        self.assertIn("Source entries changed in modules/plugin.jar:pkg/Bundle.properties", result.stderr)
-        self.assertFalse(jar.exists())
-
-        write_plugin({"export": "Export {0}", "other": "New side label"})
-        self.run_cli("install", self.app, pack, "--userdir", profile)
-        self.assertTrue(jar.is_file())
-
-    def test_one_pack_defers_absent_plugins_and_can_install_them_later(self):
-        profile = self.root / "profile"
-        plugin = profile / "modules/plugin.jar"
-        plugin.parent.mkdir(parents=True)
-        with ZipFile(plugin, "w") as jar:
-            jar.writestr("plugin/Bundle.properties", "Export=Export\n")
-        catalog = extract(VisualVM.from_path(self.app), "zh_CN", profile)
-        self.assertEqual(catalog["plugin_modules"], ["modules/plugin.jar"])
-        for entry in catalog["entries"]:
-            if entry["source"] in ("&File", "Export"):
-                entry["translation"] = {"&File": "文件(&F)", "Export": "导出"}[entry["source"]]
-        pack = self.root / "combined.vvm-lang"
-        build_pack(catalog, pack, allow_partial=True)
-        plugin_mount = profile / "modules/locale/plugin_zh_CN.jar"
-        core_mount = profile / "modules/locale/platform-ui_zh_CN.jar"
-        original = plugin.read_bytes()
-        plugin.unlink()
-        result = self.run_cli("install", self.app, pack, "--userdir", profile)
-        self.assertIn("Deferred translations for 1 optional modules", result.stdout)
-        self.assertTrue(core_mount.is_file())
-        self.assertFalse(plugin_mount.exists())
-        plugin.write_bytes(original)
-        self.run_cli("install", self.app, pack, "--userdir", profile)
-        self.assertTrue(plugin_mount.is_file())
-        self.run_cli("uninstall", self.app, "--userdir", profile)
-        self.assertFalse(core_mount.exists() or plugin_mount.exists())
-        self.assertEqual(plugin.read_bytes(), original)
 
     def test_tda_locale_bundle_is_packaged_for_its_owning_module(self):
         profile = self.root / "profile"
@@ -597,8 +451,10 @@ else:
             entry["translation"] = {"Label": "线程转储分析器", "file.open": "打开"}[entry["key"]]
         pack = self.root / "tda.vvm-lang"
         build_pack(catalog, pack, allow_partial=True)
-        self.run_cli("install", self.app, pack, "--userdir", profile)
-        with ZipFile(modules / "locale/net-java-dev-tda_zh_CN.jar") as jar:
+        manifest, payloads = read_pack(pack)
+        name = "modules/locale/net-java-dev-tda_zh_CN.jar"
+        self.assertTrue(manifest["files"][name]["optional"])
+        with ZipFile(BytesIO(payloads[name])) as jar:
             resource = javaproperties.loads(jar.read("de/grimmfrost/tda/locale_zh_CN.properties"))
             self.assertEqual(resource, {"file.open": "打开"})
 
@@ -646,8 +502,6 @@ else:
         )
         catalog = self.root / "catalog"
         pack = self.root / "pack.vvm-lang"
-        profile = self.root / "profile"
-        official = self.first.read_bytes(), self.second.read_bytes()
         self.run_cli("extract", self.app, catalog)
         self.run_cli("translate", catalog, "--batch-size", 2, "--batch-char-limit", 0, expected=1)
         self.assertEqual(sum("translation" in entry for entry in read_catalog(catalog)["entries"]), 3)
@@ -662,20 +516,13 @@ else:
         refreshed = self.root / "refreshed-catalog"
         self.run_cli("extract", self.app, refreshed, "--reuse", catalog)
         self.run_cli("build", refreshed, pack)
-        self.run_cli("install", self.app, pack, "--userdir", profile)
-        self.run_cli("install", self.app, pack, "--userdir", profile)
-        first = profile / "modules/locale/platform-ui_zh_CN.jar"
-        second = profile / "modules/locale/profiler-ui_zh_CN.jar"
-        branded = profile / "modules/locale/platform-ui_visualvm_zh_CN.jar"
-        with ZipFile(first) as jar:
+        _, payloads = read_pack(pack)
+        with ZipFile(BytesIO(payloads["modules/locale/platform-ui_zh_CN.jar"])) as jar:
             self.assertEqual(javaproperties.loads(jar.read("ui/Bundle_zh_CN.properties"))["same"], "文件(&F)")
-        with ZipFile(second) as jar:
+        with ZipFile(BytesIO(payloads["modules/locale/profiler-ui_zh_CN.jar"])) as jar:
             self.assertEqual(javaproperties.loads(jar.read("profiler/Bundle_zh_CN.properties"))["same"], "应用(&A)")
-        with ZipFile(BytesIO(branded.read_bytes())) as jar:
+        with ZipFile(BytesIO(payloads["modules/locale/platform-ui_visualvm_zh_CN.jar"])) as jar:
             self.assertIn("ui/Bundle_visualvm_zh_CN.properties", jar.namelist())
-        self.run_cli("uninstall", self.app, "--userdir", profile)
-        self.assertFalse(first.exists() or second.exists() or branded.exists())
-        self.assertEqual((self.first.read_bytes(), self.second.read_bytes()), official)
 
     def test_concurrent_batches_save_successes_after_a_failure(self):
         requests = []

@@ -44,14 +44,14 @@ jobs:
       - name: Python tests
         if: runner.os != 'Windows'
         run: uv run --locked python -m unittest -q test_vvm
-      - name: Validate and build translation previews
+      - name: Build release preview
         if: runner.os == 'Linux'
-        run: uv run --locked python -m tests.check_translations work/upstream/visualvm_222 translations/2.2.2 work/translation-packs
+        run: uv run --locked python vvm_translate.py build-release work/upstream/visualvm_222 translations/2.2.2 work/translation-packs --version 1.0 --preview
       - uses: actions/upload-artifact@v7.0.2
         if: runner.os == 'Linux'
         with:
-          name: translation-packs
-          path: work/translation-packs/*.vvm-lang
+          name: release-preview
+          path: work/translation-packs/
           if-no-files-found: error
       - name: Native installation and upgrade
         run: uv run --locked python -m tests.check_native work/upstream/visualvm_222

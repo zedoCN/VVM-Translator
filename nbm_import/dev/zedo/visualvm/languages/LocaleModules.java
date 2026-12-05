@@ -63,7 +63,8 @@ final class LocaleModules {
         if (Files.notExists(marker)) return new Properties();
         Map<String, byte[]> archive = Overlay.unzip(Overlay.readFile(ownedFile(marker)));
         byte[] bytes = archive.get(PROPERTIES);
-        return bytes == null ? new Properties() : Overlay.properties(bytes);
+        Overlay.check(bytes != null, "Missing installed language metadata: " + locale);
+        return Overlay.properties(bytes);
     }
 
     Map<String, byte[]> ownedJars(String locale) throws IOException {

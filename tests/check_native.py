@@ -12,9 +12,8 @@ from vvm_pack import build_pack
 from vvm_resources import VisualVM, extract
 
 
-def pack(vm, output, locale, plugins):
+def pack(vm, output, locale, sources, plugins=None):
     catalog = extract(vm, locale, plugins)
-    sources = {"&File": "ファイル(&F)" if locale == "ja" else "Datei(&F)", "Review {0}": "Prüfen {0}"}
     catalog["entries"] = [
         {**entry, "translation": sources[entry["source"]]}
         for entry in catalog["entries"]
@@ -50,8 +49,11 @@ def main():
         write_plugin(modified, "Review all values {0}")
 
         japanese, german = work / "ja.vvm-lang", work / "de.vvm-lang"
-        pack(vm, japanese, "ja", None)
-        pack(vm, german, "de", fixture)
+        german_partial, german_override = work / "de-partial.vvm-lang", work / "de-override.vvm-lang"
+        pack(vm, japanese, "ja", {"&File": "ファイル(&F)"})
+        pack(vm, german, "de", {"&File": "Datei(&F)", "Review {0}": "Prüfen {0}"}, fixture)
+        pack(vm, german_partial, "de", {"&File": "Datei(&F)"})
+        pack(vm, german_override, "de", {"&File": "Datei öffnen(&F)"})
         manager, upgrade = work / "manager.nbm", work / "upgrade.nbm"
         build_nbm(vm, manager, "1.0")
         build_nbm(vm, upgrade, "1.1")
@@ -64,7 +66,7 @@ def main():
             str(java_bin / "java"), "-Djava.awt.headless=true",
             f"-Dnetbeans.user={profile}", f"-Dnetbeans.home={fake_platform}", "-cp", classpath,
             "dev.zedo.visualvm.languages.NativeLanguageLifecycle", profile, *vm.clusters[:2],
-            manager, upgrade, japanese, german, optional, modified,
+            manager, upgrade, japanese, german, optional, modified, german_partial, german_override,
         ], capture_output=True, text=True, errors="replace")
         if result.returncode:
             raise SystemExit(result.stdout + result.stderr)
