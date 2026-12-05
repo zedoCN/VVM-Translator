@@ -12,7 +12,6 @@ from dotenv import dotenv_values
 
 from vvm_llm import (
     DEFAULT_BATCH_CHAR_LIMIT,
-    DEFAULT_PROMPT,
     PROTOCOL_PATHS,
     REASONING_EFFORTS,
     LLMTranslator,
@@ -21,6 +20,8 @@ from vvm_llm import (
 )
 from vvm_pack import apply_pack, build_pack, check_pack_sources, read_pack
 from vvm_resources import VisualVM, exclusive, extract, normalize_locale, read_catalog, reuse, save_json
+
+PROMPTS = Path(__file__).resolve().parent / "prompts"
 
 
 def settings(args):
@@ -47,7 +48,7 @@ def extract_command(args):
           f"{reused} reused. Saved to {args.output}.")
 
 
-def system_prompt(args, env, config_dir):
+def system_prompt(args, env, config_dir, locale):
     if args.prompt_file:
         return args.prompt_file.expanduser().read_text(encoding="utf-8")
     if args.system_prompt is not None:
@@ -58,7 +59,15 @@ def system_prompt(args, env, config_dir):
         raise ValueError("Set either VVM_SYSTEM_PROMPT or VVM_SYSTEM_PROMPT_FILE.")
     if file:
         return (config_dir / Path(file).expanduser()).read_text(encoding="utf-8")
-    return inline or DEFAULT_PROMPT
+    if inline:
+        return inline
+    common = (PROMPTS / "visualvm-common.txt").read_text(encoding="utf-8").strip()
+    language = locale.partition("_")[0]
+    for name in dict.fromkeys((locale, language)):
+        glossary = PROMPTS / f"visualvm-{name}.txt"
+        if glossary.is_file():
+            return f"{common}\n\n{glossary.read_text(encoding='utf-8').strip()}"
+    return common
 
 
 @contextmanager
@@ -99,7 +108,7 @@ def translate_command(args):
         )
         client = LLMTranslator(
             env.get("OPENAI_BASE_URL") or "https://api.openai.com/v1", env.get("OPENAI_API_KEY"),
-            model, language or locale, locale, system_prompt(args, env, config_dir), args.timeout,
+            model, language or locale, locale, system_prompt(args, env, config_dir, locale), args.timeout,
             args.api_protocol or env.get("VVM_API_PROTOCOL"), args.reasoning_effort or env.get("VVM_REASONING_EFFORT"),
         )
         done = 0

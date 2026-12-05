@@ -1,0 +1,34 @@
+Japanese glossary
+
+Application = アプリケーション
+Thread = スレッド
+Object = オブジェクト
+Instance = インスタンス
+Reference = 参照
+Profiler = プロファイラ
+Profiling = プロファイリング
+Sampler = サンプラー
+Sampling = サンプリング
+Sample (subset of objects or instances) = サンプル
+Instrumentation = インストゥルメンテーション
+Hot Spots = ホットスポット
+Snapshot = スナップショット
+Heap Dump = ヒープダンプ
+Thread Dump = スレッドダンプ
+GC Roots = GC ルート
+Retained Size = 保持サイズ
+Shallow Size = シャローサイズ
+
+Monitor (application metrics view or tab) = モニター
+Monitor (Java synchronization object) = モニター
+Monitor (thread status, including resource keys containing ThreadStatusMonitor) = モニターロック待ち
+Running (thread status) = 実行中
+Sleeping (thread status) = スリープ中
+Wait (thread status) = 待機中
+Park (thread status) = パーク中
+Finished (thread status) = 終了
+
+Use these translations for the NetBeans submenu that locates the current document in a selected view.
+
+- `Actions/Window/SelectDocumentNode` → `現在のドキュメントを選択`
+- `Menu/Window/SelectDocumentNode` → `現在のドキュメントを選択(&N)`

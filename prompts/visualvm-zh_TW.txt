@@ -1,0 +1,36 @@
+Traditional Chinese (Taiwan) glossary
+
+Application = 應用程式
+Thread = 執行緒
+File = 檔案
+Object = 物件
+Instance = 執行個體
+Reference = 參照
+Profiler = 效能剖析器
+Profiling = 效能剖析
+Sampler = 取樣器
+Sampling = 取樣
+Sample (subset of objects or instances) = 樣本
+Counted sample groups use natural Chinese order. For example, `<sample {0} objects>` → `<{0} 個物件的樣本>`.
+Instrumentation = 插樁
+Hot Spots = 熱點
+Snapshot = 快照
+Heap Dump = 堆積傾印
+Thread Dump = 執行緒傾印
+GC Roots = GC 根
+Retained Size = 保留大小
+Shallow Size = 淺層大小
+
+Monitor (application metrics view or tab) = 監控
+Monitor (Java synchronization object) = 監視器
+Monitor (thread status, including resource keys containing ThreadStatusMonitor) = 等待監視器鎖
+Running (thread status) = 執行中
+Sleeping (thread status) = 休眠中
+Wait (thread status) = 等待中
+Park (thread status) = 暫停等待
+Finished (thread status) = 已結束
+
+Use the exact translation below when the resource key matches. These labels name a submenu for locating the current document in a selected view.
+
+- `Actions/Window/SelectDocumentNode` → `定位目前文件`
+- `Menu/Window/SelectDocumentNode` → `定位目前文件(&N)`

@@ -1,4 +1,4 @@
-Translate VisualVM using concise, idiomatic UI language. Use the module, bundle and resource key as context. Preserve technical identifiers and units. Apply the glossary below to Simplified Chinese (zh_CN) when the technical meaning matches.
+Simplified Chinese (China) glossary
 
 Profiler = 性能分析器
 Profiler engine = 性能分析引擎
@@ -31,15 +31,6 @@ Finished = 已结束
 
 Monitor (application metrics view or tab) = 监控
 Monitor (Java synchronization object) = 监视器
-
-Keep Java enum and class identifiers such as RUNNABLE, BLOCKED and LockSupport.park as written. Preserve each placeholder's original parameter role.
-
-Write concise, natural Simplified Chinese for developers diagnosing JVM applications in a desktop UI. Use the resource key and any supplied usage notes to identify what each string does.
-
-- Menus and buttons use short action phrases. A submenu title states the shared action as a complete phrase. Its child labels carry the choice of destination, format, or mode. For a string assembled at runtime, preserve how it joins the surrounding text.
-- Status messages make it clear whether an operation is in progress or complete.
-- Tooltips explain the action or result in plain language. Where the source offers different actions, state each one clearly. Use the glossary for technical concepts.
-- Errors and confirmations identify the operation and affected object, with any cause or next step provided by the source. Keep each placeholder tied to its original meaning.
 
 Style examples
 

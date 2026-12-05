@@ -17,6 +17,7 @@ import javaproperties
 from vvm_llm import grouped_batch_input, resolve_api_route, validate_translation
 from vvm_pack import apply_pack, build_pack, read_pack
 from vvm_resources import VisualVM, extract, reuse
+from vvm_translate import build_parser, system_prompt
 
 SCRIPT = Path(__file__).with_name("vvm_translate.py")
 
@@ -119,6 +120,53 @@ class TranslationTests(unittest.TestCase):
         ]:
             with self.subTest(source=source), self.assertRaises(ValueError):
                 validate_translation(source, target)
+
+    def test_mnemonic_keys_keep_the_original_letter_or_digit(self):
+        for source, target in [
+            ("Select Docume&nt in", "現在のドキュメントを選択(&N)"),
+            ("Select Docume&nt in", "Aktuelles Dokume&nt auswählen"),
+            ("Snapshot &1:", "快照(&1)："),
+            ("<html>Drag &amp; &Drop</html>", "<html>拖放(&D) &amp;</html>"),
+        ]:
+            with self.subTest(target=target):
+                validate_translation(source, target)
+        for source, target in [
+            ("Select Docume&nt in", "ドキュメントを&選択"),
+            ("Select Docume&nt in", "Dokument &in"),
+            ("Select Docume&nt in", "Aktuelles Dokument auswählen"),
+            ("Snapshot &1:", "快照(&2)："),
+            ("<html>Drag &amp; &Drop</html>", "<html>拖放(&N) &amp;</html>"),
+        ]:
+            with self.subTest(target=target), self.assertRaisesRegex(ValueError, "Swing mnemonic keys changed"):
+                validate_translation(source, target)
+
+    def test_prompt_selection_uses_catalog_locale_and_preserves_overrides(self):
+        parser = build_parser()
+        args = parser.parse_args(["translate", "sample.json"])
+        locales = {
+            "zh_CN": "等待监视器锁",
+            "zh_TW": "堆積傾印",
+            "ja_JP": "モニターロック待ち",
+            "de_DE": "Wartet auf Monitor-Sperre",
+        }
+        common = system_prompt(args, {}, self.root, "fr_FR")
+        self.assertIn("Use concise, idiomatic desktop UI language", common)
+        for locale, term in locales.items():
+            with self.subTest(locale=locale):
+                prompt = system_prompt(args, {"VVM_TARGET_LOCALE": "zh_CN"}, self.root, locale)
+                self.assertTrue(prompt.startswith(common + "\n\n"))
+                self.assertIn(term, prompt)
+                for other_term in set(locales.values()) - {term}:
+                    self.assertNotIn(other_term, prompt)
+
+        prompt_file = self.root / "custom.txt"
+        prompt_file.write_text("Custom file prompt", encoding="utf-8")
+        env = {"VVM_SYSTEM_PROMPT_FILE": prompt_file.name}
+        self.assertEqual(system_prompt(args, env, self.root, "ja_JP"), "Custom file prompt")
+        inline = {"VVM_SYSTEM_PROMPT": "Custom inline prompt"}
+        self.assertEqual(system_prompt(args, inline, self.root, "ja_JP"), "Custom inline prompt")
+        override = parser.parse_args(["translate", "sample.json", "--system-prompt", "CLI prompt"])
+        self.assertEqual(system_prompt(override, env, self.root, "ja_JP"), "CLI prompt")
 
     def test_extract_ignores_boolean_and_hex_values_without_removing_ui_text(self):
         self.add_jar("visualvm/modules/settings.jar", "settings/Bundle.properties", {

@@ -1,0 +1,34 @@
+German glossary
+
+Application = Anwendung
+Thread = Thread
+Object = Objekt
+Instance = Instanz
+Reference = Referenz
+Profiler = Profiler
+Profiling = Profilierung
+Sampler = Sampler
+Sampling = Stichprobenerfassung
+Sample (subset of objects or instances) = Stichprobe
+Instrumentation = Instrumentierung
+Hot Spots = Hotspots
+Snapshot = Momentaufnahme
+Heap Dump = Heap-Dump
+Thread Dump = Thread-Dump
+GC Roots = GC-Roots
+Retained Size = Gehaltene Speichergröße
+Shallow Size = Eigengröße
+
+Monitor (application metrics view or tab) = Überwachung
+Monitor (Java synchronization object) = Monitor
+Monitor (thread status, including resource keys containing ThreadStatusMonitor) = Wartet auf Monitor-Sperre
+Running (thread status) = Läuft
+Sleeping (thread status) = Schläft
+Wait (thread status) = Wartet
+Park (thread status) = Geparkt
+Finished (thread status) = Beendet
+
+Use these translations for the NetBeans submenu that locates the current document in a selected view.
+
+- `Actions/Window/SelectDocumentNode` → `Aktuelles Dokument auswählen`
+- `Menu/Window/SelectDocumentNode` → `Aktuelles Dokume&nt auswählen`

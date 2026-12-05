@@ -1,0 +1,7 @@
+Translate VisualVM into the target language. Use concise, idiomatic desktop UI language for developers diagnosing JVM applications. Use the module, resource path, key, and supplied usage notes to identify what each string does. Apply the glossary when the meaning and resource role match.
+
+- Menus and buttons use short action phrases. A submenu title states the shared action as a complete phrase. Its child labels carry the choice of destination, format, or mode. For a string assembled at runtime, preserve how it joins the surrounding text.
+- Status messages make it clear whether an operation is in progress or complete. A thread-status label describes what the thread is doing. An application monitoring tab displays live metrics.
+- Tooltips explain each action or result in plain language. In the heap viewer, a sample is a subset of instances, objects, or values.
+- Errors and confirmations identify the operation and affected object, with any cause or next step provided by the source. Keep each placeholder tied to its original meaning.
+- Preserve technical identifiers and units, including Java enum values, class and method names, command arguments, and code examples.
