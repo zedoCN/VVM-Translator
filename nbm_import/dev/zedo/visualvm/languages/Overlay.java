@@ -11,123 +11,127 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import java.security.MessageDigest;
 import java.security.NoSuchAlgorithmException;
-import java.util.Arrays;
 import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
+import java.util.List;
 import java.util.Map;
 import java.util.Properties;
 import java.util.Set;
-import java.util.jar.Attributes;
-import java.util.jar.Manifest;
 import java.util.zip.ZipEntry;
 import java.util.zip.ZipInputStream;
 import java.util.zip.ZipOutputStream;
 
 final class Overlay {
-    static final String MODULE = "dev.zedo.visualvm.languages";
-    static final String STEM = MODULE.replace('.', '-');
-    private static final String PREFIX = "dev/zedo/visualvm/languages/";
-    private static final String MODULE_JAR = "modules/" + STEM + ".jar";
-    private static final String MODULE_VERSION = "OpenIDE-Module-Specification-Version";
-    private static final String MANIFEST = "META-INF/MANIFEST.MF";
-    private static final int MAX_ARCHIVE = 32 * 1024 * 1024;
-
+    static final int MAX_ARCHIVE = 32 * 1024 * 1024;
     private final Path userdir;
-    private final Map<String, byte[]> module;
-    private final Map<?, ?> index;
-    private final Properties installed;
+    private final LocaleModules installed;
+    private final SourceBundles sources;
+    private final Properties manager;
 
-    Overlay(Path userdir) throws IOException {
-        this.userdir = userdir.toRealPath();
-        module = unzip(readFile(ownedFile(MODULE_JAR)));
-        index = json(module.get(PREFIX + "index.json"));
-        installed = properties(module.get(PREFIX + "installed.properties"));
+    static final class Import {
+        final String module;
+        final int changes;
+        final Set<String> deferred;
+
+        Import(String module, int changes, Set<String> deferred) {
+            this.module = module;
+            this.changes = changes;
+            this.deferred = deferred;
+        }
     }
 
-    int prepare(Path input, Path output) throws IOException {
-        return prepare(input, output, null, null);
+    Overlay(Path userdir) throws IOException {
+        this(userdir, SourceBundles.applicationClusters());
+    }
+
+    Overlay(Path userdir, List<Path> applicationClusters) throws IOException {
+        this.userdir = userdir.toRealPath();
+        installed = new LocaleModules(this.userdir);
+        sources = new SourceBundles(this.userdir, applicationClusters);
+        try (InputStream metadata = Overlay.class.getResourceAsStream("manager.properties")) {
+            check(metadata != null, "Missing language manager metadata.");
+            manager = properties(read(metadata, 8192));
+        }
     }
 
     static boolean validLocale(String locale) {
         return locale.matches("[a-z]{2,3}(?:_(?:[A-Z]{2}|[0-9]{3}))?");
     }
 
-    Set<String> languages() {
-        return values(installed, "locales");
+    Set<String> languages() throws IOException { return installed.languages(); }
+
+    String visualvmVersion() { return manager.getProperty("visualvm"); }
+
+    boolean hasDownload(String locale, String checksum) throws IOException {
+        Properties state = installed.state(locale);
+        if (!checksum.equals(state.getProperty("checksum"))) return false;
+        for (String module : state.getProperty("deferred", "").split(",")) {
+            if (!module.isEmpty() && sources.module(module) != null) return false;
+        }
+        return true;
     }
 
-    String visualvmVersion() throws IOException {
-        return string(index.get("visualvm"));
-    }
-
-    boolean hasDownload(String locale, String checksum) {
-        return checksum.equals(installed.getProperty("download." + locale));
-    }
-
-    int prepare(Path input, Path output, String checksum, String expectedLocale) throws IOException {
-        Map<String, byte[]> entries = unzip(readFile(input));
+    Import prepare(Path input, Path output, String checksum, String expectedLocale) throws IOException {
+        byte[] data = readFile(input);
+        check(checksum == null || checksum.equals(sha256(data)), "The language download checksum does not match.");
+        Map<String, byte[]> entries = unzip(data);
         Map<?, ?> pack = json(entries.remove("manifest.json"));
         String locale = string(pack.get("locale"));
-        Object schema = pack.get("schema");
-        check("1".equals(String.valueOf(schema)), "Unsupported language file format.");
-        check(index.get("visualvm").equals(pack.get("visualvm_version")), "The language file targets a different VisualVM version.");
+        check("1".equals(String.valueOf(pack.get("schema"))), "Unsupported language file format.");
+        check(visualvmVersion().equals(pack.get("visualvm_version")), "The language file targets a different VisualVM version.");
         check(validLocale(locale), "Invalid Java locale: " + locale);
         check(expectedLocale == null || expectedLocale.equals(locale), "The downloaded pack has an unexpected locale.");
-
         Map<?, ?> files = object(pack.get("files"));
-        Set<String> owned = values(installed, "files");
-        Map<?, ?> sources = object(index.get("sources"));
         check(!files.isEmpty() && files.keySet().equals(entries.keySet()), "Unexpected entries in the language file.");
 
-        Map<String, byte[]> updates = new LinkedHashMap<>();
+        Map<String, byte[]> owned = installed.ownedJars(locale);
+        Set<String> deferred = new LinkedHashSet<>();
         int changes = 0;
+        int available = 0;
         int expanded = MAX_ARCHIVE;
         for (Map.Entry<String, byte[]> entry : entries.entrySet()) {
             String name = entry.getKey();
             Map<?, ?> declared = object(files.get(name));
             String owner = string(declared.get("module"));
-            check(sources.containsKey(owner), "Unknown source module: " + owner);
-            int slash = owner.lastIndexOf('/');
-            String stem = owner.substring(0, slash + 1) + "locale/" + owner.substring(slash + 1, owner.length() - 4);
+            Path sourceArchive = sources.module(owner);
+            String stem = owner.substring(0, owner.indexOf('/') + 1) + "locale/"
+                    + owner.substring(owner.indexOf('/') + 1, owner.length() - 4);
             boolean branded = name.equals(stem + "_visualvm_" + locale + ".jar");
             check(branded || name.equals(stem + "_" + locale + ".jar"), "Unexpected locale JAR: " + name);
             check(sha256(entry.getValue()).equals(declared.get("sha256")), "Incorrect checksum: " + name);
+            if (sourceArchive == null && "true".equals(declared.get("optional"))) {
+                deferred.add(owner);
+                continue;
+            }
+            check(sourceArchive != null, "Missing required source module: " + owner);
+            if (!owned.containsKey(name)) {
+                check(Files.notExists(userdir.resolve(name), java.nio.file.LinkOption.NOFOLLOW_LINKS),
+                      "This locale JAR is already owned by another installation: " + name);
+            }
+            available++;
             Map<String, byte[]> patch = unzip(entry.getValue(), expanded);
             for (byte[] contents : patch.values()) expanded -= contents.length;
             Map<?, ?> digests = object(declared.get("source_digests"));
             check(!patch.isEmpty() && patch.keySet().equals(digests.keySet()), "Unexpected resources: " + name);
-            if (!owned.contains(name)) {
-                check(Files.notExists(userdir.resolve(name), java.nio.file.LinkOption.NOFOLLOW_LINKS),
-                      "This locale JAR is already owned by another installation: " + name);
-            }
-            Map<String, byte[]> current = owned.contains(name)
-                    ? unzip(readFile(ownedFile(name))) : new LinkedHashMap<>();
-            Map<?, ?> original = object(sources.get(owner));
+            Map<String, byte[]> current = owned.containsKey(name) ? unzip(owned.get(name)) : new LinkedHashMap<>();
             for (Map.Entry<String, byte[]> resource : patch.entrySet()) {
                 String path = resource.getKey();
                 String suffix = "_" + locale + ".properties";
                 check(path.endsWith(suffix), "Unexpected translated resource: " + path);
                 String source = path.substring(0, path.length() - suffix.length()) + ".properties";
-                boolean brandedResource = source.substring(source.lastIndexOf('/') + 1).equals("Bundle_visualvm.properties");
-                check(original.containsKey(source) && brandedResource == branded,
-                      "Unknown translated resource: " + path);
-                Map<?, ?> lines = object(original.get(source));
+                boolean brandedResource = source.equals(SourceBundles.BRANDING)
+                        || source.endsWith("/" + SourceBundles.BRANDING);
+                check(brandedResource == branded, "Unexpected branding: " + path);
                 Properties replacements = properties(resource.getValue());
-                Properties currentProps = current.containsKey(path) ? properties(current.get(path)) : new Properties();
                 check(!replacements.isEmpty(), "No translated entries: " + path);
-                StringBuilder canonical = new StringBuilder();
-                String[] keys = replacements.stringPropertyNames().toArray(new String[0]);
-                Arrays.sort(keys, Overlay::compareCodePoints);
-                for (String key : keys) {
-                    check(lines.containsKey(key), "Unknown translation key: " + key);
-                    canonical.append(string(lines.get(key)));
-                    check(!replacements.getProperty(key).trim().isEmpty(), "Empty translation: " + key);
-                }
-                check(sha256(canonical.toString().getBytes(StandardCharsets.US_ASCII)).equals(digests.get(path)),
-                      "Source text does not match the installed pack: " + path);
-                for (String key : keys) {
+                Properties original = sources.load(sourceArchive, source);
+                check(SourceBundles.digest(original, replacements.stringPropertyNames()).equals(digests.get(path)),
+                      "Source text changed in " + owner + ": " + source);
+                Properties currentProps = current.containsKey(path) ? properties(current.get(path)) : new Properties();
+                for (String key : replacements.stringPropertyNames()) {
                     String value = replacements.getProperty(key);
+                    check(!value.trim().isEmpty(), "Empty translation: " + key);
                     if (!value.equals(currentProps.getProperty(key))) {
                         currentProps.setProperty(key, value);
                         changes++;
@@ -135,75 +139,22 @@ final class Overlay {
                 }
                 current.put(path, store(currentProps));
             }
-            updates.put(name, zip(current));
+            owned.put(name, zip(current));
         }
-        if (changes > 0 || (checksum != null && !hasDownload(locale, checksum))) {
-            owned.addAll(updates.keySet());
-            Set<String> languages = languages();
-            languages.add(locale);
-            installed.setProperty("locales", String.join(",", languages));
-            installed.setProperty("files", String.join(",", owned));
-            if (checksum != null) installed.setProperty("download." + locale, checksum);
-            else installed.remove("download." + locale);
-            writeUpdate(output, owned, updates);
-            return Math.max(1, changes);
+        String codeName = LocaleModules.codeName(locale);
+        if (available == 0) return new Import(codeName, 0, deferred);
+        Properties previous = installed.state(locale);
+        Properties state = new Properties();
+        if (checksum != null) state.setProperty("checksum", checksum);
+        else if (changes == 0 && previous.getProperty("checksum") != null) {
+            state.setProperty("checksum", previous.getProperty("checksum"));
         }
-        return 0;
-    }
-
-    private static Set<String> values(Properties data, String key) {
-        Set<String> values = new LinkedHashSet<>(Arrays.asList(data.getProperty(key, "").split(",")));
-        values.remove("");
-        return values;
-    }
-
-    private void writeUpdate(Path output, Set<String> paths, Map<String, byte[]> updates) throws IOException {
-        Manifest mf = new Manifest(new ByteArrayInputStream(module.get(MANIFEST)));
-        Attributes attributes = mf.getMainAttributes();
-        check(MODULE.equals(attributes.getValue("OpenIDE-Module")), "Unexpected language module.");
-        String base = string(index.get("version"));
-        String installedVersion = attributes.getValue(MODULE_VERSION);
-        check(installedVersion.equals(base) || installedVersion.matches(java.util.regex.Pattern.quote(base) + "\\.[0-9]+"),
-              "Unexpected installed module version.");
-        int revision = installedVersion.equals(base) ? 1
-                : Math.addExact(Integer.parseInt(installedVersion.substring(base.length() + 1)), 1);
-        String next = base + "." + revision;
-        attributes.putValue(MODULE_VERSION, next);
-        ByteArrayOutputStream marker = new ByteArrayOutputStream();
-        mf.write(marker);
-        Map<String, byte[]> files = new LinkedHashMap<>(module);
-        files.put(MANIFEST, marker.toByteArray());
-        files.put(PREFIX + "installed.properties", store(installed));
-        String info = new String(module.get(PREFIX + "info.xml"), StandardCharsets.UTF_8);
-        String versionAttribute = MODULE_VERSION + "=\"";
-        check(info.contains(versionAttribute + base + "\""), "Missing native update metadata.");
-        try (ZipOutputStream nbm = new ZipOutputStream(Files.newOutputStream(output))) {
-            write(nbm, "Info/info.xml", info.replace(versionAttribute + base + "\"", versionAttribute + next + "\"")
-                   .getBytes(StandardCharsets.UTF_8));
-            write(nbm, "netbeans/config/Modules/" + STEM + ".xml", module.get(PREFIX + "config.xml"));
-            write(nbm, "netbeans/" + MODULE_JAR, zip(files));
-            for (String name : paths) {
-                byte[] data = updates.get(name);
-                write(nbm, "netbeans/" + name, data != null ? data : readFile(ownedFile(name)));
-            }
+        state.setProperty("deferred", String.join(",", deferred));
+        if (changes > 0 || !state.equals(previous) || Files.notExists(installed.marker(locale))) {
+            installed.writeNbm(output, locale, visualvmVersion(), manager.getProperty("core"), owned, state);
+            return new Import(codeName, Math.max(1, changes), deferred);
         }
-    }
-
-    private Path ownedFile(String name) throws IOException {
-        Path file = userdir.resolve(name).normalize();
-        check(file.startsWith(userdir) && file.toRealPath().equals(file), "Unexpected installed file: " + name);
-        return file;
-    }
-
-    private static int compareCodePoints(String a, String b) {
-        int i = 0, j = 0;
-        while (i < a.length() && j < b.length()) {
-            int left = a.codePointAt(i), right = b.codePointAt(j);
-            if (left != right) return Integer.compare(left, right);
-            i += Character.charCount(left);
-            j += Character.charCount(right);
-        }
-        return Integer.compare(a.length() - i, b.length() - j);
+        return new Import(codeName, 0, deferred);
     }
 
     static Map<?, ?> json(byte[] bytes) throws IOException {
@@ -211,33 +162,33 @@ final class Overlay {
         try (InputStreamReader reader = new InputStreamReader(new ByteArrayInputStream(bytes), StandardCharsets.UTF_8)) {
             return object(Json.parse(reader));
         } catch (RuntimeException error) {
-            throw new IOException("Invalid language ZIP metadata.", error);
+            throw new IOException("Invalid language file metadata.", error);
         }
     }
 
     static Map<?, ?> object(Object value) throws IOException {
-        check(value instanceof Map, "Invalid language ZIP metadata.");
+        check(value instanceof Map, "Invalid language file metadata.");
         return (Map<?, ?>) value;
     }
 
     static String string(Object value) throws IOException {
-        check(value instanceof String, "Invalid language ZIP metadata.");
+        check(value instanceof String, "Invalid language file metadata.");
         return (String) value;
     }
 
-    private static Properties properties(byte[] bytes) throws IOException {
+    static Properties properties(byte[] bytes) throws IOException {
         Properties props = new Properties();
         props.load(new ByteArrayInputStream(bytes));
         return props;
     }
 
-    private static byte[] store(Properties properties) throws IOException {
+    static byte[] store(Properties properties) throws IOException {
         ByteArrayOutputStream data = new ByteArrayOutputStream();
         properties.store(data, null);
         return data.toByteArray();
     }
 
-    private static byte[] readFile(Path file) throws IOException {
+    static byte[] readFile(Path file) throws IOException {
         check(Files.size(file) <= MAX_ARCHIVE, "Language archive is too large.");
         try (InputStream input = Files.newInputStream(file)) {
             return read(input, MAX_ARCHIVE);
@@ -255,7 +206,7 @@ final class Overlay {
         return data.toByteArray();
     }
 
-    private static Map<String, byte[]> unzip(byte[] bytes) throws IOException {
+    static Map<String, byte[]> unzip(byte[] bytes) throws IOException {
         return unzip(bytes, MAX_ARCHIVE);
     }
 
@@ -273,7 +224,7 @@ final class Overlay {
         return entries;
     }
 
-    private static byte[] zip(Map<String, byte[]> files) throws IOException {
+    static byte[] zip(Map<String, byte[]> files) throws IOException {
         ByteArrayOutputStream data = new ByteArrayOutputStream();
         try (ZipOutputStream zip = new ZipOutputStream(data)) {
             for (Map.Entry<String, byte[]> entry : files.entrySet()) write(zip, entry.getKey(), entry.getValue());
@@ -281,7 +232,7 @@ final class Overlay {
         return data.toByteArray();
     }
 
-    private static void write(ZipOutputStream zip, String name, byte[] data) throws IOException {
+    static void write(ZipOutputStream zip, String name, byte[] data) throws IOException {
         zip.putNextEntry(new ZipEntry(name));
         zip.write(data);
         zip.closeEntry();
@@ -299,7 +250,7 @@ final class Overlay {
         }
     }
 
-    private static void check(boolean valid, String message) throws IOException {
+    static void check(boolean valid, String message) throws IOException {
         if (!valid) throw new IOException(message);
     }
 }

@@ -3,6 +3,7 @@
 
 import argparse
 from contextlib import closing, contextmanager
+import json
 import os
 from pathlib import Path
 import signal
@@ -146,7 +147,7 @@ def build_nbm_command(args):
 
 
 def build_language_index_command(args):
-    releases = {}
+    updates = {}
     for filename, url, name, version in args.asset:
         pack = Path(filename)
         if pack.resolve() == args.output.resolve():
@@ -156,13 +157,31 @@ def build_language_index_command(args):
             raise ValueError(f"Expected an HTTPS release asset URL for {pack}.")
         manifest, _ = read_pack(pack)
         visualvm, locale = manifest["visualvm_version"], manifest["locale"]
-        if (visualvm, locale) in releases:
+        if (visualvm, locale) in updates:
             raise ValueError(f"More than one release for VisualVM {visualvm}, locale {locale}.")
-        releases[visualvm, locale] = {
+        if not name.strip() or not version.strip():
+            raise ValueError("Language display name and release version must not be empty.")
+        updates[visualvm, locale] = {
             "visualvm": visualvm, "locale": locale, "name": name, "version": version,
             "url": url, "sha256": digest(pack.read_bytes()),
         }
-    save_json(args.output, {"schema": 1, "releases": [releases[key] for key in sorted(releases)]})
+    releases = {}
+    with exclusive(args.output.with_name(args.output.name + ".lock")):
+        if args.output.exists():
+            stored = json.loads(args.output.read_bytes())
+            if not isinstance(stored, dict) or stored.get("schema") != 1 or not isinstance(stored.get("releases"), list):
+                raise ValueError(f"Invalid language index: {args.output}")
+            for entry in stored["releases"]:
+                if not isinstance(entry, dict) or not all(isinstance(entry.get(k), str) for k in (
+                    "visualvm", "locale", "name", "version", "url", "sha256",
+                )):
+                    raise ValueError(f"Invalid language index entry: {args.output}")
+                key = entry["visualvm"], entry["locale"]
+                if key in releases:
+                    raise ValueError(f"Duplicate entry in language index: {key}")
+                releases[key] = entry
+        releases.update(updates)
+        save_json(args.output, {"schema": 1, "releases": [releases[key] for key in sorted(releases)]})
     print(f"Built {args.output}: {len(releases)} compatible language releases.")
 
 

@@ -1,7 +1,6 @@
 """Package VisualVM language ZIPs for the NetBeans Plugin Manager."""
 
 from io import BytesIO
-import json
 import os
 from pathlib import Path
 import re
@@ -14,7 +13,7 @@ from zipfile import ZipFile
 import javaproperties
 
 from vvm_pack import check_pack_sources, read_pack, write_member
-from vvm_resources import VERSION, atomic_write, extract
+from vvm_resources import VERSION, atomic_write
 
 MODULE_ID = "dev.zedo.visualvm.languages"
 CORE_JAR = "modules/org-graalvm-visualvm-core.jar"
@@ -92,7 +91,9 @@ def build_nbm(vm, packs, output, version, plugins=None, external=False, zip_impo
     if external and len(packs) != 1:
         raise ValueError("An external NBM adds one language. Supply exactly one language ZIP.")
     if external and zip_import:
-        raise ValueError("ZIP import belongs in the main language NBM.")
+        raise ValueError("Use --language-manager for the manager or --external for one language.")
+    if zip_import and packs:
+        raise ValueError("Build the manager separately and import languages after installation.")
 
     modules = vm.modules(plugins)
     locales = set()
@@ -113,7 +114,7 @@ def build_nbm(vm, packs, output, version, plugins=None, external=False, zip_impo
         check_pack_sources(vm, modules, {**manifest, "files": available}, payloads)
         if resources.keys() & payloads.keys():
             raise ValueError("The language ZIPs contain overlapping locale JAR paths.")
-        resources.update(payloads)
+        resources.update({name: payloads[name] for name in available})
     if not resources and not zip_import:
         raise ValueError("Supply at least one language pack.")
 
@@ -134,6 +135,10 @@ def build_nbm(vm, packs, output, version, plugins=None, external=False, zip_impo
     if zip_import:
         assets, dependencies = import_plugin(vm)
         attributes["OpenIDE-Module-Layer"] = f"{IMPORT_PACKAGE}layer.xml"
+        manager = {"visualvm": vm.version, "core": attributes["OpenIDE-Module-Module-Dependencies"]}
+        assets[f"{IMPORT_PACKAGE}manager.properties"] = javaproperties.dumps(manager, timestamp=None).encode("ascii")
+        for notice in ("LICENSE", "THIRD_PARTY_NOTICES.md"):
+            assets[f"META-INF/{notice}"] = (IMPORT_SOURCE.parent / notice).read_bytes()
         attributes["OpenIDE-Module-Module-Dependencies"] += f", {dependencies}"
         attributes["OpenIDE-Module-Public-Packages"] = "-"
     info = Element("module", codenamebase=module, distribution="", downloadsize="0", needsrestart="true", **{"global": "false"})
@@ -144,18 +149,6 @@ def build_nbm(vm, packs, output, version, plugins=None, external=False, zip_impo
         SubElement(config, "param", name=key).text = value
     info_xml = xml_document(info, INFO_DTD)
     config_xml = xml_document(config, CONFIG_DTD)
-    if zip_import:
-        sources = {}
-        for row in extract(vm, "en", plugins)["entries"]:
-            entries = sources.setdefault(row["module"], {}).setdefault(row["bundle"], {})
-            entries[row["key"]] = javaproperties.dumps({row["key"]: row["source"]}, timestamp=None, sort_keys=True)
-        index = {"visualvm": vm.version, "version": version, "sources": sources}
-        assets[f"{IMPORT_PACKAGE}index.json"] = json.dumps(index).encode("ascii")
-        installed = {"locales": ",".join(sorted(locales)), "files": ",".join(sorted(resources))}
-        assets[f"{IMPORT_PACKAGE}installed.properties"] = javaproperties.dumps(installed, timestamp=None).encode("ascii")
-        assets[f"{IMPORT_PACKAGE}info.xml"] = info_xml
-        assets[f"{IMPORT_PACKAGE}config.xml"] = config_xml
-
     result = BytesIO()
     with ZipFile(result, "w") as nbm:
         write_member(nbm, "Info/info.xml", info_xml)

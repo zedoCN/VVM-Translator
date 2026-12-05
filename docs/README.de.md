@@ -6,7 +6,7 @@
 
 ## Über die Plugin-Verwaltung installieren
 
-Öffne in VisualVM **Tools → Plugins → Downloaded**, füge die `.nbm`-Datei der Sprachverwaltung hinzu, installiere sie und starte VisualVM neu. Importiere unter **Tools → Language Settings** eine lokale `.vvm-lang`-Datei, wähle die Sprache und klicke auf **Save and Restart**.
+Öffne in VisualVM **Tools → Plugins → Downloaded**, füge die [`.nbm`](https://github.com/zedoCN/VVM-Translator/releases)-Datei der Sprachverwaltung hinzu, installiere sie und starte VisualVM neu. Importiere unter **Tools → Language Settings** eine lokale `.vvm-lang`-Datei, wähle die Sprache und bestätige mit **Apply**. Starte VisualVM anschließend wie gewohnt neu.
 
 Online-Downloads sind standardmäßig deaktiviert. Wenn du sie aktivierst, kannst du die Index-URL und den Speicherort wählen und manuell nach Updates suchen. Der Standardordner ist `vvm-translator/packs` im VisualVM-Benutzerverzeichnis.
 

@@ -63,10 +63,15 @@ final class Repository {
     }
 
     static Path download(Release release, Path storage) throws IOException {
+        Path result = storage.resolve(release.locale + "-" + release.checksum + ".vvm-lang");
+        if (Files.isRegularFile(result, java.nio.file.LinkOption.NOFOLLOW_LINKS)
+                && Files.size(result) <= Overlay.MAX_ARCHIVE
+                && release.checksum.equals(Overlay.sha256(Overlay.readFile(result)))) {
+            return result;
+        }
         byte[] data = fetch(release.url, 32 * 1024 * 1024);
         if (!release.checksum.equals(Overlay.sha256(data))) throw new IOException("The language download checksum does not match.");
         Files.createDirectories(storage);
-        Path result = storage.resolve(release.locale + "-" + release.checksum + ".vvm-lang");
         Path staged = Files.createTempFile(storage, ".partial-", ".vvm-lang");
         try {
             Files.write(staged, data);

@@ -10,7 +10,6 @@ import java.nio.file.StandardCopyOption;
 import java.util.Locale;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
-import org.openide.LifecycleManager;
 import org.openide.modules.Places;
 
 final class StartupLocale {
@@ -74,20 +73,6 @@ final class StartupLocale {
         if (!next.isEmpty() && !next.endsWith("\n")) next += ending;
         return next + BEGIN + ending + OPTIONS + '"' + prefix + " --locale " + locale.replace('_', ':') + '"'
                + ending + END + ending;
-    }
-
-    static void restart() throws IOException {
-        Path profile = Places.getUserDirectory().toPath().toRealPath();
-        Path launcher = root().resolve(windows() ? "bin/visualvm.exe" : "bin/visualvm");
-        if (!Files.isRegularFile(launcher)) throw new IOException("Cannot locate the VisualVM launcher.");
-        Path marker = profile.resolve("modules/" + Overlay.STEM + ".jar");
-        Path java = Paths.get(System.getProperty("java.home"), windows() ? "bin/java.exe" : "bin/java");
-        Path log = Places.getCacheSubfile("vvm-language-restart.log").toPath();
-        Path jdk = Paths.get(System.getProperty("jdk.home", System.getProperty("java.home")));
-        new ProcessBuilder(java.toString(), "-classpath", marker.toString(), Relaunch.class.getName(),
-                           profile.toString(), launcher.toString(), Places.getCacheDirectory().getAbsolutePath(), jdk.toString())
-                .redirectErrorStream(true).redirectOutput(log.toFile()).start();
-        LifecycleManager.getDefault().exit();
     }
 
     private static Path root() {

@@ -6,7 +6,7 @@ LLM を使って VisualVM の画面表示を翻訳するツールです。JAR �
 
 ## プラグインマネージャーでインストールする
 
-VisualVM の **Tools → Plugins → Downloaded** で言語管理プラグインの `.nbm` を追加してインストールし、再起動します。**Tools → Language Settings** でローカルの `.vvm-lang` ファイルを読み込み、言語を選んで **Save and Restart** を押します。
+VisualVM の **Tools → Plugins → Downloaded** で言語管理プラグインの [`.nbm`](https://github.com/zedoCN/VVM-Translator/releases) を追加してインストールし、再起動します。**Tools → Language Settings** でローカルの `.vvm-lang` ファイルを読み込み、言語を選んで **Apply** を押し、通常どおり VisualVM を起動し直します。
 
 オンラインダウンロードは初期設定で無効です。有効にすると、インデックスの URL と保存先を指定して更新を手動で確認できます。既定の保存先は VisualVM のユーザーディレクトリ内にある `vvm-translator/packs` です。
 

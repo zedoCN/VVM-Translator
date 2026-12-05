@@ -8,9 +8,11 @@ import java.beans.PropertyChangeSupport;
 import java.io.IOException;
 import java.nio.file.Path;
 import java.nio.file.Paths;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Locale;
 import java.util.ResourceBundle;
+import java.util.Set;
 import java.util.prefs.BackingStoreException;
 import java.util.prefs.Preferences;
 import javax.swing.AbstractAction;
@@ -105,6 +107,7 @@ public final class LanguageOptions extends OptionsCategory {
         private final JButton download = new JButton(text("download"));
         private final JComboBox<Repository.Release> releases = new JComboBox<>();
         private final JLabel status = new JLabel(" ");
+        private final Set<String> upToDate = new HashSet<>();
         private final Runnable changed;
         private Overlay installed;
         private String savedLocale = "";
@@ -115,10 +118,6 @@ public final class LanguageOptions extends OptionsCategory {
             this.changed = changed;
             setLayout(new BoxLayout(this, BoxLayout.Y_AXIS));
             setBorder(BorderFactory.createEmptyBorder(10, 10, 10, 10));
-            JButton restart = new JButton(text("restart"));
-            restart.addActionListener(event -> {
-                try { save(); StartupLocale.restart(); } catch (Exception error) { error(error); }
-            });
             JButton local = new JButton(text("action"));
             local.addActionListener(new ImportAction());
             JButton browse = new JButton(text("browse"));
@@ -135,8 +134,9 @@ public final class LanguageOptions extends OptionsCategory {
                     return this;
                 }
             });
-            add(row(new JLabel(text("language")), languages, restart));
+            add(row(new JLabel(text("language")), languages));
             add(row(new JLabel(text("current.language") + " " + Locale.getDefault().toLanguageTag()), local));
+            add(row(new JLabel(text("saved.restart"))));
             add(Box.createVerticalStrut(12));
             add(row(online));
             add(row(new JLabel(text("index")), address));
@@ -195,7 +195,8 @@ public final class LanguageOptions extends OptionsCategory {
 
         boolean valid() {
             try {
-                if (online.isSelected()) Repository.address(address.getText().trim());
+                if (!online.isSelected()) return true;
+                Repository.address(address.getText().trim());
                 return Paths.get(storage.getText().trim()).isAbsolute();
             } catch (IOException | RuntimeException error) {
                 return false;
@@ -213,7 +214,6 @@ public final class LanguageOptions extends OptionsCategory {
             if (!locale().equals(savedLocale)) {
                 StartupLocale.save(locale());
                 savedLocale = locale();
-                status.setText(text("saved.restart"));
             }
             preferences.putBoolean("online", online.isSelected());
             preferences.put("index", address.getText().trim());
@@ -238,7 +238,7 @@ public final class LanguageOptions extends OptionsCategory {
         }
 
         private boolean hasDownload(Repository.Release release) {
-            return installed != null && installed.hasDownload(release.locale, release.checksum);
+            return upToDate.contains(release.locale);
         }
 
         private void controls() {
@@ -258,13 +258,20 @@ public final class LanguageOptions extends OptionsCategory {
             controls();
             status.setText(text("checking"));
             new SwingWorker<List<Repository.Release>, Void>() {
+                private final Set<String> verified = new HashSet<>();
                 @Override protected List<Repository.Release> doInBackground() throws IOException {
-                    return Repository.check(url, installed.visualvmVersion());
+                    List<Repository.Release> found = Repository.check(url, installed.visualvmVersion());
+                    for (Repository.Release release : found) {
+                        if (installed.hasDownload(release.locale, release.checksum)) verified.add(release.locale);
+                    }
+                    return found;
                 }
                 @Override protected void done() {
                     try {
                         List<Repository.Release> found = get();
                         releases.removeAllItems();
+                        upToDate.clear();
+                        upToDate.addAll(verified);
                         for (Repository.Release release : found) releases.addItem(release);
                         status.setText(found.isEmpty() ? text("none.available") : " ");
                     } catch (Exception error) { error(error); }

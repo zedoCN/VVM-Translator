@@ -369,21 +369,12 @@ class TranslationTests(unittest.TestCase):
             build_nbm(vm, [chinese, german], output, "1.0", external=True)
         assets = {"dev/zedo/visualvm/languages/layer.xml": b"<filesystem/>"}
         with patch("vvm_nbm.import_plugin", return_value=(assets, "org.openide.modules")):
-            build_nbm(vm, [chinese, german], output, "1.2", zip_import=True)
-        with ZipFile(output) as nbm, ZipFile(BytesIO(nbm.read(marker))) as jar:
-            index = json.loads(jar.read("dev/zedo/visualvm/languages/index.json"))
-            self.assertEqual(index["version"], "1.2")
-            installed = javaproperties.loads(jar.read("dev/zedo/visualvm/languages/installed.properties"))
-            self.assertEqual(installed["locales"], "de,zh_CN")
-            lines = index["sources"]["modules/platform-ui.jar"]["ui/Bundle.properties"]
-            self.assertEqual(lines["same"], javaproperties.dumps({"same": "&File"}, timestamp=None))
-            self.assertIn(b'OpenIDE-Module-Specification-Version="1.2"',
-                          jar.read("dev/zedo/visualvm/languages/info.xml"))
-        with patch("vvm_nbm.import_plugin", return_value=(assets, "org.openide.modules")):
+            with self.assertRaisesRegex(ValueError, "Build the manager separately"):
+                build_nbm(vm, [chinese, german], output, "1.2", zip_import=True)
             self.assertEqual(build_nbm(vm, [], output, "1.3", zip_import=True), ("", 0))
         with ZipFile(output) as nbm, ZipFile(BytesIO(nbm.read(marker))) as jar:
-            index = json.loads(jar.read("dev/zedo/visualvm/languages/index.json"))
-            self.assertIn("modules/platform-ui.jar", index["sources"])
+            info = javaproperties.loads(jar.read("dev/zedo/visualvm/languages/manager.properties"))
+            self.assertEqual(info, {"visualvm": "2.2.2", "core": "org.graalvm.visualvm.core/2 = 260831"})
             self.assertFalse(any("/locale/" in name for name in nbm.namelist()))
 
     def test_build_language_index_identifies_published_assets_and_checksums(self):
@@ -397,6 +388,15 @@ class TranslationTests(unittest.TestCase):
         self.assertEqual(releases[0]["visualvm"], "2.2.2")
         self.assertEqual(releases[0]["url"], url)
         self.assertEqual(len(releases[0]["sha256"]), 64)
+        german = self.root / "de.vvm-lang"
+        catalog = extract(VisualVM.from_path(self.app), "de")
+        catalog["entries"] = [row for row in catalog["entries"] if row["source"] == "&File"]
+        catalog["entries"][0]["translation"] = "Datei(&F)"
+        build_pack(catalog, german, allow_partial=False)
+        self.run_cli("build-language-index", index, "--asset", german, url, "Deutsch", "1.0")
+        self.run_cli("build-language-index", index, "--asset", pack, url, "简体中文", "1.1")
+        releases = json.loads(index.read_text())["releases"]
+        self.assertEqual([(row["locale"], row["version"]) for row in releases], [("de", "1.0"), ("zh_CN", "1.1")])
         self.run_cli("build-language-index", index, "--asset", pack, url, "简体中文", "1.0",
                      "--asset", pack, url, "简体中文", "1.1", expected=1)
 

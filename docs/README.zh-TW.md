@@ -6,7 +6,7 @@
 
 ## 使用外掛管理員安裝
 
-在 VisualVM 的 **Tools → Plugins → Downloaded** 加入語言管理外掛 `.nbm`，安裝後重新啟動。到 **Tools → Language Settings** 匯入本機 `.vvm-lang`，選擇語言並按 **Save and Restart**。
+在 VisualVM 的 **Tools → Plugins → Downloaded** 加入語言管理外掛 [`.nbm`](https://github.com/zedoCN/VVM-Translator/releases)，安裝後重新啟動。到 **Tools → Language Settings** 匯入本機 `.vvm-lang`，選擇語言，按 **Apply** 後照平常的方式重新開啟 VisualVM。
 
 預設關閉線上下載。啟用後可自訂語言索引網址與下載位置，並手動檢查更新。預設下載位置為 VisualVM 使用者目錄下的 `vvm-translator/packs`。
 

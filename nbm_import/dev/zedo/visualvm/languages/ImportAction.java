@@ -48,10 +48,10 @@ public final class ImportAction extends AbstractAction {
             return;
         }
         busy = true;
-        new SwingWorker<Integer, Void>() {
+        new SwingWorker<Overlay.Import, Void>() {
             private Path update;
 
-            @Override protected Integer doInBackground() throws IOException {
+            @Override protected Overlay.Import doInBackground() throws IOException {
                 update = Files.createTempFile("visualvm-language-", ".nbm");
                 return new Overlay(Places.getUserDirectory().toPath()).prepare(input, update,
                         release != null ? release.checksum : null, release != null ? release.locale : null);
@@ -59,8 +59,14 @@ public final class ImportAction extends AbstractAction {
 
             @Override protected void done() {
                 try {
-                    if (get() == 0) message("unchanged", JOptionPane.INFORMATION_MESSAGE);
-                    else restartPending = install(update);
+                    Overlay.Import result = get();
+                    if (!result.deferred.isEmpty()) {
+                        JOptionPane.showMessageDialog(WindowManager.getDefault().getMainWindow(),
+                                java.text.MessageFormat.format(LABELS.getString("deferred"), result.deferred.size()),
+                                LABELS.getString("action"), JOptionPane.INFORMATION_MESSAGE);
+                    }
+                    if (result.changes > 0) restartPending = install(update, result.module);
+                    else if (result.deferred.isEmpty()) message("unchanged", JOptionPane.INFORMATION_MESSAGE);
                 } catch (Exception failure) {
                     Throwable cause = failure.getCause() != null ? failure.getCause() : failure;
                     JOptionPane.showMessageDialog(WindowManager.getDefault().getMainWindow(), cause.getMessage(),
@@ -73,13 +79,14 @@ public final class ImportAction extends AbstractAction {
         }.execute();
     }
 
-    private static boolean install(Path update) throws IOException {
+    private static boolean install(Path update, String module) throws IOException {
         UpdateUnitProviderFactory factory = UpdateUnitProviderFactory.getDefault();
         UpdateUnitProvider provider = factory.create(update.getFileName().toString(), update.toFile());
         try {
-            OperationContainer<InstallSupport> operation = OperationContainer.createForUpdate();
             for (UpdateUnit unit : provider.getUpdateUnits(UpdateManager.TYPE.MODULE)) {
-                if (Overlay.MODULE.equals(unit.getCodeName()) && !unit.getAvailableUpdates().isEmpty()) {
+                if (module.equals(unit.getCodeName()) && !unit.getAvailableUpdates().isEmpty()) {
+                    OperationContainer<InstallSupport> operation = unit.getInstalled() == null
+                            ? OperationContainer.createForInstall() : OperationContainer.createForUpdate();
                     operation.add(unit, unit.getAvailableUpdates().get(0));
                     return PluginManager.openInstallWizard(operation);
                 }

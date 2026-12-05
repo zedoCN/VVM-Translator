@@ -6,9 +6,9 @@ Translate the VisualVM interface with an LLM. The script extracts text from JARs
 
 ## Install with the Plugin Manager
 
-In VisualVM, open **Tools → Plugins → Downloaded**, add the language manager `.nbm`, install it, and restart.
+In VisualVM, open **Tools → Plugins → Downloaded**, add the [language manager `.nbm`](https://github.com/zedoCN/VVM-Translator/releases), install it, and restart.
 
-Open **Tools → Language Settings** to choose the system language, English, or an installed language, then select **Save and Restart**. An explicit `--locale` launch argument takes precedence.
+Open **Tools → Language Settings** to choose the system language, English, or an installed language, then select **Apply** and reopen VisualVM using your usual launcher. An explicit `--locale` launch argument takes precedence.
 
 Import a `.vvm-lang` file or an existing ZIP offline to install another locale or override selected entries. To use a repository, enable online downloads, choose an index URL and download directory, and select **Check for language updates**. Online checks are off by default. The default download directory is `vvm-translator/packs` under the VisualVM user directory.
 
@@ -43,17 +43,17 @@ uv run python vvm_translate.py uninstall "VISUALVM_PATH" --locale zh_CN
 
 ## Build an NBM
 
-Package one or more language files into a native VisualVM plugin. The import action uses English when no localized label is available. A JDK is required to build an NBM with the import action.
+A JDK is required to build the manager. Each imported language has its own NetBeans module and can be removed from **Tools → Plugins → Installed**. The manager reads the installation history to find older language files. Import the matching file again to move that language into its own module.
 
 ```sh
-uv run python vvm_translate.py build-nbm "VISUALVM_PATH" dist/visualvm-languages.nbm --version 1.4 --language-manager
+uv run python vvm_translate.py build-nbm "VISUALVM_PATH" dist/visualvm-language-manager.nbm --version 1.5 --language-manager
 ```
 
-Omit the language file arguments to build a manager without bundled translations. Pass `--plugins USERDIR` to include optional plugin sources in the compatibility index. Downloaded language files can be imported again after a manager upgrade.
+Use `build-nbm --external` to build a standalone NBM for one language. When you want to include optional plugin translations in that NBM, pass `--plugins USERDIR` from a profile that contains those plugins.
 
 ### Repository index
 
-[`languages.json`](../languages.json) lists current releases. Each entry in `releases` gives `visualvm` (the exact application version), `locale` (the Java locale code), `name` (the language's display name), `version` (the translation release), `url` (the language file), and `sha256` (its SHA-256 checksum). Host language files as versioned release assets and keep one current entry per VisualVM version and locale. Repeat `--asset` for each pack when rebuilding the index.
+[`languages.json`](../languages.json) lists current releases. Each entry in `releases` gives `visualvm` (the exact application version), `locale` (the Java locale code), `name` (the language's display name), `version` (the translation release), `url` (the language file), and `sha256` (its SHA-256 checksum). Host language files as versioned release assets and keep one current entry per VisualVM version and locale. Repeat `--asset` to add multiple packs. The command updates matching entries and preserves the other releases.
 
 ```sh
 uv run python vvm_translate.py build-language-index languages.json \
@@ -73,3 +73,5 @@ Built-in glossaries cover [Simplified Chinese `zh_CN`](../prompts/visualvm-zh_CN
 - **Plugins and upgrades.** During extraction, `--plugins USERDIR` includes installed plugins. Use `--reuse OLD_CATALOG.json` to carry over translations for the same locale when the resource key and source text match.
 
 Glossary additions and translation corrections are welcome.
+
+Release assets include editable catalogs and upstream notices. See the [MIT license](../LICENSE) and [upstream sources and notices](../THIRD_PARTY_NOTICES.md).
