@@ -14,7 +14,7 @@ from zipfile import ZipFile
 
 import javaproperties
 
-from vvm_llm import grouped_batch_input, resolve_api_route, validate_translation
+from vvm_llm import LLMTranslator, grouped_batch_input, resolve_api_route, translate_batches, validate_translation
 from vvm_pack import apply_pack, build_pack, read_pack
 from vvm_resources import VisualVM, extract, reuse
 from vvm_translate import build_parser, system_prompt
@@ -127,6 +127,7 @@ class TranslationTests(unittest.TestCase):
             ("Select Docume&nt in", "Aktuelles Dokume&nt auswählen"),
             ("Snapshot &1:", "快照(&1)："),
             ("<html>Drag &amp; &Drop</html>", "<html>拖放(&D) &amp;</html>"),
+            ("Download & Install", "下载并安装"),
         ]:
             with self.subTest(target=target):
                 validate_translation(source, target)
@@ -136,6 +137,7 @@ class TranslationTests(unittest.TestCase):
             ("Select Docume&nt in", "Aktuelles Dokument auswählen"),
             ("Snapshot &1:", "快照(&2)："),
             ("<html>Drag &amp; &Drop</html>", "<html>拖放(&N) &amp;</html>"),
+            ("Download & Install", "下载并安装(&I)"),
         ]:
             with self.subTest(target=target), self.assertRaisesRegex(ValueError, "Swing mnemonic keys changed"):
                 validate_translation(source, target)
@@ -182,6 +184,74 @@ class TranslationTests(unittest.TestCase):
             {entry["key"] for entry in catalog["entries"] if entry["module"] == "modules/settings.jar"},
             {"Address", "TrueFalse", "Empty"},
         )
+
+    def test_runtime_settings_are_excluded_from_extraction_and_existing_catalogs(self):
+        bundle = "org/netbeans/swing/plaf/Bundle.properties"
+        module = "modules/org-netbeans-swing-plaf.jar"
+        protected = {"LookAndFeelClassName": "default", "LookAndFeelCustomsClassName": "default"}
+        self.add_jar(f"platform/{module}", bundle, {**protected, "Label": "Appearance"})
+        awt_bundle = "org/openide/awt/Bundle.properties"
+        awt_module = "modules/org-openide-awt.jar"
+        self.add_jar(f"platform/{awt_module}", awt_bundle, {"USE_MNEMONICS": "default"})
+        catalog = extract(VisualVM.from_path(self.app), "zh_CN")
+        self.assertFalse(any(entry["module"] == awt_module for entry in catalog["entries"]))
+        labels = [entry for entry in catalog["entries"] if entry["module"] == module]
+        self.assertEqual([entry["key"] for entry in labels], ["Label"])
+        labels[0]["translation"] = "外观"
+        catalog["entries"].extend(
+            {"module": module, "bundle": bundle, "key": key, "source": value, "translation": "默认"}
+            for key, value in protected.items()
+        )
+        catalog["entries"].append({
+            "module": awt_module, "bundle": awt_bundle, "key": "USE_MNEMONICS",
+            "source": "default", "translation": "默认",
+        })
+
+        pack = self.root / "appearance.zip"
+        build_pack(catalog, pack, allow_partial=True)
+        _, payloads = read_pack(pack)
+        self.assertNotIn("modules/locale/org-openide-awt_zh_CN.jar", payloads)
+        with ZipFile(BytesIO(payloads["modules/locale/org-netbeans-swing-plaf_zh_CN.jar"])) as jar:
+            resource = "org/netbeans/swing/plaf/Bundle_zh_CN.properties"
+            self.assertEqual(javaproperties.loads(jar.read(resource)), {"Label": "外观"})
+
+    def test_batch_recovery_resubmits_only_missing_or_invalid_entries(self):
+        entries = extract(VisualVM.from_path(self.app), "zh_CN")["entries"][:4]
+        replies = {
+            "Loaded {0} files in %s": "已加载 {0} 个文件，用时 %s",
+            "&File": "文件(&F)",
+            "VisualVM Profiler": "VisualVM 性能分析器",
+            "Overview": "概览",
+        }
+        requests = []
+
+        class Translator(LLMTranslator):
+            def __init__(self):
+                pass
+
+            def completion_text(self, user_text):
+                rows = request_rows(user_text)
+                sources = [row["source"] for row in rows.values()]
+                requests.append(sources)
+                formatted = {key: replies[row["source"]] for key, row in rows.items()}
+                if len(sources) == 4:
+                    del formatted["3"]
+                if len(sources) == 2 and sources[1] == "&File":
+                    formatted["1"] = "文件(&X)"
+                return json.dumps(formatted)
+
+        results = {
+            entry["source"]: value
+            for batch, values in translate_batches(Translator(), [entries], 1, lambda: False)
+            for entry, value in zip(batch, values, strict=True)
+        }
+        self.assertEqual(results, replies)
+        self.assertEqual(requests, [
+            [entry["source"] for entry in entries],
+            ["Loaded {0} files in %s", "&File"],
+            ["VisualVM Profiler", "Overview"],
+            ["&File"],
+        ])
 
     def test_batch_shares_paths_and_retains_original_ids_and_context(self):
         bundle = "pkg/Bundle.properties"
@@ -319,6 +389,7 @@ else:
             "VisualVM Profiler": "VisualVM 性能分析器", "Overview": "概览",
         }
         requests = []
+        broken = True
 
         class Handler(BaseHTTPRequestHandler):
             def do_POST(self):
@@ -326,9 +397,10 @@ else:
                 inputs = request_rows(payload["messages"][1]["content"])
                 requests.append((self.path, self.headers.get("Authorization"), payload, inputs))
                 values = {key: replies[entry["source"]] for key, entry in inputs.items()}
-                # Simulate a model losing placeholders during the second request.
-                if len(requests) == 2:
-                    values = {key: "" for key in values}
+                if broken:
+                    for key, entry in inputs.items():
+                        if entry["source"] in {"VisualVM Profiler", "Overview"}:
+                            values[key] = ""
                 data = json.dumps({"choices": [{"message": {"content": json.dumps(values)}}]}).encode()
                 self.send_response(200)
                 self.send_header("Content-Type", "application/json")
@@ -359,6 +431,7 @@ else:
         self.run_cli("extract", self.app, catalog)
         self.run_cli("translate", catalog, "--batch-size", 2, "--batch-char-limit", 0, expected=1)
         self.assertEqual(sum("translation" in entry for entry in json.loads(catalog.read_text())["entries"]), 2)
+        broken = False
         self.run_cli("translate", catalog, "--batch-size", 2, "--batch-char-limit", 0)
         path, auth, payload, inputs = requests[0]
         self.assertEqual((path, auth, payload["model"]), ("/v1/chat/completions", "Bearer local-test", "fake-model"))

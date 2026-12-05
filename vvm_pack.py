@@ -11,7 +11,9 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 import javaproperties
 
 from vvm_llm import validate_translation
-from vvm_resources import SCHEMA, VERSION, atomic_write, exclusive, logical_jar, normalize_locale, resource_path, save_json
+from vvm_resources import (
+    NON_LOCALIZABLE_KEYS, SCHEMA, VERSION, atomic_write, exclusive, logical_jar, normalize_locale, resource_path, save_json,
+)
 
 
 def locale_jar(module, locale, branded):
@@ -30,6 +32,8 @@ def build_pack(catalog, output, allow_partial):
     sources = defaultdict(dict)
     missing = 0
     for entry in catalog["entries"]:
+        if entry["key"] in NON_LOCALIZABLE_KEYS:
+            continue
         text = entry.get("translation")
         if not text:
             missing += 1

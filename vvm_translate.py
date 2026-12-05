@@ -19,7 +19,7 @@ from vvm_llm import (
     translate_batches,
 )
 from vvm_pack import apply_pack, build_pack, check_pack_sources, read_pack
-from vvm_resources import VisualVM, exclusive, extract, normalize_locale, read_catalog, reuse, save_json
+from vvm_resources import NON_LOCALIZABLE_KEYS, VisualVM, exclusive, extract, normalize_locale, read_catalog, reuse, save_json
 
 PROMPTS = Path(__file__).resolve().parent / "prompts"
 
@@ -89,10 +89,11 @@ def translate_command(args):
     env, config_dir = settings(args)
     with exclusive(args.catalog.with_name(args.catalog.name + ".lock")):
         catalog = read_catalog(args.catalog)
-        pending = [entry for entry in catalog["entries"] if not entry.get("translation")]
+        pending = [entry for entry in catalog["entries"]
+                   if entry["key"] not in NON_LOCALIZABLE_KEYS and not entry.get("translation")]
         entries = pending[:args.limit]
         if not entries:
-            print("All catalog entries already have translations.")
+            print("All translatable catalog entries already have translations.")
             return
         model = args.model or env.get("VVM_LLM_MODEL")
         if not model:

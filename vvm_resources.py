@@ -20,6 +20,18 @@ VERSION = re.compile(r"\d+(?:[.]\d+)+")
 MODULE_FOLDERS = ("modules", "lib", "core")
 PRODUCT_BUNDLE = "org/netbeans/core/startup/Bundle_visualvm.properties"
 NON_TEXT_KEY = re.compile(r"(?:[._-](?:icon(?:[._-]?base)?|image|mnemonic|blacklist|whitelist|mime(?:type)?))$", re.I)
+NON_LOCALIZABLE_KEYS = frozenset({
+    "ALLOWED_PAC_ENGINES",
+    "DefaulNoProxyHosts",
+    "LookAndFeelClassName",
+    "LookAndFeelCustomsClassName",
+    "OpenIDE-Module-Install",
+    "OpenIDE-Module-Layer",
+    "OpenIDE-Module-Localizing-Bundle",
+    "USE_MNEMONICS",
+    "URL_Prefix_Hash_Code",
+    "UpdateAllResources",
+})
 INTERNAL_VALUE = re.compile(r"(?:[A-Za-z_$][\w$]*[.]){2,}[A-Za-z_$][\w$]*|(?:[\w$.-]+/){2,}[\w$.-]+")
 HEX_LITERAL = re.compile(r"0x[0-9a-f]+", re.IGNORECASE)
 
@@ -216,7 +228,7 @@ def is_text(key, value):
         and not INTERNAL_VALUE.fullmatch(value)
         and not NON_TEXT_KEY.search(key)
         and not key.endswith("/javax.swing.JSeparator")
-        and key not in {"OpenIDE-Module-Layer", "OpenIDE-Module-Install", "OpenIDE-Module-Localizing-Bundle"}
+        and key not in NON_LOCALIZABLE_KEYS
     )
 
 
