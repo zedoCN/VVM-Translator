@@ -18,6 +18,8 @@ CONTRACT = (
     "Translate only the source text. Return a JSON object "
     "whose keys are exactly the supplied IDs and whose values are translated strings. "
     "Preserve Java formatting placeholders, HTML tags and attributes, entities, and line breaks. "
+    "Translate plain UI labels inside angle brackets, such as <no references>, keeping the brackets. "
+    "Preserve command-line argument markers such as <arg> and <arg1> verbatim. "
     "In a Java MessageFormat string, escape literal ASCII apostrophes by doubling them. "
     "Keep Swing mnemonics: an English label such as &File may use 文件(&F) in Chinese. "
     "Return only the JSON object."
@@ -25,7 +27,19 @@ CONTRACT = (
 MESSAGE = re.compile(r"\{\s*\d+\s*(?:,(?!\s*choice\s*,)[^{}]*?)?\}")
 CHOICE = re.compile(r"\{\s*\d+\s*,\s*choice\s*,|[|,]\s*-?(?:\d+(?:[.]\d+)?|∞)[#<≤]")
 PRINTF = re.compile(r"%(?:\d+\$)?[-#+ 0,(<]*\d*(?:[.]\d+)?(?:[tT][a-zA-Z]|[bBhHsScCdoxXeEfgGaA%n])")
-TAG = re.compile(r"</?[A-Za-z][A-Za-z0-9:-]*(?:\s+[^<>]*?)?\s*/?>")
+HTML_NAME = (
+    r"(?:a|address|applet|area|b|base|basefont|big|blockquote|body|br|caption|center|cite|code|"
+    r"dd|dfn|dir|div|dl|dt|em|font|form|frame|frameset|h[1-6]|head|hr|html|i|img|input|isindex|"
+    r"kbd|li|link|map|menu|meta|nobr|noframes|ol|option|p|param|pre|s|samp|script|select|small|"
+    r"span|strike|strong|style|sub|sup|table|td|textarea|th|title|tr|tt|u|ul|var)"
+)
+HTML_ATTRIBUTE = (
+    r"""(?:[a-z_:][\w:.-]*\s*=\s*(?:"[^"]*"|'[^']*'|[^\s"'=<>`]+)"""
+    r"|checked|compact|disabled|ismap|multiple|nohref|noresize|noshade|nowrap|readonly|selected)"
+)
+HTML_TAG = re.compile(rf"</?{HTML_NAME}(?:\s+{HTML_ATTRIBUTE})*\s*/?>", re.IGNORECASE)
+ANGLE_LABEL = re.compile(r"<[^<>\n]+>")
+CLI_ARGUMENT = re.compile(r"<arg(?:[0-9]+|n)?>", re.IGNORECASE)
 ENTITY = re.compile(r"&(?:#[0-9]+|#x[0-9a-fA-F]+|[A-Za-z][A-Za-z0-9]+);")
 MNEMONIC = re.compile(r"(?<!&)&(?!&)(?=[^\W\d_])")
 APOSTROPHE_IN_WORD = re.compile(r"(?<=\w)'(?=\w)")
@@ -78,14 +92,19 @@ def validate_translation(source, translation):
             or [token for token in source_printf if "$" not in token]
             != [token for token in target_printf if "$" not in token]):
         raise ValueError("printf placeholders changed")
-    if TAG.findall(source) != TAG.findall(translation):
+    source_tags = HTML_TAG.findall(source)
+    if source_tags != HTML_TAG.findall(translation):
         raise ValueError("HTML tags or attributes changed")
+    if Counter(CLI_ARGUMENT.findall(source)) != Counter(CLI_ARGUMENT.findall(translation)):
+        raise ValueError("Command-line argument markers changed")
+    if not source_tags and ANGLE_LABEL.fullmatch(source.strip()) and not ANGLE_LABEL.fullmatch(translation.strip()):
+        raise ValueError("Angle brackets around a UI label changed")
     if Counter(ENTITY.findall(source)) != Counter(ENTITY.findall(translation)):
         raise ValueError("HTML entities changed")
     if source.count("\n") != translation.count("\n"):
         raise ValueError("Line breaks changed")
     # In HTML, ampersands may belong to links or markup. Swing labels are plain text.
-    if not TAG.search(source):
+    if not source_tags:
         source_label, target_label = (ENTITY.sub("", value) for value in (source, translation))
         if len(MNEMONIC.findall(source_label)) != len(MNEMONIC.findall(target_label)):
             raise ValueError("Swing mnemonics changed")

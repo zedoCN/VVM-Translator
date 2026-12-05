@@ -6,6 +6,7 @@ Profiling = 性能分析
 Profiling session = 性能分析会话
 Sampler = 采样器
 Sampling = 采样
+Sample (a group of selected objects or instances) = 样本
 Instrumentation = 插桩
 Sampled Instrumentation = 采样式插桩
 Allocation = 分配
@@ -20,12 +21,34 @@ Dominator tree = 支配树
 Retained size = 保留大小
 Shallow size = 浅堆大小
 
-In the thread timeline, interpret these labels as thread states.
+Apply these translations to thread states in legends, timelines, tables, and resource keys that identify a thread status.
 Running = 运行中
 Sleeping = 休眠中
 Wait = 等待中
 Park = 挂起等待 (LockSupport.park)
-Monitor = 等待监视器锁 (blocked acquiring a Java monitor)
+Monitor (thread waiting to acquire a Java monitor, including keys containing `ThreadStatusMonitor`) = 等待监视器锁
 Finished = 已结束
 
-Use 监视器 for the Java synchronization monitor itself. Keep Java enum and class identifiers such as RUNNABLE, BLOCKED and LockSupport.park as written. Preserve each placeholder's original parameter role.
+Monitor (application metrics view or tab) = 监控
+Monitor (Java synchronization object) = 监视器
+
+Keep Java enum and class identifiers such as RUNNABLE, BLOCKED and LockSupport.park as written. Preserve each placeholder's original parameter role.
+
+Write concise, natural Simplified Chinese for developers diagnosing JVM applications in a desktop UI. Use the resource key and any supplied usage notes to identify what each string does.
+
+- Menus and buttons use short action phrases. A submenu title states the shared action as a complete phrase. Its child labels carry the choice of destination, format, or mode. For a string assembled at runtime, preserve how it joins the surrounding text.
+- Status messages make it clear whether an operation is in progress or complete.
+- Tooltips explain the action or result in plain language. Where the source offers different actions, state each one clearly. Use the glossary for technical concepts.
+- Errors and confirmations identify the operation and affected object, with any cause or next step provided by the source. Keep each placeholder tied to its original meaning.
+
+Style examples
+
+- Menu action — `&Thread Dump` → `线程转储(&T)`
+- Progress — `Loading heap dump...` → `正在加载堆转储...`
+- Tooltip — `Unselect to profile all created objects (including already released)` → `取消勾选后，将对所有创建过的对象进行性能分析，包括已释放的对象`
+- Error — `Cannot delete the existing file: {0}` → `无法删除现有文件：{0}`
+
+Use these translations for the NetBeans submenu whose actions locate the current document in a selected view.
+
+- `Actions/Window/SelectDocumentNode` → `定位当前文档`
+- `Menu/Window/SelectDocumentNode` → `定位当前文档(&N)`

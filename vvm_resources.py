@@ -21,6 +21,7 @@ MODULE_FOLDERS = ("modules", "lib", "core")
 PRODUCT_BUNDLE = "org/netbeans/core/startup/Bundle_visualvm.properties"
 NON_TEXT_KEY = re.compile(r"(?:[._-](?:icon(?:[._-]?base)?|image|mnemonic|blacklist|whitelist|mime(?:type)?))$", re.I)
 INTERNAL_VALUE = re.compile(r"(?:[A-Za-z_$][\w$]*[.]){2,}[A-Za-z_$][\w$]*|(?:[\w$.-]+/){2,}[\w$.-]+")
+HEX_LITERAL = re.compile(r"0x[0-9a-f]+", re.IGNORECASE)
 
 
 def normalize_locale(value):
@@ -209,7 +210,8 @@ def is_text(key, value):
     value = value.strip()
     return (
         any(char.isalpha() for char in value)
-        and value.casefold() not in {"n/a", "null", "text/html", "text/plain"}
+        and value.casefold() not in {"n/a", "null", "true", "false", "text/html", "text/plain"}
+        and not HEX_LITERAL.fullmatch(value)
         and not value.startswith(("http://", "https://", "nbres:", "nbresloc:", "#"))
         and not INTERNAL_VALUE.fullmatch(value)
         and not NON_TEXT_KEY.search(key)

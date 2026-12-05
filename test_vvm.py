@@ -97,6 +97,44 @@ class TranslationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate_translation("{0} and {1}", "{0} et '{1}'")
 
+    def test_angle_labels_are_translatable_but_markup_and_cli_arguments_are_preserved(self):
+        for source, target in [
+            ("<no references>", "<无引用>"),
+            ("<another {0} values left>", "<还有 {0} 个值>"),
+            ("<no instances>", "<无实例>"),
+            ("<select a predefined command>", "<选择预定义命令>"),
+            ("<HTML results not collected>", "<尚未收集 HTML 结果>"),
+            ('<HTML><a href="path?a=>&amp;b=2">Open</a><br/></HTML>',
+             '<HTML><a href="path?a=>&amp;b=2">打开</a><br/></HTML>'),
+            ("Open the file at <arg1>", "打开 <arg1> 指定的文件"),
+        ]:
+            with self.subTest(source=source):
+                validate_translation(source, target)
+        for source, target in [
+            ("<no references>", "无引用"),
+            ("<another {0} values left>", "<还有几个值>"),
+            ('<a href="path">Open</a>', '<a href="other">打开</a>'),
+            ("<select disabled></select>", "<select></select>"),
+            ("Open the file at <arg1>", "打开 <参数1> 指定的文件"),
+        ]:
+            with self.subTest(source=source), self.assertRaises(ValueError):
+                validate_translation(source, target)
+
+    def test_extract_ignores_boolean_and_hex_values_without_removing_ui_text(self):
+        self.add_jar("visualvm/modules/settings.jar", "settings/Bundle.properties", {
+            "Feature.Enabled": "false",
+            "Feature.Default": "TRUE",
+            "ContentBackgroundColor": "0xeff7fb",
+            "Address": "Address 0x1F",
+            "TrueFalse": "True or false",
+            "Empty": "<no references>",
+        })
+        catalog = extract(VisualVM.from_path(self.app), "zh_CN")
+        self.assertEqual(
+            {entry["key"] for entry in catalog["entries"] if entry["module"] == "modules/settings.jar"},
+            {"Address", "TrueFalse", "Empty"},
+        )
+
     def test_batch_shares_paths_and_retains_original_ids_and_context(self):
         bundle = "pkg/Bundle.properties"
         a = {"module": "modules/a.jar", "bundle": bundle}
