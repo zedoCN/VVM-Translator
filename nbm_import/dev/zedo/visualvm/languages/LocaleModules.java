@@ -182,7 +182,7 @@ final class LocaleModules {
                 NodeList candidates = version.getElementsByTagName("file");
                 for (int j = 0; j < candidates.getLength(); j++) {
                     Element file = (Element) candidates.item(j);
-                    String name = file.getAttribute("name");
+                    String name = file.getAttribute("name").replace('\\', '/');
                     if (localeOf(name) != null) {
                         files.computeIfAbsent(name, key -> new LinkedHashSet<>()).add(Long.parseLong(file.getAttribute("crc")));
                     }

@@ -19,17 +19,24 @@ public final class NativeLanguageLifecycle {
         Path legacy = Paths.get(arguments[3]);
         Path manager = Paths.get(arguments[4]);
         Path managerUpgrade = Paths.get(arguments[5]);
-        Path japanese = Paths.get(arguments[6]);
-        Path german = Paths.get(arguments[7]);
-        Path optional = Paths.get(arguments[8]);
-        Path changedOptional = Paths.get(arguments[9]);
+        Path german = Paths.get(arguments[6]);
+        Path optional = Paths.get(arguments[7]);
+        Path changedOptional = Paths.get(arguments[8]);
+        Path backup = profile.getParent().resolve("backup");
         Path update = profile.getParent().resolve("language-update.nbm");
 
         install(profile, legacy);
+        Process exporter = new ProcessBuilder(arguments[9], arguments[10], "backup-legacy", arguments[11],
+                backup.toString(), "--userdir", profile.toString()).inheritIO().start();
+        require(exporter.waitFor() == 0, "Could not export the legacy installation");
         install(profile, manager);
-        require(new Overlay(profile, clusters).languages().equals(Collections.singleton("ja")), "Legacy locale was lost");
         Overlay overlay = new Overlay(profile, clusters);
-        Overlay.Import adoption = overlay.prepare(japanese, update, null, null);
+        Path savedJapanese = backup.resolve("visualvm-" + overlay.visualvmVersion() + "-legacy-ja.vvm-lang");
+        require(Files.isRegularFile(savedJapanese), "The legacy language was not backed up");
+        if (!System.getProperty("os.name").startsWith("Windows")) {
+            require(overlay.languages().equals(Collections.singleton("ja")), "Legacy locale was lost");
+        }
+        Overlay.Import adoption = overlay.prepare(savedJapanese, update, null, null);
         require(adoption.changes > 0 && adoption.module.endsWith(".ja"), "Legacy locale did not migrate");
         install(profile, update);
         Path germanModule = profile.resolve("modules/dev-zedo-visualvm-languages-de.jar");

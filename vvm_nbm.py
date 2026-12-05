@@ -1,19 +1,21 @@
 """Package VisualVM language ZIPs for the NetBeans Plugin Manager."""
 
 from io import BytesIO
+import json
 import os
-from pathlib import Path
+from pathlib import Path, PurePosixPath
 import re
 from shutil import which
 from subprocess import CalledProcessError, run
 from tempfile import TemporaryDirectory
-from xml.etree.ElementTree import Element, SubElement, tostring
+from xml.etree.ElementTree import Element, ParseError, SubElement, parse, tostring
 from zipfile import ZipFile
+from zlib import crc32
 
 import javaproperties
 
-from vvm_pack import check_pack_sources, read_pack, write_member
-from vvm_resources import VERSION, atomic_write
+from vvm_pack import build_pack, check_pack_sources, original_bundle, read_pack, safe_userpath, write_member
+from vvm_resources import LOCALE, SCHEMA, VERSION, atomic_write, logical_jar
 
 MODULE_ID = "dev.zedo.visualvm.languages"
 CORE_JAR = "modules/org-graalvm-visualvm-core.jar"
@@ -158,3 +160,75 @@ def build_nbm(vm, packs, output, version, plugins=None, external=False, zip_impo
             write_member(nbm, f"netbeans/{path}", payload)
     atomic_write(output, result.getvalue())
     return languages, len(resources)
+
+
+def backup_legacy_languages(vm, profile, output):
+    """Export verified files owned by the old manager before an NBM upgrade."""
+    name = MODULE_ID.replace(".", "-")
+    tracking = safe_userpath(profile, f"update_tracking/{name}.xml")
+    if not tracking.exists():
+        return []
+    try:
+        module = parse(tracking).getroot()
+    except ParseError as exc:
+        raise ValueError(f"Invalid VisualVM update tracking: {tracking}") from exc
+    if module.get("codename") != MODULE_ID:
+        raise ValueError(f"Unexpected VisualVM module in {tracking}")
+    marker = safe_userpath(profile, f"modules/{name}.jar")
+    saved_sources = {}
+    if marker.is_file():
+        with ZipFile(marker) as jar:
+            if f"{IMPORT_PACKAGE}index.json" in jar.namelist():
+                index = json.loads(jar.read(f"{IMPORT_PACKAGE}index.json"))
+                if index.get("visualvm") == vm.version:
+                    saved_sources = index["sources"]
+
+    tracked = {}
+    for file in module.findall("module_version/file"):
+        path = file.get("name", "").replace("\\", "/")
+        match = re.fullmatch(r"(modules|core|lib)/locale/([A-Za-z0-9][A-Za-z0-9_.-]*?)_(" + LOCALE.pattern + r")\.jar", path)
+        if match:
+            tracked.setdefault((path, *match.groups()), set()).add(int(file.get("crc", "-1")))
+
+    available = vm.modules(profile)
+    core = vm.modules()
+    catalogs = {}
+    for (path, folder, stem, locale), checksums in sorted(tracked.items()):
+        target = safe_userpath(profile, path)
+        if not target.is_file():
+            continue
+        raw = target.read_bytes()
+        if crc32(raw) not in checksums:
+            raise ValueError(f"Legacy locale JAR differs from the installation record: {target}")
+        branded = stem.endswith("_visualvm")
+        owner = str(logical_jar(f"{folder}/{stem.removesuffix('_visualvm') if branded else stem}.jar"))
+        catalog = catalogs.setdefault(locale, {
+            "schema": SCHEMA, "locale": locale, "visualvm_version": vm.version, "entries": [], "plugin_modules": set(),
+        })
+        if owner not in core:
+            catalog["plugin_modules"].add(owner)
+        with ZipFile(BytesIO(raw)) as jar:
+            for resource in jar.namelist():
+                source = str(original_bundle(resource, locale, branded))
+                if (lines := saved_sources.get(owner, {}).get(source)) is not None:
+                    original = {key: javaproperties.loads(line)[key] for key, line in lines.items()}
+                else:
+                    archives = vm.module_archives(available[owner]) if owner in available else {}
+                    source_jar = archives.get(source) or archives.get(PurePosixPath(source).name)
+                    if source_jar is None:
+                        raise ValueError(f"Cannot recover source of {owner}:{source}. Keep the original language file.")
+                    with ZipFile(source_jar) as jar_source:
+                        original = javaproperties.loads(jar_source.read(source))
+                for key, translation in javaproperties.loads(jar.read(resource)).items():
+                    if key not in original:
+                        raise ValueError(f"No original text recorded for {owner}:{source}:{key}")
+                    catalog["entries"].append({
+                        "module": owner, "bundle": source, "key": key, "source": original[key], "translation": translation,
+                    })
+
+    files = [(output / f"visualvm-{vm.version}-legacy-{locale}.vvm-lang", catalog) for locale, catalog in catalogs.items()]
+    if any(path.exists() for path, _ in files):
+        raise ValueError("Use a new backup directory to keep previous language backups.")
+    for path, catalog in files:
+        build_pack(catalog, path, allow_partial=False)
+    return [path for path, _ in files]

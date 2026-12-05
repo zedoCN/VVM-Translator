@@ -49,7 +49,13 @@ uv run python vvm_translate.py uninstall "VISUALVM_PATH" --locale zh_CN
 
 ## 打包为 NBM
 
-构建语言管理器需要 JDK。每种语言通过独立的 NetBeans 模块安装，可在「工具 → 插件 → 已安装」中单独卸载。旧管理器装过的语言会从 VisualVM 安装记录识别，重新导入对应的语言文件可迁移到独立模块。
+每种语言通过独立的 NetBeans 模块安装，可在「工具 → 插件 → 已安装」中单独卸载。如果装过 1.4 或更早的管理器，升级前先退出 VisualVM，导出已安装的译文。Windows 的更新器可能清理旧管理器的语言 JAR。安装新版后，导入备份的 `.vvm-lang` 文件即可迁移到独立模块。
+
+```sh
+uv run python vvm_translate.py backup-legacy "VISUALVM_PATH" work/legacy-backup
+```
+
+构建语言管理器需要 JDK。
 
 ```sh
 uv run python vvm_translate.py build-nbm "VISUALVM_PATH" dist/visualvm-language-manager.nbm --version 1.5 --language-manager

@@ -21,7 +21,7 @@ from vvm_llm import (
     batches,
     translate_batches,
 )
-from vvm_nbm import build_nbm
+from vvm_nbm import backup_legacy_languages, build_nbm
 from vvm_pack import apply_pack, build_pack, check_pack_sources, digest, read_pack
 from vvm_resources import NON_LOCALIZABLE_KEYS, VisualVM, exclusive, extract, normalize_locale, read_catalog, reuse, save_json
 
@@ -144,6 +144,16 @@ def build_nbm_command(args):
     languages, jars = build_nbm(vm, args.packs, args.output, args.version, args.plugins, args.external, args.language_manager)
     summary = f"{jars} locale JARs for {languages}" if languages else "language manager without bundled translations"
     print(f"Built {args.output}: {summary}.")
+
+
+def backup_legacy_command(args):
+    vm = VisualVM.from_path(args.visualvm)
+    userdir = profile_directory(vm, args.userdir)
+    files = backup_legacy_languages(vm, userdir, args.output)
+    for path in files:
+        print(f"Backed up {path}")
+    if not files:
+        print("No installed language files from the legacy manager were found.")
 
 
 def build_language_index_command(args):
@@ -311,6 +321,12 @@ def build_parser():
     nbm.add_argument("--language-manager", "--import-zip", action="store_true",
                      help="Include VisualVM's language manager (requires a JDK to build)")
     nbm.set_defaults(run=build_nbm_command)
+
+    backup = commands.add_parser("backup-legacy", help="Save a legacy manager's installed languages before an upgrade")
+    backup.add_argument("visualvm", type=Path)
+    backup.add_argument("output", type=Path, help="Directory for the exported language files")
+    backup.add_argument("--userdir", type=Path, help="VisualVM profile directory")
+    backup.set_defaults(run=backup_legacy_command)
 
     index = commands.add_parser("build-language-index", help="Index published language assets by VisualVM version and locale")
     index.add_argument("output", type=Path)

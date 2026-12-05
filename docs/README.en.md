@@ -43,7 +43,13 @@ uv run python vvm_translate.py uninstall "VISUALVM_PATH" --locale zh_CN
 
 ## Build an NBM
 
-A JDK is required to build the manager. Each imported language has its own NetBeans module and can be removed from **Tools → Plugins → Installed**. The manager reads the installation history to find older language files. Import the matching file again to move that language into its own module.
+Each imported language has its own NetBeans module and can be removed from **Tools → Plugins → Installed**. If you're upgrading a manager from version 1.4 or earlier, quit VisualVM and export the installed translations before upgrading. The Windows updater may remove the old manager's language JARs. Import the exported `.vvm-lang` files after upgrading to move them into independent modules.
+
+```sh
+uv run python vvm_translate.py backup-legacy "VISUALVM_PATH" work/legacy-backup
+```
+
+A JDK is required to build the manager.
 
 ```sh
 uv run python vvm_translate.py build-nbm "VISUALVM_PATH" dist/visualvm-language-manager.nbm --version 1.5 --language-manager
