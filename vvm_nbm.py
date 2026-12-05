@@ -67,7 +67,7 @@ def import_plugin(vm):
     with TemporaryDirectory(prefix="vvm-java-") as directory:
         classes = Path(directory)
         try:
-            run([compiler, "--release", "8", "-encoding", "UTF-8", "-classpath", classpath,
+            run([compiler, "--release", "8", "-proc:none", "-encoding", "UTF-8", "-classpath", classpath,
                  "-d", classes, *sorted(IMPORT_SOURCE.rglob("*.java"))], check=True)
         except CalledProcessError as error:
             raise ValueError("Could not compile the ZIP import plugin.") from error
