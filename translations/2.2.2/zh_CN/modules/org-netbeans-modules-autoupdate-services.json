@@ -1,0 +1,200 @@
+[
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "FeatureUpdateUnitImpl_ContainedModule",
+    "source": "<p><font size=\"-1\"><b>Module installed:</b> <br/> {0}</font></p>",
+    "translation": "<p><font size=\"-1\"><b>已安装模块：</b> <br/> {0}</font></p>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "FeatureUpdateUnitImpl_ContainedModules",
+    "source": "<p><font size=\"-1\"><b>Modules installed:</b> <br/> {0}</font></p>",
+    "translation": "<p><font size=\"-1\"><b>已安装模块：</b> <br/> {0}</font></p>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "FeatureUpdateUnitImpl_MissingModule",
+    "source": "<p><font size=\"-1\"><b>Module not yet installed:</b> <br/> {0}</font></p>",
+    "translation": "<p><font size=\"-1\"><b>尚未安装的模块：</b> <br/> {0}</font></p>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "FeatureUpdateUnitImpl_MissingModules",
+    "source": "<p><font size=\"-1\"><b>Modules not yet installed:</b> <br/> {0}</font></p>",
+    "translation": "<p><font size=\"-1\"><b>尚未安装的模块：</b> <br/> {0}</font></p>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "FeatureUpdateUnitImpl_UpdatableModule",
+    "source": "<p><font size=\"-1\"><b>New module offered by the plugin:</b> <br/> {0}</font></p>",
+    "translation": "<p><font size=\"-1\"><b>插件提供的新模块：</b> <br/> {0}</font></p>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "FeatureUpdateUnitImpl_UpdatableModules",
+    "source": "<p><font size=\"-1\"><b>New modules offered by the plugin:</b> <br/> {0}</font></p>",
+    "translation": "<p><font size=\"-1\"><b>插件提供的新模块：</b> <br/> {0}</font></p>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "InstallSupportImpl_Download_Estabilish",
+    "source": "Establishing a connection ...",
+    "translation": "正在建立连接..."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "InstallSupportImpl_Download_Unavailable",
+    "source": "Cannot access {0}",
+    "translation": "无法访问 {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "InstallSupportImpl_NullSource",
+    "source": "Source URL for module \"{0}\" is null, most likely \"distribution\" attribute is set to the empty string in the UC catalog.\nSee also http://www.netbeans.org/issues/show_bug.cgi?id=153799 for more details.",
+    "translation": "模块 \"{0}\" 的源 URL 为 null，很可能是 UC 目录中的 \"distribution\" 属性被设置为空字符串。\n更多详细信息请参见 http://www.netbeans.org/issues/show_bug.cgi?id=153799。"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "InstallSupportImpl_TurnOnTimeout",
+    "source": "timeout of loading {0}",
+    "translation": "加载 {0} 超时"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "InstallSupportImpl_Validate_CorruptedNBM",
+    "source": "Cannot read NBM {0}",
+    "translation": "无法读取 NBM {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "InstallSupportImpl_Validate_MissingUnpack200",
+    "source": "NBM {0} needs unpack200 to process following entries: {1}",
+    "translation": "NBM {0} 需要 unpack200 来处理以下条目：{1}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "OperationSupportImpl_Custom_Install",
+    "source": "Installing {0}",
+    "translation": "正在安装 {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "OperationSupportImpl_Custom_Uninstall",
+    "source": "Uninstalling {0}",
+    "translation": "正在卸载 {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "UpdateElementImpl_Feature_CategoryName",
+    "source": "Features",
+    "translation": "功能"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "UpdateUnitFactory_Bridges_Category",
+    "source": "Bridges",
+    "translation": "桥接"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "UpdateUnitFactory_Libraries_Category",
+    "source": "Libraries",
+    "translation": "库"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "UpdateUnitFactory_Unsorted_Category",
+    "source": "Uncategorized",
+    "translation": "未分类"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "UpdateUnitProviderImpl_FormatCheckingForUpdates",
+    "source": "Checking for updates in {0}...",
+    "translation": "正在 {0} 中检查更新..."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "broad_category",
+    "source": "Libraries, Bridges, Uncategorized",
+    "translation": "库、桥接、未分类"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础设施"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "The AutoUpdate feature provides several services: download and install available updates of installed modules, search and install new modules from subscribed Update Centers, view and manage the modules.",
+    "translation": "自动更新功能提供多项服务：下载并安装已安装模块的可用更新、从已订阅的更新中心搜索并安装新模块、查看和管理模块。"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Auto Update Services",
+    "translation": "自动更新服务"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Support for searching for module updates on Update Center and for downloading and installing modules",
+    "translation": "支持在更新中心搜索模块更新，以及下载并安装模块"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/updateprovider/Bundle.properties",
+    "key": "ArtificialFeaturesProvider_Bridges_Category",
+    "source": "Bridges",
+    "translation": "桥接"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/updateprovider/Bundle.properties",
+    "key": "ArtificialFeaturesProvider_Features_Category",
+    "source": "Features",
+    "translation": "功能"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/updateprovider/Bundle.properties",
+    "key": "ArtificialFeaturesProvider_Libraries_Category",
+    "source": "Libraries",
+    "translation": "库"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/updateprovider/Bundle.properties",
+    "key": "ArtificialFeaturesProvider_Unsorted_Category",
+    "source": "Uncategorized",
+    "translation": "未分类"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/updateprovider/Bundle.properties",
+    "key": "AvailableTab_SourceCategory_Tooltip_BETA",
+    "source": "Beta Plugin",
+    "translation": "Beta 插件"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/updateprovider/Bundle.properties",
+    "key": "AvailableTab_SourceCategory_Tooltip_COMMUNITY",
+    "source": "Community Contributed Plugin",
+    "translation": "社区贡献插件"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/updateprovider/Bundle.properties",
+    "key": "AvailableTab_SourceCategory_Tooltip_STANDARD",
+    "source": "Certified Plugin",
+    "translation": "认证插件"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/updateprovider/Bundle.properties",
+    "key": "CTL_CatalogUpdatesProviderFactory_DefaultName",
+    "source": "Default Update Center",
+    "translation": "默认更新中心"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/updateprovider/Bundle.properties",
+    "key": "NetworkAccess_Timeout",
+    "source": "Timeout while opening connection to {0}",
+    "translation": "打开与 {0} 的连接时超时"
+  }
+]

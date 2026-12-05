@@ -1,0 +1,188 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "ACT_DisplayName",
+    "source": "&Display Name",
+    "translation": "Anzeigename(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "ACT_SortHosts",
+    "source": "Sort &Hosts By",
+    "translation": "&Hosts sortieren nach"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "ACT_TimeAdded",
+    "source": "&Time Added",
+    "translation": "Hinzugefüg&t am"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "DESCR_Local",
+    "source": "Local system.",
+    "translation": "Lokales System."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "DESCR_Remote",
+    "source": "Remote host.",
+    "translation": "Remote-Host."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "DESCR_Unknown",
+    "source": "Container for applications running on an unknown host.",
+    "translation": "Container für Anwendungen, die auf einem unbekannten Host laufen."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "LBL_Add_Remote_Host",
+    "source": "Add Remote &Host...",
+    "translation": "Remote-&Host hinzufügen..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "LBL_Local",
+    "source": "Local",
+    "translation": "Lokal"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "LBL_Remote",
+    "source": "Remote",
+    "translation": "Remote"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "LBL_Unknown",
+    "source": "<Unknown>",
+    "translation": "<Unbekannt>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "LBL_Unknown_Host",
+    "source": "<Unknown Host>",
+    "translation": "<Unbekannter Host>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Host",
+    "translation": "VisualVM-Host"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "ToolTip_Add_Remote_Host",
+    "source": "Add Remote Host",
+    "translation": "Remote-Host hinzufügen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "BTN_AdvancedSettings",
+    "source": "&Advanced Settings",
+    "translation": "Erweiterte Einstellungen(&A)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "DESCR_HostProperties",
+    "source": "Basic host information",
+    "translation": "Grundlegende Hostinformationen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "LBL_Display_name",
+    "source": "&Display name:",
+    "translation": "Anzeigename(&D):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "LBL_DnsName",
+    "source": "DNS name:",
+    "translation": "DNS-Name:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "LBL_HostProperties",
+    "source": "Host",
+    "translation": "Host"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "LBL_Host_name",
+    "source": "&Host name:",
+    "translation": "&Hostname:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "LBL_IpAddress",
+    "source": "IP address:",
+    "translation": "IP-Adresse:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "LBL_OK",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "LBL_RememberAction",
+    "source": "&Remember selected action",
+    "translation": "Ausgewählte Aktion me&rken"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "LBL_Resolving",
+    "source": "resolving...",
+    "translation": "wird aufgelöst..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "LBL_Searching_for_host",
+    "source": "Searching for host ",
+    "translation": "Suche nach Host "
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "MSG_Already_Monitored",
+    "source": "<html>Host {0} already monitored as {1}</html>",
+    "translation": "<html>Host {0} wird bereits als {1} überwacht</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "MSG_Unresolved_Hosts",
+    "source": "<html><b>These hosts could not be resolved:</b><br>Do you want to resolve them on next VisualVM session?<br><br></html>",
+    "translation": "<html><b>Diese Hosts konnten nicht aufgelöst werden:</b><br>Möchten Sie sie in der nächsten VisualVM-Sitzung auflösen?<br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "MSG_Wrong_Host",
+    "source": "<html><b>Cannot resolve host {0}</b><br><br>Make sure you have entered correct<br>host name or address.</html>",
+    "translation": "<html><b>Host {0} kann nicht aufgelöst werden</b><br><br>Stellen Sie sicher, dass Sie den richtigen<br>Hostnamen oder die richtige Adresse eingegeben haben.</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "TTP_RememberAction",
+    "source": "Select to perform the action automatically on subsequent sessions. Can be reset using {0} | General | Reset Do Not Show Again confirmations.",
+    "translation": "Auswählen, um die Aktion in nachfolgenden Sitzungen automatisch auszuführen. Kann über {0} | Allgemein | Bestätigungen für \"Nicht mehr anzeigen\" zurücksetzen zurückgesetzt werden."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "Title_Add_Remote_Host",
+    "source": "Add Remote Host",
+    "translation": "Remote-Host hinzufügen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "Title_Unresolved_Hosts",
+    "source": "Could Not Resolve Hosts",
+    "translation": "Hosts konnten nicht aufgelöst werden"
+  }
+]

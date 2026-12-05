@@ -1,0 +1,8 @@
+[
+  {
+    "bundle": "org/netbeans/modules/keyring/impl/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Keyring Implementations",
+    "translation": "キーリング実装"
+  }
+]

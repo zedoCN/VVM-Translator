@@ -1,0 +1,296 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "LBL_Adding",
+    "source": "Adding {0}...",
+    "translation": "正在添加 {0}..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "LBL_Auto_Connect",
+    "source": "Connect &automatically",
+    "translation": "自动连接(&A)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "LBL_Caption_Connection",
+    "source": "Connection",
+    "translation": "连接"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "LBL_Caption_Security",
+    "source": "Security",
+    "translation": "安全"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "LBL_Connect_Immediately",
+    "source": "Connect &immediately",
+    "translation": "立即连接(&I)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "LBL_Connection",
+    "source": "&Connection:",
+    "translation": "连接(&C):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "LBL_Default_jmx_connection_descr",
+    "source": "Customizable JMX url and credentials",
+    "translation": "可自定义的 JMX URL 和凭据"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "LBL_Default_jmx_connection_name",
+    "source": "Default Connection",
+    "translation": "默认连接"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "LBL_Display_name",
+    "source": "&Display name:",
+    "translation": "显示名称(&D):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "LBL_Insecure_connection",
+    "source": "Do &not require SSL connection",
+    "translation": "不要求 SSL 连接(&N)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "LBL_Password",
+    "source": "&Password:",
+    "translation": "密码(&P):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "LBL_Save_security_credentials",
+    "source": "&Save security credentials",
+    "translation": "保存安全凭据(&S)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "LBL_Usage",
+    "source": "<html><nobr><b>Usage</b>: &lt;hostname&gt;:&lt;port&gt; OR service:jmx:&lt;protocol&gt;:&lt;sap&gt;</nobr></html>",
+    "translation": "<html><nobr><b>用法</b>：&lt;hostname&gt;:&lt;port&gt; 或 service:jmx:&lt;protocol&gt;:&lt;sap&gt;</nobr></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "LBL_Use_security_credentials",
+    "source": "Us&e security credentials",
+    "translation": "使用安全凭据(&E)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "LBL_Username",
+    "source": "&Username:",
+    "translation": "用户名(&U):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础结构"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-JMX",
+    "translation": "VisualVM-JMX"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "TTP_Auto_Connect",
+    "source": "Connect automatically whenever the target application is available",
+    "translation": "只要目标应用程序可用就自动连接"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/Bundle.properties",
+    "key": "TTP_Connect_Immediately",
+    "source": "Attempt to connect immediately after submitting new JMX connection",
+    "translation": "提交新的 JMX 连接后立即尝试连接"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "CAP_JmxConnection",
+    "source": "JMX Connection",
+    "translation": "JMX 连接"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "DESCR_ConnectionProperties",
+    "source": "Connection used to discover and manage the application",
+    "translation": "用于发现和管理应用程序的连接"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "DESCR_JmxConnection",
+    "source": "JMX connection setup",
+    "translation": "JMX 连接设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "LBL_AutoConnect",
+    "source": "Connect A&utomatically",
+    "translation": "自动连接(&U)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "LBL_Connect",
+    "source": "&Connect",
+    "translation": "连接(&C)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "LBL_ConnectionProperties",
+    "source": "Connection",
+    "translation": "连接"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "LBL_Connection_type",
+    "source": "Connection &type:",
+    "translation": "连接类型(&T)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "LBL_CredentialsMsg1",
+    "source": "Security credentials for this connection are invalid or missing:",
+    "translation": "此连接的安全凭据无效或缺失："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "LBL_CredentialsMsg2",
+    "source": "Please provide the username and password:",
+    "translation": "请提供用户名和密码："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "LBL_Disconnect",
+    "source": "&Disconnect",
+    "translation": "断开连接(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "LBL_OK",
+    "source": "OK",
+    "translation": "确定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "LBL_Password",
+    "source": "&Password:",
+    "translation": "密码(&P)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "LBL_RememberAction",
+    "source": "&Remember selected action",
+    "translation": "记住所选操作(&R)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "LBL_Supply_Security_Credentials",
+    "source": "Supply Security Credentials",
+    "translation": "提供安全凭据"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "LBL_Username",
+    "source": "&Username:",
+    "translation": "用户名(&U)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "MSG_Add_JMX_Connection",
+    "source": "Add &JMX Connection...",
+    "translation": "添加 JMX 连接(&J)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "MSG_Cannot_connect_using",
+    "source": "Cannot connect to {0} using {1}",
+    "translation": "无法使用 {1} 连接到 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "MSG_Cannot_resolve_host",
+    "source": "Cannot resolve host: {0}",
+    "translation": "无法解析主机：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "MSG_ConnectionProperties",
+    "source": "The application is managed by a JMX connection. See the JMX Connection tab for details.",
+    "translation": "该应用程序由 JMX 连接管理。详情请参见 JMX 连接标签页。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "MSG_Insecure_SSL",
+    "source": "<html><b>The connection to {0}<br>could not be made using SSL. Retry without SSL?</b><br><br>Note that username and password will be sent in plain text.<html>",
+    "translation": "<html><b>无法使用 SSL 建立到 {0}<br>的连接。是否在不使用 SSL 的情况下重试？</b><br><br>请注意，用户名和密码将以明文发送。<html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "MSG_Invalid_JMX_connection",
+    "source": "Invalid JMX connection: {0}",
+    "translation": "无效的 JMX 连接：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "MSG_OPENJMX",
+    "source": "open application specified by JMX connection (host:port)",
+    "translation": "打开由 JMX 连接指定的应用程序（主机:端口）"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "MSG_Unresolved_JMX",
+    "source": "<html><b>These JMX connections could not be resolved:</b><br>Do you want to resolve them on next VisualVM session?<br><br></html>",
+    "translation": "<html><b>以下 JMX 连接无法解析：</b><br>是否要在下次 VisualVM 会话中解析它们？<br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "MSG_connection_already_exists",
+    "source": "JMX connection {0} already exists as {1}",
+    "translation": "JMX 连接 {0} 已作为 {1} 存在"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "Retry_Insecure_SSL",
+    "source": "&Do not require SSL for this connection",
+    "translation": "此连接不要求 SSL(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "TTP_RememberAction",
+    "source": "Select to perform the action automatically on subsequent sessions. Can be reset using {0} | General | Reset Do Not Show Again confirmations.",
+    "translation": "选择以在后续会话中自动执行该操作。可通过 {0} | 常规 | 重置“不再显示”确认来重置。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "Title_Add_JMX_Connection",
+    "source": "Add JMX Connection",
+    "translation": "添加 JMX 连接"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "Title_Insecure_SSL",
+    "source": "Secure Connection Failed",
+    "translation": "安全连接失败"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "Title_Unresolved_JMX",
+    "source": "Could Not Resolve JMX Connections",
+    "translation": "无法解析 JMX 连接"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jmx/impl/Bundle.properties",
+    "key": "ToolTip_Add_JMX_Connection",
+    "source": "Add JMX Connection",
+    "translation": "添加 JMX 连接"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/api/caching/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/api/caching/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Caching API",
+    "translation": "VisualVM-Caching API"
+  }
+]

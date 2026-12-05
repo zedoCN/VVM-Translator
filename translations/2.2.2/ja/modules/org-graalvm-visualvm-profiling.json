@@ -1,0 +1,488 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/profiling/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Profiling",
+    "translation": "VisualVM-Profiling"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "BTN_Edit",
+    "source": "Edit...",
+    "translation": "編集..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "BTN_Save",
+    "source": "Save...",
+    "translation": "保存..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "CAPTION_DeletedRestart",
+    "source": "Calibration Data Reset",
+    "translation": "調整データのリセット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "CAPTION_Presets",
+    "source": "Presets",
+    "translation": "プリセット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "HINT_Define_roots",
+    "source": "<define classes to be profiled>",
+    "translation": "<プロファイリング対象のクラスを定義>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Cpu_settings",
+    "source": "CPU settings",
+    "translation": "CPU 設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Custom",
+    "source": "Custom",
+    "translation": "カスタム"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Memory_settings",
+    "source": "Memory settings",
+    "translation": "メモリー設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Optional_class",
+    "source": "[Optional Main Class or Display Name]",
+    "translation": "[オプションのメインクラスまたは表示名]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Preselect_for",
+    "source": "Preselect &For:",
+    "translation": "(&F) プリセレクト:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Preset",
+    "source": "Preset:",
+    "translation": "プリセット:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Preset_name",
+    "source": "Preset &Name:",
+    "translation": "プリセット(&N):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profile_Allocations",
+    "source": "&Profile object allocations",
+    "translation": "オブジェクト割り当てを(&P)プロファイリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profile_AllocationsGC",
+    "source": "Pr&ofile object allocations and GC",
+    "translation": "オブジェクト割り当てと GC をプロファイリング(&O)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profile_Excl",
+    "source": "&Exclude outgoing calls:",
+    "translation": "発信呼び出しを(&E)除外:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profile_Excl_S",
+    "source": "&Do not profile classes:",
+    "translation": "クラスをプロファイリングし(&D)ない:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profile_Incl",
+    "source": "&Include outgoing calls:",
+    "translation": "発信呼び出しを(&I)含める:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profile_Incl_S",
+    "source": "&Profile only classes:",
+    "translation": "次のクラスのみ(&P)プロファイリング:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profiler_cpu",
+    "source": "Profiler CPU",
+    "translation": "プロファイラ CPU"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profiler_jdbc",
+    "source": "Profiler JDBC",
+    "translation": "プロファイラ JDBC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profiler_memory",
+    "source": "Profiler Memory",
+    "translation": "プロファイラ メモリー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Query_Filter",
+    "source": "&Profile SQL queries containing text:",
+    "translation": "次のテキストを含む SQL クエリーを(&P)プロファイリング:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Query_Hint",
+    "source": "Leave the filter empty to profile all SQL queries",
+    "translation": "すべての SQL クエリーをプロファイリングするには、フィルターを空のままにします"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Record_Stacktraces",
+    "source": "R&ecord allocations stack traces",
+    "translation": "割り当てスタックトレースを(&E)記録"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Refresh_rate",
+    "source": "R&esults refresh:",
+    "translation": "結果の(&E)更新:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Restore_Defaults",
+    "source": "Restore Defaults",
+    "translation": "デフォルトに戻す"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Root_Classes",
+    "source": "&Profile classes:",
+    "translation": "プロファイリングする(&P)クラス:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Run_GC",
+    "source": "Run GC when getting results",
+    "translation": "結果を取得するときに GC を実行"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Sampler_cpu",
+    "source": "Sampler CPU",
+    "translation": "サンプラー CPU"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Sampler_memory",
+    "source": "Sampler Memory",
+    "translation": "サンプラー メモリー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Sampling_rate",
+    "source": "&Sampling frequency:",
+    "translation": "サンプリング(&S)頻度:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Sampling_refresh",
+    "source": "&Sampling and refresh rate:",
+    "translation": "サンプリングと(&S)更新頻度:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Settings",
+    "source": "Settings",
+    "translation": "設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Track_Every1",
+    "source": "Tr&ack every",
+    "translation": "追(&A)跡間隔:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Track_Every2",
+    "source": "object allocations",
+    "translation": "個目ごとのオブジェクト割り当て"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_units_ms",
+    "source": "ms.",
+    "translation": "ミリ秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "MSG_Default",
+    "source": "Default",
+    "translation": "デフォルト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "MSG_DeletedRestart",
+    "source": "<html><b>Restart VisualVM?</b><br><br>Calibration data successfully reset. Do you want to restart<br>VisualVM now to perform a new calibration?</html>",
+    "translation": "<html><b>VisualVM を再起動しますか?</b><br><br>キャリブレーション データが正常にリセットされました。<br>新しいキャリブレーションを実行するために、今すぐ VisualVM を再起動しますか?</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "MSG_No_presets",
+    "source": "<No Presets Defined>",
+    "translation": "<プリセットが定義されていません>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "MSG_Preset",
+    "source": "Preset",
+    "translation": "プリセット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "OptionsCategory_Name_Profiling",
+    "source": "Profiling",
+    "translation": "プロファイリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerJDBCPanel_BTN_QuerySize",
+    "source": "Maximum JDBC query size:",
+    "translation": "最大 JDBC クエリーサイズ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerJDBCPanel_TOOLTIP_QuerySize",
+    "source": "Maximum JDBC query size (can be set from {0} to {1})",
+    "translation": "最大 JDBC クエリーサイズ ({0} から {1} の範囲で設定可能)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_BTN_Limit_alloc",
+    "source": "Limit allocations depth:",
+    "translation": "割り当ての深さを制限:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_BTN_Track_live",
+    "source": "Track only live objects",
+    "translation": "ライブオブジェクトのみを追跡"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_LBL_No_alloc",
+    "source": "(no allocation calls)",
+    "translation": "(割り当て呼び出しなし)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_LBL_unlimited",
+    "source": "unlimited",
+    "translation": "無制限"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_TOOLTIP_Filter",
+    "source": "<html>Profile these classes:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br><br>Special cases:<br><br><code>&nbsp;char[]&nbsp;&nbsp;</code>primitive array<br><code>&nbsp;*&nbsp;or&nbsp;**&nbsp;</code>all classes<br><code>&nbsp;[]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>(on a separate line) include arrays matching the filter<br></html>",
+    "translation": "<html>これらのクラスをプロファイリング:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>パッケージおよびサブパッケージ内のすべてのクラス<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>パッケージ内のすべてのクラス<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>単一のクラス<br><br>特殊なケース:<br><br><code>&nbsp;char[]&nbsp;&nbsp;</code>プリミティブ配列<br><code>&nbsp;*&nbsp;または&nbsp;**&nbsp;</code>すべてのクラス<br><code>&nbsp;[]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>(別の行に) フィルターに一致する配列を含める<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_TOOLTIP_Limit_alloc",
+    "source": "Unselect to collect full depth allocations call tree",
+    "translation": "選択を解除すると、完全な深さの割り当て呼び出しツリーを収集します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_TOOLTIP_Limit_alloc2",
+    "source": "Limit depth of allocations call tree (select 0 for no allocation calls)",
+    "translation": "割り当て呼び出しツリーの深さを制限 (割り当て呼び出しなしの場合は 0 を選択)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_TOOLTIP_Track_live",
+    "source": "Unselect to profile all created objects (including those already released from the heap)",
+    "translation": "選択を解除すると、作成されたすべてのオブジェクト (既にヒープから解放されたものを含む) をプロファイリングします"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Allocations",
+    "source": "Only object allocations are recorded",
+    "translation": "オブジェクトの割り当てのみが記録されます"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Allocations_GC",
+    "source": "Whole lifecycle of allocated objects is recorded",
+    "translation": "割り当てられたオブジェクトのライフサイクル全体が記録されます"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Create_preset",
+    "source": "Create new preset",
+    "translation": "新しいプリセットを作成"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Defined_presets",
+    "source": "Defined presets",
+    "translation": "定義済みのプリセット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Delete_preset",
+    "source": "Delete selected preset",
+    "translation": "選択したプリセットを削除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Exclusive_Filter",
+    "source": "Do not profile outgoing calls of the defined classes or packages",
+    "translation": "定義されたクラスまたはパッケージからの発信呼び出しをプロファイリングしない"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Exclusive_Filter_S",
+    "source": "Do not profile methods of the defined classes or packages",
+    "translation": "定義されたクラスまたはパッケージのメソッドをプロファイリングしない"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Inclusive_Filter",
+    "source": "Profile only outgoing calls of the defined classes or packages",
+    "translation": "定義されたクラスまたはパッケージからの発信呼び出しのみをプロファイリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Inclusive_Filter_S",
+    "source": "Profile only methods of the defined classes or packages",
+    "translation": "定義されたクラスまたはパッケージのメソッドのみをプロファイリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Instrumentation_Filter",
+    "source": "<html>Include/exclude profiling outgoing calls from these classes or packages:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br><br>Special case:<br><br><code>&nbsp;&lt;empty&gt; or * or **</code>&nbsp;&nbsp;include all classes<br></html>",
+    "translation": "<html>これらのクラスまたはパッケージからの発信呼び出しのプロファイリングを含める/除外する:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>パッケージおよびサブパッケージ内のすべてのクラス<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>パッケージ内のすべてのクラス<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>単一のクラス<br><br>特殊なケース:<br><br><code>&nbsp;&lt;empty&gt; または * または **</code>&nbsp;&nbsp;すべてのクラスを含める<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Instrumentation_Filter_S",
+    "source": "<html>Profile/do not profile methods of these classes or packages:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br><br>Special case:<br><br><code>&nbsp;&lt;empty&gt; or * or **</code>&nbsp;&nbsp;include all classes<br></html>",
+    "translation": "<html>これらのクラスまたはパッケージのメソッドをプロファイリングする/しない:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>パッケージおよびサブパッケージ内のすべてのクラス<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>パッケージ内のすべてのクラス<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>単一のクラス<br><br>特殊なケース:<br><br><code>&nbsp;&lt;empty&gt; または * または **</code>&nbsp;&nbsp;すべてのクラスを含める<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Manage_presets",
+    "source": "Create or manage presets",
+    "translation": "プリセットの作成または管理"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Query_Filter",
+    "source": "<html>Limit profiled SQL queries based on the text filter (contains).<br><br>Empty filter profiles all SQL queries.</html>",
+    "translation": "<html>テキストフィルター (含む) に基づいてプロファイリングする SQL クエリーを制限します。<br><br>空のフィルターはすべての SQL クエリーをプロファイリングします。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Refresh_rate",
+    "source": "Results refresh rate [ms]",
+    "translation": "結果のリフレッシュレート [ms]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Root_Classes",
+    "source": "<html>Profile methods of these classes or packages:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br><br>Special case:<br><br><code>&nbsp;* or **</code>&nbsp;&nbsp;include all classes<br></html>",
+    "translation": "<html>これらのクラスまたはパッケージのメソッドをプロファイリング:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>パッケージおよびサブパッケージ内のすべてのクラス<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>パッケージ内のすべてのクラス<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>単一のクラス<br><br>特殊なケース:<br><br><code>&nbsp;* または **</code>&nbsp;&nbsp;すべてのクラスを含める<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Sampling_rate",
+    "source": "Sampling frequency [ms]",
+    "translation": "サンプリング頻度 [ms]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Sampling_refresh",
+    "source": "Sampling frequency and results refresh rate [ms]",
+    "translation": "サンプリング頻度と結果のリフレッシュレート [ms]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Stack_Traces",
+    "source": "Information about methods allocating the objects is collected",
+    "translation": "オブジェクトを割り当てたメソッドに関する情報が収集されます"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Track_Every",
+    "source": "Only every n-th object is tracked to reduce profiling overhead. Total number of allocated objects is not affected.",
+    "translation": "プロファイリングのオーバーヘッドを減らすため、n 個ごとのオブジェクトのみが追跡されます。割り当てられたオブジェクトの総数には影響しません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_preset_down",
+    "source": "Move selected preset down",
+    "translation": "選択したプリセットを下に移動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_preset_up",
+    "source": "Move selected preset up",
+    "translation": "選択したプリセットを上に移動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "DESCR_ProfilerSnapshot",
+    "source": "Profiler snapshot.",
+    "translation": "プロファイラスナップショット。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "DESCR_Profiler_Snapshot",
+    "source": "Profiler Snapshot",
+    "translation": "プロファイラスナップショット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "MSG_Opening_Profiler_Snapshot",
+    "source": "Opening Profiler Snapshot...",
+    "translation": "プロファイラスナップショットを開いています..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "MSG_Opening_snapshot_failed",
+    "source": "Opening snapshot failed.",
+    "translation": "スナップショットを開けませんでした。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "MSG_Profiler_Snapshots",
+    "source": "Profiler Snapshots",
+    "translation": "プロファイラスナップショット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "MSG_Save_Profiler_Snapshot_As",
+    "source": "Save Profiler Snapshot As",
+    "translation": "プロファイラスナップショットに名前を付けて保存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "MSG_SnapshotLoadFailedMsg",
+    "source": "Error while loading snapshot: {0}",
+    "translation": "スナップショットの読み込み中にエラーが発生しました: {0}"
+  }
+]

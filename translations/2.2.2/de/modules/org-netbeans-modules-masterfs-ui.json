@@ -1,0 +1,44 @@
+[
+  {
+    "bundle": "org/netbeans/modules/masterfs/ui/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Master Filesystem - UI extensions",
+    "translation": "Master-Dateisystem - UI-Erweiterungen"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/ui/suspend/Bundle.properties",
+    "key": "CTL_PauseAction",
+    "source": "Pause I/O Checks",
+    "translation": "E/A-Prüfungen pausieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/ui/suspend/Bundle.properties",
+    "key": "MSG_Resume",
+    "source": "Resume (pending events: {0})",
+    "translation": "Fortsetzen (ausstehende Ereignisse: {0})"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/ui/suspend/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/ui/suspend/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Sometimes one needs to perform extensive changes to one's sources from a command line (or other external tool) and wants to prevent the IDE from reacting to them. This module provides \"Suspend I/O\" action into a Performance toolbar. Once pressed, the IDE switches into \"pause\" mode. Processing of external changes is delayed (until the IDE is resumed).",
+    "translation": "Manchmal muss man umfangreiche Änderungen an seinen Quellen von einer Befehlszeile (oder einem anderen externen Tool) aus vornehmen und möchte verhindern, dass die IDE darauf reagiert. Dieses Modul stellt die Aktion \"E/A anhalten\" in einer Leistungs-Symbolleiste bereit. Sobald sie gedrückt wird, wechselt die IDE in den \"Pause\"-Modus. Die Verarbeitung externer Änderungen wird verzögert (bis die IDE fortgesetzt wird)."
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/ui/suspend/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Suspend I/O",
+    "translation": "E/A anhalten"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/ui/suspend/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Provides action in Performance toolbar to suspend the IDE",
+    "translation": "Stellt eine Aktion in der Leistungs-Symbolleiste bereit, um die IDE anzuhalten"
+  }
+]

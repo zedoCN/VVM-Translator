@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/openide/execution/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/openide/execution/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Consists of parts of the org.openide.execution.* package from the Open APIs.",
+    "translation": "由 Open APIs 中 org.openide.execution.* 套件的部分內容組成。"
+  },
+  {
+    "bundle": "org/openide/execution/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Execution API",
+    "translation": "Execution API"
+  },
+  {
+    "bundle": "org/openide/execution/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Execution API from the Open APIs.",
+    "translation": "來自 Open APIs 的 Execution API。"
+  }
+]

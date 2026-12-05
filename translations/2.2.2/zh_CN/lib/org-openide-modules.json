@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/openide/modules/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础架构"
+  },
+  {
+    "bundle": "org/openide/modules/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Allows to get list of installed modules, inspect their properties and dependencies.",
+    "translation": "允许获取已安装模块的列表，并检查其属性和依赖关系。"
+  },
+  {
+    "bundle": "org/openide/modules/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Module System API",
+    "translation": "模块系统 API"
+  },
+  {
+    "bundle": "org/openide/modules/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "APIs for getting information about installed modules.",
+    "translation": "用于获取已安装模块信息的 API。"
+  }
+]

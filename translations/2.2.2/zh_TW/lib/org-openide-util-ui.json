@@ -1,0 +1,326 @@
+[
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "AUTO_RESIZE_ALL_COLUMNS",
+    "source": "AUTO_RESIZE_ALL_COLUMNS",
+    "translation": "AUTO_RESIZE_ALL_COLUMNS"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "AUTO_RESIZE_LAST_COLUMN",
+    "source": "AUTO_RESIZE_LAST_COLUMN",
+    "translation": "AUTO_RESIZE_LAST_COLUMN"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "AUTO_RESIZE_OFF",
+    "source": "AUTO_RESIZE_OFF",
+    "translation": "AUTO_RESIZE_OFF"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "BOTTOM",
+    "source": "BOTTOM",
+    "translation": "BOTTOM"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "BUFFERED_OPTION",
+    "source": "BUFFERED_OPTION",
+    "translation": "BUFFERED_OPTION"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "CENTER",
+    "source": "CENTER",
+    "translation": "CENTER"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "DEFAULT_OPTION",
+    "source": "DEFAULT_OPTION",
+    "translation": "DEFAULT_OPTION"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "DISPOSE_ON_CLOSE",
+    "source": "DISPOSE_ON_CLOSE",
+    "translation": "DISPOSE_ON_CLOSE"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "DO_NOTHING_ON_CLOSE",
+    "source": "DO_NOTHING_ON_CLOSE",
+    "translation": "DO_NOTHING_ON_CLOSE"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "EAST",
+    "source": "EAST",
+    "translation": "EAST"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "ERROR_MESSAGE",
+    "source": "ERROR_MESSAGE",
+    "translation": "ERROR_MESSAGE"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "EXC_translation_io",
+    "source": "WARNING: Cannot load translation table: {0}",
+    "translation": "警告：無法載入轉譯表：{0}"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "FLASH_OPTION",
+    "source": "FLASH_OPTION",
+    "translation": "FLASH_OPTION"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "HIDE_ON_CLOSE",
+    "source": "HIDE_ON_CLOSE",
+    "translation": "HIDE_ON_CLOSE"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "HORIZONTAL",
+    "source": "HORIZONTAL",
+    "translation": "HORIZONTAL"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "INFORMATION_MESSAGE",
+    "source": "INFORMATION_MESSAGE",
+    "translation": "INFORMATION_MESSAGE"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "LEADING",
+    "source": "LEADING",
+    "translation": "LEADING"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "LEFT",
+    "source": "LEFT",
+    "translation": "LEFT"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "LOG_OPTION",
+    "source": "LOG_OPTION",
+    "translation": "LOG_OPTION"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "MSG_ClassFinderAlreadySet",
+    "source": "ClassFinder already set.",
+    "translation": "ClassFinder 已設定。"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "MSG_NoServerRegistered",
+    "source": "No server registered.",
+    "translation": "沒有已註冊的伺服器。"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "MSG_To",
+    "source": "to",
+    "translation": "至"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "MSG_ToNowhere",
+    "source": "to nowhere",
+    "translation": "至無處"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "MULTIPLE_INTERVAL_SELECTION",
+    "source": "MULTIPLE_INTERVAL_SELECTION",
+    "translation": "MULTIPLE_INTERVAL_SELECTION"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "NONE_OPTION",
+    "source": "NONE_OPTION",
+    "translation": "NONE_OPTION"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "NORTH",
+    "source": "NORTH",
+    "translation": "NORTH"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "NORTH_EAST",
+    "source": "NORTH_EAST",
+    "translation": "NORTH_EAST"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "NORTH_WEST",
+    "source": "NORTH_WEST",
+    "translation": "NORTH_WEST"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "OK_CANCEL_OPTION",
+    "source": "OK_CANCEL_OPTION",
+    "translation": "OK_CANCEL_OPTION"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎結構"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Various helper methods and basic concept definitions related to thick client desktop environment including actions and image handling.",
+    "translation": "與厚客戶端桌面環境相關的各種輔助方法與基本概念定義，包括動作與影像處理。"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Utilities API",
+    "translation": "公用程式 API"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Desktop Utilities API.",
+    "translation": "桌面公用程式 API。"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "PLAIN_MESSAGE",
+    "source": "PLAIN_MESSAGE",
+    "translation": "PLAIN_MESSAGE"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "PROGRESS_CURSOR",
+    "source": "Progress cursor",
+    "translation": "進度游標"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "QUESTION_MESSAGE",
+    "source": "QUESTION_MESSAGE",
+    "translation": "QUESTION_MESSAGE"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "RIGHT",
+    "source": "RIGHT",
+    "translation": "RIGHT"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "SERVER_CANNOT_UNREGISTER",
+    "source": "A module attempted to unregister an HTTP server provided by another module.",
+    "translation": "某個模組嘗試取消註冊另一個模組提供的 HTTP 伺服器。"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "SERVER_REGISTERED",
+    "source": "An HTTP server is already registered. You cannot use two servers at once.",
+    "translation": "HTTP 伺服器已註冊。您無法同時使用兩個伺服器。"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "SINGLE_INTERVAL_SELECTION",
+    "source": "SINGLE_INTERVAL_SELECTION",
+    "translation": "SINGLE_INTERVAL_SELECTION"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "SINGLE_SELECTION",
+    "source": "SINGLE_SELECTION",
+    "translation": "SINGLE_SELECTION"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "SOUTH",
+    "source": "SOUTH",
+    "translation": "SOUTH"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "SOUTH_EAST",
+    "source": "SOUTH_EAST",
+    "translation": "SOUTH_EAST"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "SOUTH_WEST",
+    "source": "SOUTH_WEST",
+    "translation": "SOUTH_WEST"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "TOP",
+    "source": "TOP",
+    "translation": "TOP"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "TRAILING",
+    "source": "TRAILING",
+    "translation": "TRAILING"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "VERTICAL",
+    "source": "VERTICAL",
+    "translation": "VERTICAL"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "WARNING_MESSAGE",
+    "source": "WARNING_MESSAGE",
+    "translation": "WARNING_MESSAGE"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "WEST",
+    "source": "WEST",
+    "translation": "WEST"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "YES_NO_CANCEL_OPTION",
+    "source": "YES_NO_CANCEL_OPTION",
+    "translation": "YES_NO_CANCEL_OPTION"
+  },
+  {
+    "bundle": "org/openide/util/Bundle.properties",
+    "key": "YES_NO_OPTION",
+    "source": "YES_NO_OPTION",
+    "translation": "YES_NO_OPTION"
+  },
+  {
+    "bundle": "org/openide/util/datatransfer/Bundle.properties",
+    "key": "Create",
+    "source": "Create",
+    "translation": "建立"
+  },
+  {
+    "bundle": "org/openide/util/datatransfer/Bundle.properties",
+    "key": "Paste",
+    "source": "Paste",
+    "translation": "貼上"
+  },
+  {
+    "bundle": "org/openide/util/datatransfer/Bundle.properties",
+    "key": "transferFlavorsMultiFlavorName",
+    "source": "Multiple Objects Flavor",
+    "translation": "多物件格式"
+  }
+]

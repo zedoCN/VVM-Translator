@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/api/keyring/Bundle.properties",
+    "key": "MSG_KeyringAccess",
+    "source": "Requesting keyring access",
+    "translation": "正在请求密钥环访问权限"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/Bundle.properties",
+    "key": "Keyring.Options.Export.displayName",
+    "source": "Keyring & Passwords",
+    "translation": "密钥环和密码"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Keyring API",
+    "translation": "密钥环 API"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/Bundle.properties",
+    "key": "Passwords.Options.Export.displayName",
+    "source": "Passwords",
+    "translation": "密码"
+  }
+]

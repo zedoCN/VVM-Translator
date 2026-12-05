@@ -1,0 +1,362 @@
+[
+  {
+    "bundle": "org/netbeans/modules/openide/awt/Bundle.properties",
+    "key": "HINT_Loaders",
+    "source": "Action for a file type",
+    "translation": "文件类型的操作"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/awt/Bundle.properties",
+    "key": "HINT_Menu",
+    "source": "Register action in menu",
+    "translation": "在菜单中注册操作"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/awt/Bundle.properties",
+    "key": "HINT_Shortcuts",
+    "source": "Give action a keyboard shortcut",
+    "translation": "为操作分配键盘快捷键"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/awt/Bundle.properties",
+    "key": "HINT_Toolbars",
+    "source": "Register action in toolbar",
+    "translation": "在工具栏中注册操作"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "ACS_HtmlBrowser",
+    "source": "Browser view",
+    "translation": "浏览器视图"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "ACS_HtmlBrowser_Location",
+    "source": "Location",
+    "translation": "位置"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "ACS_SplittedPanel_Description",
+    "source": "First panel {0}. Second panel {1}.",
+    "translation": "第一个面板 {0}。第二个面板 {1}。"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "ACS_SplittedPanel_Name",
+    "source": "First panel {0}. Second panel {1}.",
+    "translation": "第一个面板 {0}。第二个面板 {1}。"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Black",
+    "source": "Black",
+    "translation": "黑色"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Blue",
+    "source": "Blue",
+    "translation": "蓝色"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "CTL_Back",
+    "source": "Back",
+    "translation": "后退"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "CTL_Document_done",
+    "source": "Document: Done",
+    "translation": "文档：完成"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "CTL_Forward",
+    "source": "Forward",
+    "translation": "前进"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "CTL_Loading",
+    "source": "Loading",
+    "translation": "正在加载"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "CTL_Reload",
+    "source": "Reload",
+    "translation": "重新加载"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "CTL_Stop",
+    "source": "Stop",
+    "translation": "停止"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "CTL_WebBrowser",
+    "source": "Web Browser",
+    "translation": "Web 浏览器"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Close",
+    "source": "Close",
+    "translation": "关闭"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Custom",
+    "source": "Custom...",
+    "translation": "自定义..."
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Cyan",
+    "source": "Cyan",
+    "translation": "青色"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Dark_Gray",
+    "source": "Dark Gray",
+    "translation": "深灰色"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "ERROR_CATEGORY",
+    "source": "Error",
+    "translation": "错误"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "ERROR_CATEGORY_DESCRIPTION",
+    "source": "Error notifications",
+    "translation": "错误通知"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "EXC_LoadMenu",
+    "source": "Unable to load menu {0}",
+    "translation": "无法加载菜单 {0}"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "EXC_LoadMenuItem",
+    "source": "Unable to load menu item {0}",
+    "translation": "无法加载菜单项 {0}"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "EXC_Module",
+    "source": "Exception during initialization of HTML browser module",
+    "translation": "初始化 HTML 浏览器模块时发生异常"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Edit",
+    "source": "Edit",
+    "translation": "编辑"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "FMT_InvalidURL",
+    "source": "Invalid URL: {0}",
+    "translation": "无效的 URL：{0}"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "FMT_NoRouteToHost",
+    "source": "No route to host: {0}",
+    "translation": "无法路由到主机：{0}"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "FMT_UnknownHost",
+    "source": "Unknown host: {0}",
+    "translation": "未知主机：{0}"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Gray",
+    "source": "Gray",
+    "translation": "灰色"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Green",
+    "source": "Green",
+    "translation": "绿色"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "HINT_WebBrowser",
+    "source": "Web Browser",
+    "translation": "Web 浏览器"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "INFO_CATEGORY",
+    "source": "Info",
+    "translation": "信息"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "INFO_CATEGORY_DESCRIPTION",
+    "source": "Informational notifications",
+    "translation": "信息通知"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "LBL_Loading",
+    "source": "Loading...",
+    "translation": "正在加载..."
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "LBL_Untitled",
+    "source": "Untitled",
+    "translation": "未命名"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Light_Gray",
+    "source": "Light Gray",
+    "translation": "浅灰色"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Magenta",
+    "source": "Magenta",
+    "translation": "品红色"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Open",
+    "source": "Open",
+    "translation": "打开"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础结构"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Helper methods for various UI related tasks.",
+    "translation": "用于各种 UI 相关任务的辅助方法。"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "UI Utilities API",
+    "translation": "UI 实用工具 API"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "User interface utilities.",
+    "translation": "用户界面实用工具。"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Orange",
+    "source": "Orange",
+    "translation": "橙色"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Pink",
+    "source": "Pink",
+    "translation": "粉红色"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Print",
+    "source": "&Print...",
+    "translation": "打印(&P)..."
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Red",
+    "source": "Red",
+    "translation": "红色"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "ResetSplitter",
+    "source": "Reset split line",
+    "translation": "重置分割线"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "SelectColor",
+    "source": "Select Color",
+    "translation": "选择颜色"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "SplittedPanelHorizontal",
+    "source": "Horizontal",
+    "translation": "水平"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "SplittedPanelSwap",
+    "source": "Swap panels",
+    "translation": "交换面板"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "SplittedPanelVertical",
+    "source": "Vertical",
+    "translation": "垂直"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "UI_ACTION_BUTTON_PRESS",
+    "source": "Invoking {4} implemented as {3} thru {1}",
+    "translation": "调用 {4}，实现为 {3}，通过 {1}"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "View",
+    "source": "View",
+    "translation": "视图"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "WARNING_CATEGORY",
+    "source": "Warning",
+    "translation": "警告"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "WARNING_CATEGORY_DESCRIPTION",
+    "source": "Warning notifications",
+    "translation": "警告通知"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "White",
+    "source": "White",
+    "translation": "White"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Yellow",
+    "source": "Yellow",
+    "translation": "Yellow"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "key-prefix-numpad",
+    "source": "NumPad-",
+    "translation": "NumPad-"
+  }
+]

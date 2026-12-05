@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/core/nativeaccess/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/core/nativeaccess/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Uses native bindings via JNA library to provide advanced visual effects for window system.",
+    "translation": "Verwendet native Bindings über die JNA-Bibliothek, um erweiterte visuelle Effekte für das Fenstersystem bereitzustellen."
+  },
+  {
+    "bundle": "org/netbeans/core/nativeaccess/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Native Access",
+    "translation": "Nativer Zugriff"
+  },
+  {
+    "bundle": "org/netbeans/core/nativeaccess/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Uses native bindings via JNA library to provide advanced visual effects for window system.",
+    "translation": "Verwendet native Bindings über die JNA-Bibliothek, um erweiterte visuelle Effekte für das Fenstersystem bereitzustellen."
+  }
+]

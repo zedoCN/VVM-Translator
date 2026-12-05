@@ -1,0 +1,230 @@
+[
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "ERR_AlreadyInstalled",
+    "source": "Module with code base {1} is already installed. Cannot install {0}",
+    "translation": "代码库为 {1} 的模块已安装。无法安装 {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "ERR_FileNotFound",
+    "source": "File {0} cannot be found",
+    "translation": "找不到文件 {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "ERR_ModuleChanged",
+    "source": "No change applied to module {0}. The config file was:\n{1}\n",
+    "translation": "未对模块 {0} 应用任何更改。配置文件为：\n{1}\n"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "ERR_ModuleNotFound",
+    "source": "Module with code base {0} not found",
+    "translation": "找不到代码库为 {0} 的模块"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "ERR_NotModule",
+    "source": "File {0} does not seem to be a module",
+    "translation": "文件 {0} 似乎不是模块"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "ERR_TimeOut",
+    "source": "Time out while waiting for module {0} to be {1,choice,0#disabled|1#enabled}",
+    "translation": "等待模块 {0} 被{1,choice,0#禁用|1#启用}时超时"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_AlreadyPresent",
+    "source": "Module {0} is already installed.",
+    "translation": "模块 {0} 已安装。"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_CannotFindAnyPattern",
+    "source": "Cannot find any module matching {0}\n",
+    "translation": "找不到任何匹配 {0} 的模块\n"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_CantCompileRegex",
+    "source": "Invalid regular expession ''{0}''",
+    "translation": "无效的正则表达式“{0}”"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_DirectDisableModule",
+    "source": "Disable module immediately",
+    "translation": "立即禁用模块"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_DisableModules",
+    "source": "Disable modules for specified codebase names",
+    "translation": "禁用指定代码库名称的模块"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Disabled",
+    "source": "Installed",
+    "translation": "已安装"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Download",
+    "source": "Downloading {0}",
+    "translation": "正在下载 {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_EnableModules",
+    "source": "Enable modules for specified codebase names",
+    "translation": "启用指定代码库名称的模块"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Enabled",
+    "source": "Enabled",
+    "translation": "已启用"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_ExtraUC",
+    "source": "Add a extra Update Center (URL)",
+    "translation": "添加额外的更新中心（URL）"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_FoundButNotInstalled",
+    "source": "Found {0}, but not installed",
+    "translation": "找到 {0}，但未安装"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_InstallModules",
+    "source": "Installs provided JAR files as modules",
+    "translation": "将提供的 JAR 文件作为模块安装"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Installing",
+    "source": "Installing {0}@{1}",
+    "translation": "正在安装 {0}@{1}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_ListHeader_CodeName",
+    "source": "Code Name",
+    "translation": "代码名称"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_ListHeader_State",
+    "source": "State",
+    "translation": "状态"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_ListHeader_Version",
+    "source": "Version",
+    "translation": "版本"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_ListModules",
+    "source": "Prints the list of all modules, their versions and enablement status",
+    "translation": "打印所有模块的列表、版本及启用状态"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_NoURL",
+    "source": "None extra Update Center (URL) specified.",
+    "translation": "未指定额外的更新中心 (URL)。"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Refresh",
+    "source": "Refresh all catalogs",
+    "translation": "刷新所有目录"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_RefreshingUpdateCenter",
+    "source": "Refreshing {0}",
+    "translation": "正在刷新 {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Unknown",
+    "source": "Unknown state",
+    "translation": "未知状态"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Update",
+    "source": "Will update {0}@{1} to version {2}",
+    "translation": "将把 {0}@{1} 更新到版本 {2}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_UpdateAll",
+    "source": "Updates all modules",
+    "translation": "更新所有模块"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_UpdateAvailable",
+    "source": "Upgrade to {0}",
+    "translation": "升级到 {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_UpdateModules",
+    "source": "Updates all or specified modules",
+    "translation": "更新所有或指定的模块"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_UpdateNoMatchPattern",
+    "source": "Nothing to update. The pattern {0} has no match among available updates.",
+    "translation": "没有可更新的内容。模式 {0} 在可用更新中没有匹配项。"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_UpdateNotFound",
+    "source": "Updates not found.",
+    "translation": "未找到更新。"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Updateable",
+    "source": "Available",
+    "translation": "可用"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础结构"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Allows to query and administer already running IDE from command line. It is possible to query the list all modules with their state, query state of an individual module, change state of a module, etc.",
+    "translation": "允许从命令行查询和管理已在运行的 IDE。可以查询所有模块及其状态的列表、查询单个模块的状态、更改模块的状态等。"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Command-line Serviceability",
+    "translation": "命令行可维护性"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Provides CLI interface to administrate running NetBeans system",
+    "translation": "提供用于管理运行中的 NetBeans 系统的 CLI 接口"
+  }
+]

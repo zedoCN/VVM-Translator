@@ -1,0 +1,356 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_CalibrationDataCorruptedPrefix",
+    "source": "Saved calibration data file is corrupted:",
+    "translation": "已儲存的校正資料檔已損毀："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_CalibrationFileNotExistMsg",
+    "source": "Profiler calibration data file does not exist:\n{0}",
+    "translation": "效能剖析器校正資料檔不存在：\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_CalibrationFileNotReadableMsg",
+    "source": "Saved calibration data file\n{0}\nexists, but is not readable.\nPlease make it readable or delete it.",
+    "translation": "已儲存的校正資料檔\n{0}\n存在，但無法讀取。\n請使其可讀取或將其刪除。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_ErrorWritingCalibrationFilePrefix",
+    "source": "Error writing saved calibration data file:",
+    "translation": "寫入已儲存的校正資料檔時發生錯誤："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_OriginalMessageString",
+    "source": "Original message:",
+    "translation": "原始訊息："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_ReExecuteCalibrationMsg",
+    "source": "JFluid will re-execute instrumentation calibration on the next run.",
+    "translation": "JFluid 將於下次執行時重新執行插樁校正。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_ReRunCalibrationMsg",
+    "source": "Will need to re-run instrumentation calibration.",
+    "translation": "將需要重新執行插樁校正。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_ShorterThanExpectedString",
+    "source": "shorter than expected",
+    "translation": "比預期短"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusMonitorString",
+    "source": "Monitor",
+    "translation": "等待監視器鎖"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusParkString",
+    "source": "Park",
+    "translation": "暫停等待"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusRunningString",
+    "source": "Running",
+    "translation": "執行中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusSleepingString",
+    "source": "Sleeping",
+    "translation": "休眠中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusUnknownString",
+    "source": "Unknown",
+    "translation": "未知"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusWaitString",
+    "source": "Wait",
+    "translation": "等待中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusZombieString",
+    "source": "Finished",
+    "translation": "已結束"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_CalibrationResultsMsg",
+    "source": "Approximate time in one methodEntry()/methodExit() call pair:\nWhen getting absolute timestamp only: {0} microseconds\nWhen getting thread CPU timestamp only: {1} microseconds\nWhen getting both timestamps: {2} microseconds\n\nApproximate time in one methodEntry()/methodExit() call pair\nin sampled instrumentation mode: {3} microseconds\n",
+    "translation": "一個 methodEntry()/methodExit() 呼叫配對的近似時間：\n僅取得絕對時間戳記時：{0} 微秒\n僅取得執行緒 CPU 時間戳記時：{1} 微秒\n同時取得兩個時間戳記時：{2} 微秒\n\n在取樣插樁模式下，一個 methodEntry()/methodExit()\n呼叫配對的近似時間：{3} 微秒\n"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_CalibrationResultsPrefix",
+    "source": "For your reference, obtained results are as follows:",
+    "translation": "供您參考，取得的結果如下："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_CalibrationSuccessMsg",
+    "source": "Calibration performed successfully",
+    "translation": "校準已成功完成"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_CannotSaveCalibrationDataMsg",
+    "source": "Performed calibration successfully, but could not save calibration data:\n{0}",
+    "translation": "已成功執行校準，但無法儲存校準資料：\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_InjectionCalibrationMsg",
+    "source": "----------- Injected profiler code calibration -----------",
+    "translation": "----------- 已注入的效能剖析器程式碼校準 -----------"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_InnerOuterTimeMsg",
+    "source": "Inner/outer time for a successful methodEntry()/methodExit() pair of calls",
+    "translation": "成功完成 methodEntry()/methodExit() 呼叫配對的內部/外部時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_InnerTimeMcsMsg",
+    "source": "Inner time: {0} mcs.",
+    "translation": "內部時間：{0} mcs。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_MinimumTimeMsg",
+    "source": "Minimum time: {0} counts, or {1} mcs.",
+    "translation": "最小時間：{0} 計數，或 {1} mcs。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_OuterTimeMcsMsg",
+    "source": "Outer time: {0} mcs.",
+    "translation": "外部時間：{0} mcs。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_RegionTimeMsg",
+    "source": "Time per each codeRegionEntry()/codeRegionExit() pair of calls",
+    "translation": "每個 codeRegionEntry()/codeRegionExit() 呼叫配對的時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_SampledTimeMsg",
+    "source": "Time per each sampled instrumentation methodEntry()/methodExit() pair of calls",
+    "translation": "每個取樣插樁 methodEntry()/methodExit() 呼叫配對的時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_StartingCalibrationMsg",
+    "source": "Starting calibration...",
+    "translation": "開始校準..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_TimeCountsMcsMsg",
+    "source": "{0} counts, {1} mcs",
+    "translation": "{0} 計數，{1} mcs"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_TimeGetCurrentTimeInCountsMsg",
+    "source": "Time per each getCurrentTimeInCounts() call",
+    "translation": "每次 getCurrentTimeInCounts() 呼叫的時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_TimeGetThreadCPUTimeInNanosMsg",
+    "source": "Time per each getThreadCPUTimeInNanos() call",
+    "translation": "每次 getThreadCPUTimeInNanos() 呼叫的時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_TimeSuccessPairsMsg",
+    "source": "Time per each successful methodEntry()/methodExit() pair of calls ({0}, {1})",
+    "translation": "每個成功的 methodEntry()/methodExit() 呼叫配對的時間 ({0}, {1})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_TimerCountsMsg",
+    "source": "*** timerCountsInSecond = {0}",
+    "translation": "*** timerCountsInSecond = {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_TimerValueMsg",
+    "source": "*** sample value returned by timer = {0}",
+    "translation": "*** 計時器傳回的樣本值 = {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerInterface_HistogramNotAvailableMsg",
+    "source": "Histogram is not available.",
+    "translation": "直方圖無法使用。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerInterface_InstrumentationSuccessfulMsg",
+    "source": "Deferred instrumentation performed successfully",
+    "translation": "延遲插樁已成功執行"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerInterface_InternalErrorMsg",
+    "source": "Internal error:\nExpected InstrumentMethodGroupResponse, got response of class {0},\nvalue = {1}\nAll instrumentation will be removed",
+    "translation": "內部錯誤：\n預期 InstrumentMethodGroupResponse，但取得類別 {0} 的回應，\n值 = {1}\n將移除所有插樁"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerInterface_UnexpectedExceptionMsg",
+    "source": "Unexpected exception caught when trying to instrument classes.\nOriginal exception:\n{0}\nStack trace:\n\n{1}",
+    "translation": "嘗試對類別進行插樁時攔截到未預期的例外狀況。\n原始例外狀況：\n{0}\n堆疊追蹤：\n\n{1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_AgentErrorMsg",
+    "source": "Profiler Agent Error: {0}",
+    "translation": "效能剖析代理程式錯誤：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_CommandExceptionMsg",
+    "source": "Profiler Agent Error: Exception when handling command from client:\n{0}",
+    "translation": "效能剖析代理程式錯誤：處理來自用戶端的命令時發生例外狀況：\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ConnectionClosedExMsg",
+    "source": "Profiler Agent: Connection with agent closed (ProfilingSessionStatus was null)",
+    "translation": "效能剖析代理程式：與代理程式的連線已關閉 (ProfilingSessionStatus 為 null)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ConnectionClosedMsg",
+    "source": "Profiler Agent: Connection with agent closed",
+    "translation": "效能剖析代理程式：與代理程式的連線已關閉"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ConnectionExceptionBindMsg",
+    "source": "Profiler Agent Error: Make sure the previously profiled process has been fully terminated",
+    "translation": "效能剖析代理程式錯誤：請確認先前進行效能剖析的程序已完全終止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ConnectionExceptionMsg",
+    "source": "Profiler Agent Error: Exception when trying to establish connection with client:\n{0}",
+    "translation": "效能剖析代理程式錯誤：嘗試與用戶端建立連線時發生例外狀況：\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ConnectionInterruptedMsg",
+    "source": "Profiler Agent Error: Connection with client interrupted",
+    "translation": "效能剖析代理程式錯誤：與用戶端的連線已中斷"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ConnectionMsg",
+    "source": "Profiler Agent: Established connection with the tool",
+    "translation": "效能剖析代理程式：已與工具建立連線"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ConnectionTimeoutMsg",
+    "source": "Profiler Agent Error: Timed out trying to establish connection with client",
+    "translation": "效能剖析代理程式錯誤：嘗試與用戶端建立連線逾時"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ElapsedTimeMsg",
+    "source": "Main application thread elapsed time: {0} ms.",
+    "translation": "主應用程式執行緒經過時間：{0} ms。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_EnterToShutdownMsg",
+    "source": "Press ENTER to shut down the target JVM...",
+    "translation": "按 ENTER 以關閉目標 JVM..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_IncorrectAgentIdMsg",
+    "source": "Profiler Agent Warning: Wrong agentId specified: {0}",
+    "translation": "效能剖析代理程式警告：指定的 agentId 錯誤：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_IncorrectMainModifiersMsg",
+    "source": "Method {0}.main(String args[]) has incorrect modifiers",
+    "translation": "方法 {0}.main(String args[]) 的修飾詞不正確"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_LocalSessionMsg",
+    "source": "Profiler Agent: Local accelerated session",
+    "translation": "效能剖析代理程式：本機加速工作階段"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_MainClassNotPublicMsg",
+    "source": "Main class {0} is not public.\nProfiler can not start it",
+    "translation": "主類別 {0} 不是公用。\n效能剖析器無法啟動它"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_RemoteSessionMsg",
+    "source": "Profiler Agent: Standard session",
+    "translation": "效能剖析代理程式：標準工作階段"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ResponseExceptionMsg",
+    "source": "Profiler Agent Error: Exception when trying to send response or command to client:\n{0}",
+    "translation": "效能剖析代理程式錯誤：嘗試傳送回應或命令至用戶端時發生例外狀況：\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ThreadExceptionMsg",
+    "source": "Profiler Agent Error: Exception in executeInSeparateThread()",
+    "translation": "效能剖析代理程式錯誤：executeInSeparateThread() 中發生例外狀況"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ThreadWaitExceptionMsg",
+    "source": "Profiler Agent Error: Exception in wait in SeparateCmdExecutionThread",
+    "translation": "效能剖析代理程式錯誤：SeparateCmdExecutionThread 中等待時發生例外狀況"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_UnexpectedExceptionMsg",
+    "source": "Target application threw an unexpected exception: {0}",
+    "translation": "目標應用程式擲回未預期的例外狀況：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_WaitingOnPortMsg",
+    "source": "Profiler Agent: Waiting for connection on port {0} (Protocol version: {1})",
+    "translation": "效能剖析代理程式：正在連接埠 {0} 上等待連線 (通訊協定版本：{1})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_WaitingOnPortTimeoutMsg",
+    "source": "Profiler Agent: Waiting for connection on port {0}, timeout {1} seconds (Protocol version: {2})",
+    "translation": "效能剖析代理程式：正在連接埠 {0} 上等待連線，逾時 {1} 秒 (通訊協定版本：{2})"
+  }
+]

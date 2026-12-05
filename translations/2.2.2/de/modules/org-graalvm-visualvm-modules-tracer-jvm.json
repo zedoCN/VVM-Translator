@@ -1,0 +1,50 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvm/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tracer",
+    "translation": "Tracer"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvm/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Tracer probes to monitor JVM internals: JIT Compiler, GC, NIO Buffers and Java I/O.\n<BR>\n<BR>\n<B>Technologies:</B>\n<BR>\nJMX, BTrace (optional, see Requirements)\n<BR>\n<BR>\n<B>Requirements:</B>\n<BR>\nJava I/O monitoring requires the BTrace Deployer plugin to be installed.\n<BR>\nNIO Buffers monitoring requires the monitored application to run on JDK 7.",
+    "translation": "Tracer-Probes zur Überwachung von JVM-Interna: JIT-Compiler, GC, NIO-Puffer und Java-I/O.\n<BR>\n<BR>\n<B>Technologien:</B>\n<BR>\nJMX, BTrace (optional, siehe Anforderungen)\n<BR>\n<BR>\n<B>Anforderungen:</B>\n<BR>\nDie Java-I/O-Überwachung erfordert das installierte BTrace-Deployer-Plugin.\n<BR>\nDie NIO-Puffer-Überwachung erfordert, dass die überwachte Anwendung auf JDK 7 läuft."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvm/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Tracer-JVM Probes",
+    "translation": "Tracer-JVM-Probes"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvm/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "JVM Internals Tracer Probes",
+    "translation": "Tracer-Probes für JVM-Interna"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvm/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/platformMX",
+    "source": "Extra JVM Metrics",
+    "translation": "Zusätzliche JVM-Metriken"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvm/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/platformMX/probes/hotspot_compiler",
+    "source": "HotSpot Compiler",
+    "translation": "HotSpot-Compiler"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvm/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/platformMX/probes/hotspot_compiler/properties/CpuUsage",
+    "source": "CPU Usage",
+    "translation": "CPU-Auslastung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvm/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/platform_mx.js",
+    "source": "Extra JVM Metrics",
+    "translation": "Zusätzliche JVM-Metriken"
+  }
+]

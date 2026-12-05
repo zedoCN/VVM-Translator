@@ -1,0 +1,74 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/Bundle.properties",
+    "key": "DESCR_ThreadDump",
+    "source": "Thread dump.",
+    "translation": "线程转储。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/Bundle.properties",
+    "key": "MSG_Save_Thread_Dump_As",
+    "source": "Save Thread Dump As",
+    "translation": "线程转储另存为"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础结构"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-ThreadDump",
+    "translation": "VisualVM-ThreadDump"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "Argument_ShortDescr",
+    "source": "take thread dump of the provided process",
+    "translation": "对提供的进程进行线程转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "LBL_Thread_Dump",
+    "source": "Thread Dump",
+    "translation": "线程转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "MSG_Cannot_take_thread_dump_for_",
+    "source": "Cannot take thread dump for ",
+    "translation": "无法对以下对象进行线程转储 "
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "MSG_Creating_Thread_Dump",
+    "source": "Creating Thread Dump...",
+    "translation": "正在创建线程转储..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "MSG_Loading_Thread_Dump",
+    "source": "Loading Thread Dump...",
+    "translation": "正在加载线程转储..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "MSG_NO_APP_PID",
+    "source": "Cannot find application with pid {0}.",
+    "translation": "找不到 pid 为 {0} 的应用程序。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "MSG_Thread_Dump",
+    "source": "&Thread Dump",
+    "translation": "线程转储(&T)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "MSG_Thread_Dumps",
+    "source": "Thread Dumps",
+    "translation": "线程转储"
+  }
+]

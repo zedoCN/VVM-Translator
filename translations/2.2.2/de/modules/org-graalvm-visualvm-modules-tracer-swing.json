@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/swing/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tracer",
+    "translation": "Tracer"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/swing/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Tracer probes to monitor the Swing and AWT frameworks.\n<BR>\n<BR>\n<B>Technologies:</B>\n<BR>\nJMX, BTrace\n<BR>\n<BR>\n<B>Requirements:</B>\n<BR>\nThis plugin requires the BTrace Deployer plugin to be installed.",
+    "translation": "Tracer-Probes zur Überwachung der Swing- und AWT-Frameworks.\n<BR>\n<BR>\n<B>Technologien:</B>\n<BR>\nJMX, BTrace\n<BR>\n<BR>\n<B>Anforderungen:</B>\n<BR>\nDieses Plugin erfordert das installierte BTrace-Deployer-Plugin."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/swing/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Tracer-Swing Probes",
+    "translation": "Tracer-Swing-Probes"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/swing/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Swing Tracer Probes",
+    "translation": "Swing-Tracer-Probes"
+  }
+]

@@ -1,0 +1,938 @@
+[
+  {
+    "bundle": "org/netbeans/modules/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObject",
+    "source": "Are you sure you want to delete {0}?",
+    "translation": "{0} を削除してもよろしいですか?"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObjectTitle",
+    "source": "Confirm Object Deletion",
+    "translation": "オブジェクトの削除の確認"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObjects",
+    "source": "Are you sure you want to delete these {0} items?",
+    "translation": "これらの {0} 項目を削除してもよろしいですか?"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObjectsTitle",
+    "source": "Confirm Multiple Object Deletion",
+    "translation": "複数オブジェクトの削除の確認"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_CannotHaveNullRootContext",
+    "source": "Cannot have null root context.",
+    "translation": "ルートコンテキストを null にすることはできません。"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_ContextMustBeWithinRootContext",
+    "source": "An explored context ({0}) must be within the root context ({1}).",
+    "translation": "探索コンテキスト ({0}) はルートコンテキスト ({1}) 内にある必要があります。"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_MustNotVetoEmptySelection",
+    "source": "An Explorer view must not veto the empty selection.",
+    "translation": "エクスプローラビューは空の選択を拒否できません。"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_NoElementOfNodeSelectionMayBeNull",
+    "source": "No element of a node selection may be null.",
+    "translation": "ノード選択の要素を null にすることはできません。"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_NodeCannotBeNull",
+    "source": "Cannot use null for node selection.",
+    "translation": "ノード選択に null は使用できません。"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_NodeSelectionCannotContainNodes",
+    "source": "A node selection cannot contain nodes ({0}) not underneath the root ({1}).",
+    "translation": "ノードの選択に、ルート ({1}) の下にないノード ({0}) を含めることはできません。"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_handle_failed",
+    "source": "Could not restore Explorer window; the root node \"{0}\" could not be restored correctly.",
+    "translation": "エクスプローラウィンドウを復元できませんでした。ルートノード \"{0}\" を正しく復元できませんでした。"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteFolder",
+    "source": "Are you sure you want to delete {0} and all of its contents?",
+    "translation": "{0} とそのすべての内容を削除してもよろしいですか?"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteFolderTitle",
+    "source": "Confirm Package Deletion",
+    "translation": "パッケージの削除の確認"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObject",
+    "source": "Are you sure you want to delete {0}?",
+    "translation": "{0} を削除してもよろしいですか?"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObjectTitle",
+    "source": "Confirm Object Deletion",
+    "translation": "オブジェクトの削除の確認"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObjects",
+    "source": "Are you sure you want to delete these {0} items?",
+    "translation": "これらの {0} 項目を削除してもよろしいですか?"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObjectsTitle",
+    "source": "Confirm Multiple Object Deletion",
+    "translation": "複数オブジェクトの削除の確認"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteShadow",
+    "source": "Are you sure you want to delete {0} (link to {3})?",
+    "translation": "{0} ({3} へのリンク) を削除してもよろしいですか?"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteShadowTitle",
+    "source": "Confirm Link Deletion",
+    "translation": "リンクの削除の確認"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Allows definition of new views that display structures created using Nodes API.",
+    "translation": "Nodes API を使用して作成された構造を表示する新しいビューの定義を可能にします。"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Explorer & Property Sheet API",
+    "translation": "エクスプローラとプロパティシート API"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Various view for displaying node structures.",
+    "translation": "ノード構造を表示するための各種ビュー。"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "explorerTitle",
+    "source": "Explorer [{0}]",
+    "translation": "エクスプローラ [{0}]"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_CTL_Help",
+    "source": "Provides help about the object whose properties are displayed in the property sheet",
+    "translation": "プロパティシートにプロパティが表示されているオブジェクトに関するヘルプを表示します"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_Description",
+    "source": "Description of the currently selected property",
+    "translation": "現在選択されているプロパティの説明"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_DescriptionTitle",
+    "source": "Name of the property currently being edited",
+    "translation": "現在編集中のプロパティの名前"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_PropertyPanelReadComponent",
+    "source": "{0} Type: {1}{2,choice,0#|1# Bean: {3}|2# Beans: {3}}",
+    "translation": "{0} タイプ: {1}{2,choice,0#|1# Bean: {3}|2# Beans: {3}}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_SHEET_TABBED_PANE",
+    "source": "Can select different sets of properties of the current object to display in the property sheet",
+    "translation": "プロパティシートに表示する現在のオブジェクトのプロパティのセットを選択できます"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_SHEET_TABLE",
+    "source": "Table of editable properties representing the current object",
+    "translation": "現在のオブジェクトを表す編集可能なプロパティの表"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_Splitter",
+    "source": "Visual divider between the properties table and the description area.",
+    "translation": "プロパティ表と説明領域の間の視覚的な区切り。"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSN_SHEET_TABBED_PANE",
+    "source": "Property categories",
+    "translation": "プロパティカテゴリ"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSN_SHEET_TABLE",
+    "source": "Properties table",
+    "translation": "プロパティ表"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACST_No_Selection",
+    "source": "Nothing selected",
+    "translation": "選択されていません"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_CTL_AlphaSort",
+    "source": "Sort by Name",
+    "translation": "名前でソート"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_CTL_Customize",
+    "source": "Customizer",
+    "translation": "カスタマイザ"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_CTL_Help",
+    "source": "Help",
+    "translation": "ヘルプ"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_CTL_NoSort",
+    "source": "Sort by Category",
+    "translation": "カテゴリでソート"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_CTL_TypeSort",
+    "source": "Sort by Type",
+    "translation": "型でソート"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_CTL_VisibleWritableOnly",
+    "source": "Show Editable Properties Only",
+    "translation": "編集可能なプロパティのみを表示"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_Description",
+    "source": "Description",
+    "translation": "説明"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_DescriptionTitle",
+    "source": "Property name",
+    "translation": "プロパティ名"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_SheetButton",
+    "source": "{0,choice,0#Invalid value {1}|1#{1}}",
+    "translation": "{0,choice,0#無効な値 {1}|1#{1}}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_Splitter",
+    "source": "Splitter",
+    "translation": "スプリッタ"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "COLUMN_NAMES",
+    "source": "Names",
+    "translation": "名前"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "COLUMN_VALUES",
+    "source": "Values",
+    "translation": "値"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_AlphaSort",
+    "source": "Sort by Name",
+    "translation": "名前でソート"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Cancel",
+    "source": "Cancel",
+    "translation": "キャンセル"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Close",
+    "source": "Close",
+    "translation": "閉じる"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Customize",
+    "source": "Customizer",
+    "translation": "カスタマイザ"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Default",
+    "source": "Reset to &Default",
+    "translation": "デフォルトにリセット(&D)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Delete",
+    "source": "&Delete",
+    "translation": "削除(&D)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Desc_Different_Values",
+    "source": "The selected nodes have different values for this property.",
+    "translation": "選択したノードでは、このプロパティの値が異なります。"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Different_Values",
+    "source": "<Different Values>",
+    "translation": "<異なる値>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_EDBUTTON_TIP",
+    "source": "Click, or select and press CTRL-SPACE to open custom editor; right click for menu",
+    "translation": "クリックするか、選択して CTRL-SPACE を押してカスタムエディタを開きます。右クリックでメニューを表示します"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_ElipsisHint",
+    "source": "Invokes customizer.",
+    "translation": "カスタマイザを呼び出します。"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Help",
+    "source": "Help",
+    "translation": "ヘルプ"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_HideDescription",
+    "source": "Hide Description Area",
+    "translation": "説明領域を非表示"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_HideDetails",
+    "source": "&Hide Details",
+    "translation": "詳細を非表示(&H)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Index",
+    "source": "Property Index:",
+    "translation": "プロパティインデックス:"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_InvalidValue",
+    "source": "Invalid value: {0}",
+    "translation": "無効な値: {0}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_MoveDown",
+    "source": "Move &down",
+    "translation": "下へ移動(&D)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_MoveUp",
+    "source": "Move &up",
+    "translation": "上へ移動(&U)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Multiple_Selection",
+    "source": "Multiple objects selected",
+    "translation": "複数のオブジェクトが選択されています"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_NO_DESCRIPTION",
+    "source": "No description available.",
+    "translation": "説明はありません。"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_NO_SELECTION",
+    "source": "Nothing selected",
+    "translation": "選択なし"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_New",
+    "source": "&New",
+    "translation": "新規(&N)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_NoItem",
+    "source": "No Item Available",
+    "translation": "使用可能な項目がありません"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_NoProperties",
+    "source": "<No Properties>",
+    "translation": "<プロパティなし>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_NoPropertyEditor",
+    "source": "(No Property Editor)",
+    "translation": "(プロパティエディタなし)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_NoSort",
+    "source": "Sort by Category",
+    "translation": "カテゴリ別に並べ替え"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_No_custom_editor",
+    "source": "<no custom editor>",
+    "translation": "<カスタムエディタなし>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_No_properties",
+    "source": "<No Properties>",
+    "translation": "<プロパティなし>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_No_property_editor",
+    "source": "<no property editor>",
+    "translation": "<プロパティエディタなし>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_No_type",
+    "source": "<No type>",
+    "translation": "<型なし>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_No_value",
+    "source": "<No Value>",
+    "translation": "<値なし>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_OK",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Paste",
+    "source": "Paste",
+    "translation": "貼り付け"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Properties",
+    "source": "&Properties",
+    "translation": "プロパティ(&P)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_PropertiesNoMnemonic",
+    "source": "Properties",
+    "translation": "プロパティ"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Property_Read_Yes",
+    "source": "(r/",
+    "translation": "(r/"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Property_Write_Yes",
+    "source": "w)",
+    "translation": "w)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Property_sheet_option",
+    "source": "Property Sheet",
+    "translation": "プロパティシート"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_RestoreDefaultValue",
+    "source": "Restore Default Value",
+    "translation": "デフォルト値に戻す"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_ShowDescription",
+    "source": "Show Description Area",
+    "translation": "説明領域を表示"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_ShowDetails",
+    "source": "&Show Details",
+    "translation": "詳細を表示(&S)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_TypeSort",
+    "source": "Sort by Type",
+    "translation": "型別に並べ替え"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Unknown",
+    "source": "Unknown",
+    "translation": "不明"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Unnamed_Property",
+    "source": "The property",
+    "translation": "プロパティ"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_VisibleWritableOnly",
+    "source": "Show Editable Properties Only",
+    "translation": "編集可能なプロパティのみ表示"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ERRDLG_TITLE",
+    "source": "Error setting value",
+    "translation": "値の設定エラー"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "EXC_DesignTimeUse",
+    "source": "[PropertyPanel:UserInfo]Using property >>{0}<< at design time throws an exception.",
+    "translation": "[PropertyPanel:UserInfo]デザイン時にプロパティ >>{0}<< を使用すると例外がスローされます。"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "EXC_ErrorInIndexedSetter",
+    "source": "Indexed property value cannot be set",
+    "translation": "インデックス付きプロパティの値を設定できません"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "EXC_Setter",
+    "source": "Exception in setter method of property: {0}",
+    "translation": "プロパティの setter メソッドで例外が発生しました: {0}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "EXC_Setter_localized",
+    "source": "Exception in setter method of property {0}:\n{1}",
+    "translation": "プロパティ {0} の setter メソッドで例外が発生しました:\n{1}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "EXC_Unknown_sorting_mode",
+    "source": "Unknown Sorting Mode",
+    "translation": "不明なソートモード"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "FMT_ACST_SheetProperty",
+    "source": "{0} equals {1}",
+    "translation": "{0} は {1} と等しい"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "FMT_ACST_SheetSet",
+    "source": "Property group {0}",
+    "translation": "プロパティグループ {0}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "FMT_BAD_NUMBER_FORMAT",
+    "source": "Illegal number format: \"{0}\"",
+    "translation": "不正な数値形式: \"{0}\""
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "FMT_CUSTOM_DLG_NOPROPNAME_TITLE",
+    "source": "Custom editor: {0}",
+    "translation": "カスタムエディタ: {0}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "FMT_CannotUpdateProperty",
+    "source": "{0} is not a valid value for {1}.",
+    "translation": "{0} は {1} の有効な値ではありません。"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "FMT_ErrorSettingProperty",
+    "source": "The property could not be set. {0} is not a valid value for {1}.",
+    "translation": "プロパティを設定できませんでした。{0} は {1} の有効な値ではありません。"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "LBL_BasicTab",
+    "source": "Properties",
+    "translation": "プロパティ"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "LBL_QUICKSEARCH",
+    "source": "Quick Search:",
+    "translation": "クイック検索:"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "MSG_SetAsText_InvalidValue",
+    "source": "Invalid value: {0}",
+    "translation": "無効な値: {0}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "MSG_unknown_property_name",
+    "source": "this property",
+    "translation": "このプロパティ"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "PS_ArrayOf",
+    "source": "Array of",
+    "translation": "配列:"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "PS_Editor",
+    "source": "Property Editor",
+    "translation": "プロパティエディタ"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "PS_ExcIn",
+    "source": "Exception in",
+    "translation": "例外の発生場所"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "UNREADABLE",
+    "source": "<unreadable>",
+    "translation": "<読み取り不可>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "cancel",
+    "source": "Cancel",
+    "translation": "キャンセル"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "close",
+    "source": "Close",
+    "translation": "閉じる"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "default",
+    "source": "Restore default value",
+    "translation": "デフォルト値に戻す"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ok",
+    "source": "Ok",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACD_ColumnsSelector",
+    "source": "Select visible columns",
+    "translation": "表示する列を選択"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACN_ColumnsSelector",
+    "source": "Columns Selector",
+    "translation": "列セレクタ"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACSD_ColumnDialog",
+    "source": "Choose the Columns to Display in the List",
+    "translation": "リストに表示する列を選択"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACSD_NullPanel",
+    "source": "No property. Bean: {0}",
+    "translation": "プロパティがありません。Bean: {0}"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACSD_PropertyPanelRenderer",
+    "source": "{0} Type: {1} Bean: {2}",
+    "translation": "{0} 型: {1} Bean: {2}"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACSD_TreeViewCellEditor",
+    "source": "In-place editor of node name in the tree view",
+    "translation": "ツリービューでのノード名のインプレースエディタ"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACSN_ColumnDialog",
+    "source": "Change Visible Columns",
+    "translation": "表示列の変更"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACSN_TreeViewCellEditor",
+    "source": "Rename editor",
+    "translation": "名前変更エディタ"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACS_NullPanel",
+    "source": "No property",
+    "translation": "プロパティなし"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACS_TableSheet",
+    "source": "Table of properties",
+    "translation": "プロパティの表"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "CTL_ColumnsSelector",
+    "source": "Change Visible Columns",
+    "translation": "表示列の変更"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "CTL_ColumnsToSearch",
+    "source": "Select Columns to Search in:",
+    "translation": "検索対象の列を選択:"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "CTL_MatchCase",
+    "source": "Match Case",
+    "translation": "大文字と小文字を区別"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "CTL_No_type",
+    "source": "<No type>",
+    "translation": "<型なし>"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "CTL_No_value",
+    "source": "<No Value>",
+    "translation": "<値なし>"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ColumnsSelectorHint",
+    "source": "Choose the Columns to Display in the List",
+    "translation": "リストに表示する列を選択"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "EmptySubMenu",
+    "source": "Empty",
+    "translation": "空"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "FMT_BAD_NUMBER_FORMAT",
+    "source": "Illegal number format: \"{0}\"",
+    "translation": "不正な数値形式: \"{0}\""
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "FMT_ErrorSettingValue",
+    "source": "The value could not be set. {0} is not a valid value for {1}.",
+    "translation": "値を設定できませんでした。{0} は {1} の有効な値ではありません。"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_Ascending",
+    "source": "Ascending",
+    "translation": "昇順"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_ChangeColumns",
+    "source": "Change Visible Columns...",
+    "translation": "表示列の変更..."
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_ColsMenu",
+    "source": "Column",
+    "translation": "列"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_ColumnDialogDesc",
+    "source": "Choose the Columns to Display in the List",
+    "translation": "リストに表示する列を選択"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_ColumnDialogTitle",
+    "source": "Change Visible Columns",
+    "translation": "表示列の変更"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_Descending",
+    "source": "Descending",
+    "translation": "降順"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_ListOptions",
+    "source": "List Options",
+    "translation": "リストオプション"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_MoveLeft",
+    "source": "Move Left",
+    "translation": "左へ移動"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_MoveRight",
+    "source": "Move Right",
+    "translation": "右へ移動"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_NoSort",
+    "source": "None",
+    "translation": "なし"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_QUICKSEARCH",
+    "source": "Search:",
+    "translation": "検索:"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_QuickFilter",
+    "source": "Show only rows where",
+    "translation": "次の条件に一致する行のみ表示"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_SortMenu",
+    "source": "Sort",
+    "translation": "並べ替え"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LOG_NO_READ_ACCESS",
+    "source": "Accessing {0} without Children.MUTEX read access",
+    "translation": "Children.MUTEX の読み取りアクセスなしで {0} にアクセスしています"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "MSG_ABORT",
+    "source": "Cancel",
+    "translation": "キャンセル"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "MSG_NoColumnsToChange",
+    "source": "There are no columns to change their visibility.",
+    "translation": "表示/非表示を変更できる列がありません。"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "MSG_NoPasteTypes",
+    "source": "Target did not accept the content of the transfer.",
+    "translation": "ターゲットは転送の内容を受け入れませんでした。"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "MenuViewStartFromCurrent",
+    "source": "Browse from current point",
+    "translation": "現在の位置からブラウズ"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "MenuViewStartFromRoot",
+    "source": "Browse from root",
+    "translation": "ルートからブラウズ"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "NodeOutlineModel_NodesColumnLabel",
+    "source": "Nodes",
+    "translation": "ノード"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "RenameFailed",
+    "source": "This object cannot be renamed from {0} to {1}.",
+    "translation": "このオブジェクトは {0} から {1} に名前を変更できません。"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "TabView_RootTab",
+    "source": "Root",
+    "translation": "ルート"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "VetoSelectedNodes",
+    "source": "Selected Nodes",
+    "translation": "選択したノード"
+  }
+]

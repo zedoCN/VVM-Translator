@@ -1,0 +1,140 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/host/views/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础结构"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Host Views",
+    "translation": "VisualVM 主机视图"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_Architecture",
+    "source": "Architecture",
+    "translation": "体系结构"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_CPU",
+    "source": "CPU",
+    "translation": "CPU"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_CPU_load",
+    "source": "CPU load",
+    "translation": "CPU 负载"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_Host_IP",
+    "source": "Host IP",
+    "translation": "主机 IP"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_Hostname",
+    "source": "Hostname",
+    "translation": "主机名"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_Load_average",
+    "source": "Load average",
+    "translation": "平均负载"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_MB",
+    "source": "MB",
+    "translation": "MB"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_Memory",
+    "source": "Memory",
+    "translation": "内存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_OS",
+    "source": "OS",
+    "translation": "操作系统"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_Overview",
+    "source": "Overview",
+    "translation": "概览"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_Physical_memory",
+    "source": "Physical memory",
+    "translation": "物理内存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_Processors",
+    "source": "Processors",
+    "translation": "处理器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_Swap_memory",
+    "source": "Swap memory",
+    "translation": "交换内存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_Swap_size",
+    "source": "Swap size",
+    "translation": "交换空间大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_Total_memory",
+    "source": "Total",
+    "translation": "总计"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_Total_memory_size",
+    "source": "Total physical memory size",
+    "translation": "物理内存总大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_Total_swap",
+    "source": "Total",
+    "translation": "总计"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_Used_memory",
+    "source": "Used",
+    "translation": "已用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_Used_memory_leg",
+    "source": "Used memory",
+    "translation": "已用内存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_Used_swap",
+    "source": "Used",
+    "translation": "已用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/views/overview/Bundle.properties",
+    "key": "LBL_Used_swap_leg",
+    "source": "Used swap",
+    "translation": "已用交换空间"
+  }
+]

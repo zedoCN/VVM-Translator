@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/collections/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tracer",
+    "translation": "Tracer"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/collections/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Tracer probes to monitor the Java Collections framework.\n<BR>\n<BR>\n<B>Technologies:</B>\n<BR>\nJMX, BTrace\n<BR>\n<BR>\n<B>Requirements:</B>\n<BR>\nThis plugin requires the BTrace Deployer plugin to be installed.",
+    "translation": "Tracer-Probes zur Überwachung des Java Collections Frameworks.\n<BR>\n<BR>\n<B>Technologien:</B>\n<BR>\nJMX, BTrace\n<BR>\n<BR>\n<B>Voraussetzungen:</B>\n<BR>\nDieses Plugin erfordert die Installation des BTrace Deployer-Plugins."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/collections/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Tracer-Collections Probes",
+    "translation": "Tracer-Collections-Probes"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/collections/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Collections Tracer Probes",
+    "translation": "Collections-Tracer-Probes"
+  }
+]

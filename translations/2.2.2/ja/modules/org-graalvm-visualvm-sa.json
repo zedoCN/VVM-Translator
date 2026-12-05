@@ -1,0 +1,14 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/sa/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sa/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-SA",
+    "translation": "VisualVM-SA"
+  }
+]

@@ -1,0 +1,122 @@
+[
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "ExplorerNode_Name_Logfiles",
+    "source": "Logfiles",
+    "translation": "日志文件"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "LBL_Add_Logfile",
+    "source": "Add Logfile...",
+    "translation": "添加日志文件..."
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "LBL_Categories",
+    "source": "Categories",
+    "translation": "类别"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "LBL_CollapseTree",
+    "source": "Collapse Tree",
+    "translation": "折叠树"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "LBL_DumpView",
+    "source": "Logfile",
+    "translation": "日志文件"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "LBL_Dump_results",
+    "source": "Thread Dump Results",
+    "translation": "线程转储结果"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "LBL_ExpandTree",
+    "source": "Expand Tree",
+    "translation": "展开树"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "LBL_Filters",
+    "source": "Filters",
+    "translation": "过滤器"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "LBL_Logfile",
+    "source": "Logfile",
+    "translation": "日志文件"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "LBL_Prefix",
+    "source": "Logfile",
+    "translation": "日志文件"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "LBL_RequestDump",
+    "source": "Request Dump",
+    "translation": "请求转储"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "MSG_Dump",
+    "source": "Thread Dumps",
+    "translation": "线程转储"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "MSG_DumpView",
+    "source": "Logfile",
+    "translation": "日志文件"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "MSG_Dump_results",
+    "source": "Thread Dump Results",
+    "translation": "线程转储结果"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "MSG_Logfile",
+    "source": "Logfile",
+    "translation": "日志文件"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "工具"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Logfile Plugin for VisualVM, needed by TDA Plugin",
+    "translation": "VisualVM 的日志文件插件，TDA 插件需要使用"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Logfile-Module",
+    "translation": "VisualVM-Logfile-Module"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "LogfilePlugin",
+    "translation": "LogfilePlugin"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/logfile/Bundle.properties",
+    "key": "ToolTip_Add_Logfile",
+    "source": "Add Logfile",
+    "translation": "添加日志文件"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/progress/module/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础设施"
+  },
+  {
+    "bundle": "org/netbeans/progress/module/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Lets modules register long-running tasks or processes in a central place.",
+    "translation": "允许模块在一个中心位置注册长时间运行的任务或进程。"
+  },
+  {
+    "bundle": "org/netbeans/progress/module/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Progress API",
+    "translation": "进度 API"
+  },
+  {
+    "bundle": "org/netbeans/progress/module/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Task progress visualization APIs.",
+    "translation": "任务进度可视化 API。"
+  }
+]

@@ -1,0 +1,68 @@
+[
+  {
+    "bundle": "com/sun/jvmstat/tools/visualgc/Bundle.properties",
+    "key": "LBL_Auto",
+    "source": "Auto",
+    "translation": "自動"
+  },
+  {
+    "bundle": "com/sun/jvmstat/tools/visualgc/Bundle.properties",
+    "key": "LBL_Graphs",
+    "source": "Graphs",
+    "translation": "圖形"
+  },
+  {
+    "bundle": "com/sun/jvmstat/tools/visualgc/Bundle.properties",
+    "key": "LBL_Histogram",
+    "source": "Histogram",
+    "translation": "長條圖"
+  },
+  {
+    "bundle": "com/sun/jvmstat/tools/visualgc/Bundle.properties",
+    "key": "LBL_MSec",
+    "source": "msec.",
+    "translation": "毫秒"
+  },
+  {
+    "bundle": "com/sun/jvmstat/tools/visualgc/Bundle.properties",
+    "key": "LBL_RefreshRate",
+    "source": "&Refresh rate:",
+    "translation": "重新整理頻率(&R)："
+  },
+  {
+    "bundle": "com/sun/jvmstat/tools/visualgc/Bundle.properties",
+    "key": "LBL_Spaces",
+    "source": "Spaces",
+    "translation": "空間"
+  },
+  {
+    "bundle": "com/sun/jvmstat/tools/visualgc/Bundle.properties",
+    "key": "LBL_VisualGC",
+    "source": "Visual GC",
+    "translation": "Visual GC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/visualgc/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "工具"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/visualgc/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Integration of the Visual GC tool into VisualVM. Visual GC user interface is displayed for each local or remote application with performance counters available via jvmstat API.\n<BR><BR>\nThe Visual GC tool attaches to an instrumented HotSpot JVM and collects and graphically displays garbage collection, class loader, and HotSpot compiler performance data.\n<BR><BR>\nSee the Visual GC home page for information on using the tool: <A HREF=\"http://www.oracle.com/technetwork/java/visualgc-136680.html\">visualgc - Visual Garbage Collection Monitoring Tool</A>.\n<BR><BR>\n<U>Note:</U> To display original Visual GC colors, start VisualVM with an extra command-line parameter: <CODE>-J-Dorg.graalvm.visualvm.modules.visualgc.originalUI=true</CODE>",
+    "translation": "將 Visual GC 工具整合至 VisualVM。對於每個可透過 jvmstat API 取得效能計數器的本機或遠端應用程式，都會顯示 Visual GC 使用者介面。\n<BR><BR>\nVisual GC 工具會附加至已插樁的 HotSpot JVM，並收集及以圖形顯示垃圾收集、類別載入器與 HotSpot 編譯器的效能資料。\n<BR><BR>\n如需使用此工具的相關資訊，請參閱 Visual GC 首頁：<A HREF=\"http://www.oracle.com/technetwork/java/visualgc-136680.html\">visualgc - Visual Garbage Collection Monitoring Tool</A>。\n<BR><BR>\n<U>注意：</U>若要顯示 Visual GC 的原始色彩，請使用額外的命令列參數啟動 VisualVM：<CODE>-J-Dorg.graalvm.visualvm.modules.visualgc.originalUI=true</CODE>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/visualgc/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Visual GC",
+    "translation": "Visual GC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/visualgc/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Integration of the Visual GC tool into VisualVM",
+    "translation": "將 Visual GC 工具整合至 VisualVM"
+  }
+]

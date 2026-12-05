@@ -1,0 +1,488 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/profiling/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Profiling",
+    "translation": "VisualVM-Profiling"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "BTN_Edit",
+    "source": "Edit...",
+    "translation": "Bearbeiten..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "BTN_Save",
+    "source": "Save...",
+    "translation": "Speichern..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "CAPTION_DeletedRestart",
+    "source": "Calibration Data Reset",
+    "translation": "Kalibrierungsdaten zurückgesetzt"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "CAPTION_Presets",
+    "source": "Presets",
+    "translation": "Voreinstellungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "HINT_Define_roots",
+    "source": "<define classes to be profiled>",
+    "translation": "<zu profilierende Klassen definieren>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Cpu_settings",
+    "source": "CPU settings",
+    "translation": "CPU-Einstellungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Custom",
+    "source": "Custom",
+    "translation": "Benutzerdefiniert"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Memory_settings",
+    "source": "Memory settings",
+    "translation": "Speichereinstellungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Optional_class",
+    "source": "[Optional Main Class or Display Name]",
+    "translation": "[Optionale Hauptklasse oder Anzeigename]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Preselect_for",
+    "source": "Preselect &For:",
+    "translation": "&Für Folgendes vorauswählen:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Preset",
+    "source": "Preset:",
+    "translation": "Voreinstellung:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Preset_name",
+    "source": "Preset &Name:",
+    "translation": "Vorei&nstellungsname:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profile_Allocations",
+    "source": "&Profile object allocations",
+    "translation": "Objektzuweisungen &profilieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profile_AllocationsGC",
+    "source": "Pr&ofile object allocations and GC",
+    "translation": "&Objektzuweisungen und GC profilieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profile_Excl",
+    "source": "&Exclude outgoing calls:",
+    "translation": "Ausg&ehende Aufrufe ausschließen:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profile_Excl_S",
+    "source": "&Do not profile classes:",
+    "translation": "Klassen nicht profilieren(&D):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profile_Incl",
+    "source": "&Include outgoing calls:",
+    "translation": "Ausgehende Aufrufe e&inschließen:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profile_Incl_S",
+    "source": "&Profile only classes:",
+    "translation": "Nur Klassen &profilieren:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profiler_cpu",
+    "source": "Profiler CPU",
+    "translation": "Profiler CPU"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profiler_jdbc",
+    "source": "Profiler JDBC",
+    "translation": "Profiler JDBC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profiler_memory",
+    "source": "Profiler Memory",
+    "translation": "Profiler Memory"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Query_Filter",
+    "source": "&Profile SQL queries containing text:",
+    "translation": "SQL-Abfragen mit folgendem Text &profilieren:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Query_Hint",
+    "source": "Leave the filter empty to profile all SQL queries",
+    "translation": "Filter leer lassen, um alle SQL-Abfragen zu profilieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Record_Stacktraces",
+    "source": "R&ecord allocations stack traces",
+    "translation": "Zuw&eisungs-Stacktraces aufzeichnen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Refresh_rate",
+    "source": "R&esults refresh:",
+    "translation": "&Ergebnisaktualisierung:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Restore_Defaults",
+    "source": "Restore Defaults",
+    "translation": "Standard wiederherstellen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Root_Classes",
+    "source": "&Profile classes:",
+    "translation": "Folgende Klassen &profilieren:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Run_GC",
+    "source": "Run GC when getting results",
+    "translation": "GC beim Abrufen der Ergebnisse ausführen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Sampler_cpu",
+    "source": "Sampler CPU",
+    "translation": "Sampler CPU"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Sampler_memory",
+    "source": "Sampler Memory",
+    "translation": "Sampler Memory"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Sampling_rate",
+    "source": "&Sampling frequency:",
+    "translation": "&Stichprobenfrequenz:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Sampling_refresh",
+    "source": "&Sampling and refresh rate:",
+    "translation": "&Stichproben- und Aktualisierungsrate:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Settings",
+    "source": "Settings",
+    "translation": "Einstellungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Track_Every1",
+    "source": "Tr&ack every",
+    "translation": "Jedes verfolgen(&A)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Track_Every2",
+    "source": "object allocations",
+    "translation": "Objektzuweisungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_units_ms",
+    "source": "ms.",
+    "translation": "ms."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "MSG_Default",
+    "source": "Default",
+    "translation": "Standard"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "MSG_DeletedRestart",
+    "source": "<html><b>Restart VisualVM?</b><br><br>Calibration data successfully reset. Do you want to restart<br>VisualVM now to perform a new calibration?</html>",
+    "translation": "<html><b>VisualVM neu starten?</b><br><br>Kalibrierungsdaten erfolgreich zurückgesetzt. Möchten Sie VisualVM jetzt<br>neu starten, um eine neue Kalibrierung durchzuführen?</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "MSG_No_presets",
+    "source": "<No Presets Defined>",
+    "translation": "<Keine Voreinstellungen definiert>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "MSG_Preset",
+    "source": "Preset",
+    "translation": "Voreinstellung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "OptionsCategory_Name_Profiling",
+    "source": "Profiling",
+    "translation": "Profilierung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerJDBCPanel_BTN_QuerySize",
+    "source": "Maximum JDBC query size:",
+    "translation": "Maximale JDBC-Abfragegröße:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerJDBCPanel_TOOLTIP_QuerySize",
+    "source": "Maximum JDBC query size (can be set from {0} to {1})",
+    "translation": "Maximale JDBC-Abfragegröße (kann von {0} bis {1} festgelegt werden)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_BTN_Limit_alloc",
+    "source": "Limit allocations depth:",
+    "translation": "Zuweisungstiefe begrenzen:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_BTN_Track_live",
+    "source": "Track only live objects",
+    "translation": "Nur Live-Objekte verfolgen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_LBL_No_alloc",
+    "source": "(no allocation calls)",
+    "translation": "(keine Zuweisungsaufrufe)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_LBL_unlimited",
+    "source": "unlimited",
+    "translation": "unbegrenzt"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_TOOLTIP_Filter",
+    "source": "<html>Profile these classes:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br><br>Special cases:<br><br><code>&nbsp;char[]&nbsp;&nbsp;</code>primitive array<br><code>&nbsp;*&nbsp;or&nbsp;**&nbsp;</code>all classes<br><code>&nbsp;[]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>(on a separate line) include arrays matching the filter<br></html>",
+    "translation": "<html>Diese Klassen profilieren:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>alle Klassen im Paket und in Unterpaketen<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>alle Klassen im Paket<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>einzelne Klasse<br><br>Sonderfälle:<br><br><code>&nbsp;char[]&nbsp;&nbsp;</code>primitives Array<br><code>&nbsp;*&nbsp;oder&nbsp;**&nbsp;</code>alle Klassen<br><code>&nbsp;[]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>(in einer eigenen Zeile) Arrays einschließen, die dem Filter entsprechen<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_TOOLTIP_Limit_alloc",
+    "source": "Unselect to collect full depth allocations call tree",
+    "translation": "Abwählen, um den vollständigen Zuweisungsaufrufbaum zu erfassen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_TOOLTIP_Limit_alloc2",
+    "source": "Limit depth of allocations call tree (select 0 for no allocation calls)",
+    "translation": "Tiefe des Zuweisungsaufrufbaums begrenzen (0 wählen für keine Zuweisungsaufrufe)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_TOOLTIP_Track_live",
+    "source": "Unselect to profile all created objects (including those already released from the heap)",
+    "translation": "Abwählen, um alle erstellten Objekte zu profilieren (einschließlich der bereits aus dem Heap freigegebenen)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Allocations",
+    "source": "Only object allocations are recorded",
+    "translation": "Nur Objektzuweisungen werden aufgezeichnet"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Allocations_GC",
+    "source": "Whole lifecycle of allocated objects is recorded",
+    "translation": "Der gesamte Lebenszyklus zugewiesener Objekte wird aufgezeichnet"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Create_preset",
+    "source": "Create new preset",
+    "translation": "Neue Voreinstellung erstellen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Defined_presets",
+    "source": "Defined presets",
+    "translation": "Definierte Voreinstellungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Delete_preset",
+    "source": "Delete selected preset",
+    "translation": "Ausgewählte Voreinstellung löschen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Exclusive_Filter",
+    "source": "Do not profile outgoing calls of the defined classes or packages",
+    "translation": "Ausgehende Aufrufe der definierten Klassen oder Pakete nicht profilieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Exclusive_Filter_S",
+    "source": "Do not profile methods of the defined classes or packages",
+    "translation": "Methoden der definierten Klassen oder Pakete nicht profilieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Inclusive_Filter",
+    "source": "Profile only outgoing calls of the defined classes or packages",
+    "translation": "Nur ausgehende Aufrufe der definierten Klassen oder Pakete profilieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Inclusive_Filter_S",
+    "source": "Profile only methods of the defined classes or packages",
+    "translation": "Nur Methoden der definierten Klassen oder Pakete profilieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Instrumentation_Filter",
+    "source": "<html>Include/exclude profiling outgoing calls from these classes or packages:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br><br>Special case:<br><br><code>&nbsp;&lt;empty&gt; or * or **</code>&nbsp;&nbsp;include all classes<br></html>",
+    "translation": "<html>Ausgehende Aufrufe dieser Klassen oder Pakete in die Profilierung einbeziehen/ausschließen:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>alle Klassen im Paket und in Unterpaketen<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>alle Klassen im Paket<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>einzelne Klasse<br><br>Sonderfall:<br><br><code>&nbsp;&lt;empty&gt; or * or **</code>&nbsp;&nbsp;alle Klassen einbeziehen<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Instrumentation_Filter_S",
+    "source": "<html>Profile/do not profile methods of these classes or packages:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br><br>Special case:<br><br><code>&nbsp;&lt;empty&gt; or * or **</code>&nbsp;&nbsp;include all classes<br></html>",
+    "translation": "<html>Methoden dieser Klassen oder Pakete profilieren/nicht profilieren:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>alle Klassen im Paket und in Unterpaketen<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>alle Klassen im Paket<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>einzelne Klasse<br><br>Sonderfall:<br><br><code>&nbsp;&lt;empty&gt; or * or **</code>&nbsp;&nbsp;alle Klassen einbeziehen<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Manage_presets",
+    "source": "Create or manage presets",
+    "translation": "Voreinstellungen erstellen oder verwalten"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Query_Filter",
+    "source": "<html>Limit profiled SQL queries based on the text filter (contains).<br><br>Empty filter profiles all SQL queries.</html>",
+    "translation": "<html>Profilierte SQL-Abfragen anhand des Textfilters (enthält) einschränken.<br><br>Ein leerer Filter profiliert alle SQL-Abfragen.</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Refresh_rate",
+    "source": "Results refresh rate [ms]",
+    "translation": "Aktualisierungsrate der Ergebnisse [ms]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Root_Classes",
+    "source": "<html>Profile methods of these classes or packages:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br><br>Special case:<br><br><code>&nbsp;* or **</code>&nbsp;&nbsp;include all classes<br></html>",
+    "translation": "<html>Methoden dieser Klassen oder Pakete profilieren:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>alle Klassen im Paket und in Unterpaketen<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>alle Klassen im Paket<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>einzelne Klasse<br><br>Sonderfall:<br><br><code>&nbsp;* or **</code>&nbsp;&nbsp;alle Klassen einbeziehen<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Sampling_rate",
+    "source": "Sampling frequency [ms]",
+    "translation": "Stichprobenfrequenz [ms]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Sampling_refresh",
+    "source": "Sampling frequency and results refresh rate [ms]",
+    "translation": "Stichprobenfrequenz und Aktualisierungsrate der Ergebnisse [ms]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Stack_Traces",
+    "source": "Information about methods allocating the objects is collected",
+    "translation": "Informationen über Methoden, die die Objekte zuweisen, werden erfasst"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Track_Every",
+    "source": "Only every n-th object is tracked to reduce profiling overhead. Total number of allocated objects is not affected.",
+    "translation": "Nur jedes n-te Objekt wird verfolgt, um den Profilierungsaufwand zu reduzieren. Die Gesamtzahl der zugewiesenen Objekte ist nicht betroffen."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_preset_down",
+    "source": "Move selected preset down",
+    "translation": "Ausgewählte Voreinstellung nach unten verschieben"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_preset_up",
+    "source": "Move selected preset up",
+    "translation": "Ausgewählte Voreinstellung nach oben verschieben"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "DESCR_ProfilerSnapshot",
+    "source": "Profiler snapshot.",
+    "translation": "Profiler-Momentaufnahme."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "DESCR_Profiler_Snapshot",
+    "source": "Profiler Snapshot",
+    "translation": "Profiler-Momentaufnahme"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "MSG_Opening_Profiler_Snapshot",
+    "source": "Opening Profiler Snapshot...",
+    "translation": "Profiler-Momentaufnahme wird geöffnet..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "MSG_Opening_snapshot_failed",
+    "source": "Opening snapshot failed.",
+    "translation": "Öffnen der Momentaufnahme fehlgeschlagen."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "MSG_Profiler_Snapshots",
+    "source": "Profiler Snapshots",
+    "translation": "Profiler-Momentaufnahmen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "MSG_Save_Profiler_Snapshot_As",
+    "source": "Save Profiler Snapshot As",
+    "translation": "Profiler-Momentaufnahme speichern unter"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "MSG_SnapshotLoadFailedMsg",
+    "source": "Error while loading snapshot: {0}",
+    "translation": "Fehler beim Laden der Momentaufnahme: {0}"
+  }
+]

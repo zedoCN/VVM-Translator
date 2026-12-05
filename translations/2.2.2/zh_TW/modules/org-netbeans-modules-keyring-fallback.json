@@ -1,0 +1,92 @@
+[
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "FallbackProvider.msg_clear_keys",
+    "source": "Your previously stored passwords cannot be decrypted. Do you wish to forget all existing passwords and start with a fresh keyring?",
+    "translation": "您先前儲存的密碼無法解密。您要忘記所有現有密碼並以全新的金鑰圈重新開始嗎？"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "FallbackProvider.sample_key.description",
+    "source": "Sample value ensuring that decryption is working.",
+    "translation": "用來確認解密功能正常的樣本值。"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "FallbackProvider.title_clear_keys",
+    "source": "Delete Stored Passwords",
+    "translation": "刪除已儲存的密碼"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.enter_master_password",
+    "source": "Enter Master Password",
+    "translation": "輸入主密碼"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.enter_new_password",
+    "source": "Enter new password",
+    "translation": "輸入新密碼"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.enter_password",
+    "source": "Enter password",
+    "translation": "輸入密碼"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.explanation.text",
+    "source": "The IDE can remember passwords for you, protected by a master password. If you have not chosen one yet, do so now; you will be prompted for it in subsequent sessions when needed. You can also change the master password whenever you are prompted for it.",
+    "translation": "IDE 可以為您記住密碼，並以主密碼保護。如果您尚未選擇主密碼，請立即選擇；之後的工作階段在需要時會提示您輸入。您也可以在系統提示時變更主密碼。"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.masterPasswordLabel.text",
+    "source": "Master &Password:",
+    "translation": "主密碼(&P)："
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.newLabel1.text",
+    "source": "&New Master Password:",
+    "translation": "新主密碼(&N)："
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.newLabel2.text",
+    "source": "&Retype:",
+    "translation": "重新輸入(&R)："
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.ok",
+    "source": "OK",
+    "translation": "確定"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.password_mismatch",
+    "source": "New passwords do not match",
+    "translation": "新密碼不相符"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.setNewBox.text",
+    "source": "&Change...",
+    "translation": "變更(&C)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Keyring Fallback",
+    "translation": "金鑰圈後援"
+  }
+]

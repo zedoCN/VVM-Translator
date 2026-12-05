@@ -1,0 +1,194 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tracer",
+    "translation": "追踪器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "VisualVM-Tracer plugin providing various metrics for monitoring runtime behavior of a JavaFX application.\n<BR>\n<BR>\n<B>Technologies:</B>\n<BR>\nJMX, BTrace\n<BR>\n<BR>\n<B>Requirements:</B>\n<BR>\nThis plugin requires the BTrace Deployer plugin to be installed.",
+    "translation": "VisualVM-Tracer 插件，提供各种指标以监控 JavaFX 应用程序的运行时行为。\n<BR>\n<BR>\n<B>技术：</B>\n<BR>\nJMX、BTrace\n<BR>\n<BR>\n<B>要求：</B>\n<BR>\n此插件需要安装 BTrace Deployer 插件。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Tracer-JavaFX Probes",
+    "translation": "追踪器-JavaFX 探针"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "JavaFX Metrics for Tracer",
+    "translation": "追踪器的 JavaFX 指标"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx",
+    "source": "JavaFX Metrics",
+    "translation": "JavaFX 指标"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/fps",
+    "source": "Average FPS",
+    "translation": "平均 FPS"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/fps/properties/averageFPS",
+    "source": "Average FPS",
+    "translation": "平均 FPS"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/metrics",
+    "source": "FX Metrics",
+    "translation": "FX 指标"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/metrics/properties/invalidationRate",
+    "source": "Invalidation Rate",
+    "translation": "失效速率"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/metrics/properties/replacementRate",
+    "source": "Replacement Rate",
+    "translation": "替换速率"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/objects",
+    "source": "FX Objects",
+    "translation": "FX 对象"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/objects/properties/fxObjectCreationRate",
+    "source": "Overall rate",
+    "translation": "总速率"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/pulseCount",
+    "source": "Scenegraph mouse and key statistic",
+    "translation": "场景图鼠标和按键统计"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/pulseCount/properties/keyPulses",
+    "source": "Key events",
+    "translation": "按键事件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/pulseCount/properties/mousePulses",
+    "source": "Mouse events",
+    "translation": "鼠标事件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/pulseTiming",
+    "source": "Scenegraph mouse and key event timing",
+    "translation": "场景图鼠标和键盘事件计时"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/pulseTiming/properties/keyPulsesCumulativeTime",
+    "source": "Key events time",
+    "translation": "键盘事件时间"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/pulseTiming/properties/mousePulsesCumulativeTime",
+    "source": "Mouse events time",
+    "translation": "鼠标事件时间"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/sgCss",
+    "source": "Scenegraph CSS statistic",
+    "translation": "场景图 CSS 统计"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/sgCss/properties/getStyleHelperCalls",
+    "source": "Style helpers calls",
+    "translation": "样式辅助调用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/sgCss/properties/processCssCount",
+    "source": "CSS process calls",
+    "translation": "CSS 处理调用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/sgCss/properties/styleHelperCount",
+    "source": "Style helpers count",
+    "translation": "样式辅助数量"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/sgCss/properties/transitionToStateCalls",
+    "source": "Transitions",
+    "translation": "状态转换"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/sgNode",
+    "source": "Scenegraph nodes statistic",
+    "translation": "场景图节点统计"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/sgNode/properties/needsLayout",
+    "source": "Layout required",
+    "translation": "需要布局"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/sgNode/properties/nodeCount",
+    "source": "Node count",
+    "translation": "节点数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/sgTiming",
+    "source": "Scenegraph timing monitoring",
+    "translation": "场景图计时监控"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/sgTiming/properties/dirtyRegionsCumulativeTime",
+    "source": "Dirty regions",
+    "translation": "脏区域"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/sgTiming/properties/paintCumulativeTime",
+    "source": "Paint time",
+    "translation": "绘制时间"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/sgTiming/properties/synchronizationTime",
+    "source": "Synchronization time",
+    "translation": "同步时间"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/synCalls",
+    "source": "Synchronization calls",
+    "translation": "同步调用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/javafx/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/jfx/probes/synCalls/properties/synchronizationCalls",
+    "source": "Synchronization calls",
+    "translation": "同步调用"
+  }
+]

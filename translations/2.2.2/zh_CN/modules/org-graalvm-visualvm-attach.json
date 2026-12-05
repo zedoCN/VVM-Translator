@@ -1,0 +1,14 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/attach/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础架构"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/attach/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Attach",
+    "translation": "VisualVM-Attach"
+  }
+]

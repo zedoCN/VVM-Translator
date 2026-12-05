@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/openide/modules/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/openide/modules/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Allows to get list of installed modules, inspect their properties and dependencies.",
+    "translation": "インストール済みモジュールの一覧を取得し、そのプロパティと依存関係を検査できます。"
+  },
+  {
+    "bundle": "org/openide/modules/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Module System API",
+    "translation": "モジュールシステム API"
+  },
+  {
+    "bundle": "org/openide/modules/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "APIs for getting information about installed modules.",
+    "translation": "インストール済みモジュールに関する情報を取得するための API。"
+  }
+]

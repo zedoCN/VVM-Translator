@@ -1,0 +1,494 @@
+[
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "CTL_About_Detail",
+    "source": "Detail",
+    "translation": "詳細資料"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "CTL_About_Title",
+    "source": "About",
+    "translation": "關於"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "CTL_CannotCreateSysDir_text",
+    "source": "Cannot create system directory in {0}.",
+    "translation": "無法在 {0} 中建立系統目錄。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "CTL_CannotCreate_text",
+    "source": "Cannot create system directory in {0}. A file with the same name already exists.",
+    "translation": "無法在 {0} 中建立系統目錄。已有同名檔案存在。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "CTL_Cannot_mount_system_fs",
+    "source": "Cannot add System filesystem, exiting...",
+    "translation": "無法新增系統檔案系統，即將結束..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "CTL_Netbeanshome1",
+    "source": "netbeans.home does not point to a directory.",
+    "translation": "netbeans.home 未指向目錄。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "CTL_Netbeanshome2",
+    "source": "netbeans.user points to a non-existent directory.",
+    "translation": "netbeans.user 指向不存在的目錄。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "CTL_Netbeanshome3",
+    "source": "netbeans.user does not point to a directory.",
+    "translation": "netbeans.user 未指向目錄。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "CTL_Netbeanshome_notexists",
+    "source": "netbeans.home points to a non-existent directory.",
+    "translation": "netbeans.home 指向不存在的目錄。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "ERR_BadFontSize",
+    "source": "Bad format of the font size, using default font size...",
+    "translation": "字型大小格式錯誤，使用預設字型大小..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "ERR_BrandingNeedsArgument",
+    "source": "Option --branding requires one argument",
+    "translation": "選項 --branding 需要一個引數"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "ERR_FontSizeExpected",
+    "source": "Font size expected, using default font size...",
+    "translation": "應為字型大小，使用預設字型大小..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "ERR_LocaleExpected",
+    "source": "Locale specification expected after --locale switch",
+    "translation": "--locale 參數後面應為語言環境規格"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "ERR_UIExpected",
+    "source": "UI class name expected, using default UI...",
+    "translation": "應為 UI 類別名稱，使用預設 UI..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "ERR_UINotFound",
+    "source": "UI class {0} not found, using default UI...",
+    "translation": "找不到 UI 類別 {0}，使用預設 UI..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "ERR_UserDirExpected",
+    "source": "Directory expected after --userdir or --cachedir switch",
+    "translation": "--userdir 或 --cachedir 參數後面應為目錄"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "ERR_no_user_directory",
+    "source": "netbeans.user is not set.\nPlease check your NetBeans startup script.",
+    "translation": "未設定 netbeans.user。\n請檢查您的 NetBeans 啟動程序檔。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "ERR_user_dir_is_inside_home",
+    "source": "Your user directory ({0}) cannot reside inside your NetBeans installation directory ({1}).",
+    "translation": "您的使用者目錄 ({0}) 不能位於 NetBeans 安裝目錄 ({1}) 內。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "EXC_GraphicsStartFails1",
+    "source": "Error: {0}",
+    "translation": "錯誤: {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "EXC_GraphicsStartFails2",
+    "source": "See the {0} for details.",
+    "translation": "如需詳細資料，請參閱 {0}。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "EXC_MissingResourceException_class_name",
+    "source": "Missing resource from class: {0}",
+    "translation": "類別缺少資源: {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "EXC_MissingResourceException_key",
+    "source": "Key which was not found: {0}",
+    "translation": "找不到的鍵: {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "EXC_nbres_cannot_connect",
+    "source": "Could not connect to URL {0}. No such resource was found.",
+    "translation": "無法連線至 URL {0}。找不到該資源。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "EXC_sax_parse",
+    "source": "Parse error in file {1} (PUBLIC {0})",
+    "translation": "檔案 {1} 剖析錯誤 (PUBLIC {0})"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "EXC_sax_parse_col_line",
+    "source": "Parse error in file {1} line {3} column {2} (PUBLIC {0})",
+    "translation": "檔案 {1} 第 {3} 行第 {2} 欄剖析錯誤 (PUBLIC {0})"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "GTK_FONTSIZE_UNSUPPORTED",
+    "source": "--fontsize is not supported on GTK look and feel. Adjust your desktop font size instead.",
+    "translation": "GTK 外觀與感受不支援 --fontsize。請改為調整桌面字型大小。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "LBL_no_impl_version",
+    "source": "[no version specified]",
+    "translation": "[未指定版本]"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "LBL_splash_window_title",
+    "source": "Starting Apache NetBeans Platform",
+    "translation": "正在啟動 Apache NetBeans 平台"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_IDEInit",
+    "source": "Initializing...",
+    "translation": "正在初始化..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_also_dep_modules",
+    "source": "{0,choice,1#Another module|1<{0} further modules} could not be installed due to the above problems.",
+    "translation": "{0,choice,1#另一個模組|1<另有 {0} 個模組}因上述問題而無法安裝。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_continue",
+    "source": "Disable Modules and Continue",
+    "translation": "停用模組並繼續"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_exit",
+    "source": "Exit",
+    "translation": "結束"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_failed_install_new",
+    "source": "Warning - could not install some modules:",
+    "translation": "警告 - 無法安裝部分模組:"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_failed_install_new_unexpected",
+    "source": "Warning - could not install module {0}",
+    "translation": "警告 - 無法安裝模組 {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_finish_auto_restore",
+    "source": "Done loading modules.",
+    "translation": "模組載入完成。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_finish_disable_modules",
+    "source": "Turning off modules...done.",
+    "translation": "正在關閉模組...完成。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_finish_enable_modules",
+    "source": "Turning on modules...done.",
+    "translation": "正在開啟模組...完成。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_finish_load_boot_modules",
+    "source": "Loading core...done.",
+    "translation": "正在載入核心...完成。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_finish_read",
+    "source": "Reading module storage...done.",
+    "translation": "正在讀取模組儲存區...完成。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_info",
+    "source": "Information",
+    "translation": "資訊"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_install",
+    "source": "Installing {0}",
+    "translation": "正在安裝 {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_load_layers",
+    "source": "Loading module services...",
+    "translation": "正在載入模組服務..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_load_section",
+    "source": "Loading modules...",
+    "translation": "正在載入模組..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_problem_class_not_loaded",
+    "source": "The package containing the class {0} was not loaded.",
+    "translation": "包含類別 {0} 的套件未載入。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_problem_java_too_old",
+    "source": "The Java platform version {0} or higher was requested but only {1} is running.",
+    "translation": "要求 Java 平台版本 {0} 或更新版本，但目前執行的是 {1}。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_problem_other_disabled",
+    "source": "The module {0} would also need to be installed.",
+    "translation": "模組 {0} 也需要一併安裝。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_problem_other_needed_not_found",
+    "source": "The module named {0} was needed and not found.",
+    "translation": "需要名為 {0} 的模組，但找不到。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_problem_other_too_old",
+    "source": "The module {0} was requested in version >= {1} but only {2} was found.",
+    "translation": "要求模組 {0} 的版本 >= {1}，但只找到 {2}。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_problem_other_wrong_version",
+    "source": "The module {0} was requested in implementation version \"{1}\" but only \"{2}\" was found.",
+    "translation": "要求模組 {0} 的實作版本為「{1}」，但只找到「{2}」。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_problem_package_not_loaded_or_old",
+    "source": "The package {0} was not loaded or was an outdated version.",
+    "translation": "套件 {0} 未載入或版本過舊。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_problem_require_disabled",
+    "source": "None of the modules providing the capability {0} could be installed.",
+    "translation": "無法安裝任何提供能力 {0} 的模組。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_problem_require_not_found",
+    "source": "No module providing the capability {0} could be found.",
+    "translation": "找不到提供能力 {0} 的模組。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_restore",
+    "source": "Starting modules...",
+    "translation": "正在啟動模組..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_start_auto_restore",
+    "source": "Loading modules...",
+    "translation": "正在載入模組..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_start_disable_modules",
+    "source": "Turning off modules...",
+    "translation": "正在關閉模組..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_start_enable_modules",
+    "source": "Turning on modules...",
+    "translation": "正在開啟模組..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_start_load_boot_modules",
+    "source": "Loading core...",
+    "translation": "正在載入核心..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_start_read",
+    "source": "Reading module storage...",
+    "translation": "正在讀取模組儲存區..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_startlevelinfo",
+    "source": ", startlevel={0}",
+    "translation": ", startlevel={0}"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_uninstall",
+    "source": "Stopping {0}",
+    "translation": "正在停止 {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_update",
+    "source": "Starting a new version of {0}",
+    "translation": "正在啟動 {0} 的新版本"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_warning",
+    "source": "Warning",
+    "translation": "警告"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This module provides the central additional functionality to Bootstrap to locate and enable the right modules.",
+    "translation": "此模組提供 Bootstrap 額外的核心功能，用來找出並啟用正確的模組。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Startup",
+    "translation": "啟動"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Loads and enables modules.",
+    "translation": "載入並啟用模組。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "SplashRunningTextFontType",
+    "source": "Dialog",
+    "translation": "對話方塊"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_cant_delete_enabled_autoload",
+    "source": "The module {0} could not be deleted as it was an autoload or eager module and still in use.",
+    "translation": "無法刪除模組 {0}，因為它是自動載入或 eager 模組且仍在使用中。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_finish_deploy_test_module",
+    "source": "Finished deploying test module.",
+    "translation": "測試模組部署完成。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_finish_disable_modules",
+    "source": "Turning off modules:",
+    "translation": "正在關閉模組："
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_finish_enable_modules",
+    "source": "Turning on modules:",
+    "translation": "正在開啟模組："
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_install",
+    "source": "Installing new module: {0}",
+    "translation": "正在安裝新模組：{0}"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_misc_prop_mismatch",
+    "source": "An attempt was made to change the property {1} of the module {0} in the system/Modules folder.\nThe actual value is \"{3}\" but it was changed on disk to read \"{2}\".\nThis property cannot be changed while the IDE is running, so this attempt had no effect.",
+    "translation": "曾嘗試變更 system/Modules 資料夾中模組 {0} 的屬性 {1}。\n實際值為「{3}」，但磁碟上的值已變更為「{2}」。\n此屬性無法在 IDE 執行期間變更，因此該嘗試未產生任何效果。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_missing_jar_file",
+    "source": "Warning: the module {0} could not be found, ignoring...",
+    "translation": "警告：找不到模組 {0}，略過..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_patch",
+    "source": "Module patch or custom extension: {0}",
+    "translation": "模組修補程式或自訂擴充：{0}"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_start_deploy_test_module",
+    "source": "Deploying test module in {0} ...",
+    "translation": "正在 {0} 中部署測試模組 ..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_update",
+    "source": "Updating module: {0}",
+    "translation": "正在更新模組：{0}"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "currentVersion",
+    "source": "Apache NetBeans Platform Dev (Build {0})",
+    "translation": "Apache NetBeans Platform Dev (組建 {0})"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/impl/Bundle.properties",
+    "key": "MSG_end_load_cache",
+    "source": "Loading cached objects...done.",
+    "translation": "正在載入快取物件...完成。"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/impl/Bundle.properties",
+    "key": "MSG_start_load_cache",
+    "source": "Loading cached objects...",
+    "translation": "正在載入快取物件..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle_visualvm.properties",
+    "key": "LBL_splash_window_title",
+    "source": "Starting VisualVM",
+    "translation": "正在啟動 VisualVM"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle_visualvm.properties",
+    "key": "currentVersion",
+    "source": "VisualVM 2.2.2",
+    "translation": "VisualVM 2.2.2"
+  }
+]

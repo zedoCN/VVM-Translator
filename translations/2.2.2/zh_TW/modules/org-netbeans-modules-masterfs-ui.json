@@ -1,0 +1,44 @@
+[
+  {
+    "bundle": "org/netbeans/modules/masterfs/ui/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Master Filesystem - UI extensions",
+    "translation": "主要檔案系統 - UI 擴充功能"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/ui/suspend/Bundle.properties",
+    "key": "CTL_PauseAction",
+    "source": "Pause I/O Checks",
+    "translation": "暫停 I/O 檢查"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/ui/suspend/Bundle.properties",
+    "key": "MSG_Resume",
+    "source": "Resume (pending events: {0})",
+    "translation": "繼續（待處理事件：{0}）"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/ui/suspend/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/ui/suspend/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Sometimes one needs to perform extensive changes to one's sources from a command line (or other external tool) and wants to prevent the IDE from reacting to them. This module provides \"Suspend I/O\" action into a Performance toolbar. Once pressed, the IDE switches into \"pause\" mode. Processing of external changes is delayed (until the IDE is resumed).",
+    "translation": "有時需要從命令列（或其他外部工具）對原始碼進行大量變更，並希望避免 IDE 對這些變更做出反應。此模組會在「效能」工具列中提供「暫停 I/O」動作。按下後，IDE 會切換至「暫停」模式。外部變更的處理會延後（直到 IDE 繼續）。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/ui/suspend/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Suspend I/O",
+    "translation": "暫停 I/O"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/ui/suspend/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Provides action in Performance toolbar to suspend the IDE",
+    "translation": "在「效能」工具列中提供暫停 IDE 的動作"
+  }
+]

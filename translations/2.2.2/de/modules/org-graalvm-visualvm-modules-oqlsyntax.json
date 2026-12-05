@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/oqlsyntax/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "UI",
+    "translation": "UI"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/oqlsyntax/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provides syntax highlighting, brace matching, intendation and simple code completion",
+    "translation": "Bietet Syntaxhervorhebung, Klammerabgleich, Einrückung und einfache Codevervollständigung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/oqlsyntax/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "OQL Syntax Support",
+    "translation": "OQL-Syntaxunterstützung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/oqlsyntax/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Enhanced UI for OQL query editor",
+    "translation": "Erweiterte Oberfläche für den OQL-Abfrageeditor"
+  }
+]

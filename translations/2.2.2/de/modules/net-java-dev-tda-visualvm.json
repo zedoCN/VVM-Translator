@@ -1,0 +1,104 @@
+[
+  {
+    "bundle": "net/java/dev/tda/visualvm/Bundle.properties",
+    "key": "AdvancedOption_DisplayName_Visualvm",
+    "source": "TDA",
+    "translation": "TDA"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/Bundle.properties",
+    "key": "AdvancedOption_Tooltip_Visualvm",
+    "source": "Settings for Thread Dump Parsing",
+    "translation": "Einstellungen für die Thread-Dump-Analyse"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/Bundle.properties",
+    "key": "CTL_HelpOverviewAction",
+    "source": "TDA",
+    "translation": "TDA"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/Bundle.properties",
+    "key": "LBL_Categories",
+    "source": "Categories",
+    "translation": "Kategorien"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/Bundle.properties",
+    "key": "LBL_CollapseTree",
+    "source": "Collapse Tree",
+    "translation": "Baum reduzieren"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/Bundle.properties",
+    "key": "LBL_Dump_results",
+    "source": "Thread Dump Results",
+    "translation": "Thread-Dump-Ergebnisse"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/Bundle.properties",
+    "key": "LBL_ExpandTree",
+    "source": "Expand Tree",
+    "translation": "Baum erweitern"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/Bundle.properties",
+    "key": "LBL_Filters",
+    "source": "Filters",
+    "translation": "Filter"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/Bundle.properties",
+    "key": "LBL_RequestDump",
+    "source": "Request Dump",
+    "translation": "Dump anfordern"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/Bundle.properties",
+    "key": "MSG_Dump",
+    "source": "Thread Dumps",
+    "translation": "Thread-Dumps"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/Bundle.properties",
+    "key": "MSG_Dump_results",
+    "source": "Thread Dump Results",
+    "translation": "Thread-Dump-Ergebnisse"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "Werkzeuge"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "VisualVM Module of TDA - Thread Dump Analyzer",
+    "translation": "VisualVM-Modul von TDA – Thread Dump Analyzer"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-TDA-Module",
+    "translation": "VisualVM-TDA-Module"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "TDAModule",
+    "translation": "TDAModule"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/Bundle.properties",
+    "key": "OptionsCategory_Name_Visualvm",
+    "source": "TDA",
+    "translation": "TDA"
+  },
+  {
+    "bundle": "net/java/dev/tda/visualvm/Bundle.properties",
+    "key": "OptionsCategory_Title_Visualvm",
+    "source": "TDA",
+    "translation": "TDA"
+  }
+]

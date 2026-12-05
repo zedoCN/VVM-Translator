@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/openide/execution/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/openide/execution/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Consists of parts of the org.openide.execution.* package from the Open APIs.",
+    "translation": "Open API の org.openide.execution.* パッケージの一部で構成されています。"
+  },
+  {
+    "bundle": "org/openide/execution/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Execution API",
+    "translation": "実行 API"
+  },
+  {
+    "bundle": "org/openide/execution/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Execution API from the Open APIs.",
+    "translation": "Open API の実行 API です。"
+  }
+]

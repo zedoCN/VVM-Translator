@@ -1,0 +1,212 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Java Profiler (OQL)",
+    "translation": "Java 效能剖析器 (OQL)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/Bundle.properties",
+    "key": "Services/MIMEResolver/text-x-oql-mime-resolver.xml",
+    "source": "OQL query language",
+    "translation": "OQL 查詢語言"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/Bundle.properties",
+    "key": "text/x-oql",
+    "source": "OQL",
+    "translation": "OQL"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_EMPTY_SELECT",
+    "source": "query syntax error: 'select' expression can not be empty",
+    "translation": "查詢語法錯誤：'select' 運算式不能為空"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_EMPTY_WHERE",
+    "source": "query syntax error: 'where' clause cannot have empty expression",
+    "translation": "查詢語法錯誤：'where' 子句不能有空白運算式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_EXPECTING_WHERE",
+    "source": "query syntax error: 'where' clause expected after 'from' clause",
+    "translation": "查詢語法錯誤：'from' 子句後預期有 'where' 子句"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_FROM_NO_CLASSNAME",
+    "source": "query syntax error: class name must follow 'from'",
+    "translation": "查詢語法錯誤：類別名稱必須接在 'from' 之後"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_INSTANCEOF_NO_CLASSNAME",
+    "source": "no class name after 'instanceof'",
+    "translation": "'instanceof' 後沒有類別名稱"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_NO_IDENTIFIER",
+    "source": "query syntax error: identifier should follow class name",
+    "translation": "查詢語法錯誤：識別碼應接在類別名稱之後"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_NO_SELECT_CLAUSE",
+    "source": "query syntax error: no 'select' clause",
+    "translation": "查詢語法錯誤：沒有 'select' 子句"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "BootstrapCount.desc",
+    "source": "The count of bootstrap classes (i.e., Java platform classes loaded by JVM without using any java.lang.ClassLoader instance)",
+    "translation": "啟動類別 (亦即由 JVM 載入、未使用任何 java.lang.ClassLoader 執行個體的 Java 平台類別) 的數量"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "CLChildParent.desc",
+    "source": "Shows entire child-parent chain for each class loader",
+    "translation": "顯示每個類別載入器的完整子-父鏈"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "CLHisto.desc",
+    "source": "Lists class loaders and shows the number of classes loaded by each of them",
+    "translation": "列出類別載入器，並顯示每個載入器所載入的類別數"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "CLLiveness.desc",
+    "source": "Shows liveness paths for each class loader. !!! Can take a long time to finish !!!",
+    "translation": "顯示每個類別載入器的存活路徑。!!! 可能需要很長時間才能完成 !!!"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "CLLoadedClasses.desc",
+    "source": "Shows each class loader and classes loaded by it",
+    "translation": "顯示每個類別載入器及其所載入的類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "CLReflection.desc",
+    "source": "Shows the number of synthetic speed up classes for reflection access.",
+    "translation": "顯示用於反射存取的人工加速類別數量。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "CLTypes.desc",
+    "source": "Shows different types of class loaders in the system",
+    "translation": "顯示系統中不同型別的類別載入器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen",
+    "source": "PermGen Analysis",
+    "translation": "PermGen 分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/BootstrapCount.oql",
+    "source": "Bootstrap Count",
+    "translation": "啟動類別數量"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/CLChildParent.oql",
+    "source": "ClassLoader Child-Parent Chain",
+    "translation": "類別載入器子-父鏈"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/CLHisto.oql",
+    "source": "ClassLoader Loaded Classes Histo",
+    "translation": "類別載入器已載入類別直方圖"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/CLLiveness.oql",
+    "source": "ClassLoader Liveness",
+    "translation": "類別載入器存活狀態"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/CLLoadedClasses.oql",
+    "source": "ClassLoader Loaded Classes",
+    "translation": "類別載入器已載入類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/CLReflection.oql",
+    "source": "Reflection Speedup Classes Count",
+    "translation": "反射加速類別數量"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/CLTypes.oql",
+    "source": "ClassLoader Types",
+    "translation": "類別載入器型別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "AllFiles.desc",
+    "source": "Sample OQL query to list all instances of java.io.File allocated on the heap.",
+    "translation": "範例 OQL 查詢，列出堆積上配置的所有 java.io.File 執行個體。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "AllFiles.name",
+    "source": "List java.io.File instances",
+    "translation": "列出 java.io.File 執行個體"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/samplesDescr",
+    "source": "Sample OQL queries.",
+    "translation": "範例 OQL 查詢。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/samplesName",
+    "source": "Samples",
+    "translation": "範例"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "OverallocatedStrings.desc",
+    "source": "Computes overhead of Strings that have their backing char[] larger than necessary (for example result of String.substring()).",
+    "translation": "計算其底層 char[] 超過所需大小的 String 額外開銷 (例如 String.substring() 的結果)。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "OverallocatedStrings.name",
+    "source": "Overallocated Strings",
+    "translation": "超額配置的字串"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "OverallocatedStringsJS.desc",
+    "source": "Computes overhead of Strings that have their backing char[] larger than necessary (for example result of String.substring()). This time it uses JavaScript functions.",
+    "translation": "計算其底層 char[] 超過所需大小的 String 額外開銷 (例如 String.substring() 的結果)。這次使用 JavaScript 函式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "OverallocatedStringsJS.name",
+    "source": "Overallocated Strings (JS)",
+    "translation": "超額配置的字串 (JS)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "TooManyBooleans.desc",
+    "source": "Checks if there are more than two instances of Boolean on the heap (only Boolean.TRUE and Boolean.FALSE are necessary).",
+    "translation": "檢查堆積上的 Boolean 執行個體是否超過兩個 (只需要 Boolean.TRUE 和 Boolean.FALSE)。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "TooManyBooleans.name",
+    "source": "Too many Booleans",
+    "translation": "Boolean 執行個體過多"
+  }
+]

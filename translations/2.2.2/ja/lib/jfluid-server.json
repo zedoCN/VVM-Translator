@@ -1,0 +1,356 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_CalibrationDataCorruptedPrefix",
+    "source": "Saved calibration data file is corrupted:",
+    "translation": "保存されたキャリブレーションデータファイルが破損しています:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_CalibrationFileNotExistMsg",
+    "source": "Profiler calibration data file does not exist:\n{0}",
+    "translation": "プロファイラのキャリブレーションデータファイルが存在しません:\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_CalibrationFileNotReadableMsg",
+    "source": "Saved calibration data file\n{0}\nexists, but is not readable.\nPlease make it readable or delete it.",
+    "translation": "保存されたキャリブレーションデータファイル\n{0}\nは存在しますが、読み取りできません。\n読み取り可能にするか削除してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_ErrorWritingCalibrationFilePrefix",
+    "source": "Error writing saved calibration data file:",
+    "translation": "保存されたキャリブレーションデータファイルの書き込みエラー:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_OriginalMessageString",
+    "source": "Original message:",
+    "translation": "元のメッセージ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_ReExecuteCalibrationMsg",
+    "source": "JFluid will re-execute instrumentation calibration on the next run.",
+    "translation": "JFluid は次回の実行時にインストゥルメンテーションのキャリブレーションを再実行します。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_ReRunCalibrationMsg",
+    "source": "Will need to re-run instrumentation calibration.",
+    "translation": "インストゥルメンテーションのキャリブレーションを再実行する必要があります。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_ShorterThanExpectedString",
+    "source": "shorter than expected",
+    "translation": "予想より短い"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusMonitorString",
+    "source": "Monitor",
+    "translation": "モニターロック待ち"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusParkString",
+    "source": "Park",
+    "translation": "パーク中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusRunningString",
+    "source": "Running",
+    "translation": "実行中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusSleepingString",
+    "source": "Sleeping",
+    "translation": "スリープ中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusUnknownString",
+    "source": "Unknown",
+    "translation": "不明"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusWaitString",
+    "source": "Wait",
+    "translation": "待機中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusZombieString",
+    "source": "Finished",
+    "translation": "終了"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_CalibrationResultsMsg",
+    "source": "Approximate time in one methodEntry()/methodExit() call pair:\nWhen getting absolute timestamp only: {0} microseconds\nWhen getting thread CPU timestamp only: {1} microseconds\nWhen getting both timestamps: {2} microseconds\n\nApproximate time in one methodEntry()/methodExit() call pair\nin sampled instrumentation mode: {3} microseconds\n",
+    "translation": "methodEntry()/methodExit() 呼び出しペア 1 回あたりの概算時間:\n絶対タイムスタンプのみを取得する場合: {0} マイクロ秒\nスレッド CPU タイムスタンプのみを取得する場合: {1} マイクロ秒\n両方のタイムスタンプを取得する場合: {2} マイクロ秒\n\nサンプリングされたインストゥルメンテーションモードでの\nmethodEntry()/methodExit() 呼び出しペア 1 回あたりの概算時間: {3} マイクロ秒\n"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_CalibrationResultsPrefix",
+    "source": "For your reference, obtained results are as follows:",
+    "translation": "参考までに、取得された結果は次のとおりです:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_CalibrationSuccessMsg",
+    "source": "Calibration performed successfully",
+    "translation": "キャリブレーションが正常に実行されました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_CannotSaveCalibrationDataMsg",
+    "source": "Performed calibration successfully, but could not save calibration data:\n{0}",
+    "translation": "キャリブレーションは正常に実行されましたが、キャリブレーションデータを保存できませんでした:\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_InjectionCalibrationMsg",
+    "source": "----------- Injected profiler code calibration -----------",
+    "translation": "----------- 注入されたプロファイラコードのキャリブレーション -----------"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_InnerOuterTimeMsg",
+    "source": "Inner/outer time for a successful methodEntry()/methodExit() pair of calls",
+    "translation": "成功した methodEntry()/methodExit() 呼び出しペアの内側/外側の時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_InnerTimeMcsMsg",
+    "source": "Inner time: {0} mcs.",
+    "translation": "内側の時間: {0} mcs。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_MinimumTimeMsg",
+    "source": "Minimum time: {0} counts, or {1} mcs.",
+    "translation": "最小時間: {0} カウント、または {1} mcs。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_OuterTimeMcsMsg",
+    "source": "Outer time: {0} mcs.",
+    "translation": "外側の時間: {0} mcs。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_RegionTimeMsg",
+    "source": "Time per each codeRegionEntry()/codeRegionExit() pair of calls",
+    "translation": "codeRegionEntry()/codeRegionExit() 呼び出しペア 1 回あたりの時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_SampledTimeMsg",
+    "source": "Time per each sampled instrumentation methodEntry()/methodExit() pair of calls",
+    "translation": "サンプリングされたインストゥルメンテーションの methodEntry()/methodExit() 呼び出しペア 1 回あたりの時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_StartingCalibrationMsg",
+    "source": "Starting calibration...",
+    "translation": "キャリブレーションを開始しています..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_TimeCountsMcsMsg",
+    "source": "{0} counts, {1} mcs",
+    "translation": "{0} カウント、{1} mcs"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_TimeGetCurrentTimeInCountsMsg",
+    "source": "Time per each getCurrentTimeInCounts() call",
+    "translation": "getCurrentTimeInCounts() 呼び出し 1 回あたりの時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_TimeGetThreadCPUTimeInNanosMsg",
+    "source": "Time per each getThreadCPUTimeInNanos() call",
+    "translation": "getThreadCPUTimeInNanos() 呼び出し 1 回あたりの時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_TimeSuccessPairsMsg",
+    "source": "Time per each successful methodEntry()/methodExit() pair of calls ({0}, {1})",
+    "translation": "成功した methodEntry()/methodExit() 呼び出しペア 1 回あたりの時間 ({0}, {1})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_TimerCountsMsg",
+    "source": "*** timerCountsInSecond = {0}",
+    "translation": "*** timerCountsInSecond = {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerCalibrator_TimerValueMsg",
+    "source": "*** sample value returned by timer = {0}",
+    "translation": "*** タイマーから返されたサンプル値 = {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerInterface_HistogramNotAvailableMsg",
+    "source": "Histogram is not available.",
+    "translation": "ヒストグラムは利用できません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerInterface_InstrumentationSuccessfulMsg",
+    "source": "Deferred instrumentation performed successfully",
+    "translation": "遅延インストゥルメンテーションが正常に実行されました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerInterface_InternalErrorMsg",
+    "source": "Internal error:\nExpected InstrumentMethodGroupResponse, got response of class {0},\nvalue = {1}\nAll instrumentation will be removed",
+    "translation": "内部エラー:\nInstrumentMethodGroupResponse を期待しましたが、クラス {0} のレスポンスを受信しました。\n値 = {1}\nすべてのインストゥルメンテーションが削除されます"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerInterface_UnexpectedExceptionMsg",
+    "source": "Unexpected exception caught when trying to instrument classes.\nOriginal exception:\n{0}\nStack trace:\n\n{1}",
+    "translation": "クラスのインストゥルメント中に予期しない例外が発生しました。\n元の例外:\n{0}\nスタックトレース:\n\n{1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_AgentErrorMsg",
+    "source": "Profiler Agent Error: {0}",
+    "translation": "プロファイラエージェントエラー: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_CommandExceptionMsg",
+    "source": "Profiler Agent Error: Exception when handling command from client:\n{0}",
+    "translation": "プロファイラエージェントエラー: クライアントからのコマンド処理中の例外:\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ConnectionClosedExMsg",
+    "source": "Profiler Agent: Connection with agent closed (ProfilingSessionStatus was null)",
+    "translation": "プロファイラエージェント: エージェントとの接続が閉じられました (ProfilingSessionStatus が null)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ConnectionClosedMsg",
+    "source": "Profiler Agent: Connection with agent closed",
+    "translation": "プロファイラエージェント: エージェントとの接続が閉じられました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ConnectionExceptionBindMsg",
+    "source": "Profiler Agent Error: Make sure the previously profiled process has been fully terminated",
+    "translation": "プロファイラエージェントエラー: 以前にプロファイリングしたプロセスが完全に終了していることを確認してください"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ConnectionExceptionMsg",
+    "source": "Profiler Agent Error: Exception when trying to establish connection with client:\n{0}",
+    "translation": "プロファイラエージェントエラー: クライアントとの接続確立中の例外:\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ConnectionInterruptedMsg",
+    "source": "Profiler Agent Error: Connection with client interrupted",
+    "translation": "プロファイラエージェントエラー: クライアントとの接続が中断されました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ConnectionMsg",
+    "source": "Profiler Agent: Established connection with the tool",
+    "translation": "プロファイラエージェント: ツールとの接続を確立しました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ConnectionTimeoutMsg",
+    "source": "Profiler Agent Error: Timed out trying to establish connection with client",
+    "translation": "プロファイラエージェントエラー: クライアントとの接続確立がタイムアウトしました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ElapsedTimeMsg",
+    "source": "Main application thread elapsed time: {0} ms.",
+    "translation": "メインアプリケーションスレッドの経過時間: {0} ms。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_EnterToShutdownMsg",
+    "source": "Press ENTER to shut down the target JVM...",
+    "translation": "ENTER キーを押すとターゲット JVM をシャットダウンします..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_IncorrectAgentIdMsg",
+    "source": "Profiler Agent Warning: Wrong agentId specified: {0}",
+    "translation": "プロファイラエージェント警告: 指定された agentId が正しくありません: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_IncorrectMainModifiersMsg",
+    "source": "Method {0}.main(String args[]) has incorrect modifiers",
+    "translation": "メソッド {0}.main(String args[]) の修飾子が正しくありません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_LocalSessionMsg",
+    "source": "Profiler Agent: Local accelerated session",
+    "translation": "プロファイラエージェント: ローカル高速化セッション"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_MainClassNotPublicMsg",
+    "source": "Main class {0} is not public.\nProfiler can not start it",
+    "translation": "メインクラス {0} は public ではありません。\nプロファイラは起動できません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_RemoteSessionMsg",
+    "source": "Profiler Agent: Standard session",
+    "translation": "プロファイラエージェント: 標準セッション"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ResponseExceptionMsg",
+    "source": "Profiler Agent Error: Exception when trying to send response or command to client:\n{0}",
+    "translation": "プロファイラエージェントエラー: クライアントへのレスポンスまたはコマンドの送信中の例外:\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ThreadExceptionMsg",
+    "source": "Profiler Agent Error: Exception in executeInSeparateThread()",
+    "translation": "プロファイラエージェントエラー: executeInSeparateThread() での例外"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_ThreadWaitExceptionMsg",
+    "source": "Profiler Agent Error: Exception in wait in SeparateCmdExecutionThread",
+    "translation": "プロファイラエージェントエラー: SeparateCmdExecutionThread での待機中の例外"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_UnexpectedExceptionMsg",
+    "source": "Target application threw an unexpected exception: {0}",
+    "translation": "ターゲットアプリケーションで予期しない例外が発生しました: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_WaitingOnPortMsg",
+    "source": "Profiler Agent: Waiting for connection on port {0} (Protocol version: {1})",
+    "translation": "プロファイラエージェント: ポート {0} で接続を待機しています (プロトコルバージョン: {1})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/server/Bundle.properties",
+    "key": "ProfilerServer_WaitingOnPortTimeoutMsg",
+    "source": "Profiler Agent: Waiting for connection on port {0}, timeout {1} seconds (Protocol version: {2})",
+    "translation": "プロファイラエージェント: ポート {0} で接続を待機しています。タイムアウト {1} 秒 (プロトコルバージョン: {2})"
+  }
+]

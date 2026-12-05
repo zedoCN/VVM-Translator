@@ -1,0 +1,356 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "性能分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Java Profiler (Attach Support)",
+    "translation": "Java 性能分析器（附加支持）"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_BtnClose",
+    "source": "Close",
+    "translation": "关闭"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_Caption",
+    "source": "Attach Settings",
+    "translation": "附加设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_ColumnName",
+    "source": "Name",
+    "translation": "名称"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_ColumnPid",
+    "source": "PID",
+    "translation": "PID"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_ConnectToProcess",
+    "source": "&Always connect to \"{0}\"",
+    "translation": "始终连接到“{0}”(&A)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_ConnectToSelected",
+    "source": "&Always connect to selected process",
+    "translation": "始终连接到所选进程(&A)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_DetailsCaption",
+    "source": "Details of {0}",
+    "translation": "{0} 的详细信息"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_DetailsNone",
+    "source": "none",
+    "translation": "无"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_DetailsUnknown",
+    "source": "unknown",
+    "translation": "未知"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_FilterProcesses",
+    "source": "Filter processes",
+    "translation": "筛选进程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_Hostname",
+    "source": "Host&name:",
+    "translation": "主机名(&N)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_JavaApplication",
+    "source": "Java application",
+    "translation": "Java 应用程序"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_LocalRunningProcess",
+    "source": "Already running local Java process",
+    "translation": "已在运行的本地 Java 进程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_LocalStartedProcess",
+    "source": "Manually started local Java process",
+    "translation": "手动启动的本地 Java 进程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_NoSteps",
+    "source": "No steps available.",
+    "translation": "无可用步骤。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_OsJvm",
+    "source": "&OS & JVM:",
+    "translation": "操作系统 & JVM(&O)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_ProcessIdTtp",
+    "source": "Process identifier",
+    "translation": "进程标识符"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_ProcessNameTtp",
+    "source": "Process name",
+    "translation": "进程名称"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_Profile",
+    "source": "&Profile:",
+    "translation": "性能分析类型(&P)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_ReloadProcesses",
+    "source": "Reload processes",
+    "translation": "重新加载进程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_RemoteStartedProcess",
+    "source": "Manually started remote Java process",
+    "translation": "手动启动的远程 Java 进程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_RowArguments",
+    "source": "Arguments:",
+    "translation": "参数："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_RowJvmArguments",
+    "source": "JVM Arguments:",
+    "translation": "JVM 参数："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_RowJvmFlags",
+    "source": "JVM Flags:",
+    "translation": "JVM 标志："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_RowMainClass",
+    "source": "Main class:",
+    "translation": "主类："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_RowPid",
+    "source": "PID:",
+    "translation": "PID："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_SelectProcess",
+    "source": "&Select the process for profiling:",
+    "translation": "选择要进行性能分析的进程(&S)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_SelectProcessReload",
+    "source": "&Select the process for profiling (reloading...):",
+    "translation": "选择要进行性能分析的进程（正在重新加载...）(&S)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_ShowDetails",
+    "source": "Show process details",
+    "translation": "显示进程详细信息"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_Steps",
+    "source": "P&erform the following steps to start profiling:",
+    "translation": "执行以下步骤以启动性能分析(&E)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/dialog/Bundle.properties",
+    "key": "AttachDialog_UnknownProcess",
+    "source": "Java process",
+    "translation": "Java 进程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/providers/Bundle.properties",
+    "key": "RemotePackExporter_GeneratingRemotePack",
+    "source": "Generating Remote Pack to {0}",
+    "translation": "正在生成远程包到 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_CopiedToClipboard",
+    "source": "Profiler parameter(s) copied to clipboard",
+    "translation": "性能分析器参数已复制到剪贴板"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_RemotePackDialogCaption",
+    "source": "Choose Target Folder",
+    "translation": "选择目标文件夹"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_RemotePackSaved",
+    "source": "Remote profiling pack saved to {0}",
+    "translation": "远程性能分析包已保存至 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_AddParameters",
+    "source": "Add the following parameter(s) to the application startup script",
+    "translation": "将以下参数添加到应用程序启动脚本"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_CopyToClipboard",
+    "source": "copy to clipboard",
+    "translation": "复制到剪贴板"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_CreateRemotePack",
+    "source": "If you have not done it before <a href={0}>create a Remote profiling pack</a> for the selected OS & JVM and upload it to the remote system. Remote profiling pack root directory will be referred to as {1}.",
+    "translation": "如果之前尚未执行此操作，请为所选操作系统和 JVM <a href={0}>创建远程性能分析包</a>，并将其上传到远程系统。远程性能分析包根目录将称为 {1}。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_EnsureCorrectJava",
+    "source": "Make sure the target application is configured to run using {0}.",
+    "translation": "确保目标应用程序配置为使用 {0} 运行。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_Java5",
+    "source": "Java 5",
+    "translation": "Java 5"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_Java5_32b",
+    "source": "Java 5, 32bit",
+    "translation": "Java 5，32 位"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_Java5_64b",
+    "source": "Java 5, 64bit",
+    "translation": "Java 5，64 位"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_Java6",
+    "source": "Java 6+",
+    "translation": "Java 6+"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_Java6_32b",
+    "source": "Java 6+, 32bit",
+    "translation": "Java 6+，32 位"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_Java6_64b",
+    "source": "Java 6+, 64bit",
+    "translation": "Java 6+，64 位"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_JavaCvm",
+    "source": "CVM",
+    "translation": "CVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_JavaSeEmbedded",
+    "source": "Java SE Embedded",
+    "translation": "Java SE Embedded"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_MakeSureStarted",
+    "source": "Make sure the target application has been started by user {0} and is running using Java 6+.",
+    "translation": "确保目标应用程序已由用户 {0} 启动，并使用 Java 6+ 运行。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_RunCalibrateScript",
+    "source": "If you have not run profiling on the remote system yet, run the {0} script first to calibrate the profiler.",
+    "translation": "如果尚未在远程系统上运行过性能分析，请先运行 {0} 脚本以校准性能分析器。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_StartApplication",
+    "source": "Start the target application. The process will wait for the profiler to connect.",
+    "translation": "启动目标应用程序。进程将等待性能分析器连接。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_Step",
+    "source": "Step {0}:",
+    "translation": "步骤 {0}："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_SubmitSelectProcess",
+    "source": "Submit this dialog and click the Attach button to select the target application process.",
+    "translation": "提交此对话框并单击“附加”按钮以选择目标应用程序进程。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_SubmitUnblock",
+    "source": "Submit this dialog and click the Attach button to connect to the target application and resume its execution.",
+    "translation": "提交此对话框并单击“附加”按钮以连接到目标应用程序并恢复其执行。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_SwitchTo32BitArch",
+    "source": "{0}Click{1} to update steps for profiling 32bit applications.",
+    "translation": "{0}单击{1}以更新针对 32 位应用程序进行性能分析的步骤。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_SwitchTo64BitArch",
+    "source": "{0}Click{1} to update steps for profiling 64bit applications.",
+    "translation": "{0}单击{1}以更新针对 64 位应用程序进行性能分析的步骤。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_SwitchToJava5",
+    "source": "{0}Click{1} to update steps for profiling JDK 5 applications.",
+    "translation": "{0}单击{1}以更新针对 JDK 5 应用程序进行性能分析的步骤。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/attach/steps/Bundle.properties",
+    "key": "AttachDialog_Steps_SwitchToJava6Up",
+    "source": "{0}Click{1} to update steps for profiling JDK 6+ applications.",
+    "translation": "{0}单击{1}以更新针对 JDK 6+ 应用程序进行性能分析的步骤。"
+  }
+]

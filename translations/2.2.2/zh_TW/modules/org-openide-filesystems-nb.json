@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/openide/filesystems/nb/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "RCP Platform",
+    "translation": "RCP 平台"
+  },
+  {
+    "bundle": "org/openide/filesystems/nb/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "The FileSystems API should remain independent of desktop (most notably javax.swing) dependencies in order to be used as a support library in arbitrary deployment. Classes that use Swing UI library were factored out into this module.",
+    "translation": "FileSystems API 應保持獨立於桌面 (尤其是 javax.swing) 相依性，以便在任何部署環境中作為支援程式庫使用。使用 Swing UI 程式庫的類別已移至這個模組。"
+  },
+  {
+    "bundle": "org/openide/filesystems/nb/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Filesystems NetBeans Client",
+    "translation": "Filesystems NetBeans 用戶端"
+  },
+  {
+    "bundle": "org/openide/filesystems/nb/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Swing specific classes for Filesystems API",
+    "translation": "FileSystems API 的 Swing 專用類別"
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_ClassName",
+    "source": "Class Name",
+    "translation": "类名"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_Language",
+    "source": "Source Language",
+    "translation": "源语言"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_MethodName",
+    "source": "Method Name",
+    "translation": "方法名"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_MethodSignature",
+    "source": "Method Signature",
+    "translation": "方法签名"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_SourceColumn",
+    "source": "Source Column",
+    "translation": "源代码列"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_SourceFile",
+    "source": "Source File",
+    "translation": "源文件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_SourceLine",
+    "source": "Source Line",
+    "translation": "源代码行"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_SourceOffset",
+    "source": "Source Offset",
+    "translation": "源偏移量"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_SourceText",
+    "source": "Source Text",
+    "translation": "源文本"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_SourceUri",
+    "source": "Source URI",
+    "translation": "源 URI"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "VisualVMGoToSource_ClassSourceNotFound",
+    "source": "No source found for {0}",
+    "translation": "未找到 {0} 的源"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "VisualVMGoToSource_MethodSourceNotFound",
+    "source": "No source found for {0}.{1}",
+    "translation": "未找到 {0}.{1} 的源"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "VisualVMGoToSource_NoSourceRoots",
+    "source": "<html><br><b>Source roots have not been defined yet.</b><br><br>Use Options | Sources | Definitions to define the directories or archives containing the sources.</html>",
+    "translation": "<html><br><b>尚未定义源根。</b><br><br>请使用“选项”|“源”|“定义”来定义包含源代码的目录或归档文件。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "VisualVMGoToSource_NoSourceRootsCaption",
+    "source": "Go To Source",
+    "translation": "定位源"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "VisualVMGoToSource_OpenSourceFailed",
+    "source": "Failed to open source for {0}",
+    "translation": "无法为 {0} 打开源"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/arguments/Bundle.properties",
+    "key": "Argument_SourceConfig_ShortDescr",
+    "source": "set the path to sources configuration file containing source roots and viewer definition",
+    "translation": "设置源配置文件路径，其中包含源根和查看器定义"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/arguments/Bundle.properties",
+    "key": "Argument_SourceRoots_ShortDescr",
+    "source": "set the source roots to be searched by Go To Source",
+    "translation": "设置要由“定位源”搜索的源根"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/arguments/Bundle.properties",
+    "key": "Argument_SourceViewer_ShortDescr",
+    "source": "set the source viewer command to be executed by Go To Source",
+    "translation": "设置要由“定位源”执行的源查看器命令"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_Add",
+    "source": "Add new source root(s)",
+    "translation": "添加新源根"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_Config",
+    "source": "Viewer settings:",
+    "translation": "查看器设置："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_CustomSubpathsChoice",
+    "source": "&Custom subpaths:",
+    "translation": "自定义子路径(&C)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_CustomSubpathsToolTip",
+    "source": "<html>Sources are in the defined subpaths of the source root(s) - no wildcards allowed<br>Use <code>{0}</code> to search source root(s) including module subfolders</html>",
+    "translation": "<html>源位于所定义源根的子路径中 - 不允许通配符<br>使用 <code>{0}</code> 搜索源根（包括模块子文件夹）</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_DefinitionsCaption",
+    "source": "Definitions",
+    "translation": "定义"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_Delete",
+    "source": "Delete selected source root(s)",
+    "translation": "删除选定的源根"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_ForcedRoots",
+    "source": "Source roots have been set automatically for this session",
+    "translation": "已为此会话自动设置源根"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_ForcedViewer",
+    "source": "Sources viewer has been set automatically for this session",
+    "translation": "已为此会话自动设置源查看器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_MoveDown",
+    "source": "Move selected source root down",
+    "translation": "将选定的源根下移"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_MoveUp",
+    "source": "Move selected source root up",
+    "translation": "将选定的源根上移"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_OpenIn",
+    "source": "&Open sources in:",
+    "translation": "在以下位置打开源(&O)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_SelectButton",
+    "source": "Select",
+    "translation": "选择"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_SelectRootsCaption",
+    "source": "Select Source Roots",
+    "translation": "选择源根"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_SelectedRootsChoice",
+    "source": "&Selected root(s)",
+    "translation": "选定的根(&S)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_SelectedRootsToolTip",
+    "source": "Sources are directly in the source root(s)",
+    "translation": "源直接位于源根中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_SourceDirectoriesFilter",
+    "source": "Directories or Archives",
+    "translation": "目录或归档文件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_Sources",
+    "source": "&Source Roots:",
+    "translation": "源根(&S)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_SourcesEncoding",
+    "source": "Sources Encoding:",
+    "translation": "源编码："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_SourcesLocation",
+    "source": "Sources Location:",
+    "translation": "源文件位置："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_SubdirectoriesChoice",
+    "source": "S&ubdirectories:",
+    "translation": "子目录(&U)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_SubdirectoriesToolTip",
+    "source": "Sources are in the selected subdirectories of the source root(s)",
+    "translation": "源文件位于源根目录的选定子目录中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_ViewerCaption",
+    "source": "Viewer",
+    "translation": "查看器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptions_Name",
+    "source": "Sources",
+    "translation": "源文件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础设施"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-GoToSource",
+    "translation": "VisualVM-GoToSource"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/truffle/Bundle.properties",
+    "key": "TruffleSourceHandleProvider_ObjectsNotSupported",
+    "source": "Opening {0} objects source not supported yet.",
+    "translation": "暂不支持打开 {0} 个对象的源文件。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_CommandFailed",
+    "source": "Failed to open source in external viewer.\n\n{0}",
+    "translation": "无法在外部查看器中打开源文件。\n\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_CommandHint",
+    "source": "<select a predefined command or define a custom one>",
+    "translation": "<选择一个预定义命令或定义自定义命令>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_CommandLabel",
+    "source": "&Command:",
+    "translation": "命令(&C)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_Description",
+    "source": "custom command to launch an external viewer",
+    "translation": "用于启动外部查看器的自定义命令"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_InsertCommandToolTip",
+    "source": "Insert predefined command or parameter",
+    "translation": "插入预定义命令或参数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_Name",
+    "source": "External Viewer",
+    "translation": "外部查看器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_NotConfigured",
+    "source": "<html><br><b>Sources viewer has not been configured yet.</b><br><br>Use Options | Sources | Viewer to define the external IDE or editor to open the sources.<br><br>Customize a predefined template from the popup list or define a custom command using<br>the available parameters to launch the external sources viewer.<br><br>Alternatively choose to use a viewer registered in the OS (preselecting line not supported).</html>",
+    "translation": "<html><br><b>源查看器尚未配置。</b><br><br>使用“选项”|“源”|“查看器”来定义用于打开源文件的外部 IDE 或编辑器。<br><br>从弹出列表自定义预定义模板，或使用可用参数定义自定义命令<br>以启动外部源查看器。<br><br>或者选择使用操作系统中注册的查看器（不支持预选行）。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_NotConfiguredCaption",
+    "source": "Go To Source",
+    "translation": "转到源文件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_OpenRootsDialogToolTip",
+    "source": "Insert file or directory",
+    "translation": "插入文件或目录"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_RootsDialogButton",
+    "source": "Select",
+    "translation": "选择"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_RootsDialogCaption",
+    "source": "Select File Or Directory",
+    "translation": "选择文件或目录"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "RegisteredSourcesViewer_CommandFailed",
+    "source": "Failed to open source in registered viewer.\n\n{0}",
+    "translation": "无法在已注册查看器中打开源文件。\n\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "RegisteredSourcesViewer_Description",
+    "source": "viewer registered in the operating system",
+    "translation": "操作系统中注册的查看器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "RegisteredSourcesViewer_EditChoice",
+    "source": "&Edit",
+    "translation": "编辑(&E)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "RegisteredSourcesViewer_ModeLabel",
+    "source": "Mode:",
+    "translation": "模式："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "RegisteredSourcesViewer_Name",
+    "source": "Registered Viewer",
+    "translation": "已注册查看器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "RegisteredSourcesViewer_OpenChoice",
+    "source": "O&pen",
+    "translation": "打开(&P)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/internal/Bundle.properties",
+    "key": "InternalSourceAppearance_FontBold",
+    "source": "Bold",
+    "translation": "粗体"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/internal/Bundle.properties",
+    "key": "InternalSourceAppearance_FontBoldItalic",
+    "source": "Bold Italic",
+    "translation": "粗斜体"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/internal/Bundle.properties",
+    "key": "InternalSourceAppearance_FontItalic",
+    "source": "Italic",
+    "translation": "斜体"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/internal/Bundle.properties",
+    "key": "InternalSourceAppearance_FontLabel",
+    "source": "&Font:",
+    "translation": "字体(&F)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/internal/Bundle.properties",
+    "key": "InternalSourceAppearance_FontPlain",
+    "source": "Plain",
+    "translation": "常规"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/internal/Bundle.properties",
+    "key": "InternalSourceAppearance_SizeLabel",
+    "source": "S&ize:",
+    "translation": "大小(&I)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/internal/Bundle.properties",
+    "key": "InternalSourceAppearance_StyleLabel",
+    "source": "S&tyle:",
+    "translation": "样式(&T)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/internal/Bundle.properties",
+    "key": "InternalSourcesViewer_Description",
+    "source": "simple built-in text viewer",
+    "translation": "简单的内置文本查看器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/internal/Bundle.properties",
+    "key": "InternalSourcesViewer_Name",
+    "source": "Internal Viewer",
+    "translation": "内置查看器"
+  }
+]

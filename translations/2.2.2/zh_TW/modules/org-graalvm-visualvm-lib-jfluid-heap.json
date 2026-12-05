@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/heap/Bundle.properties",
+    "key": "HprofByteBuffer_InvalidFormat",
+    "source": "Invalid HPROF version or format",
+    "translation": "HPROF 版本或格式無效"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/heap/Bundle.properties",
+    "key": "HprofByteBuffer_ShortFile",
+    "source": "File too short",
+    "translation": "檔案太短"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/heap/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/heap/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Java Profiler (Heap)",
+    "translation": "Java 效能剖析器 (堆積)"
+  }
+]

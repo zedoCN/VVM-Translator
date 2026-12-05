@@ -1,0 +1,668 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/application/Bundle.properties",
+    "key": "ACT_DisplayName",
+    "source": "&Display Name",
+    "translation": "顯示名稱(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/Bundle.properties",
+    "key": "ACT_Finished",
+    "source": "&Finished Applications at the Bottom",
+    "translation": "已結束的應用程式置於底部(&F)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/Bundle.properties",
+    "key": "ACT_Pid",
+    "source": "&Process ID",
+    "translation": "處理程序 ID(&P)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/Bundle.properties",
+    "key": "ACT_RemoveFinishedDescr",
+    "source": "Remove finished applications from the Applications view.",
+    "translation": "從 [應用程式] 檢視移除已結束的應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/Bundle.properties",
+    "key": "ACT_RemoveFinishedName",
+    "source": "Remove &Finished Applications",
+    "translation": "移除已結束的應用程式(&F)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/Bundle.properties",
+    "key": "ACT_SortApps",
+    "source": "Sort &Applications By",
+    "translation": "應用程式排序方式(&A)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/Bundle.properties",
+    "key": "ACT_TimeAdded",
+    "source": "&Time Added",
+    "translation": "新增時間(&T)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/Bundle.properties",
+    "key": "DESCR_ConnectionProperties",
+    "source": "Connection used to discover and manage the application",
+    "translation": "用來探索及管理應用程式的連線"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/Bundle.properties",
+    "key": "LBL_ConnectionProperties",
+    "source": "Connection",
+    "translation": "連線"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/Bundle.properties",
+    "key": "MSG_ConnectionProperties",
+    "source": "Host VisualVM instance is managed by direct VM connection.",
+    "translation": "主機 VisualVM 執行個體由直接 VM 連線管理。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/options/Bundle.properties",
+    "key": "MSG_NO_APP_ID",
+    "source": "Cannot open requested application.",
+    "translation": "無法開啟要求的應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/options/Bundle.properties",
+    "key": "MSG_NO_APP_PID",
+    "source": "Cannot open application with pid {0}.",
+    "translation": "無法開啟 pid 為 {0} 的應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/options/Bundle.properties",
+    "key": "MSG_OPENID",
+    "source": "open application with id <arg>",
+    "translation": "開啟識別碼為 <arg> 的應用程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/options/Bundle.properties",
+    "key": "MSG_OPENPID",
+    "source": "open application with process id <arg>",
+    "translation": "開啟處理程序識別碼為 <arg> 的應用程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/options/Bundle.properties",
+    "key": "MSG_PID_FAILED",
+    "source": "Incorrect pid defined ({0})",
+    "translation": "定義的 pid 不正確 ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/options/Bundle.properties",
+    "key": "MSG_VIEWIDX_FAILED",
+    "source": "Incorrect view index defined ({0})",
+    "translation": "定義的檢視索引不正確 ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎結構"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Application",
+    "translation": "VisualVM-Application"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "DESCR_ApplicationSnapshot",
+    "source": "Application snapshot.",
+    "translation": "應用程式快照。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "DESCR_Application_Snapshot",
+    "source": "Application Snapshot",
+    "translation": "應用程式快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "LBL_Add_Application_Snapshot",
+    "source": "Add &Application Snapshot...",
+    "translation": "新增應用程式快照(&A)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "LBL_Application_Snapshot",
+    "source": "&Application Snapshot",
+    "translation": "應用程式快照(&A)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "LBL_Application_Snapshots",
+    "source": "Application Snapshots",
+    "translation": "應用程式快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "LBL_Browse",
+    "source": "&Browse...",
+    "translation": "瀏覽(&B)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "LBL_Delete_source_file",
+    "source": "&Delete source file",
+    "translation": "刪除來源檔案(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "LBL_OK",
+    "source": "OK",
+    "translation": "確定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "LBL_Save_Application_Snapshot_As",
+    "source": "Save Application Snapshot As",
+    "translation": "另存應用程式快照為"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "LBL_Select_Application_Snapshot",
+    "source": "Select Application Snapshot",
+    "translation": "選取應用程式快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "LBL_Snapshot_file",
+    "source": "&Snapshot file:",
+    "translation": "快照檔案(&S)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "MSG_Adding",
+    "source": "Adding {0}...",
+    "translation": "正在新增 {0}..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "MSG_Adding_snapshot_failed",
+    "source": "<html><b>Adding snapshot {0} failed.</b><br><br>Make sure the file is not broken.</html>",
+    "translation": "<html><b>新增快照 {0} 失敗。</b><br><br>請確認檔案未損毀。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "MSG_Loading",
+    "source": "Loading {0}..",
+    "translation": "正在載入 {0}.."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "MSG_Opening_snapshot_failed",
+    "source": "<html><b>Opening snapshot {0} failed.</b><br><br>No known displayable data found in the snapshot.</html>.",
+    "translation": "<html><b>開啟快照 {0} 失敗。</b><br><br>在快照中找不到已知的可顯示資料。</html>。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "MSG_Saving",
+    "source": "Saving {0}...",
+    "translation": "正在儲存 {0}..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "MSG_Saving_snapshot",
+    "source": "Saving snapshot of {0}...",
+    "translation": "正在儲存 {0} 的快照..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "Title_Add_Application_Snapshot",
+    "source": "Add Application Snapshot",
+    "translation": "新增應用程式快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/snapshot/Bundle.properties",
+    "key": "ToolTip_Add_Application_Snapshot",
+    "source": "Add Application Snapshot",
+    "translation": "新增應用程式快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Ant",
+    "source": "Apache Ant is a Java-based build tool. In theory, it is kind of like Make, but without Make's wrinkles.",
+    "translation": "Apache Ant 是以 Java 為基礎的建置工具。理論上，它有點像 Make，但沒有 Make 的缺陷。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_AppletViewer",
+    "source": "appletviewer: Java applet viewer. Allows to run applets outside of the context of a World-Wide Web browser.",
+    "translation": "appletviewer：Java applet 檢視器。允許在 World-Wide Web 瀏覽器環境外執行 applet。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Apt",
+    "source": "apt: annotation processing tool. Finds and executes annotation processors based on the annotations present in the set of specified source files being examined.",
+    "translation": "apt：註解處理工具。根據受檢查之指定來源檔案中存在的註解，尋找並執行註解處理器。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Clojure",
+    "source": "Clojure application.",
+    "translation": "Clojure 應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_EclipseApplicationType",
+    "source": "Eclipse is an open-source community that develops open platforms and products.",
+    "translation": "Eclipse 是開發開放平台與產品的開源社群。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_GlassFish",
+    "source": "GlassFish is an open source application server for the Java EE platform.",
+    "translation": "GlassFish 是 Java EE 平台的開源應用程式伺服器。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Gradle",
+    "source": "Gradle Daemon: a long-lived background process that executes your builds much more quickly than would otherwise be the case.",
+    "translation": "Gradle Daemon：長時間執行的背景程序，可讓建置速度比原本快上許多。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_GradleLauncher",
+    "source": "Gradle Launcher.",
+    "translation": "Gradle Launcher。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_GradleWorker",
+    "source": "Gradle Worker is long-lived worker daemon process that can be reused for future work items.",
+    "translation": "Gradle Worker 是長時間執行的工作常駐程序，可供日後的工作項目重複使用。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_GradleWrapper",
+    "source": "Gradle Wrapper is a script that invokes a declared version of Gradle, downloading it beforehand if necessary.",
+    "translation": "Gradle Wrapper 是會叫用所宣告 Gradle 版本的指令碼，必要時會事先下載。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Groovy",
+    "source": "Groovy application.",
+    "translation": "Groovy 應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_IntelliJPlatformApplicationType",
+    "source": "The IntelliJ Platform is a platform for building smart, language-aware IDEs with a comprehensive set of components.",
+    "translation": "IntelliJ Platform 是用來建置智慧型、具語言感知能力 IDE 的平台，內含完整的元件集。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_JBoss",
+    "source": "JBoss Application Server is an open source, standards-compliant, J2EE based application server implemented in 100% Pure Java.",
+    "translation": "JBoss Application Server 是開源、符合標準、以 J2EE 為基礎的應用程式伺服器，以 100% 純 Java 實作。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_JConsole",
+    "source": "jconsole: JMX-compliant graphical tool for monitoring a Java virtual machine.",
+    "translation": "jconsole：符合 JMX 規範的圖形化工具，用於監控 Java 虛擬機器。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_JDeveloperApplicationType",
+    "source": "Oracle JDeveloper is a free integrated development environment that simplifies the development of Java-based SOA applications and user interfaces with support for the full development life cycle.",
+    "translation": "Oracle JDeveloper 是免費的整合開發環境，支援完整的開發生命週期，可簡化 Java 型 SOA 應用程式與使用者介面的開發。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_JRMC",
+    "source": "Oracle JRockit Mission Control is a set of powerful tools running on the Oracle JRockit JVM. These tools deliver advanced, unobtrusive JVM monitoring and management, suitable for use both in development and production environments.",
+    "translation": "Oracle JRockit Mission Control 是一組在 Oracle JRockit JVM 上執行的強大工具。這些工具提供先進且不干擾的 JVM 監控與管理，適用於開發與生產環境。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_JShell",
+    "source": "jshell: an interactive tool for learning the Java programming language and prototyping Java code.",
+    "translation": "jshell：用於學習 Java 程式語言及製作 Java 程式碼原型的互動式工具。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jar",
+    "source": "jar: Java archive tool. Combines multiple files into a single JAR archive file.",
+    "translation": "jar：Java 封存工具。將多個檔案合併成單一 JAR 封存檔案。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_JarSigner",
+    "source": "jarsigner: JAR signing and verification tool. Used for signing Java ARchive (JAR) files and verifying the signatures and integrity of signed JAR files.",
+    "translation": "jarsigner：JAR 簽署與驗證工具。用於簽署 Java 封存 (JAR) 檔案，以及驗證已簽署 JAR 檔案的簽章與完整性。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_JavaDb",
+    "source": "Java DB is Sun's supported distribution of the Apache Derby open-source database. Java DB is 100 percent Java technology and easy to use.",
+    "translation": "Java DB 是 Sun 支援的 Apache Derby 開源資料庫發行版。Java DB 是 100% Java 技術且易於使用。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_JavaDoc",
+    "source": "javadoc: Java API documentation generator. Generates HTML pages of API documentation from Java source files.",
+    "translation": "javadoc：Java API 文件產生器。從 Java 來源檔案產生 HTML 格式的 API 文件頁面。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Javac",
+    "source": "javac: Java programming language compiler. Reads class and interface definitions, written in the Java programming language, and compiles them into bytecode class files.",
+    "translation": "javac：Java 程式語言編譯器。讀取以 Java 程式語言撰寫的類別與介面定義，並將其編譯為位元組碼類別檔案。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Javah",
+    "source": "javah: C header and stub file generator. Generates C header and source files that are needed to implement native methods.",
+    "translation": "javah：C 標頭檔與虛設常式檔案產生器。產生實作原生方法所需的 C 標頭檔與來源檔案。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Javap",
+    "source": "javap: Java class file disassembler. Disassembles a class file.",
+    "translation": "javap：Java 類別檔案反組譯器。反組譯類別檔案。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jcmd",
+    "source": "jcmd: utility used to send diagnostic command requests to the JVM, where these requests are useful for controlling Java Flight Recordings, troubleshoot, and diagnose JVM and Java Applications.",
+    "translation": "jcmd：用來將診斷命令要求傳送至 JVM 的公用程式，這些要求有助於控制 Java Flight Recording，以及疑難排解與診斷 JVM 和 Java 應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jdb",
+    "source": "jdb: The Java Debugger (JDB) is a simple command-line debugger for Java classes.",
+    "translation": "jdb：Java 除錯器 (JDB) 是簡單的 Java 類別命令列除錯器。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jdeprscan",
+    "source": "jdeprscan: a static analysis tool that scans a jar file (or some other aggregation of class files) for uses of deprecated API elements.",
+    "translation": "jdeprscan：靜態分析工具，會掃描 jar 檔案 (或其他類別檔案的集合)，找出已過時 API 元素的使用情形。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jdeps",
+    "source": "jdeps: Java class dependency analyzer.",
+    "translation": "jdeps：Java 類別相依性分析器。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_JdkDemoApp",
+    "source": "JFC demo application.",
+    "translation": "JFC 示範應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jfr",
+    "source": "jfr: a tool for interacting with flight recorder files (.jfr). ",
+    "translation": "jfr：用於操作飛行記錄檔 (.jfr) 的工具。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jhat",
+    "source": "jhat: Java heap analysis tool. Parses a Java heap dump file and launches a webserver to enable browsing heap dumps using a webbrowser.",
+    "translation": "jhat：Java 堆積分析工具。剖析 Java 堆積傾印檔案，並啟動網頁伺服器，讓您能使用網頁瀏覽器瀏覽堆積傾印。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jhsdb",
+    "source": "jhsdb: attach to a Java process or launch a postmortem debugger to analyze the content of a core dump from a crashed Java Virtual Machine (JVM).",
+    "translation": "jhsdb：連結至 Java 程序，或啟動事後偵錯工具，以分析當機 Java 虛擬機器 (JVM) 的核心傾印內容。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jimage",
+    "source": "jimage: list, extract, verify, or get information about the JIMAGE entries.",
+    "translation": "jimage：列出、擷取、驗證 JIMAGE 項目，或取得其相關資訊。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jinfo",
+    "source": "jinfo: prints Java configuration information for a given Java process or core file or a remote debug server.",
+    "translation": "jinfo：列印指定 Java 程序、核心檔案或遠端偵錯伺服器的 Java 組態資訊。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jlink",
+    "source": "jlink: tool to assemble and optimize a set of modules and their dependencies into a custom runtime image.",
+    "translation": "jlink：將一組模組及其相依性組裝並最佳化為自訂執行階段映像的工具。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jmap",
+    "source": "jmap: prints shared object memory maps or heap memory details of a given process or core file or a remote debug server.",
+    "translation": "jmap：列印指定程序、核心檔案或遠端偵錯伺服器的共用物件記憶體對應或堆積記憶體詳細資料。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jmod",
+    "source": "jmod: tool to create JMOD files and list the content of existing JMOD files.",
+    "translation": "jmod：建立 JMOD 檔案並列出既有 JMOD 檔案內容的工具。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jpackage",
+    "source": "jpackage: generates installable packages for modular and non-modular Java applications. Platform-specific packages for Linux, macOS and Windows provide your users with a familiar way to install and launch your applications.",
+    "translation": "jpackage：為模組化與非模組化 Java 應用程式產生可安裝的套件。適用於 Linux、macOS 與 Windows 的平台特定套件，可讓使用者以熟悉的方式安裝並啟動您的應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jps",
+    "source": "jps: Java virtual machine process status tool. Lists the instrumented HotSpot Java Virtual Machines (JVMs) on the target system.",
+    "translation": "jps：Java 虛擬機器程序狀態工具。列出目標系統上已插樁的 HotSpot Java 虛擬機器 (JVM)。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jruby",
+    "source": "JRuby application.",
+    "translation": "JRuby 應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jrunscript",
+    "source": "jrunscript: a command-line script shell that supports interactive and batch modes.",
+    "translation": "jrunscript：支援互動與批次模式的命令列指令碼 Shell。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jsadebugd",
+    "source": "jsadebugd: serviceability agent debug daemon. Attaches to a Java process or core file and acts as a debug server.",
+    "translation": "jsadebugd：服務能力代理程式偵錯常駐程式。連結至 Java 程序或核心檔案，並作為偵錯伺服器。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jstack",
+    "source": "jstack: prints Java stack traces of Java threads for a given Java process or core file or a remote debug server.",
+    "translation": "jstack：列印指定 Java 程序、核心檔案或遠端偵錯伺服器的 Java 執行緒 Java 堆疊追蹤。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jstat",
+    "source": "jstat: Java virtual machine statistics monitoring tool. Displays performance statistics for an instrumented HotSpot Java virtual machine (JVM).",
+    "translation": "jstat：Java 虛擬機器統計資料監控工具。顯示已插樁 HotSpot Java 虛擬機器 (JVM) 的效能統計資料。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jstatd",
+    "source": "jstatd: virtual machine jstat daemon. RMI server application that monitors for the creation and termination of instrumented HotSpot Java virtual machines (JVMs) and provides a interface to allow remote monitoring tools to attach to JVMs running on the local host.",
+    "translation": "jstatd：虛擬機器 jstat 常駐程式。此 RMI 伺服器應用程式會監控已插樁 HotSpot Java 虛擬機器 (JVM) 的建立與終止，並提供介面讓遠端監控工具連結至本機上執行的 JVM。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jwebserver",
+    "source": "jwebserver: tool provides a minimal HTTP server, designed to be used for prototyping, testing, and debugging.",
+    "translation": "jwebserver：此工具提供精簡的 HTTP 伺服器，專為製作原型、測試與偵錯而設計。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Jython",
+    "source": "Jython application.",
+    "translation": "Jython 應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_MavenApplicationType",
+    "source": "Apache Maven is a software project management and comprehension tool. Based on the concept of a project object model (POM), Maven can manage a project's build, reporting and documentation from a central piece of information.",
+    "translation": "Apache Maven 是軟體專案管理與理解工具。Maven 以專案物件模型 (POM) 的概念為基礎，可從單一集中資訊管理專案的建置、報告與文件。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_MavenWrapperApplicationType",
+    "source": "The Maven Wrapper is an easy way to ensure a user of Maven build has everything necessary to run Maven build.",
+    "translation": "Maven Wrapper 是確保 Maven 建置的使用者具備執行 Maven 建置所需一切項目的簡便方式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_NetBeansApplicationType",
+    "source": "NetBeans IDE: The only IDE you need! Runs on Windows, Linux, macOS and Solaris. NetBeans IDE is open-source and free.",
+    "translation": "NetBeans IDE：您唯一需要的 IDE！可在 Windows、Linux、macOS 與 Solaris 上執行。NetBeans IDE 是開源且免費的。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_NetBeansBasedApplicationType",
+    "source": "Java application built on top of the NetBeans Platform.",
+    "translation": "建置於 NetBeans 平台之上的 Java 應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Pack200",
+    "source": "pack200: JAR packing tool. Java application that transforms a JAR file into a compressed pack200 file using the Java gzip compressor.",
+    "translation": "pack200：JAR 封裝工具。此 Java 應用程式會使用 Java gzip 壓縮器，將 JAR 檔案轉換為壓縮的 pack200 檔案。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Scala",
+    "source": "Scala application.",
+    "translation": "Scala 應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_Tomcat",
+    "source": "Apache Tomcat is an open source software implementation of the Java Servlet and JavaServer Pages technologies.",
+    "translation": "Apache Tomcat 是 Java Servlet 與 JavaServer Pages 技術的開源軟體實作。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_VisualVMApplicationType",
+    "source": "VisualVM is a visual tool integrating several commandline JDK tools and lightweight profiling capabilities.",
+    "translation": "VisualVM 是整合多項命令列 JDK 工具與輕量型效能剖析功能的視覺化工具。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "DESCR_WLS",
+    "source": "Oracle WebLogic Server. Application server for building and deploying enterprise Java EE applications.",
+    "translation": "Oracle WebLogic Server。用於建置與部署企業 Java EE 應用程式的應用程式伺服器。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "LBL_Clojure",
+    "source": "Clojure application",
+    "translation": "Clojure 應用程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "LBL_Gradle",
+    "source": "Gradle Daemon",
+    "translation": "Gradle 常駐程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "LBL_GradleLauncher",
+    "source": "Gradle Launcher",
+    "translation": "Gradle 啟動器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "LBL_GradleWorker",
+    "source": "Gradle Worker",
+    "translation": "Gradle 工作者"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "LBL_GradleWrapper",
+    "source": "Gradle Wrapper",
+    "translation": "Gradle 包裝器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "LBL_Groovy",
+    "source": "Groovy application",
+    "translation": "Groovy 應用程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "LBL_Java_Plug-in",
+    "source": "Java Plug-in",
+    "translation": "Java 外掛程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "LBL_Java_Plug-in_ver",
+    "source": "Java Plug-in {0}",
+    "translation": "Java 外掛程式 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "LBL_Java_Web_Start",
+    "source": "Java Web Start",
+    "translation": "Java Web Start"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "LBL_Jruby",
+    "source": "JRuby application",
+    "translation": "JRuby 應用程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "LBL_Jython",
+    "source": "Jython application",
+    "translation": "Jython 應用程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "LBL_Local_Application",
+    "source": "Local Application",
+    "translation": "本機應用程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "LBL_NbPlatformApplication",
+    "source": "NetBeans Platform application",
+    "translation": "NetBeans 平台應用程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "LBL_Remote_Application",
+    "source": "Remote Application",
+    "translation": "遠端應用程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "LBL_Scala",
+    "source": "Scala application",
+    "translation": "Scala 應用程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "LBL_Unknown",
+    "source": "<Unknown>",
+    "translation": "<未知>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "LBL_Unknown_Version",
+    "source": "<Unknown Version>",
+    "translation": "<未知版本>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/type/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-ApplicationType",
+    "translation": "VisualVM-ApplicationType"
+  }
+]

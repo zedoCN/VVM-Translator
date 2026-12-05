@@ -1,0 +1,656 @@
+[
+  {
+    "bundle": "org/netbeans/api/options/Bundle.properties",
+    "key": "CTL_Loading_Options_Waiting",
+    "source": "Loading Options Settings",
+    "translation": "正在加载选项设置"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "ACS_APPLYButton",
+    "source": "Apply button",
+    "translation": "应用按钮"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "ACS_ClassicButton",
+    "source": "Invokes Advanced Options dialog",
+    "translation": "打开高级选项对话框"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "ACS_Export",
+    "source": "Export Options",
+    "translation": "导出选项"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "ACS_Import",
+    "source": "Import Options",
+    "translation": "导入选项"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "ACS_OKButton",
+    "source": "OK",
+    "translation": "确定"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "ACS_OptionsPanel",
+    "source": "Options Dialog",
+    "translation": "选项对话框"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_APPLY",
+    "source": "Apply",
+    "translation": "应用"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Classic",
+    "source": "Advanced Options",
+    "translation": "高级选项"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Classic_Title",
+    "source": "Advanced Options",
+    "translation": "高级选项"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Error_Loading_Options",
+    "source": "Loading Options Failed.",
+    "translation": "加载选项失败。"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Export",
+    "source": "Expor&t...",
+    "translation": "导出(&T)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Import",
+    "source": "&Import...",
+    "translation": "导入(&I)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Loading_Options",
+    "source": "Loading Settings ...",
+    "translation": "正在加载设置..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Modern",
+    "source": "&Basic Options",
+    "translation": "基础选项(&B)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_OK",
+    "source": "OK",
+    "translation": "确定"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Options_Dialog_Title",
+    "source": "Options",
+    "translation": "选项"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Options_Search_Nothing_Found",
+    "source": "Nothing found",
+    "translation": "未找到任何内容"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Options_Window_Action",
+    "source": "&Options",
+    "translation": "选项(&O)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Searching_Options",
+    "source": "Searching Settings ...",
+    "translation": "正在搜索设置..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Some_values_changed",
+    "source": "There are some changes. Do you want to apply them?",
+    "translation": "有一些更改。是否要应用它们？"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CategoryButton_AccessibleDescription",
+    "source": "{0} category button. Use the arrow keys to move between top level categories.",
+    "translation": "{0} 类别按钮。使用方向键在顶级类别之间移动。"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "Filter_Textfield_Hint",
+    "source": "Filter ({0})",
+    "translation": "筛选 ({0})"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "Filter_Textfield_Tooltip",
+    "source": "Press Esc or Enter with empty text to clear the filter",
+    "translation": "文本为空时按 Esc 或 Enter 可清除筛选"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "Get_Config_File_Lengthy_Operation",
+    "source": "Please wait while getting config file.",
+    "translation": "正在获取配置文件，请稍候。"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "Loading_HelpCtx_Lengthy_Operation",
+    "source": "Please wait while help context is being loaded.",
+    "translation": "正在加载帮助上下文，请稍候。"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "工具"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provides the Tools | Options dialog. The SPI lets you add whole new panels, or sections to the Miscellaneous panel.",
+    "translation": "提供“工具 | 选项”对话框。SPI 允许你添加全新面板，或向“其他”面板添加区段。"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Options Dialog and SPI",
+    "translation": "选项对话框和 SPI"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Provides the Options dialog and an SPI to add panels to it.",
+    "translation": "提供“选项”对话框及用于向其添加面板的 SPI。"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "QuickSearch/GoToOption",
+    "source": "Options",
+    "translation": "选项"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "Saving_Options_Lengthy_Operation",
+    "source": "Please wait while options are being saved.",
+    "translation": "正在保存选项，请稍候。"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "Saving_Options_Lengthy_Operation_Title",
+    "source": "Lengthy operation in progress",
+    "translation": "正在执行耗时操作"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "TabbedController.pane.AD",
+    "source": "Options Panel",
+    "translation": "选项面板"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/advanced/Bundle.properties",
+    "key": "Advanced.Export.Category",
+    "source": "Miscellaneous",
+    "translation": "其他"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/advanced/Bundle.properties",
+    "key": "AdvancedPanel.tabbedPanel.AD",
+    "source": "Miscellaneous tabbed panel",
+    "translation": "其他选项卡面板"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/advanced/Bundle.properties",
+    "key": "CTL_Advanced_Options",
+    "source": "&Miscellaneous",
+    "translation": "其他(&M)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/advanced/Bundle.properties",
+    "key": "CTL_Advanced_Options_Description",
+    "source": "Miscellaneous",
+    "translation": "其他"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/advanced/Bundle.properties",
+    "key": "CTL_Advanced_Options_Title",
+    "source": "Miscellaneous",
+    "translation": "其他"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "ACSN_ExplorerBeanTree",
+    "source": "Explorer Tree",
+    "translation": "资源管理器树"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "CTL_ExplorerTitle",
+    "source": "Explorer",
+    "translation": "资源管理器"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "CTL_Templates_name",
+    "source": "Templates",
+    "translation": "模板"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "CTL_close_button",
+    "source": "&Close",
+    "translation": "关闭(&C)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_FSP_Desc_Modules-Layer",
+    "source": "Default Installation Settings Level",
+    "translation": "默认安装设置级别"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_FSP_Desc_Session-Layer",
+    "source": "Session Settings Level",
+    "translation": "会话设置级别"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_FSP_Modules-Layer",
+    "source": "Default",
+    "translation": "默认"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_FSP_Session-Layer",
+    "source": "User",
+    "translation": "用户"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_IndicatorProperty_Description",
+    "source": "Show Levels (press +)",
+    "translation": "显示级别（按 +）"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_IndicatorProperty_Description_Expanded",
+    "source": "Hide Levels (press +)",
+    "translation": "隐藏级别（按 +）"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_action_define",
+    "source": "Define Here",
+    "translation": "在此定义"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_action_delete",
+    "source": "Delete",
+    "translation": "删除"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_action_revert",
+    "source": "Revert Def.",
+    "translation": "恢复默认"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_computing",
+    "source": "Initializing settings ...",
+    "translation": "正在初始化设置..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_fstate_defined",
+    "source": "Setting Definition",
+    "translation": "设置定义"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_fstate_ignored",
+    "source": "Unused Setting Value",
+    "translation": "未使用的设置值"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_fstate_inherited",
+    "source": "Setting Inherited",
+    "translation": "继承的设置"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_fstate_undefined",
+    "source": "Setting value is not defined here",
+    "translation": "此处未定义设置值"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "MSG_ask_remove_above_defined_files",
+    "source": "Moving the definition here will remove any values stored in layers left of the selected column.\n\nDo you want to proceed?",
+    "translation": "将定义移动到此位置将移除存储在所选列左侧层中的任何值。\n\n是否要继续？"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "Options",
+    "source": "&Options",
+    "translation": "选项(&O)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ExportConfirmationPanel.AD",
+    "source": "Stored passwords warning",
+    "translation": "已存储密码警告"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ExportConfirmationPanel.AN",
+    "source": "Stored passwords warning",
+    "translation": "已存储密码警告"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ExportConfirmationPanel.cbSkip.AD",
+    "source": "Decide whether skip or show this warning next time",
+    "translation": "决定下次是跳过还是显示此警告"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ExportConfirmationPanel.cbSkip.AN",
+    "source": "Skip this warning next time?",
+    "translation": "下次跳过此警告？"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ExportConfirmationPanel.cbSkip.text",
+    "source": "&Skip this warning next time",
+    "translation": "下次跳过此警告(&S)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ExportConfirmationPanel.lblMessage.AD",
+    "source": "Confirmation message",
+    "translation": "确认消息"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ExportConfirmationPanel.lblMessage.text",
+    "source": "Exported settings <b>contain stored passwords</b>. Sharing your settings with other users represents a potential security risk. Do you want to continue?",
+    "translation": "导出的设置<b>包含已存储的密码</b>。与其他用户共享设置会带来潜在的安全风险。是否继续？"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ExportConfirmationPanel.title",
+    "source": "Stored Passwords Warning",
+    "translation": "已存储密码警告"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "Export_Notification_DetailsText",
+    "source": "File saved at {0}",
+    "translation": "文件已保存至 {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ImportConfirmationPanel.AD",
+    "source": "Import Confirmation",
+    "translation": "导入确认"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ImportConfirmationPanel.AN",
+    "source": "Import Confirmation",
+    "translation": "导入确认"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ImportConfirmationPanel.cbRestart.AD",
+    "source": "Decide whether restart the application now or later",
+    "translation": "确定是立即重启应用程序还是稍后重启"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ImportConfirmationPanel.cbRestart.AN",
+    "source": "Restart the application now?",
+    "translation": "立即重启应用程序？"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ImportConfirmationPanel.lblMessage.AD",
+    "source": "Confirmation message",
+    "translation": "确认消息"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ImportConfirmationPanel.lblMessage.text",
+    "source": "<html>Import may irreversibly overwrite your current settings.<br>Perform export first to backup current options.<br><br><b>The application will restart</b><br>(without restart imported settings may not work)<br><br>Do you want to continue?</html>",
+    "translation": "<html>导入可能会不可逆地覆盖当前设置。<br>请先执行导出以备份当前选项。<br><br><b>应用程序将重新启动</b><br>（不重新启动，导入的设置可能无法生效）<br><br>是否继续？</html>"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ImportConfirmationPanel.title",
+    "source": "Import Confirmation",
+    "translation": "导入确认"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.AD",
+    "source": "Panel to choose options for export/import",
+    "translation": "用于选择导出/导入选项的面板"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.btnBrowse",
+    "source": "B&rowse...",
+    "translation": "浏览(&R)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.btnBrowse.AD",
+    "source": "Browse",
+    "translation": "浏览"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.btnBrowse.AN",
+    "source": "Browse",
+    "translation": "浏览"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.export.passwords.category.displayName",
+    "source": "Keyring & Passwords",
+    "translation": "密钥环与密码"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.export.passwords.displayName",
+    "source": "Passwords",
+    "translation": "密码"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.export.status.text",
+    "source": "Options Export Finished.",
+    "translation": "选项导出已完成。"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.export.title",
+    "source": "Select Options to Export",
+    "translation": "选择要导出的选项"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.file.chooser.approve",
+    "source": "OK",
+    "translation": "确定"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.file.chooser.title",
+    "source": "Select target zip file",
+    "translation": "选择目标 zip 文件"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.file.warning",
+    "source": "Please, select a valid target zip file",
+    "translation": "请选择有效的目标 zip 文件"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.import.error",
+    "source": "Error while importing options. Run the application with parameter -J-Dorg.netbeans.modules.options.export.level=100 and look at the log for details.",
+    "translation": "导入选项时出错。请使用参数 -J-Dorg.netbeans.modules.options.export.level=100 运行应用程序，并查看日志了解详细信息。"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.import.file.chooser.title",
+    "source": "Select zip file or userdir",
+    "translation": "选择 zip 文件或用户目录"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.import.file.warning",
+    "source": "Please, select a valid zip file or userdir",
+    "translation": "请选择有效的 zip 文件或用户目录"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.import.invalid.userdir",
+    "source": "Folder {0} does not seem to be a valid userdir. Importing options from this location cannot proceed.",
+    "translation": "文件夹 {0} 似乎不是有效的用户目录。无法从此位置导入选项。"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.import.invalid.userdir.title",
+    "source": "Invalid Userdir?",
+    "translation": "无效的用户目录？"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.import.lblFile.text",
+    "source": "&Import Source:",
+    "translation": "导入源(&I)："
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.import.lblHint.text",
+    "source": "&Select Options for Import:",
+    "translation": "选择要导入的选项(&S)："
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.import.nooption.warning",
+    "source": "Please, select something to import",
+    "translation": "请选择要导入的内容"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.import.title",
+    "source": "Select Options to Import",
+    "translation": "选择要导入的选项"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.lblFile.text",
+    "source": "&Target zip file:",
+    "translation": "目标 zip 文件(&T)："
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.lblHint.text",
+    "source": "&Select Options for Export:",
+    "translation": "选择要导出的选项(&S)："
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.loading",
+    "source": "Loading...",
+    "translation": "正在加载..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.nooption.warning",
+    "source": "Please, select something to export",
+    "translation": "请选择要导出的内容"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.noparent.warning",
+    "source": "Please, specify the canonical path for the target zip file",
+    "translation": "请指定目标 zip 文件的规范路径"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.nowrite.warning",
+    "source": "The zip file's targeting folder is not writable",
+    "translation": "zip 文件的目标文件夹不可写"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.outline.AD",
+    "source": "Tree of available options",
+    "translation": "可用选项树"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.outline.AN",
+    "source": "Available Options",
+    "translation": "可用选项"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.outline.all",
+    "source": "All",
+    "translation": "全部"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.outline.header.tree",
+    "source": "Available Options",
+    "translation": "可用选项"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.txtFile.AD",
+    "source": "Source or target of import/export.",
+    "translation": "导入/导出的源或目标。"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsExportModel.export.zip.error",
+    "source": "Writing to file {0} failed.",
+    "translation": "写入文件 {0} 失败。"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsExportModel.invalid.zipfile",
+    "source": "Invalid zip file: {0}",
+    "translation": "无效的 zip 文件：{0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ProgressHandle_Export_DisplayName",
+    "source": "Exporting Options",
+    "translation": "正在导出选项"
+  }
+]

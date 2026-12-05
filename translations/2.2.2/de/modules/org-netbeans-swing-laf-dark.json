@@ -1,0 +1,38 @@
+[
+  {
+    "bundle": "org/netbeans/swing/laf/dark/Bundle.properties",
+    "key": "LBL_DARK_METAL",
+    "source": "Dark Metal",
+    "translation": "Dunkles Metal"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/dark/Bundle.properties",
+    "key": "LBL_DARK_NIMBUS",
+    "source": "Dark Nimbus",
+    "translation": "Dunkles Nimbus"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/dark/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Base IDE",
+    "translation": "Basis-IDE"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/dark/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Installing this plugin automatically activates Dark Metal look and feel theme in your IDE. You can also choose Dark Nimbus look and feel in Tools - Options - Miscellaneous - Windows. Both dark themes are designed to match Norway Today editor color profile.\n\nUse menu Tools - Options to switch back to the default look and feel or simply deactivate this plugin.",
+    "translation": "Wenn Sie dieses Plugin installieren, wird automatisch das Dark-Metal-Look-and-Feel-Theme in Ihrer IDE aktiviert. Sie können unter Extras – Optionen – Verschiedenes – Fenster auch das Dark-Nimbus-Look-and-Feel auswählen. Beide dunklen Themes sind auf das Farbschema des Editors Norway Today abgestimmt.\n\nVerwenden Sie das Menü Extras – Optionen, um zum Standard-Look-and-Feel zurückzukehren, oder deaktivieren Sie einfach dieses Plugin."
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/dark/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Dark Look And Feel Themes",
+    "translation": "Dunkle Look-and-Feel-Themes"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/dark/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Provides dark color themes based on Metal and Nimbus look and feel.",
+    "translation": "Bietet dunkle Farbthemes basierend auf Metal- und Nimbus-Look-and-Feel."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/jolokia/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Libraries",
+    "translation": "库"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jolokia/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Jolokia is a JMX-HTTP bridge giving an alternative to JSR-160 connectors. It is an agent based approach with support for many platforms. In addition to basic JMX operations it enhances JMX remoting with unique features like bulk requests and fine grained security policies.",
+    "translation": "Jolokia 是一个 JMX-HTTP 桥接，为 JSR-160 连接器提供了一种替代方案。它采用基于代理的方法，支持多种平台。除基本的 JMX 操作外，它还通过批量请求和细粒度安全策略等独特功能增强了 JMX 远程处理。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jolokia/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Jolokia",
+    "translation": "Jolokia"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jolokia/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Jolokia is remote JMX with JSON over HTTP",
+    "translation": "Jolokia 是基于 HTTP 上 JSON 的远程 JMX"
+  }
+]

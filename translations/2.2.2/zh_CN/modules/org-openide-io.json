@@ -1,0 +1,32 @@
+[
+  {
+    "bundle": "org/openide/io/Bundle.properties",
+    "key": "LBL_STDOUT",
+    "source": "Standard output",
+    "translation": "标准输出"
+  },
+  {
+    "bundle": "org/openide/io/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础设施"
+  },
+  {
+    "bundle": "org/openide/io/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Contains classes from org.openide.windows.* relating to creating output tabs, displaying output, and hyperlinking it.",
+    "translation": "包含 org.openide.windows.* 中与创建输出标签页、显示输出以及为其添加超链接相关的类。"
+  },
+  {
+    "bundle": "org/openide/io/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "I/O APIs - Swing",
+    "translation": "I/O API - Swing"
+  },
+  {
+    "bundle": "org/openide/io/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Open APIs relating to displaying output.",
+    "translation": "与显示输出相关的开放 API。"
+  }
+]

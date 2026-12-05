@@ -1,0 +1,128 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "ConfigurePlugins",
+    "source": "Configure Plugins",
+    "translation": "プラグインの構成"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "InstallPluginHint",
+    "source": "To install a JConsole plugin, click the Configure Plugins button and provide full path to the plugin file/directory.",
+    "translation": "JConsole プラグインをインストールするには、プラグインの構成ボタンをクリックし、プラグインファイルまたはディレクトリへのフルパスを指定してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "JConsole_Plugins",
+    "source": "JConsole Plugins",
+    "translation": "JConsole プラグイン"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "JMX_Not_Available",
+    "source": "Data not available because JMX connection to the JMX agent could not be established.",
+    "translation": "JMX エージェントへの JMX 接続を確立できなかったため、データを利用できません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "NoPluginInstalled",
+    "source": "No JConsole plugin installed.",
+    "translation": "JConsole プラグインがインストールされていません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "ツール"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "A plugin to enable using custom JConsole plugins in VisualVM. Use \"Tools | Options | JConsole Plugins\" to manage the JConsole plugins.",
+    "translation": "VisualVM でカスタム JConsole プラグインを使用できるようにするプラグインです。JConsole プラグインを管理するには、「ツール | オプション | JConsole プラグイン」を使用します。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-JConsole",
+    "translation": "VisualVM-JConsole"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "JConsole Plugins Container",
+    "translation": "JConsole プラグインコンテナ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "BTN_Add",
+    "source": "&Add JAR/Folder",
+    "translation": "JAR/フォルダーを追加(&A)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "BTN_MoveDown",
+    "source": "Move &Down",
+    "translation": "下へ移動(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "BTN_MoveUp",
+    "source": "Move &Up",
+    "translation": "上へ移動(&U)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "BTN_Remove",
+    "source": "&Remove",
+    "translation": "削除(&R)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "CAP_PluginsContainer",
+    "source": "JConsole Plugins Container",
+    "translation": "JConsole プラグインコンテナ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "FIL_PluginFileFilterDescr",
+    "source": "JConsole plugin (*.jar or directory)",
+    "translation": "JConsole プラグイン (*.jar またはディレクトリ)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "LAB_PluginsPath",
+    "source": "P&lugins path:",
+    "translation": "プラグインパス(&L):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "LAB_PollingPeriod",
+    "source": "&Polling period:",
+    "translation": "ポーリング間隔(&P):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "LAB_PollingUnits",
+    "source": "sec.",
+    "translation": "秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "MSG_ReopenTab",
+    "source": "The application needs to be (re)opened for the changes to take effect.",
+    "translation": "変更を有効にするには、アプリケーションを (再度) 開く必要があります。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "OptionsCategory_Name_JConsole",
+    "source": "JConsole Plugins",
+    "translation": "JConsole プラグイン"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "OptionsCategory_Title_JConsole",
+    "source": "JConsole Plugins Settings",
+    "translation": "JConsole プラグイン設定"
+  }
+]

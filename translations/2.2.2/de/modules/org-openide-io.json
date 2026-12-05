@@ -1,0 +1,32 @@
+[
+  {
+    "bundle": "org/openide/io/Bundle.properties",
+    "key": "LBL_STDOUT",
+    "source": "Standard output",
+    "translation": "Standardausgabe"
+  },
+  {
+    "bundle": "org/openide/io/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/openide/io/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Contains classes from org.openide.windows.* relating to creating output tabs, displaying output, and hyperlinking it.",
+    "translation": "Enthält Klassen aus org.openide.windows.* zum Erstellen von Ausgaberegisterkarten, Anzeigen von Ausgaben und Verlinken derselben."
+  },
+  {
+    "bundle": "org/openide/io/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "I/O APIs - Swing",
+    "translation": "I/O-APIs - Swing"
+  },
+  {
+    "bundle": "org/openide/io/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Open APIs relating to displaying output.",
+    "translation": "Offene APIs zur Anzeige von Ausgaben."
+  }
+]

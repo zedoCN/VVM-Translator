@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/libs/asm/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Libraries",
+    "translation": "程式庫"
+  },
+  {
+    "bundle": "org/netbeans/libs/asm/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This module bundles OW2 ASM (bytecode manipulation library).",
+    "translation": "此模組隨附 OW2 ASM (位元組碼操作程式庫)。"
+  },
+  {
+    "bundle": "org/netbeans/libs/asm/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "OW2 ASM",
+    "translation": "OW2 ASM"
+  },
+  {
+    "bundle": "org/netbeans/libs/asm/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Bundles OW2 ASM (bytecode manipulation)",
+    "translation": "隨附 OW2 ASM (位元組碼操作)"
+  }
+]

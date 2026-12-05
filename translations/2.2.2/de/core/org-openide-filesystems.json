@@ -1,0 +1,290 @@
+[
+  {
+    "bundle": "org/netbeans/modules/openide/filesystems/declmime/Bundle.properties",
+    "key": "Invalid_XML_document",
+    "source": "Invalid XML document:",
+    "translation": "Ungültiges XML-Dokument:"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/filesystems/declmime/Bundle.properties",
+    "key": "W-003",
+    "source": "Warning: XML parser does not support lexical-handler feature.",
+    "translation": "Warnung: Der XML-Parser unterstützt das Lexical-Handler-Feature nicht."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "CTL_MultiFileSystem",
+    "source": "Multi-Filesystem",
+    "translation": "Multi-Dateisystem"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_ApplicationCreateError",
+    "source": "File {1} cannot be found in folder {0}.",
+    "translation": "Datei {1} kann im Ordner {0} nicht gefunden werden."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_ApplicationCreateErrorMulti",
+    "source": "File {1} cannot be found in folder {0} (FileSystem {2}, FileObject {3}).",
+    "translation": "Datei {1} kann im Ordner {0} nicht gefunden werden (Dateisystem {2}, FileObject {3})."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotCreateD",
+    "source": "Cannot create file {2}.{3} in folder {0} on filesystem {1}.",
+    "translation": "Datei {2}.{3} kann im Ordner {0} auf Dateisystem {1} nicht erstellt werden."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotCreateF",
+    "source": "Cannot create folder {0} in {1} ({2}).",
+    "translation": "Ordner {0} kann in {1} ({2}) nicht erstellt werden."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotDelete",
+    "source": "Cannot delete file {0} in {1}.",
+    "translation": "Datei {0} in {1} kann nicht gelöscht werden."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotDeleteRoot",
+    "source": "Cannot delete root of filesystem {0}.",
+    "translation": "Das Stammverzeichnis des Dateisystems {0} kann nicht gelöscht werden."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotLock",
+    "source": "{2} is read-only.",
+    "translation": "{2} ist schreibgeschützt."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotLock_JAR",
+    "source": "{0} is read-only because it is inside {1}.",
+    "translation": "{0} ist schreibgeschützt, da es sich in {1} befindet."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotRename",
+    "source": "Cannot rename file {0} in {1} to {2}. New file exists: {3}. Rename result: {4}.",
+    "translation": "Datei {0} in {1} kann nicht in {2} umbenannt werden. Die neue Datei existiert bereits: {3}. Umbenennungsergebnis: {4}."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotRenameFromTo",
+    "source": "Cannot rename file {0} to {2} on {1}",
+    "translation": "Datei {0} kann auf {1} nicht in {2} umbenannt werden"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotRenameRoot",
+    "source": "Cannot rename root of filesystem {0}.",
+    "translation": "Das Stammverzeichnis des Dateisystems {0} kann nicht umbenannt werden."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_Cannot_modify",
+    "source": "Cannot modify filesystem.attributes file:",
+    "translation": "Die Datei filesystem.attributes kann nicht geändert werden:"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CanntRead",
+    "source": "Cannot read from file {0}.",
+    "translation": "Aus Datei {0} kann nicht gelesen werden."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CopyChild",
+    "source": "Can't perform the copy as {0} is child of {1}.",
+    "translation": "Der Kopiervorgang kann nicht ausgeführt werden, da {0} ein untergeordnetes Element von {1} ist."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_DataAlreadyExist",
+    "source": "File {0} already exists in filesystem {1} ({2}).",
+    "translation": "Datei {0} existiert bereits im Dateisystem {1} ({2})."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_DefAttrReadErr",
+    "source": "Cannot read DefaultAttributes.",
+    "translation": "DefaultAttributes kann nicht gelesen werden."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FSisRO",
+    "source": "Filesystem {0} is read-only.",
+    "translation": "Dateisystem {0} ist schreibgeschützt."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FileNotExists",
+    "source": "File {0} does not exist.",
+    "translation": "Datei {0} existiert nicht."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FileOutsideModified",
+    "source": "File {0} not found. Another application may have moved the file or changed the name.",
+    "translation": "Datei {0} nicht gefunden. Eine andere Anwendung hat die Datei möglicherweise verschoben oder umbenannt."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FisRO",
+    "source": "File {0} in {1} is read-only.",
+    "translation": "Datei {0} in {1} ist schreibgeschützt."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FoNotFolder",
+    "source": "Cannot create file {0} because {1} on filesystem {2} is not a folder.",
+    "translation": "Datei {0} kann nicht erstellt werden, da {1} auf Dateisystem {2} kein Ordner ist."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FolderAlreadyExist",
+    "source": "Folder {0} already exists in {1} ({2}).",
+    "translation": "Ordner {0} existiert bereits in {1} ({2})."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FolderCopy",
+    "source": "Folder copying not supported.",
+    "translation": "Das Kopieren von Ordnern wird nicht unterstützt."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_InvalidLock",
+    "source": "Invalid lock [{0}] for file {1} in {2} with current lock [{3}].",
+    "translation": "Ungültige Sperre [{0}] für Datei {1} in {2} mit aktueller Sperre [{3}]."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_MoveChild",
+    "source": "Can't perform the copy as {0} is child of {1}.",
+    "translation": "Der Kopiervorgang kann nicht ausgeführt werden, da {0} ein untergeordnetes Element von {1} ist."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_NotValidFile",
+    "source": "Error in file {0}.",
+    "translation": "Fehler in Datei {0}."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_NotValidJarFile2",
+    "source": "Error in JAR file {1}: {0}",
+    "translation": "Fehler in JAR-Datei {1}: {0}"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_OperateChild",
+    "source": "Can't perform the operation as {0} is child of {1}.",
+    "translation": "Der Vorgang kann nicht ausgeführt werden, da {0} ein untergeordnetes Element von {1} ist."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_RootNotExist",
+    "source": "Root {0} does not exist.",
+    "translation": "Stammverzeichnis {0} existiert nicht."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_SlashNotAllowed",
+    "source": "Slash in folder name \"{0}\" not allowed.",
+    "translation": "Schrägstrich im Ordnernamen \"{0}\" nicht zulässig."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_UnreachableCode",
+    "source": "Internal error: unreachable code.",
+    "translation": "Interner Fehler: Unerreichbarer Code."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "JAR_UnknownJar",
+    "source": "Unknown JAR",
+    "translation": "Unbekanntes JAR"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "LAB_FileSystemInvalid",
+    "source": "Invalid {0}",
+    "translation": "Ungültiges {0}"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "LBL_file_in_filesystem",
+    "source": "{0} in {1}",
+    "translation": "{0} in {1}"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "MSG_CACHED_INPUT_STREAM",
+    "source": "Opening stream for {0}",
+    "translation": "Stream für {0} wird geöffnet"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Allows access to file like resources in a way independent on actual OS files. Supports notification of changes on disk.",
+    "translation": "Ermöglicht den Zugriff auf dateiähnliche Ressourcen unabhängig von den tatsächlichen Dateien des Betriebssystems. Unterstützt die Benachrichtigung über Änderungen auf dem Datenträger."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "File System API",
+    "translation": "Dateisystem-API"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Virtual File System API.",
+    "translation": "Virtuelle Dateisystem-API."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "XML_DuplElement",
+    "source": "Duplicated FileObject:",
+    "translation": "Doppeltes FileObject:"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "XML_InaccurateParam",
+    "source": "Inaccurate number of parameters",
+    "translation": "Ungenaue Anzahl von Parametern"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "XML_MisssingAttr",
+    "source": "Attribute \"name\" is missing",
+    "translation": "Attribut \"name\" fehlt"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "XML_NotValidXMLFileSystem",
+    "source": "Invalid XML FileSystem.",
+    "translation": "Ungültiges XML-Dateisystem."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "XML_RootInvalid",
+    "source": "FileSystem element must be the root element.",
+    "translation": "Das FileSystem-Element muss das Stammelement sein."
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "XML_UnknownElement",
+    "source": "Unknown element.",
+    "translation": "Unbekanntes Element."
+  }
+]

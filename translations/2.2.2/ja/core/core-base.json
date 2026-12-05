@@ -1,0 +1,38 @@
+[
+  {
+    "bundle": "org/netbeans/core/startup/base/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/base/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Startup Base",
+    "translation": "起動ベース"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/base/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "NetBeans startup commons",
+    "translation": "NetBeans 起動共通部"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/layers/Bundle.properties",
+    "key": "CTL_SystemFileSystem",
+    "source": "Default System",
+    "translation": "デフォルトシステム"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/layers/Bundle.properties",
+    "key": "INSTANCE_FILES",
+    "source": "Instance Files",
+    "translation": "インスタンスファイル"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/layers/Bundle.properties",
+    "key": "LOG_FILE_EVENT",
+    "source": "File event {0}, file {1}",
+    "translation": "ファイルイベント {0}、ファイル {1}"
+  }
+]

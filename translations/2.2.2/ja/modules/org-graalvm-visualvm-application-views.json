@@ -1,0 +1,530 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "FORMAT_hms",
+    "source": "{0} hrs {1} min {2} sec",
+    "translation": "{0} 時間 {1} 分 {2} 秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "FORMAT_ms",
+    "source": "{0} min {1} sec",
+    "translation": "{0} 分 {1} 秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_All_Threads_Bytes",
+    "source": "Allocated Bytes",
+    "translation": "割り当て済みバイト数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Classes",
+    "source": "Classes",
+    "translation": "クラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Cpu",
+    "source": "CPU",
+    "translation": "CPU"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Cpu_Usage",
+    "source": "CPU usage",
+    "translation": "CPU 使用率"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Daemon_threads",
+    "source": "Daemon",
+    "translation": "デーモン"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Daemon_threads_leg",
+    "source": "Daemon threads",
+    "translation": "デーモンスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Gc_Usage",
+    "source": "GC activity",
+    "translation": "GC アクティビティ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Heap",
+    "source": "Heap",
+    "translation": "ヒープ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Heap_Dump",
+    "source": "Heap Dump",
+    "translation": "ヒープダンプ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Heap_size",
+    "source": "Size",
+    "translation": "サイズ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Heap_size_leg",
+    "source": "{0} size",
+    "translation": "{0} サイズ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Live_threads",
+    "source": "Live",
+    "translation": "稼働中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Live_threads_leg",
+    "source": "Live threads",
+    "translation": "稼働中のスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Live_threads_peak",
+    "source": "Live peak",
+    "translation": "稼働中ピーク"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Max_Heap",
+    "source": "Max",
+    "translation": "最大"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Max_PermGen_size",
+    "source": "Max",
+    "translation": "最大"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Memory",
+    "source": "Memory",
+    "translation": "メモリ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Monitor",
+    "source": "Monitor",
+    "translation": "モニター"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Mounted_virtual_thread_count",
+    "source": "Mounted VT count",
+    "translation": "マウント済み VT 数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Mounted_virtual_thread_count_leg",
+    "source": "Mounted VT count",
+    "translation": "マウント済み VT 数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Parallelism",
+    "source": "Parallelism",
+    "translation": "並列度"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Perform_GC",
+    "source": "Perform GC",
+    "translation": "GC を実行"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_PermGen",
+    "source": "PermGen",
+    "translation": "PermGen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_PermGen_size",
+    "source": "Size",
+    "translation": "サイズ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_PermGen_size_leg",
+    "source": "{0} size",
+    "translation": "{0} サイズ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Pool_size",
+    "source": "Pool size",
+    "translation": "プールサイズ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Queued_virtual_thread_count",
+    "source": "Queued VT count",
+    "translation": "キュー内 VT 数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Queued_virtual_thread_count_leg",
+    "source": "Queued VT count",
+    "translation": "キュー内 VT 数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Shared_loaded_classes",
+    "source": "Shared loaded",
+    "translation": "共有ロード済み"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Shared_loaded_classes_leg",
+    "source": "Shared loaded classes",
+    "translation": "共有ロード済みクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Shared_unloaded_classes",
+    "source": "Shared unloaded",
+    "translation": "共有アンロード済み"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Started_threads_total",
+    "source": "Total started",
+    "translation": "起動済み合計"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Threads",
+    "source": "Threads",
+    "translation": "スレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Total_Threads_Allocated_Bytes",
+    "source": "Total Allocated Bytes",
+    "translation": "合計割り当てバイト数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Total_Threads_Bytes",
+    "source": "Total Allocated Bytes / sec",
+    "translation": "合計割り当てバイト数 / 秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Total_Threads_Bytes_leg",
+    "source": "Total Threads Allocated Bytes per Second",
+    "translation": "スレッドあたりの合計割り当てバイト数 (毎秒)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Total_loaded_classes",
+    "source": "Total loaded",
+    "translation": "合計ロード済み"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Total_loaded_classes_leg",
+    "source": "Total loaded classes",
+    "translation": "合計ロード済みクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Total_unloaded_classes",
+    "source": "Total unloaded",
+    "translation": "合計アンロード済み"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Unknown",
+    "source": "&lt;unknown&gt;",
+    "translation": "&lt;不明&gt;"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Uptime",
+    "source": "<nobr><b>Uptime:</b> {0}</nobr>",
+    "translation": "<nobr><b>稼働時間:</b> {0}</nobr>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Used_PermGen",
+    "source": "Used",
+    "translation": "使用中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Used_PermGen_leg",
+    "source": "Used {0}",
+    "translation": "使用中の {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Used_heap",
+    "source": "Used",
+    "translation": "使用中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Used_heap_leg",
+    "source": "Used {0}",
+    "translation": "使用中の {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Virtual_Threads",
+    "source": "Virtual Threads",
+    "translation": "仮想スレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "TXT_Perform_GC_failed",
+    "source": "Perform GC action failed.\n{0}",
+    "translation": "GC の実行アクションに失敗しました。\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Arguments",
+    "source": "Arguments",
+    "translation": "引数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Details",
+    "source": "Details",
+    "translation": "詳細"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Heap_dump_on_OOME",
+    "source": "Heap dump on OOME",
+    "translation": "OOME 時のヒープダンプ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Host",
+    "source": "Host",
+    "translation": "ホスト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_JVM",
+    "source": "JVM",
+    "translation": "JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_JVM_Flags",
+    "source": "JVM Flags",
+    "translation": "JVM フラグ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_JVM_arguments",
+    "source": "JVM arguments",
+    "translation": "JVM 引数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Java",
+    "source": "Java",
+    "translation": "Java"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Java_Home",
+    "source": "Java Home",
+    "translation": "Java ホーム"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Java_Vendor",
+    "source": "vendor",
+    "translation": "ベンダー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Java_Version",
+    "source": "version",
+    "translation": "バージョン"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Main_class",
+    "source": "Main class",
+    "translation": "メインクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Overview",
+    "source": "Overview",
+    "translation": "概要"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_PID",
+    "source": "PID",
+    "translation": "PID"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Saved_data",
+    "source": "Saved data",
+    "translation": "保存データ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_System_properties",
+    "source": "System properties",
+    "translation": "システムプロパティ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_disabled",
+    "source": "disabled",
+    "translation": "無効"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_enabled",
+    "source": "enabled",
+    "translation": "有効"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_none",
+    "source": "&lt;none&gt;",
+    "translation": "&lt;なし&gt;"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_unknown",
+    "source": "&lt;unknown&gt;",
+    "translation": "&lt;不明&gt;"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Application Views",
+    "translation": "VisualVM-アプリケーションビュー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "Deadlock_Alert_Text",
+    "source": "<b>Deadlock detected!</b><br>Take a thread dump to get more info.",
+    "translation": "<b>デッドロックが検出されました!</b><br>詳細情報を取得するにはスレッドダンプを取得してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "LBL_Daemon_threads",
+    "source": "Daemon threads",
+    "translation": "デーモンスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "LBL_Details",
+    "source": "Details",
+    "translation": "詳細"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "LBL_Live_threads",
+    "source": "Live threads",
+    "translation": "ライブスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "LBL_Table",
+    "source": "Table",
+    "translation": "表"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "LBL_Thread_Dump",
+    "source": "Thread Dump",
+    "translation": "スレッドダンプ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "LBL_Threads",
+    "source": "Threads",
+    "translation": "スレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "LBL_Threads_visualization",
+    "source": "Threads visualization",
+    "translation": "スレッドの視覚化"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "LBL_Timeline",
+    "source": "Timeline",
+    "translation": "タイムライン"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "ThreadsFeatureUI_filterAll",
+    "source": "All Threads",
+    "translation": "すべてのスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "ThreadsFeatureUI_filterFinished",
+    "source": "Finished Threads",
+    "translation": "終了したスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "ThreadsFeatureUI_filterLive",
+    "source": "Live Threads",
+    "translation": "ライブスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "ThreadsFeatureUI_filterSelected",
+    "source": "Selected Threads",
+    "translation": "選択したスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "ThreadsFeatureUI_noThreadsMsg",
+    "source": "<html><b>No threads are currently selected.</b><br><br>Use the Selected column or invoke Select thread action to select threads.</html>",
+    "translation": "<html><b>現在選択されているスレッドはありません。</b><br><br>「選択」列を使用するか、「スレッドを選択」アクションを呼び出してスレッドを選択してください。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "ThreadsFeatureUI_show",
+    "source": "Show:",
+    "translation": "表示:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "ThreadsFeatureUI_threadsFilter",
+    "source": "Threads filter",
+    "translation": "スレッドフィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "ThreadsFeatureUI_timeline",
+    "source": "Timeline:",
+    "translation": "タイムライン:"
+  }
+]

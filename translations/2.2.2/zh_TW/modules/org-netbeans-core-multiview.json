@@ -1,0 +1,158 @@
+[
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "CTL_EditorsAction",
+    "source": "&Editors",
+    "translation": "編輯器(&E)"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "CTL_EmptyViewName",
+    "source": "Empty",
+    "translation": "空白"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "CTL_SplitAction",
+    "source": "&Split",
+    "translation": "分割(&S)"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "CTL_SplitDocumentAction",
+    "source": "&Split Document",
+    "translation": "分割文件(&S)"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "ERR_EmptyView",
+    "source": "Cannot find registrations for mime type \"{0}\".  Consider usage of @MultiViewElement.Registration!",
+    "translation": "找不到 MIME 類型「{0}」的註冊項目。請考慮使用 @MultiViewElement.Registration！"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "EditorsAction.source",
+    "source": "&Source",
+    "translation": "原始碼(&S)"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "GetLeftEditorAction.name",
+    "source": "Editors - Iterate left",
+    "translation": "編輯器 - 向左切換"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "GetRightEditorAction.name",
+    "source": "Editors - Iterate right",
+    "translation": "編輯器 - 向右切換"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "Hint_SplitView",
+    "source": "Drag me to split this window horizontally or vertically.",
+    "translation": "拖曳我以水平或垂直分割此視窗。"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "LBL_ClearAllSplitsDialogMessage",
+    "source": "Do you really want to clear the split?",
+    "translation": "您確定要清除分割嗎？"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "LBL_ClearAllSplitsDialogTitle",
+    "source": "Clear Split",
+    "translation": "清除分割"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "LBL_ClearSplitAction",
+    "source": "&Clear",
+    "translation": "清除(&C)"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "LBL_SplitDocumentActionHorizontal",
+    "source": "&Horizontally",
+    "translation": "水平(&H)"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "LBL_SplitDocumentActionVertical",
+    "source": "&Vertically",
+    "translation": "垂直(&V)"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "LBL_ValueClearSplit",
+    "source": "clearSplit",
+    "translation": "clearSplit"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "LBL_ValueSplitHorizontal",
+    "source": "Split horizontally",
+    "translation": "水平分割"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "LBL_ValueSplitVertical",
+    "source": "Split vertically",
+    "translation": "垂直分割"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "TabButton.tool_tip",
+    "source": "{0} View",
+    "translation": "{0} 檢視"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "MultiView Windows framework and APIs",
+    "translation": "MultiView Windows 架構與 API"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "MultiView Windows",
+    "translation": "MultiView Windows"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "MultiView Windows framework and APIs",
+    "translation": "MultiView Windows 架構與 API"
+  },
+  {
+    "bundle": "org/netbeans/core/spi/multiview/Bundle.properties",
+    "key": "CTL_Discard",
+    "source": "&Discard",
+    "translation": "捨棄(&D)"
+  },
+  {
+    "bundle": "org/netbeans/core/spi/multiview/Bundle.properties",
+    "key": "CTL_Save",
+    "source": "Save",
+    "translation": "儲存"
+  },
+  {
+    "bundle": "org/netbeans/core/spi/multiview/text/Bundle.properties",
+    "key": "MSG_SaveModified",
+    "source": "File {0} is modified. Save?",
+    "translation": "檔案 {0} 已修改。要儲存嗎？"
+  },
+  {
+    "bundle": "org/netbeans/core/spi/multiview/text/Bundle.properties",
+    "key": "MSG_SaveModified_no_name",
+    "source": "File is modified. Save?",
+    "translation": "檔案已修改。要儲存嗎？"
+  }
+]

@@ -1,0 +1,20 @@
+[
+  {
+    "bundle": "org/openide/util/lookup/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Many APIs in NetBeans use Lookup as an observable collection of services. The default lookup is the global service registry; selections, project capabilities, and more are also modeled as Lookup instances.",
+    "translation": "Viele APIs in NetBeans verwenden Lookup als beobachtbare Sammlung von Diensten. Das Standard-Lookup ist die globale Dienstregistrierung; Auswahlen, Projektfunktionen und mehr werden ebenfalls als Lookup-Instanzen modelliert."
+  },
+  {
+    "bundle": "org/openide/util/lookup/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Lookup API",
+    "translation": "Lookup-API"
+  },
+  {
+    "bundle": "org/openide/util/lookup/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Generic service discovery mechanism used throughout NetBeans.",
+    "translation": "Generischer Dienstfindungsmechanismus, der in ganz NetBeans verwendet wird."
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "ACT_DisplayName",
+    "source": "&Display Name",
+    "translation": "表示名(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "ACT_SortCoreDumps",
+    "source": "Sort &Core Dumps By",
+    "translation": "コアダンプの並べ替え(&C)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "ACT_TimeAdded",
+    "source": "&Time Added",
+    "translation": "追加日時(&T)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "DESCR_CoreDump",
+    "source": "Core dump.",
+    "translation": "コアダンプ。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "LBL_Save_Core_Dump_As",
+    "source": "Save Core Dump As",
+    "translation": "コアダンプを名前を付けて保存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "LBL_VM_Coredumps",
+    "source": "VM Coredumps",
+    "translation": "VM コアダンプ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-CoreDump",
+    "translation": "VisualVM-CoreDump"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Add_VM_Coredump",
+    "source": "Add VM C&oredump...",
+    "translation": "VM コアダンプを追加(&O)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Arguments",
+    "source": "Arguments",
+    "translation": "引数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Browse",
+    "source": "&Browse...",
+    "translation": "参照(&B)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Browse1",
+    "source": "B&rowse...",
+    "translation": "参照(&R)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Core_Dumps",
+    "source": "Core Dumps",
+    "translation": "コアダンプ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Delete_source_file",
+    "source": "&Delete source file",
+    "translation": "ソースファイルを削除(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Details",
+    "source": "Details",
+    "translation": "詳細"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Display_name",
+    "source": "Display &name:",
+    "translation": "表示名(&N):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Inspecting_core_dump",
+    "source": "Inspecting core dump",
+    "translation": "コアダンプを検査中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_JDK_home",
+    "source": "&JDK home:",
+    "translation": "JDK ホーム(&J):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_JVM",
+    "source": "JVM",
+    "translation": "JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_JVM_Flags",
+    "source": "JVM Flags",
+    "translation": "JVM フラグ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_JVM_arguments",
+    "source": "JVM arguments",
+    "translation": "JVM 引数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Java",
+    "source": "Java",
+    "translation": "Java"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Java_Home",
+    "source": "Java Home",
+    "translation": "Java ホーム"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Java_Vendor",
+    "source": "vendor",
+    "translation": "ベンダー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Java_Version",
+    "source": "version",
+    "translation": "バージョン"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Main_class",
+    "source": "Main class",
+    "translation": "メインクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_OK",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Overview",
+    "source": "Overview",
+    "translation": "概要"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Saved_data",
+    "source": "Saved data",
+    "translation": "保存データ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Select_JDK_Home",
+    "source": "Select JDK Home",
+    "translation": "JDK ホームを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Select_VM_Coredump",
+    "source": "Select VM Coredump",
+    "translation": "VM コアダンプを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_System_properties",
+    "source": "System properties",
+    "translation": "システムプロパティ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_VM_Coredump_file",
+    "source": "VM &Coredump file:",
+    "translation": "VM コアダンプファイル(&C):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_none",
+    "source": "&lt;none&gt;",
+    "translation": "&lt;なし&gt;"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "MSG_Adding",
+    "source": "Adding {0}...",
+    "translation": "{0} を追加しています..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "MSG_CoreDump_Failed",
+    "source": "<b>Failed to read the VM coredump file.</b><br><br>Check the VisualVM logfile ({0}).",
+    "translation": "<b>VM コアダンプファイルの読み取りに失敗しました。</b><br><br>VisualVM ログファイル ({0}) を確認してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "MSG_Core_dump_already_added",
+    "source": "<html>Core dump {0} already added as {1}</html>",
+    "translation": "<html>コアダンプ {0} は {1} としてすでに追加されています</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "MSG_Unresolved_CoreDumps",
+    "source": "<html><b>These core dumps could not be found:</b><br>Do you want to load them on next VisualVM session?<br><br></html>",
+    "translation": "<html><b>次のコアダンプが見つかりませんでした:</b><br>次回の VisualVM セッションで読み込みますか？<br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "MSG_not_valid_core_dump",
+    "source": "{0} is not a valid core dump!",
+    "translation": "{0} は有効なコアダンプではありません！"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "Title_Add_VM_Coredump",
+    "source": "Add VM Coredump",
+    "translation": "VM コアダンプを追加"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "Title_Unresolved_CoreDumps",
+    "source": "Could Not Load Core Dump",
+    "translation": "コアダンプを読み込めませんでした"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "ToolTip_Add_VM_Coredump",
+    "source": "Add VM Coredump",
+    "translation": "VM コアダンプを追加"
+  }
+]

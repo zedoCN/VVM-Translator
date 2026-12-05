@@ -1,0 +1,596 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "BTN_Browse",
+    "source": "&Browse",
+    "translation": "浏览(&B)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "BTN_ManageCalibration",
+    "source": "&Manage",
+    "translation": "管理(&M)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "BTN_Ok",
+    "source": "OK",
+    "translation": "确定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "CAPTION_Calibration",
+    "source": "VisualVM Calibration",
+    "translation": "VisualVM 校准"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "CAP_Calibrate_java",
+    "source": "Calibrate Java",
+    "translation": "校准 Java"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "CAP_SectionName",
+    "source": "Profiler Calibration",
+    "translation": "性能分析器校准"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "CAP_Select_java_binary",
+    "source": "Select Java Binary",
+    "translation": "选择 Java 二进制文件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "CAP_Warning",
+    "source": "Warning",
+    "translation": "警告"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "DESCR_Profile",
+    "source": "Profile",
+    "translation": "性能分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "DESCR_Profiler_Snapshot",
+    "source": "Profiler Snapshot",
+    "translation": "性能分析器快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "HINT_RunCalibrationAction",
+    "source": "Manage Calibration Data",
+    "translation": "管理校准数据"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "JDBCLivePanel_SqlQueryCaption",
+    "source": "SQL Query Viewer",
+    "translation": "SQL 查询查看器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "JDBCLivePanel_SqlQueryLabel",
+    "source": "SQL Query:",
+    "translation": "SQL 查询："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Calibrate",
+    "source": "&Calibrate",
+    "translation": "校准(&C)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Cpu",
+    "source": "CPU",
+    "translation": "CPU"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Cpu_settings",
+    "source": "CPU settings",
+    "translation": "CPU 设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_JDBC",
+    "source": "JDBC",
+    "translation": "JDBC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_JDBC_settings",
+    "source": "JDBC settings",
+    "translation": "JDBC 设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_JavaPlatform",
+    "source": "Java Platform",
+    "translation": "Java 平台"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_JavaPlatforms",
+    "source": "Java &Platforms...",
+    "translation": "Java 平台(&P)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_JavaPlatformsForProfiling",
+    "source": "&Java platforms supported for profiling:",
+    "translation": "支持性能分析的 Java 平台(&J)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Java_file_filter",
+    "source": "Java Binary ({0})",
+    "translation": "Java 二进制文件 ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_LastCalibrated",
+    "source": "Last Calibrated",
+    "translation": "上次校准时间"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Locks",
+    "source": "Locks",
+    "translation": "锁"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Locks_settings",
+    "source": "Locks settings",
+    "translation": "锁设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_ManageCalibration",
+    "source": "Manage calibration data:",
+    "translation": "管理校准数据："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Memory",
+    "source": "Memory",
+    "translation": "内存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Memory_settings",
+    "source": "Memory settings",
+    "translation": "内存设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_NotCalibrated",
+    "source": "Not calibrated",
+    "translation": "未校准"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Profile",
+    "source": "Profile:",
+    "translation": "性能分析："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Profiler",
+    "source": "Profiler",
+    "translation": "性能分析器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Profiling_results",
+    "source": "Profiling results",
+    "translation": "性能分析结果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Sample",
+    "source": "Sample:",
+    "translation": "采样："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Settings",
+    "source": "Settings",
+    "translation": "设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Snapshot",
+    "source": "Snapshot",
+    "translation": "快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Status",
+    "source": "Status:",
+    "translation": "状态："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Stop",
+    "source": "Stop",
+    "translation": "停止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LocksFeatureUI_aggregationByMonitors",
+    "source": "Monitors",
+    "translation": "监视器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LocksFeatureUI_aggregationByThreads",
+    "source": "Threads",
+    "translation": "线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LocksFeatureUI_aggregationHint",
+    "source": "Results aggregation",
+    "translation": "结果聚合"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LocksFeatureUI_show",
+    "source": "View by:",
+    "translation": "查看方式："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Calibration",
+    "source": "<html><b>Calibration will be performed.</b><br><br>Profiler will perform initial JDK calibration. Please make sure that other applications<br>are not placing a noticeable load on your machine at this time and click the OK button.<br><br></html>",
+    "translation": "<html><b>将执行校准。</b><br><br>性能分析器将执行初始 JDK 校准。请确保此时其他应用程序<br>没有对您的机器造成明显负载，然后单击“确定”按钮。<br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_CalibrationFailed",
+    "source": "Calibration failed.\nPlease check your setup and run the calibration again.",
+    "translation": "校准失败。\n请检查您的设置并重新运行校准。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_CalibrationOnAttach",
+    "source": "Profiling session is currently in progress\nDo you want to detach from the target application and perform the calibration?",
+    "translation": "性能分析会话当前正在进行中\n是否要从目标应用程序分离并执行校准？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_CalibrationOnProfile",
+    "source": "Profiling session is currently in progress.\nDo you want to stop the current session and perform the calibration?",
+    "translation": "性能分析会话当前正在进行中。\n是否要停止当前会话并执行校准？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Calibration_required_arch",
+    "source": "The profiler will calibrate the Java platform to be used for profiling.<br>Please select {0} {1} binary:",
+    "translation": "性能分析器将校准用于性能分析的 Java 平台。<br>请选择 {0} {1} 二进制文件："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Calibration_required_noarch",
+    "source": "The profiler will calibrate the Java platform to be used for profiling.<br>Please select {0} binary:",
+    "translation": "性能分析器将校准用于性能分析的 Java 平台。<br>请选择 {0} 二进制文件："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Class_Sharing",
+    "source": "<b>WARNING!</b> Class sharing is enabled for this JVM. This can cause problems when profiling the application and eventually may crash it. Please see the VisualVM Troubleshooting Guide for more information and steps to fix the problem: {0}.",
+    "translation": "<b>警告！</b>此 JVM 已启用类共享。这可能会导致性能分析应用程序时出现问题，最终可能使其崩溃。有关更多信息和解决此问题的步骤，请参阅 VisualVM 故障排除指南：{0}。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Class_Sharing_Link",
+    "source": "<a href=\"https://visualvm.github.io/troubleshooting.html#xshare\">https://visualvm.github.io/troubleshooting.html#xshare</a>",
+    "translation": "<a href=\"https://visualvm.github.io/troubleshooting.html#xshare\">https://visualvm.github.io/troubleshooting.html#xshare</a>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Class_Sharing_Nolink",
+    "source": "<nobr>https://visualvm.github.io/troubleshooting.html#xshare</nobr>",
+    "translation": "<nobr>https://visualvm.github.io/troubleshooting.html#xshare</nobr>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Exclude_Java_Core_Classes",
+    "source": "Exclude Java Core Classes",
+    "translation": "排除 Java 核心类"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Incorrect_CPU_settings",
+    "source": "Provided CPU settings are invalid.",
+    "translation": "提供的 CPU 设置无效。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Incorrect_Memory_settings",
+    "source": "Provided Memory settings are invalid.",
+    "translation": "提供的内存设置无效。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Incorrect_java_binary_arch",
+    "source": "Selected binary is not {0} {1}.",
+    "translation": "所选二进制文件不是 {0} {1}。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Incorrect_java_binary_noarch",
+    "source": "Selected binary is not {0}.",
+    "translation": "所选二进制文件不是 {0}。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Profile",
+    "source": "&Profile",
+    "translation": "性能分析(&P)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Profiler_Snapshot",
+    "source": "Prof&iler Snapshot",
+    "translation": "性能分析器快照(&I)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Profiling_results",
+    "source": "Profiling results",
+    "translation": "性能分析结果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_StartedTooSoon",
+    "source": "<html><b>Profiled application started too soon.</b><br><br>Please terminate the profiled application and<br>restart it after closing this dialog.</html>",
+    "translation": "<html><b>被分析的应用启动过早。</b><br><br>请终止被分析的应用，<br>并在关闭此对话框后重新启动它。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_application_terminated",
+    "source": "application terminated",
+    "translation": "应用已终止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_calibration",
+    "source": "<html><br><b>Profiler calibration will be performed.</b><br><br>The profiler will perform initial calibration of the target Java platform.<br>You can manage the calibration data using {0} | Profiling.</html>",
+    "translation": "<html><br><b>将执行性能分析器校准。</b><br><br>性能分析器将对目标 Java 平台执行初始校准。<br>你可以通过 {0} | 性能分析 管理校准数据。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_calibration_progress",
+    "source": "calibration in progress...",
+    "translation": "正在校准..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_in_progress",
+    "source": "</a> in progress</nobr>",
+    "translation": "</a> 正在进行</nobr>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_inactive",
+    "source": "profiling inactive",
+    "translation": "性能分析未激活"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_of",
+    "source": "<nobr>profiling of <a href='#'>",
+    "translation": "<nobr>正在分析 <a href='#'>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_paused",
+    "source": "profiling paused",
+    "translation": "性能分析已暂停"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_running_classes_1",
+    "source": "profiling running ({0} classes instrumented)",
+    "translation": "性能分析运行中（已插桩 {0} 个类）"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_running_classes_2",
+    "source": "profiling running ({0} classes instrumented, tracking each 2nd object)",
+    "translation": "性能分析运行中（已插桩 {0} 个类，跟踪每第 2 个对象）"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_running_classes_3",
+    "source": "profiling running ({0} classes instrumented, tracking each 3rd object)",
+    "translation": "性能分析运行中（已插桩 {0} 个类，跟踪每第 3 个对象）"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_running_classes_N",
+    "source": "profiling running ({0} classes instrumented, tracking each {1}th object)",
+    "translation": "性能分析运行中（已插桩 {0} 个类，跟踪每第 {1} 个对象）"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_running_methods",
+    "source": "profiling running ({0} methods instrumented)",
+    "translation": "性能分析运行中（已插桩 {0} 个方法）"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_started",
+    "source": "profiling started",
+    "translation": "性能分析已启动"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_stopped",
+    "source": "profiling stopped",
+    "translation": "性能分析已停止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_refreshing",
+    "source": "refreshing...",
+    "translation": "正在刷新..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_liveResults",
+    "source": "Results:",
+    "translation": "结果："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_pauseResults",
+    "source": "Pause live results",
+    "translation": "暂停实时结果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_profilingData",
+    "source": "Collected data:",
+    "translation": "已收集的数据："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_resultsMode",
+    "source": "Results mode",
+    "translation": "结果模式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_selectedMethods",
+    "source": "Selected methods",
+    "translation": "所选方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_showAbsolute",
+    "source": "Show absolute values",
+    "translation": "显示绝对值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_showDeltas",
+    "source": "Show delta values",
+    "translation": "显示增量值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_snapshot",
+    "source": "Snapshot",
+    "translation": "快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_updateResults",
+    "source": "Update live results",
+    "translation": "更新实时结果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_view",
+    "source": "View:",
+    "translation": "视图："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_viewForward",
+    "source": "Forward calls",
+    "translation": "正向调用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_viewHotSpots",
+    "source": "Hot spots",
+    "translation": "热点"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_viewReverse",
+    "source": "Reverse calls",
+    "translation": "反向调用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "ObjectsFeatureUI_liveResults",
+    "source": "Results:",
+    "translation": "结果："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "ObjectsFeatureUI_pauseResults",
+    "source": "Pause live results",
+    "translation": "暂停实时结果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "ObjectsFeatureUI_profilingData",
+    "source": "Collected data:",
+    "translation": "已收集数据："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "ObjectsFeatureUI_showAbsolute",
+    "source": "Show absolute values",
+    "translation": "显示绝对值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "ObjectsFeatureUI_showDeltas",
+    "source": "Show delta values",
+    "translation": "显示差值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "ObjectsFeatureUI_snapshot",
+    "source": "Snapshot",
+    "translation": "快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "ObjectsFeatureUI_updateResults",
+    "source": "Update live results",
+    "translation": "更新实时结果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础架构"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Profiler",
+    "translation": "VisualVM-性能分析器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "STR_Externally_started_app",
+    "source": "externally started application",
+    "translation": "外部启动的应用程序"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "STR_Java_arch_name",
+    "source": "{0}bit",
+    "translation": "{0}位"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "STR_Java_platform_name",
+    "source": "Java {0}",
+    "translation": "Java {0}"
+  }
+]

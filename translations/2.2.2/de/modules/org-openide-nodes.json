@@ -1,0 +1,110 @@
+[
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "Button_close",
+    "source": "Close",
+    "translation": "Schließen"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "Button_down",
+    "source": "Move down",
+    "translation": "Nach unten verschieben"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "Button_up",
+    "source": "Move up",
+    "translation": "Nach oben verschieben"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "CTL_StandardHint",
+    "source": "Name of the object.",
+    "translation": "Name des Objekts."
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "CTL_StandardName",
+    "source": "Name",
+    "translation": "Name"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "Expert",
+    "source": "Expert",
+    "translation": "Experten"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "HINT_Expert",
+    "source": "Expert properties of this object.",
+    "translation": "Experteneigenschaften dieses Objekts."
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "HINT_Properties",
+    "source": "Properties of this object.",
+    "translation": "Eigenschaften dieses Objekts."
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "IndexedFlavor",
+    "source": "Copy Index",
+    "translation": "Index kopieren"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "LAB_listOrder",
+    "source": "Show these fields in this order:",
+    "translation": "Diese Felder in dieser Reihenfolge anzeigen:"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "LAB_order",
+    "source": "Change Order",
+    "translation": "Reihenfolge ändern"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "LBL_WAIT",
+    "source": "Please Wait...",
+    "translation": "Bitte warten..."
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "LBL_nodePasteFlavor",
+    "source": "Paste Node",
+    "translation": "Knoten einfügen"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provides abstraction over tree-like structures by defining Node - the generic extensible interface that can then be displayed by the Explorer API.",
+    "translation": "Stellt eine Abstraktion über baumartigen Strukturen bereit, indem Node definiert wird – die generische, erweiterbare Schnittstelle, die anschließend von der Explorer-API angezeigt werden kann."
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Nodes API",
+    "translation": "Nodes-API"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "API for defining generic tree-like structures.",
+    "translation": "API zur Definition generischer baumartiger Strukturen."
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "Properties",
+    "source": "Properties",
+    "translation": "Eigenschaften"
+  }
+]

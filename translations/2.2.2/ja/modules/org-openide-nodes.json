@@ -1,0 +1,110 @@
+[
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "Button_close",
+    "source": "Close",
+    "translation": "閉じる"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "Button_down",
+    "source": "Move down",
+    "translation": "下へ移動"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "Button_up",
+    "source": "Move up",
+    "translation": "上へ移動"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "CTL_StandardHint",
+    "source": "Name of the object.",
+    "translation": "オブジェクトの名前。"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "CTL_StandardName",
+    "source": "Name",
+    "translation": "名前"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "Expert",
+    "source": "Expert",
+    "translation": "詳細"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "HINT_Expert",
+    "source": "Expert properties of this object.",
+    "translation": "このオブジェクトの詳細プロパティ。"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "HINT_Properties",
+    "source": "Properties of this object.",
+    "translation": "このオブジェクトのプロパティ。"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "IndexedFlavor",
+    "source": "Copy Index",
+    "translation": "インデックスのコピー"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "LAB_listOrder",
+    "source": "Show these fields in this order:",
+    "translation": "これらのフィールドを次の順序で表示:"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "LAB_order",
+    "source": "Change Order",
+    "translation": "順序の変更"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "LBL_WAIT",
+    "source": "Please Wait...",
+    "translation": "お待ちください..."
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "LBL_nodePasteFlavor",
+    "source": "Paste Node",
+    "translation": "ノードの貼り付け"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provides abstraction over tree-like structures by defining Node - the generic extensible interface that can then be displayed by the Explorer API.",
+    "translation": "Node を定義することでツリー状構造の抽象化を提供します。Node は Explorer API で表示できる汎用の拡張可能インタフェースです。"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Nodes API",
+    "translation": "ノード API"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "API for defining generic tree-like structures.",
+    "translation": "汎用のツリー状構造を定義するための API。"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "Properties",
+    "source": "Properties",
+    "translation": "プロパティ"
+  }
+]

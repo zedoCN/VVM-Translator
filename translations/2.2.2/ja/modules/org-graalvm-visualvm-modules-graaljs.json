@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/graaljs/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Libraries",
+    "translation": "ライブラリー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/graaljs/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "A high performance implementation of the JavaScript programming language. Built on the GraalVM by Oracle Labs.",
+    "translation": "JavaScript プログラミング言語の高性能な実装です。Oracle Labs の GraalVM 上に構築されています。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/graaljs/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "GraalJS",
+    "translation": "GraalJS"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/graaljs/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "GraalVM implementation of JavaScript",
+    "translation": "JavaScript の GraalVM 実装"
+  }
+]

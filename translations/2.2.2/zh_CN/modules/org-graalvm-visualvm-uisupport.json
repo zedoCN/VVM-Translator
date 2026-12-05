@@ -1,0 +1,44 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/uisupport/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Libraries",
+    "translation": "库"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/uisupport/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-UISupport",
+    "translation": "VisualVM-UISupport"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/uisupport/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "This module provides UI components and services to be used in VisualVM tool and plugins",
+    "translation": "此模块提供用于 VisualVM 工具和插件的 UI 组件与服务"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/uisupport/Bundle.properties",
+    "key": "ProfilerTabbedPane_Close",
+    "source": "Close",
+    "translation": "关闭"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/uisupport/Bundle.properties",
+    "key": "ProfilerTabbedPane_CloseAll",
+    "source": "Close All",
+    "translation": "全部关闭"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/uisupport/Bundle.properties",
+    "key": "ProfilerTabbedPane_CloseOther",
+    "source": "Close Other",
+    "translation": "关闭其他"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/uisupport/Bundle.properties",
+    "key": "ProfilerTabbedPane_CloseOtherRight",
+    "source": "Close Other to the Right",
+    "translation": "关闭右侧其他"
+  }
+]

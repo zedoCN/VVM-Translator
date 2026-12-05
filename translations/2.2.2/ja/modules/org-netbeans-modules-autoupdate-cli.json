@@ -1,0 +1,230 @@
+[
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "ERR_AlreadyInstalled",
+    "source": "Module with code base {1} is already installed. Cannot install {0}",
+    "translation": "コードベース {1} のモジュールはすでにインストールされています。{0} をインストールできません"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "ERR_FileNotFound",
+    "source": "File {0} cannot be found",
+    "translation": "ファイル {0} が見つかりません"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "ERR_ModuleChanged",
+    "source": "No change applied to module {0}. The config file was:\n{1}\n",
+    "translation": "モジュール {0} に変更は適用されませんでした。構成ファイルは次のとおりです:\n{1}\n"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "ERR_ModuleNotFound",
+    "source": "Module with code base {0} not found",
+    "translation": "コードベース {0} のモジュールが見つかりません"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "ERR_NotModule",
+    "source": "File {0} does not seem to be a module",
+    "translation": "ファイル {0} はモジュールではないようです"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "ERR_TimeOut",
+    "source": "Time out while waiting for module {0} to be {1,choice,0#disabled|1#enabled}",
+    "translation": "モジュール {0} が {1,choice,0#無効|1#有効} になるのを待機中にタイムアウトしました"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_AlreadyPresent",
+    "source": "Module {0} is already installed.",
+    "translation": "モジュール {0} はすでにインストールされています。"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_CannotFindAnyPattern",
+    "source": "Cannot find any module matching {0}\n",
+    "translation": "{0} に一致するモジュールが見つかりません\n"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_CantCompileRegex",
+    "source": "Invalid regular expession ''{0}''",
+    "translation": "無効な正規表現 ''{0}'' です"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_DirectDisableModule",
+    "source": "Disable module immediately",
+    "translation": "モジュールをすぐに無効化"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_DisableModules",
+    "source": "Disable modules for specified codebase names",
+    "translation": "指定したコードベース名のモジュールを無効化"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Disabled",
+    "source": "Installed",
+    "translation": "インストール済み"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Download",
+    "source": "Downloading {0}",
+    "translation": "{0} をダウンロード中"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_EnableModules",
+    "source": "Enable modules for specified codebase names",
+    "translation": "指定したコードベース名のモジュールを有効化"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Enabled",
+    "source": "Enabled",
+    "translation": "有効"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_ExtraUC",
+    "source": "Add a extra Update Center (URL)",
+    "translation": "追加のアップデートセンター (URL) を追加"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_FoundButNotInstalled",
+    "source": "Found {0}, but not installed",
+    "translation": "{0} が見つかりましたが、インストールされていません"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_InstallModules",
+    "source": "Installs provided JAR files as modules",
+    "translation": "指定された JAR ファイルをモジュールとしてインストール"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Installing",
+    "source": "Installing {0}@{1}",
+    "translation": "{0}@{1} をインストール中"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_ListHeader_CodeName",
+    "source": "Code Name",
+    "translation": "コード名"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_ListHeader_State",
+    "source": "State",
+    "translation": "状態"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_ListHeader_Version",
+    "source": "Version",
+    "translation": "バージョン"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_ListModules",
+    "source": "Prints the list of all modules, their versions and enablement status",
+    "translation": "すべてのモジュール、そのバージョン、および有効化状態の一覧を出力"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_NoURL",
+    "source": "None extra Update Center (URL) specified.",
+    "translation": "追加のアップデートセンター (URL) は指定されていません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Refresh",
+    "source": "Refresh all catalogs",
+    "translation": "すべてのカタログを更新"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_RefreshingUpdateCenter",
+    "source": "Refreshing {0}",
+    "translation": "{0} を更新中"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Unknown",
+    "source": "Unknown state",
+    "translation": "不明な状態"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Update",
+    "source": "Will update {0}@{1} to version {2}",
+    "translation": "{0}@{1} をバージョン {2} に更新します"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_UpdateAll",
+    "source": "Updates all modules",
+    "translation": "すべてのモジュールを更新"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_UpdateAvailable",
+    "source": "Upgrade to {0}",
+    "translation": "{0} にアップグレード"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_UpdateModules",
+    "source": "Updates all or specified modules",
+    "translation": "すべてまたは指定したモジュールを更新"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_UpdateNoMatchPattern",
+    "source": "Nothing to update. The pattern {0} has no match among available updates.",
+    "translation": "更新するものはありません。パターン {0} は利用可能な更新の中に一致しません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_UpdateNotFound",
+    "source": "Updates not found.",
+    "translation": "更新が見つかりません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Updateable",
+    "source": "Available",
+    "translation": "利用可能"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Allows to query and administer already running IDE from command line. It is possible to query the list all modules with their state, query state of an individual module, change state of a module, etc.",
+    "translation": "コマンドラインから既に実行中の IDE を照会および管理できます。全モジュールの一覧とその状態の照会、個々のモジュールの状態の照会、モジュールの状態変更などが可能です。"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Command-line Serviceability",
+    "translation": "コマンドライン保守機能"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Provides CLI interface to administrate running NetBeans system",
+    "translation": "実行中の NetBeans システムを管理する CLI インタフェースを提供します"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "jsyntaxpane/lib/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Libraries",
+    "translation": "程式庫"
+  },
+  {
+    "bundle": "jsyntaxpane/lib/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "<p>\nA very simple to use and extend JEditorKit that supports few grammars. The main goal is to make it easy to have nice looking Java Swing Editors with support for Syntax Highlighting. \n</P>\n<p>\n<h4>\nCurrently supported grammars: </h4>\nC, C++, Java, Groovy, JavaScript, XML, SQL, OQL, Properties, Python, Tal, JFlex, Ruby, Scala, Clojure, Dos BAT, Bash\n</p>",
+    "translation": "<p>\n一個非常易於使用及擴充的 JEditorKit，支援少數文法。主要目標是讓具備語法醒目提示功能的 Java Swing 編輯器易於呈現美觀的外觀。\n</P>\n<p>\n<h4>\n目前支援的文法： </h4>\nC、C++、Java、Groovy、JavaScript、XML、SQL、OQL、Properties、Python、Tal、JFlex、Ruby、Scala、Clojure、Dos BAT、Bash\n</p>"
+  },
+  {
+    "bundle": "jsyntaxpane/lib/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "jSyntaxPane-lib",
+    "translation": "jSyntaxPane-lib"
+  },
+  {
+    "bundle": "jsyntaxpane/lib/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "A light-weight syntax highlighting support for swing",
+    "translation": "Swing 的輕量語法醒目提示支援"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/api/io/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎結構"
+  },
+  {
+    "bundle": "org/netbeans/api/io/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "API classes for creating output panes (e.g. tabs in output window) and for writing data into them.\nSPI for custom implementations of output window.",
+    "translation": "用於建立輸出窗格 (例如輸出視窗中的索引標籤) 並將資料寫入其中的 API 類別。\n供輸出視窗自訂實作使用的 SPI。"
+  },
+  {
+    "bundle": "org/netbeans/api/io/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "I/O API and SPI",
+    "translation": "I/O API 與 SPI"
+  },
+  {
+    "bundle": "org/netbeans/api/io/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "APIs and SPIs related to displaying output.",
+    "translation": "與顯示輸出相關的 API 與 SPI。"
+  }
+]

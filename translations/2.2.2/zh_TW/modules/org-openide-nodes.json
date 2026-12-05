@@ -1,0 +1,110 @@
+[
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "Button_close",
+    "source": "Close",
+    "translation": "關閉"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "Button_down",
+    "source": "Move down",
+    "translation": "下移"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "Button_up",
+    "source": "Move up",
+    "translation": "上移"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "CTL_StandardHint",
+    "source": "Name of the object.",
+    "translation": "物件的名稱。"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "CTL_StandardName",
+    "source": "Name",
+    "translation": "名稱"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "Expert",
+    "source": "Expert",
+    "translation": "進階"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "HINT_Expert",
+    "source": "Expert properties of this object.",
+    "translation": "此物件的進階屬性。"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "HINT_Properties",
+    "source": "Properties of this object.",
+    "translation": "此物件的屬性。"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "IndexedFlavor",
+    "source": "Copy Index",
+    "translation": "複製索引"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "LAB_listOrder",
+    "source": "Show these fields in this order:",
+    "translation": "依此順序顯示這些欄位："
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "LAB_order",
+    "source": "Change Order",
+    "translation": "變更順序"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "LBL_WAIT",
+    "source": "Please Wait...",
+    "translation": "請稍候..."
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "LBL_nodePasteFlavor",
+    "source": "Paste Node",
+    "translation": "貼上節點"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎結構"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provides abstraction over tree-like structures by defining Node - the generic extensible interface that can then be displayed by the Explorer API.",
+    "translation": "透過定義 Node 提供樹狀結構的抽象化，Node 是可延伸的通用介面，可再由 Explorer API 顯示。"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Nodes API",
+    "translation": "Nodes API"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "API for defining generic tree-like structures.",
+    "translation": "用於定義通用樹狀結構的 API。"
+  },
+  {
+    "bundle": "org/openide/nodes/Bundle.properties",
+    "key": "Properties",
+    "source": "Properties",
+    "translation": "屬性"
+  }
+]

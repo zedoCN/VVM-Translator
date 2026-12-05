@@ -1,0 +1,134 @@
+[
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "AbstractQuickSearchComboBar.command.toolTipText",
+    "source": "Quick Search in the system {0}",
+    "translation": "在系統中快速搜尋 {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "CTL_QuickSearchAction",
+    "source": "Quick Search",
+    "translation": "快速搜尋"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "LBL_AllCategories",
+    "source": "All Categories",
+    "translation": "所有類別"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "LBL_NoCategory",
+    "source": "Deselect All",
+    "translation": "取消選取全部"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "LBL_TooltipCommandPrefix",
+    "source": "<i>Start your term with <b>{0} + &lt;Space&gt;</b> to search in this category.</i>",
+    "translation": "<i>在搜尋詞彙開頭加上 <b>{0} + &lt;Space&gt;</b> 即可在此類別中搜尋。</i>"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "MSG_DiscoverabilityHint",
+    "source": "Search",
+    "translation": "搜尋"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "MSG_DiscoverabilityHint2",
+    "source": "Search in {0}",
+    "translation": "在 {0} 中搜尋"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "MSG_INVALID_SEARCH_TEST",
+    "source": "Search text is too long.",
+    "translation": "搜尋文字太長。"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "MSG_RightClickDisablesOthers",
+    "source": "Right-click to de-select all other categories",
+    "translation": "按一下滑鼠右鍵可取消選取所有其他類別"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "MSG_RightClickEnablesAllOthers",
+    "source": "Right-click to select all categories excluding this one",
+    "translation": "按一下滑鼠右鍵可選取除此類別以外的所有類別"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "QuickSearchComboBar.jLabel2.toolTipText",
+    "source": "Click or press Shift+F10 for Category selection",
+    "translation": "按一下或按 Shift+F10 以選取類別"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "QuickSearchPopup.hintLabel.text",
+    "source": "{0}; Press {1} for All Enabled Categories",
+    "translation": "{0}；按 {1} 搜尋所有已啟用的類別"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "QuickSearchPopup.noResultsLabel.text",
+    "source": "( No Results )",
+    "translation": "( 沒有結果 )"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "QuickSearchPopup.searchingLabel.text",
+    "source": "Searching ...",
+    "translation": "正在搜尋 ..."
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/recent/Bundle.properties",
+    "key": "LBL_SearchingRecentResult",
+    "source": "Searching for a Quick Search Item",
+    "translation": "正在搜尋快速搜尋項目"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/recent/Bundle.properties",
+    "key": "MSG_RecentResultNotFound",
+    "source": "Recent Quick Search Item was not found.",
+    "translation": "找不到最近的快速搜尋項目。"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/recent/Bundle.properties",
+    "key": "RecentSearches.clear",
+    "source": "(Clear recent searches)",
+    "translation": "(清除最近的搜尋)"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/web/Bundle.properties",
+    "key": "Err_CannotDisplayURL",
+    "source": "Cannot display URL: {0}",
+    "translation": "無法顯示 URL：{0}"
+  },
+  {
+    "bundle": "org/netbeans/spi/quicksearch/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/netbeans/spi/quicksearch/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Quick Search API",
+    "translation": "快速搜尋 API"
+  },
+  {
+    "bundle": "org/netbeans/spi/quicksearch/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Infrastructure for quick search in menu items, actions, files etc.",
+    "translation": "在功能表項目、動作、檔案等項目中快速搜尋的基礎架構。"
+  },
+  {
+    "bundle": "org/netbeans/spi/quicksearch/Bundle.properties",
+    "key": "QuickSearch/Recent",
+    "source": "Recent Searches",
+    "translation": "最近的搜尋"
+  }
+]

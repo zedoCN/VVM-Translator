@@ -1,0 +1,902 @@
+[
+  {
+    "bundle": "org/netbeans/modules/openide/loaders/Bundle.properties",
+    "key": "ASK_OnClosing",
+    "source": "ask",
+    "translation": "確認"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/loaders/Bundle.properties",
+    "key": "ASK_OnSaving",
+    "source": "ask",
+    "translation": "確認"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/loaders/Bundle.properties",
+    "key": "MSG_FileReadOnlyChanging",
+    "source": "File {0} was changed to read-only!",
+    "translation": "ファイル {0} が読み取り専用に変更されました。"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/loaders/Bundle.properties",
+    "key": "MSG_FileReadOnlyClosing",
+    "source": "File {0} was changed to read-only! All changes will be discarded.",
+    "translation": "ファイル {0} が読み取り専用に変更されました。すべての変更は破棄されます。"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/loaders/Bundle.properties",
+    "key": "MSG_FileReadOnlySaving",
+    "source": "File {0} was changed to read-only! Can not save it.",
+    "translation": "ファイル {0} が読み取り専用に変更されました。保存できません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This module binds the Datasystems API with Scripting API. As a result it is possible to use any scripting and templating language to generate templates.",
+    "translation": "このモジュールはデータシステム API とスクリプティング API を結合します。その結果、任意のスクリプティング言語やテンプレート言語を使用してテンプレートを生成できます。"
+  },
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Advanced Templating",
+    "translation": "高度なテンプレート"
+  },
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Advanced Templating not only for Datasystems",
+    "translation": "データシステム以外でも利用できる高度なテンプレート"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "ACT_FileSystemAction",
+    "source": "Filesystem Action",
+    "translation": "ファイルシステムアクション"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_EmptyMenu",
+    "source": "Empty",
+    "translation": "空"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_NewFolder",
+    "source": "Folder",
+    "translation": "フォルダ"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_NewFolderName",
+    "source": "&Name:",
+    "translation": "名前(&N):"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_NewFolderTitle",
+    "source": "Create New Folder",
+    "translation": "新規フォルダの作成"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_NewFolderValue",
+    "source": "NewFolder",
+    "translation": "新規フォルダ"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_NewObjectName",
+    "source": "&Name:",
+    "translation": "名前(&N):"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_ObjectOpen",
+    "source": "Opening {0} ...",
+    "translation": "{0} を開いています..."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_SaveAsAction",
+    "source": "Sa&ve As...",
+    "translation": "名前を付けて保存(&V)..."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_SaveAsTemplate",
+    "source": "&Select the category in which the new template will appear:",
+    "translation": "新しいテンプレートを表示するカテゴリを選択してください(&S):"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_SaveAsTemplate_TemplatesRoot",
+    "source": "Templates",
+    "translation": "テンプレート"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_SettingsFile",
+    "source": "Settings Files",
+    "translation": "設定ファイル"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_Source",
+    "source": "Source",
+    "translation": "ソース"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_TemplateTitle",
+    "source": "New Wizard",
+    "translation": "新規ウィザード"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_TemplateTitle2",
+    "source": "New Wizard - {0}",
+    "translation": "新規ウィザード - {0}"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "ERROR_extension",
+    "source": "Cannot change extension. File is modified.",
+    "translation": "拡張子を変更できません。ファイルは変更されています。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "ERR_NoFilesystem",
+    "source": "No enabled filesystem. Make sure that you have at least one filesystem that is not read-only and is not hidden.",
+    "translation": "有効なファイルシステムがありません。読み取り専用でも非表示でもないファイルシステムが少なくとも 1 つ必要です。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_CannotCopySubfolder",
+    "source": "Cannot copy {0}: The destination folder is a subfolder of the source folder.",
+    "translation": "{0} をコピーできません: コピー先フォルダがコピー元フォルダのサブフォルダです。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_CannotCopyTheSame",
+    "source": "Cannot copy {0}: The destination folder is the same as the source folder.",
+    "translation": "{0} をコピーできません: コピー先フォルダがコピー元フォルダと同じです。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_CannotDelete2",
+    "source": "Cannot delete file {0}.",
+    "translation": "ファイル {0} を削除できません。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_CannotSaveBean",
+    "source": "There are problems with saving the {0} bean.",
+    "translation": "{0} Bean の保存に問題があります。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_FIND_4_INVALID",
+    "source": "The file {0} seems no longer valid!",
+    "translation": "ファイル {0} は有効でなくなったようです!"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_NO_LONGER_VALID",
+    "source": "Copied file {0} is no longer valid!",
+    "translation": "コピーしたファイル {0} は有効でなくなりました!"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_ReorderFailed",
+    "source": "Cannot save new ordering.",
+    "translation": "新しい順序を保存できません。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_SharedAccess",
+    "source": "Shared access",
+    "translation": "共有アクセス"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_TemplateFailed",
+    "source": "Creation of the object from template failed.",
+    "translation": "テンプレートからのオブジェクトの作成に失敗しました。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_WrongName",
+    "source": "Cannot create folder; {0} is not a valid name.",
+    "translation": "フォルダを作成できません。{0} は有効な名前ではありません。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_folder_delete_failed",
+    "source": "Could not remove source folder while moving.",
+    "translation": "移動中にソースフォルダを削除できませんでした。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_missing_actions_in_loader",
+    "source": "The popup menu for objects of type {0} could not be restored; using default settings.",
+    "translation": "タイプ {0} のオブジェクトのポップアップメニューを復元できませんでした。デフォルト設定を使用します。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_CannotCopyDo",
+    "source": "Warning: Object {0} cannot be copied.",
+    "translation": "警告: オブジェクト {0} をコピーできません。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_CannotMoveDo",
+    "source": "Warning: Object {0} cannot be moved.",
+    "translation": "警告: オブジェクト {0} を移動できません。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_DefaultNewObject",
+    "source": "<default>",
+    "translation": "<デフォルト>"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_DefaultNewObjectName",
+    "source": "<default name>",
+    "translation": "<デフォルト名>"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_TemplateDefaultRootFolderName",
+    "source": "<top folder> [{0}]",
+    "translation": "<最上位フォルダ> [{0}]"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_brokenShadowName",
+    "source": "{0} (Broken Link)",
+    "translation": "{0} (壊れたリンク)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_shadowHint",
+    "source": "Link to {3}",
+    "translation": "{3} へのリンク"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_DefaultDataObject",
+    "source": "Unrecognized File",
+    "translation": "認識できないファイル"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_SaveAll",
+    "source": "Save all files (if the Compile on Save feature is on, this will also compile/build your files)",
+    "translation": "すべてのファイルを保存 (「保存時にコンパイル」機能がオンの場合、ファイルのコンパイル/ビルドも行われます)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_ShadowOriginalFileSystem",
+    "source": "Name of the filesystem of the original object.",
+    "translation": "元のオブジェクトのファイルシステム名。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_ShadowOriginalName",
+    "source": "Name of the object this link refers to.",
+    "translation": "このリンクが参照するオブジェクトの名前。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_brokenShadowFileSystem",
+    "source": "Broken Link Filesystem",
+    "translation": "壊れたリンクのファイルシステム"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_brokenShadowOriginalName",
+    "source": "Broken Link",
+    "translation": "壊れたリンク"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_extension",
+    "source": "Primary file extension.",
+    "translation": "プライマリファイル拡張子。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_files",
+    "source": "A list of files represented by this object.",
+    "translation": "このオブジェクトが表すファイルのリスト。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_instance_class",
+    "source": "Java class name of the object being represented.",
+    "translation": "表されるオブジェクトの Java クラス名。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_lastModified",
+    "source": "When this file was last modified. (Only applies to the first file listed in All Files.)",
+    "translation": "このファイルが最後に変更された日時。(All Files に一覧表示される最初のファイルにのみ適用されます。)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_name",
+    "source": "Name of this object.",
+    "translation": "このオブジェクトの名前。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_size",
+    "source": "Length of this file in bytes. (Only applies to the first file listed in All Files.)",
+    "translation": "このファイルの長さ(バイト単位)。(All Files に一覧表示される最初のファイルにのみ適用されます。)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_sort",
+    "source": "Determines how objects in the package should be sorted.",
+    "translation": "パッケージ内のオブジェクトの並べ替え方法を指定します。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_sorting",
+    "source": "Sorting and ordering settings.",
+    "translation": "並べ替えと順序の設定。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_template",
+    "source": "If True, this object is a template (can make instances of itself).",
+    "translation": "True の場合、このオブジェクトはテンプレートです (自身のインスタンスを作成できます)。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "Instantiate",
+    "source": "Instantiate",
+    "translation": "インスタンス化"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_EditorName",
+    "source": "{0,choice,0#{1} [r/o]|1#{1} *|2#{1} [r/o] *|3#{1}}",
+    "translation": "{0,choice,0#{1} [r/o]|1#{1} *|2#{1} [r/o] *|3#{1}}"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_NewObjectPanelName",
+    "source": "New Object Name",
+    "translation": "新規オブジェクト名"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_Refresh",
+    "source": "Refresh Folder",
+    "translation": "フォルダを更新"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_SelectTemplateBorder",
+    "source": "&Select a Template:",
+    "translation": "テンプレートを選択(&S):"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_TargetLocationDescription",
+    "source": "Please select a folder for the newly created object or enter the folder name below:",
+    "translation": "新しく作成するオブジェクトのフォルダを選択するか、下にフォルダ名を入力してください:"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_TargetLocationPanelName",
+    "source": "Target Location",
+    "translation": "ターゲットの場所"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_TemplateChooserPanelName",
+    "source": "Choose Template",
+    "translation": "テンプレートを選択"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_TemplateDescriptionBorder",
+    "source": "&Template Description:",
+    "translation": "テンプレートの説明(&T):"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_BrokenSettings",
+    "source": "<Unrecognized setting>",
+    "translation": "<認識できない設定>"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_Copying",
+    "source": "Copying {0}",
+    "translation": "{0} をコピーしています"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_DOcopy",
+    "source": "Data Object Copy Flavor",
+    "translation": "データオブジェクトのコピーフレーバー"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_DOcut",
+    "source": "Data Object Cut Flavor",
+    "translation": "データオブジェクトの切り取りフレーバー"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_Deleting",
+    "source": "Deleting {0}",
+    "translation": "{0} を削除しています"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_Moving",
+    "source": "Moving {0}",
+    "translation": "{0} を移動しています"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_PasteToParent",
+    "source": " (to parent)",
+    "translation": " (親へ)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_SaveAsTitle",
+    "source": "Save As",
+    "translation": "名前を付けて保存"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_default_loader_display_name",
+    "source": "Unrecognized Objects",
+    "translation": "認識できないオブジェクト"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_folder_loader_display_name",
+    "source": "Folders",
+    "translation": "フォルダ"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_instance_loader_display_name",
+    "source": "Action Instances",
+    "translation": "アクションインスタンス"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_loader_display_name",
+    "source": "Loader",
+    "translation": "ローダー"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_separator_instance",
+    "source": "(separator)",
+    "translation": "(セパレータ)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_settingsNodeName",
+    "source": "Settings",
+    "translation": "設定"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_shadow_loader_display_name",
+    "source": "Links",
+    "translation": "リンク"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_BinaryFileQuestion",
+    "source": "This file appears to contain binary data. Are you sure you want to open it in the text editor?",
+    "translation": "このファイルはバイナリデータを含んでいるようです。テキストエディタで開いてもよろしいですか？"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_BinaryFileWarning",
+    "source": "Binary File Detected",
+    "translation": "バイナリファイルが検出されました"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_CannotCreateTargetFolder",
+    "source": "Cannot create the target folder.",
+    "translation": "ターゲットフォルダを作成できません。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_EncodingProblem",
+    "source": "The file {1} cannot be safely opened with encoding {0}. Do you want to continue opening it?",
+    "translation": "ファイル {1} はエンコーディング {0} で安全に開けません。開く操作を続行しますか？"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_FMT_FileExists",
+    "source": "File {0} already exists in folder {1}.",
+    "translation": "ファイル {0} はフォルダ {1} にすでに存在します。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_FMT_FolderExists",
+    "source": "Folder {0} already exists in folder {1}.",
+    "translation": "フォルダ {0} はフォルダ {1} にすでに存在します。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_InitDescription",
+    "source": "Initializing description...",
+    "translation": "説明を初期化しています..."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_MarkModified",
+    "source": "Locking {0}",
+    "translation": "{0} をロックしています"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_MarkModifiedCancel",
+    "source": "Locking of {0} has been cancelled",
+    "translation": "{0} のロックはキャンセルされました"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_NoDescription",
+    "source": "No description",
+    "translation": "説明なし"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_NotValidName",
+    "source": "Cannot give {0} an empty name.",
+    "translation": "{0} に空の名前を付けることはできません。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_ObjectIsTooBig",
+    "source": "The file {1} seems to be too large ({2,choice,0#{2}b|1024#{3} Kb|1100000#{4} Mb|1100000000#{5} Gb}) to safely open. \nOpening the file could cause OutOfMemoryError, which would make the IDE unusable. Do you really want to open it?",
+    "translation": "ファイル {1} は大きすぎるため ({2,choice,0#{2}b|1024#{3} Kb|1100000#{4} Mb|1100000000#{5} Gb})、安全に開けません。\nファイルを開くと OutOfMemoryError が発生し、IDE が使用できなくなる可能性があります。本当に開きますか？"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_SaveAsFailed",
+    "source": "There were some problems while saving {0}\nCause: {1}",
+    "translation": "{0} の保存中に問題が発生しました\n原因: {1}"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_SaveAs_OverwriteQuestion",
+    "source": "Are you sure you want to overwrite {0}?",
+    "translation": "{0} を上書きしてもよろしいですか？"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_SaveAs_OverwriteQuestion_Title",
+    "source": "Save As",
+    "translation": "名前を付けて保存"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_SaveAs_SameFileSelected",
+    "source": "Please, select a different file name.",
+    "translation": "別のファイル名を選択してください。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_SaveAs_SameFileSelected_Title",
+    "source": "Save As",
+    "translation": "名前を付けて保存"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_SaveFile",
+    "source": "File {0} is modified. Save it ?",
+    "translation": "ファイル {0} は変更されています。保存しますか？"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_file_already_exist",
+    "source": "The file {0} already exists.",
+    "translation": "ファイル {0} はすでに存在します。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_fs_is_readonly",
+    "source": "The target filesystem is read-only.",
+    "translation": "ターゲットファイルシステムは読み取り専用です。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_fs_or_folder_does_not_exist",
+    "source": "The target filesystem or folder does not exist.",
+    "translation": "ターゲットファイルシステムまたはフォルダが存在しません。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_renameError",
+    "source": "This object cannot be renamed from {0} to {1}.",
+    "translation": "このオブジェクトは {0} から {1} に名前を変更できません。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "NewTemplate",
+    "source": "&New",
+    "translation": "新規(&N)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "NewTemplateAction",
+    "source": "All Templates...",
+    "translation": "すべてのテンプレート..."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "The Datasystems API is a layer atop the Filesystems API which recognizes and groups data objects and gives them particular semantics. Once a part of the general Open APIs, it is now split into an independent module.",
+    "translation": "Datasystems API は Filesystems API 上のレイヤーで、データオブジェクトを認識してグループ化し、特定のセマンティクスを与えます。かつては一般的な Open API の一部でしたが、現在は独立したモジュールに分割されています。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Datasystems API",
+    "translation": "Datasystems API"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "NetBeans Open API for manipulating data objects.",
+    "translation": "データオブジェクトを操作するための NetBeans Open API。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_ShadowOriginalFileSystem",
+    "source": "Original Filesystem Name",
+    "translation": "元のファイルシステム名"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_ShadowOriginalName",
+    "source": "Original Name",
+    "translation": "元の名前"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_XmlError",
+    "source": "Error (recoverable)",
+    "translation": "エラー (回復可能)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_XmlFatalError",
+    "source": "Fatal Error",
+    "translation": "致命的エラー"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_XmlLoader_Name",
+    "source": "XML Configuration Files",
+    "translation": "XML 構成ファイル"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_XmlWarning",
+    "source": "Warning",
+    "translation": "警告"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_brokenShadowFileSystem",
+    "source": "Broken Link Filesystem",
+    "translation": "壊れたリンクのファイルシステム"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_brokenShadowOriginalName",
+    "source": "Broken Link",
+    "translation": "壊れたリンク"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_extension",
+    "source": "Extension",
+    "translation": "拡張子"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_files",
+    "source": "All Files",
+    "translation": "すべてのファイル"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_instance_class",
+    "source": "Class Name",
+    "translation": "クラス名"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_lastModified",
+    "source": "Modification Time",
+    "translation": "変更時刻"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_name",
+    "source": "Name",
+    "translation": "名前"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_size",
+    "source": "File Size",
+    "translation": "ファイルサイズ"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_sort",
+    "source": "Sort Mode",
+    "translation": "並べ替えモード"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_sorting",
+    "source": "Sorting",
+    "translation": "並べ替え"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_template",
+    "source": "Template",
+    "translation": "テンプレート"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PT_copy",
+    "source": "&Copy",
+    "translation": "コピー(&C)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PT_instance",
+    "source": "&Default instance",
+    "translation": "デフォルトインスタンス(&D)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PT_instantiate",
+    "source": "&Instantiate",
+    "translation": "インスタンス化(&I)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PT_move",
+    "source": "&Move",
+    "translation": "移動(&M)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PT_serialize",
+    "source": "&Serialize",
+    "translation": "シリアライズ(&S)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PT_shadow",
+    "source": "Create &Link",
+    "translation": "リンクを作成(&L)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "SaveAll",
+    "source": "Save &All",
+    "translation": "すべて保存(&A)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "SaveAsTemplate",
+    "source": "Save As Template...",
+    "translation": "テンプレートとして保存..."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "SerializeBean_Text",
+    "source": "&Name of file to serialize the instance to",
+    "translation": "インスタンスのシリアライズ先ファイル名(&N)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "SerializeBean_Title",
+    "source": "Instance Serialization",
+    "translation": "インスタンスのシリアライズ"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "TIP_editor_modified",
+    "source": " (modified)",
+    "translation": " (変更済み)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "TIP_editor_ro",
+    "source": " (read-only)",
+    "translation": " (読み取り専用)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "Title_SaveAsTemplate",
+    "source": "Save As Template",
+    "translation": "テンプレートとして保存"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_class",
+    "source": "By Class",
+    "translation": "クラス別"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_extensions",
+    "source": "By Extension",
+    "translation": "拡張子別"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_folder_names",
+    "source": "By Name (Packages First)",
+    "translation": "名前別 (パッケージを先頭)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_last_modified",
+    "source": "By Modification Time",
+    "translation": "変更時刻別"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_names",
+    "source": "By Name",
+    "translation": "名前別"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_natural",
+    "source": "Naturally By Name",
+    "translation": "名前の自然順"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_none",
+    "source": "Unsorted",
+    "translation": "並べ替えなし"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_size",
+    "source": "By File Size",
+    "translation": "ファイルサイズ別"
+  }
+]

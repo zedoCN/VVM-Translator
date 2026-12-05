@@ -1,0 +1,374 @@
+[
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_EmptySubMenu",
+    "source": "Empty",
+    "translation": "Leer"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_GC",
+    "source": "Click to force garbage collection",
+    "translation": "Klicken, um die Speicherbereinigung zu erzwingen"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_GarbageCollect",
+    "source": "Garbage Collect",
+    "translation": "Speicherbereinigung"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_NewName",
+    "source": "New Name",
+    "translation": "Neuer Name"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_NewNameTitle",
+    "source": "&New",
+    "translation": "&Neu"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_RenameLabel",
+    "source": "&New Name:",
+    "translation": "&Neuer Name:"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_RenameTitle",
+    "source": "Rename",
+    "translation": "Umbenennen"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_TemplateWizard",
+    "source": "New From Template",
+    "translation": "Neu aus Vorlage"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_Template_Dialog_RootTitle",
+    "source": "Save &In:",
+    "translation": "Spe&ichern in:"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_Template_Dialog_Title",
+    "source": "Instantiate Template",
+    "translation": "Vorlage instanziieren"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_Template_Name",
+    "source": "Object &Name:",
+    "translation": "Objekt&name:"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_Tools",
+    "source": "Tools",
+    "translation": "Extras"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CloneView",
+    "source": "&Clone View",
+    "translation": "Ansi&cht klonen"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CloseView",
+    "source": "Close",
+    "translation": "Schließen"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Copy",
+    "source": "Cop&y",
+    "translation": "Kopieren(&Y)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Customize",
+    "source": "Customize",
+    "translation": "Anpassen"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Cut",
+    "source": "Cu&t",
+    "translation": "Ausschneiden(&T)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Delete",
+    "source": "&Delete",
+    "translation": "Löschen(&D)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "DockWindow",
+    "source": "&Dock View",
+    "translation": "Ansicht an&docken"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "EXC_notsaved",
+    "source": "There were some problems while saving {0}\nCause: {1}",
+    "translation": "Beim Speichern von {0} sind Probleme aufgetreten.\nUrsache: {1}"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Edit",
+    "source": "Edit",
+    "translation": "Bearbeiten"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Execute",
+    "source": "&Execute",
+    "translation": "Ausführ&en"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Find",
+    "source": "&Find...",
+    "translation": "Suchen(&F)..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Goto",
+    "source": "Go to &Line...",
+    "translation": "Gehe zu Zei&le..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "LAB_ToolsActionInitializing",
+    "source": "Initializing...",
+    "translation": "Initialisierung..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "LBL_CannotRedo",
+    "source": "Cannot Redo",
+    "translation": "Wiederholen nicht möglich"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "LBL_CannotUndo",
+    "source": "Cannot Undo",
+    "translation": "Rückgängig nicht möglich"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "LBL_DropShadow",
+    "source": "Drop Shadow",
+    "translation": "Schlagschatten"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "LBL_OverlayGrid",
+    "source": "Overlay Grid",
+    "translation": "Raster überlagern"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "LBL_ShowText",
+    "source": "Show Text",
+    "translation": "Text anzeigen"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "MSG_BadFormat",
+    "source": "This object cannot be renamed from {0} to {1}.",
+    "translation": "Dieses Objekt kann nicht von {0} in {1} umbenannt werden."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "MSG_GC",
+    "source": "GC...",
+    "translation": "GC..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "MSG_saved",
+    "source": "{0} saved.",
+    "translation": "{0} gespeichert."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "MoveDown",
+    "source": "Move Down",
+    "translation": "Nach unten verschieben"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "MoveUp",
+    "source": "Move Up",
+    "translation": "Nach oben verschieben"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "New",
+    "source": "&Add",
+    "translation": "Hinzufügen(&A)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "NewArg",
+    "source": "&Add {0}",
+    "translation": "{0} hinzufügen(&A)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "NewFromTemplate",
+    "source": "&New",
+    "translation": "&Neu"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "NextTab",
+    "source": "&Next View",
+    "translation": "&Nächste Ansicht"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Open",
+    "source": "Open",
+    "translation": "Öffnen"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provides list of common actions used by any NetBeans application.",
+    "translation": "Stellt eine Liste gängiger Aktionen bereit, die von jeder NetBeans-Anwendung verwendet werden."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Actions APIs",
+    "translation": "Actions-APIs"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Definition of common actions for NetBeans",
+    "translation": "Definition gängiger Aktionen für NetBeans"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "OpenLocalExplorer",
+    "source": "Explore From &Here",
+    "translation": "Von &hier aus durchsuchen"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "PageSetup",
+    "source": "Pa&ge Setup...",
+    "translation": "Seiteneinrichtun&g..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Paste",
+    "source": "&Paste",
+    "translation": "Einfügen(&P)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Popup",
+    "source": "Popup",
+    "translation": "Kontextmenü"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "PreviousTab",
+    "source": "&Previous View",
+    "translation": "Vorherige Ansicht(&P)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Print",
+    "source": "&Print...",
+    "translation": "Drucken(&P)..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Properties",
+    "source": "&Properties",
+    "translation": "Eigenschaften(&P)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "RedoSimple",
+    "source": "&Redo",
+    "translation": "Wiede&rholen"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "RedoWithParameter",
+    "source": "&Redo {0}",
+    "translation": "{0} wiede&rholen"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Rename",
+    "source": "Rename...",
+    "translation": "Umbenennen..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Reorder",
+    "source": "Change Order...",
+    "translation": "Reihenfolge ändern..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Replace",
+    "source": "R&eplace...",
+    "translation": "&Ersetzen..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Save",
+    "source": "&Save",
+    "translation": "&Speichern"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "UndoSimple",
+    "source": "&Undo",
+    "translation": "Rückgängig(&U)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "UndoWithParameter",
+    "source": "&Undo {0}",
+    "translation": "{0} rückgängig machen(&U)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "UndockWindow",
+    "source": "&Undock View",
+    "translation": "Ansicht abdocken(&U)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "View",
+    "source": "View",
+    "translation": "Ansicht"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "WorkspacesItems",
+    "source": "&Workspaces",
+    "translation": "Arbeitsbereiche(&W)"
+  }
+]

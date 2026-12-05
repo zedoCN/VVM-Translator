@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/jfr/jdk11/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "JFR Loaders",
+    "translation": "JFR-Loader"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/jdk11/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Support for the JFR loader bundled with JDK 11 and newer (requires running VisualVM on JDK 11+) reading JFR snapshots created from JDK 9 and newer. Requires VisualVM-JFR-JDK9 to be installed as well.",
+    "translation": "Unterstützung für den mit JDK 11 und neuer mitgelieferten JFR-Loader (erfordert die Ausführung von VisualVM auf JDK 11+) zum Lesen von JFR-Momentaufnahmen, die mit JDK 9 und neuer erstellt wurden. Erfordert zusätzlich die Installation von VisualVM-JFR-JDK9."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/jdk11/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-JFR-JDK11",
+    "translation": "VisualVM-JFR-JDK11"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/jdk11/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Support for the JFR loader bundled with JDK 11 and newer reading JFR snapshots created from JDK 11 and newer",
+    "translation": "Unterstützung für den mit JDK 11 und neuer mitgelieferten JFR-Loader zum Lesen von JFR-Momentaufnahmen, die mit JDK 11 und neuer erstellt wurden"
+  }
+]

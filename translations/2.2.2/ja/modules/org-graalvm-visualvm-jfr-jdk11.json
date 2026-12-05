@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/jfr/jdk11/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "JFR Loaders",
+    "translation": "JFR ローダー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/jdk11/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Support for the JFR loader bundled with JDK 11 and newer (requires running VisualVM on JDK 11+) reading JFR snapshots created from JDK 9 and newer. Requires VisualVM-JFR-JDK9 to be installed as well.",
+    "translation": "JDK 11 以降に付属する JFR ローダーのサポート (VisualVM を JDK 11 以降で実行する必要があります)。JDK 9 以降で作成された JFR スナップショットを読み取ります。VisualVM-JFR-JDK9 もインストールされている必要があります。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/jdk11/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-JFR-JDK11",
+    "translation": "VisualVM-JFR-JDK11"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/jdk11/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Support for the JFR loader bundled with JDK 11 and newer reading JFR snapshots created from JDK 11 and newer",
+    "translation": "JDK 11 以降に付属する JFR ローダーのサポート。JDK 11 以降で作成された JFR スナップショットを読み取ります"
+  }
+]

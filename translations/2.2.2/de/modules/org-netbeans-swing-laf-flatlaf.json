@@ -1,0 +1,170 @@
+[
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "Editors/FontsColors/FlatLafDark",
+    "source": "FlatLaf Dark",
+    "translation": "FlatLaf Dunkel"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "Editors/FontsColors/FlatLafLight",
+    "source": "FlatLaf Light",
+    "translation": "FlatLaf Hell"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.Advanced.title",
+    "source": "Advanced",
+    "translation": "Erweitert"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.accentColorLabel.text",
+    "source": "Accent color:",
+    "translation": "Akzentfarbe:"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.alwaysShowMnemonicsCheckBox.text",
+    "source": "Always show &mnemonics",
+    "translation": "&Merkzeichen immer anzeigen"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.customPropertiesButton.text",
+    "source": "Edit custom properties",
+    "translation": "Benutzerdefinierte Eigenschaften bearbeiten"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.customPropertiesLabel.text",
+    "source": "Override FlatLaf properties by editing the custom properties file.",
+    "translation": "Überschreiben Sie FlatLaf-Eigenschaften, indem Sie die Datei mit den benutzerdefinierten Eigenschaften bearbeiten."
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.menuBarEmbeddedCheckBox.text",
+    "source": "&Embedded menu bar",
+    "translation": "&Eingebettete Menüleiste"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.needsRestartLabel.text",
+    "source": "(needs restart)",
+    "translation": "(Neustart erforderlich)"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.restartDetails",
+    "source": "Click here to restart IDE and apply your selected accent color.",
+    "translation": "Klicken Sie hier, um die IDE neu zu starten und Ihre ausgewählte Akzentfarbe anzuwenden."
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.restartTitle",
+    "source": "Restart IDE",
+    "translation": "IDE neu starten"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.showFileChooserFavoritesCheckBox.text",
+    "source": "Show favorites in file chooser (experimental)",
+    "translation": "Favoriten im Dateiauswahldialog anzeigen (experimentell)"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.underlineMenuSelectionCheckBox.text",
+    "source": "Use underline menu &selection",
+    "translation": "Unter&strichene Menüauswahl verwenden"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.unifiedTitleBarCheckBox.text",
+    "source": "&Unified window title bar",
+    "translation": "Einheitliche Fenstertitelleiste(&U)"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.useWindowDecorationsCheckBox.text",
+    "source": "&Window decorations",
+    "translation": "Fensterdekorationen(&W)"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLaf_DisplayName",
+    "source": "FlatLaf",
+    "translation": "FlatLaf"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "KW_FlatLafOptions",
+    "source": "FlatLaf, Look and Feel, Accent color, Window decorations, Unified title bar, Embedded menu bar, underline menu, mnemonics",
+    "translation": "FlatLaf, Look and Feel, Akzentfarbe, Fensterdekorationen, einheitliche Titelleiste, eingebettete Menüleiste, unterstrichenes Menü, Merkzeichen"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "LBL_FLATLAF_CUPERTINO_DARK",
+    "source": "FlatLaf Cupertino Dark",
+    "translation": "FlatLaf Cupertino Dunkel"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "LBL_FLATLAF_CUPERTINO_LIGHT",
+    "source": "FlatLaf Cupertino Light",
+    "translation": "FlatLaf Cupertino Hell"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "LBL_FLATLAF_DARK",
+    "source": "FlatLaf Dark",
+    "translation": "FlatLaf Dunkel"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "LBL_FLATLAF_LIGHT",
+    "source": "FlatLaf Light",
+    "translation": "FlatLaf Hell"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "LookAndFeel.Config.displayName",
+    "source": "Look and Feel",
+    "translation": "Look and Feel"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Swing",
+    "translation": "Swing"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "FlatLaf Look and Feels",
+    "translation": "FlatLaf-Look-and-Feels"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "FlatLaf Look and Feel",
+    "translation": "FlatLaf-Look-and-Feel"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "FlatLaf Look and Feels",
+    "translation": "FlatLaf-Look-and-Feels"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle_visualvm.properties",
+    "key": "FlatLafOptionsPanel.restartDetails",
+    "source": "Click here to restart VisualVM and apply your selected accent color.",
+    "translation": "Klicken Sie hier, um VisualVM neu zu starten und Ihre ausgewählte Akzentfarbe anzuwenden."
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle_visualvm.properties",
+    "key": "FlatLafOptionsPanel.restartTitle",
+    "source": "Restart VisualVM",
+    "translation": "VisualVM neu starten"
+  }
+]

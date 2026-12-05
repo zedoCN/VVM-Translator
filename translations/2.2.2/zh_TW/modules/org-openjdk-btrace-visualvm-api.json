@@ -1,0 +1,50 @@
+[
+  {
+    "bundle": "org/openjdk/btrace/visualvm/api/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "效能剖析"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/api/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "With this plugin you can create, deploy and save BTrace tracing scripts directly from the VisualVM.\nFor more information, user guide and tracing samples visit BTrace homepage https://github.com/btraceio/btrace",
+    "translation": "透過此外掛程式，您可以直接在 VisualVM 中建立、部署及儲存 BTrace 追蹤指令碼。\n如需更多資訊、使用指南與追蹤範例，請造訪 BTrace 首頁 https://github.com/btraceio/btrace"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/api/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "BTrace API",
+    "translation": "BTrace API"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/api/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "VisualVM BTrace Integration",
+    "translation": "VisualVM BTrace 整合"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/api/options/impl/Bundle.properties",
+    "key": "BTrace",
+    "source": "BTrace",
+    "translation": "BTrace"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/api/options/impl/Bundle.properties",
+    "key": "BTraceCustomizer.debugCheck.text",
+    "source": "Debug Mode",
+    "translation": "除錯模式"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/api/options/impl/Bundle.properties",
+    "key": "BTraceCustomizer.dumpCheck.text",
+    "source": "Dump Generated Classes",
+    "translation": "傾印產生的類別"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/api/options/impl/Bundle.properties",
+    "key": "BTraceCustomizer.dumpClassPathLabel.text",
+    "source": "Dump Classes To",
+    "translation": "傾印類別至"
+  }
+]

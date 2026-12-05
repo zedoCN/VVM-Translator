@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/swing/plaf/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/swing/plaf/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Defines NetBeans-specific values needed in UIManager and ensures that some values available in BasicLookAndFeel are available on all look and feels. Handles metal-theme support, look and feel selection and initializing custom font sizes",
+    "translation": "Definiert NetBeans-spezifische Werte, die im UIManager benötigt werden, und stellt sicher, dass einige im BasicLookAndFeel verfügbare Werte in allen Look-and-Feels verfügbar sind. Behandelt die Metal-Theme-Unterstützung, die Look-and-Feel-Auswahl und die Initialisierung benutzerdefinierter Schriftgrößen"
+  },
+  {
+    "bundle": "org/netbeans/swing/plaf/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Look & Feel Customization Library",
+    "translation": "Look-&-Feel-Anpassungsbibliothek"
+  },
+  {
+    "bundle": "org/netbeans/swing/plaf/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Handles per-look-and-feel UIManager customizations for NetBeans",
+    "translation": "Behandelt UIManager-Anpassungen pro Look-and-Feel für NetBeans"
+  }
+]

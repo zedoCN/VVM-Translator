@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/api/progress/nb/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/netbeans/api/progress/nb/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Swing specific progress visualization APIs.",
+    "translation": "Swing 固有の進捗可視化 API。"
+  },
+  {
+    "bundle": "org/netbeans/api/progress/nb/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Progress API - Swing",
+    "translation": "進捗 API - Swing"
+  },
+  {
+    "bundle": "org/netbeans/api/progress/nb/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Swing based task progress visualization APIs.",
+    "translation": "Swing ベースのタスク進捗可視化 API。"
+  }
+]

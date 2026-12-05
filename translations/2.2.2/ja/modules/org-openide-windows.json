@@ -1,0 +1,50 @@
+[
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "EXC_CannotAssign",
+    "source": "Cannot assign component to EMPTY",
+    "translation": "コンポーネントを EMPTY に割り当てられません"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "EXC_UnknownOperation",
+    "source": "Unknown close operation",
+    "translation": "不明なクローズ操作です"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "None",
+    "source": "None",
+    "translation": "なし"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provides OS and MDI/SDI neutral abstraction API over concept of components that are displayed to the user.",
+    "translation": "ユーザーに表示されるコンポーネントの概念に対する、OS および MDI/SDI に依存しない抽象化 API を提供します。"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Window System API",
+    "translation": "ウィンドウシステム API"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "API for managing components on a screen.",
+    "translation": "画面上のコンポーネントを管理するための API。"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "UI_ACTION_KEY_PRESS",
+    "source": "Invoking {2} implemented as {3} with {0}",
+    "translation": "{0} を使用して {3} として実装された {2} を呼び出しています"
+  }
+]

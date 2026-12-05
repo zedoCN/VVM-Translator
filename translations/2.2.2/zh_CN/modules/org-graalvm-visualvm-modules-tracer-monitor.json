@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/monitor/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tracer",
+    "translation": "跟踪器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/monitor/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Set of Tracer probes providing the same metrics as the Monitor tab.\n<BR>\n<BR>\n<B>Technologies:</B>\n<BR>\nJMX, Jvmstat",
+    "translation": "提供与“监控”标签页相同指标的一组跟踪器探针。\n<BR>\n<BR>\n<B>技术：</B>\n<BR>\nJMX、Jvmstat"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/monitor/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Tracer-Monitor Probes",
+    "translation": "跟踪器-监控探针"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/monitor/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Monitor probes for Tracer",
+    "translation": "Tracer 的监视器探针"
+  }
+]

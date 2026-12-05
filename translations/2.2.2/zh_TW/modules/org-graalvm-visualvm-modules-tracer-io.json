@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/io/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tracer",
+    "translation": "追蹤器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/io/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Tracer probes to monitor Java I/O calls.\n<BR>\n<BR>\n<B>Technologies:</B>\n<BR>\nJMX, BTrace\n<BR>\n<BR>\n<B>Requirements:</B>\n<BR>\nThis plugin requires the BTrace Deployer plugin to be installed.",
+    "translation": "用於監控 Java I/O 呼叫的追蹤器探針。\n<BR>\n<BR>\n<B>技術：</B>\n<BR>\nJMX、BTrace\n<BR>\n<BR>\n<B>需求：</B>\n<BR>\n此外掛程式需要安裝 BTrace Deployer 外掛程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/io/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Tracer-IO Probes",
+    "translation": "追蹤器 - IO 探針"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/io/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Java I/O Tracer Probes",
+    "translation": "Java I/O 追蹤器探針"
+  }
+]

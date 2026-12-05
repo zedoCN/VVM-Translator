@@ -1,0 +1,92 @@
+[
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "FallbackProvider.msg_clear_keys",
+    "source": "Your previously stored passwords cannot be decrypted. Do you wish to forget all existing passwords and start with a fresh keyring?",
+    "translation": "以前に保存したパスワードを復号化できません。既存のパスワードをすべて破棄し、新しいキーリングで開始しますか?"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "FallbackProvider.sample_key.description",
+    "source": "Sample value ensuring that decryption is working.",
+    "translation": "復号化が機能していることを確認するためのサンプル値。"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "FallbackProvider.title_clear_keys",
+    "source": "Delete Stored Passwords",
+    "translation": "保存されたパスワードを削除"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.enter_master_password",
+    "source": "Enter Master Password",
+    "translation": "マスターパスワードを入力"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.enter_new_password",
+    "source": "Enter new password",
+    "translation": "新しいパスワードを入力"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.enter_password",
+    "source": "Enter password",
+    "translation": "パスワードを入力"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.explanation.text",
+    "source": "The IDE can remember passwords for you, protected by a master password. If you have not chosen one yet, do so now; you will be prompted for it in subsequent sessions when needed. You can also change the master password whenever you are prompted for it.",
+    "translation": "IDE はマスターパスワードで保護されたパスワードを記憶できます。まだ選択していない場合は、今選択してください。以降のセッションで必要になったときに、入力が求められます。マスターパスワードは、入力が求められたときにいつでも変更できます。"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.masterPasswordLabel.text",
+    "source": "Master &Password:",
+    "translation": "マスターパスワード(&P):"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.newLabel1.text",
+    "source": "&New Master Password:",
+    "translation": "新しいマスターパスワード(&N):"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.newLabel2.text",
+    "source": "&Retype:",
+    "translation": "再入力(&R):"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.ok",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.password_mismatch",
+    "source": "New passwords do not match",
+    "translation": "新しいパスワードが一致しません"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.setNewBox.text",
+    "source": "&Change...",
+    "translation": "変更(&C)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Keyring Fallback",
+    "translation": "キーリングフォールバック"
+  }
+]

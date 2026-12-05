@@ -1,0 +1,32 @@
+[
+  {
+    "bundle": "org/netbeans/swing/etable/Bundle.properties",
+    "key": "ColumnsSelectorHint",
+    "source": "Choose the Columns to Display",
+    "translation": "表示する列を選択"
+  },
+  {
+    "bundle": "org/netbeans/swing/etable/Bundle.properties",
+    "key": "LBL_NoFilter",
+    "source": "No Filter",
+    "translation": "フィルタなし"
+  },
+  {
+    "bundle": "org/netbeans/swing/etable/Bundle.properties",
+    "key": "LBL_SelectVisibleColumns",
+    "source": "Select Visible Columns",
+    "translation": "表示する列を選択"
+  },
+  {
+    "bundle": "org/netbeans/swing/outline/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/netbeans/swing/outline/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "ETable and Outline",
+    "translation": "ETableとアウトライン"
+  }
+]

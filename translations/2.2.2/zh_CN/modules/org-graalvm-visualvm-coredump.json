@@ -1,0 +1,254 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "ACT_DisplayName",
+    "source": "&Display Name",
+    "translation": "显示名称(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "ACT_SortCoreDumps",
+    "source": "Sort &Core Dumps By",
+    "translation": "核心转储排序方式(&C)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "ACT_TimeAdded",
+    "source": "&Time Added",
+    "translation": "添加时间(&T)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "DESCR_CoreDump",
+    "source": "Core dump.",
+    "translation": "核心转储。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "LBL_Save_Core_Dump_As",
+    "source": "Save Core Dump As",
+    "translation": "将核心转储另存为"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "LBL_VM_Coredumps",
+    "source": "VM Coredumps",
+    "translation": "VM 核心转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础设施"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-CoreDump",
+    "translation": "VisualVM-CoreDump"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Add_VM_Coredump",
+    "source": "Add VM C&oredump...",
+    "translation": "添加虚拟机核心转储(&O)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Arguments",
+    "source": "Arguments",
+    "translation": "参数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Browse",
+    "source": "&Browse...",
+    "translation": "浏览(&B)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Browse1",
+    "source": "B&rowse...",
+    "translation": "浏览(&R)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Core_Dumps",
+    "source": "Core Dumps",
+    "translation": "核心转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Delete_source_file",
+    "source": "&Delete source file",
+    "translation": "删除源文件(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Details",
+    "source": "Details",
+    "translation": "详细信息"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Display_name",
+    "source": "Display &name:",
+    "translation": "显示名称(&N)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Inspecting_core_dump",
+    "source": "Inspecting core dump",
+    "translation": "正在检查核心转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_JDK_home",
+    "source": "&JDK home:",
+    "translation": "JDK 主目录(&J)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_JVM",
+    "source": "JVM",
+    "translation": "JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_JVM_Flags",
+    "source": "JVM Flags",
+    "translation": "JVM 标志"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_JVM_arguments",
+    "source": "JVM arguments",
+    "translation": "JVM 参数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Java",
+    "source": "Java",
+    "translation": "Java"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Java_Home",
+    "source": "Java Home",
+    "translation": "Java 主目录"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Java_Vendor",
+    "source": "vendor",
+    "translation": "供应商"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Java_Version",
+    "source": "version",
+    "translation": "版本"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Main_class",
+    "source": "Main class",
+    "translation": "主类"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_OK",
+    "source": "OK",
+    "translation": "确定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Overview",
+    "source": "Overview",
+    "translation": "概览"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Saved_data",
+    "source": "Saved data",
+    "translation": "已保存的数据"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Select_JDK_Home",
+    "source": "Select JDK Home",
+    "translation": "选择 JDK 主目录"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Select_VM_Coredump",
+    "source": "Select VM Coredump",
+    "translation": "选择 VM 核心转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_System_properties",
+    "source": "System properties",
+    "translation": "系统属性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_VM_Coredump_file",
+    "source": "VM &Coredump file:",
+    "translation": "VM 核心转储文件(&C)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_none",
+    "source": "&lt;none&gt;",
+    "translation": "&lt;无&gt;"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "MSG_Adding",
+    "source": "Adding {0}...",
+    "translation": "正在添加 {0}..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "MSG_CoreDump_Failed",
+    "source": "<b>Failed to read the VM coredump file.</b><br><br>Check the VisualVM logfile ({0}).",
+    "translation": "<b>无法读取 VM 核心转储文件。</b><br><br>请检查 VisualVM 日志文件（{0}）。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "MSG_Core_dump_already_added",
+    "source": "<html>Core dump {0} already added as {1}</html>",
+    "translation": "<html>核心转储 {0} 已作为 {1} 添加</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "MSG_Unresolved_CoreDumps",
+    "source": "<html><b>These core dumps could not be found:</b><br>Do you want to load them on next VisualVM session?<br><br></html>",
+    "translation": "<html><b>无法找到以下核心转储：</b><br>是否要在下次 VisualVM 会话中加载它们？<br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "MSG_not_valid_core_dump",
+    "source": "{0} is not a valid core dump!",
+    "translation": "{0} 不是有效的核心转储！"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "Title_Add_VM_Coredump",
+    "source": "Add VM Coredump",
+    "translation": "添加虚拟机核心转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "Title_Unresolved_CoreDumps",
+    "source": "Could Not Load Core Dump",
+    "translation": "无法加载核心转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "ToolTip_Add_VM_Coredump",
+    "source": "Add VM Coredump",
+    "translation": "添加虚拟机核心转储"
+  }
+]

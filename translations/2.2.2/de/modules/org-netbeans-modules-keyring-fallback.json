@@ -1,0 +1,92 @@
+[
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "FallbackProvider.msg_clear_keys",
+    "source": "Your previously stored passwords cannot be decrypted. Do you wish to forget all existing passwords and start with a fresh keyring?",
+    "translation": "Ihre zuvor gespeicherten Kennwörter können nicht entschlüsselt werden. Möchten Sie alle vorhandenen Kennwörter vergessen und mit einem neuen Schlüsselbund beginnen?"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "FallbackProvider.sample_key.description",
+    "source": "Sample value ensuring that decryption is working.",
+    "translation": "Beispielwert, der sicherstellt, dass die Entschlüsselung funktioniert."
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "FallbackProvider.title_clear_keys",
+    "source": "Delete Stored Passwords",
+    "translation": "Gespeicherte Kennwörter löschen"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.enter_master_password",
+    "source": "Enter Master Password",
+    "translation": "Hauptkennwort eingeben"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.enter_new_password",
+    "source": "Enter new password",
+    "translation": "Neues Kennwort eingeben"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.enter_password",
+    "source": "Enter password",
+    "translation": "Kennwort eingeben"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.explanation.text",
+    "source": "The IDE can remember passwords for you, protected by a master password. If you have not chosen one yet, do so now; you will be prompted for it in subsequent sessions when needed. You can also change the master password whenever you are prompted for it.",
+    "translation": "Die IDE kann Kennwörter für Sie merken, geschützt durch ein Hauptkennwort. Wenn Sie noch keines gewählt haben, tun Sie dies jetzt; Sie werden in späteren Sitzungen bei Bedarf danach gefragt. Sie können das Hauptkennwort auch ändern, wann immer Sie danach gefragt werden."
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.masterPasswordLabel.text",
+    "source": "Master &Password:",
+    "translation": "Hau&ptkennwort:"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.newLabel1.text",
+    "source": "&New Master Password:",
+    "translation": "&Neues Hauptkennwort:"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.newLabel2.text",
+    "source": "&Retype:",
+    "translation": "Wiede&rholen:"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.ok",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.password_mismatch",
+    "source": "New passwords do not match",
+    "translation": "Neue Kennwörter stimmen nicht überein"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "MasterPasswordPanel.setNewBox.text",
+    "source": "&Change...",
+    "translation": "Ändern(&C)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/modules/keyring/fallback/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Keyring Fallback",
+    "translation": "Schlüsselbund-Fallback"
+  }
+]

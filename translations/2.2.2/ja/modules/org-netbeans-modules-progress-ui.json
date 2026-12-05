@@ -1,0 +1,140 @@
+[
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "CTL_CancelAction",
+    "source": "Cancel Process",
+    "translation": "プロセスをキャンセル"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "CTL_ProcessListAction",
+    "source": "&Processes",
+    "translation": "プロセス(&P)"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "Cancel_Question",
+    "source": "Are you sure you want to cancel {0}?",
+    "translation": "{0} をキャンセルしてもよろしいですか?"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "Cancel_Question_Title",
+    "source": "Cancel Running Task",
+    "translation": "実行中のタスクをキャンセル"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "ListComponent.Watch",
+    "source": "Watch Process",
+    "translation": "プロセスを監視"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "ListComponent.bar.tooltip",
+    "source": "Click to watch the process",
+    "translation": "クリックしてプロセスを監視"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "ListComponent.btnClose.tooltip",
+    "source": "Click to cancel process",
+    "translation": "クリックしてプロセスをキャンセル"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "ModalDialog.btnClose.accessibleDescription",
+    "source": "Cancels the current process",
+    "translation": "現在のプロセスをキャンセルします"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "ModalDialog.btnClose.accessibleName",
+    "source": "Cancel",
+    "translation": "キャンセル"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "ModalDialog.btnClose.text",
+    "source": "Cancel",
+    "translation": "キャンセル"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "ModalDialog.btnClose.tooltip",
+    "source": "Click to cancel process",
+    "translation": "クリックしてプロセスをキャンセル"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "NbProgressBar.tooltip1",
+    "source": "{0} tasks running. Click for details.",
+    "translation": "{0} 個のタスクを実行中。クリックして詳細を表示。"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "NbProgressBar.tooltip2",
+    "source": "{0} task running. Click for details.",
+    "translation": "{0} 個のタスクを実行中。クリックして詳細を表示。"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャー"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provides a view of all running tasks and may permit them to be cancelled, etc.",
+    "translation": "実行中のすべてのタスクのビューを提供し、タスクのキャンセルなどを許可します。"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Progress UI",
+    "translation": "進捗 UI"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Task progress visualization.",
+    "translation": "タスク進捗の可視化。"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "RunOffAWT.BTN_Cancel",
+    "source": "Cancel",
+    "translation": "キャンセル"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "RunOffAWT.TITLE_Operation",
+    "source": "Lengthy operation in progress",
+    "translation": "長時間の操作を実行中"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "StatusLineComponent.Cancel",
+    "source": "Cancel Process",
+    "translation": "プロセスをキャンセル"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "StatusLineComponent.ShowProcessList",
+    "source": "Show Processes",
+    "translation": "プロセスを表示"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "StatusLineComponent.View",
+    "source": "Show Output",
+    "translation": "出力を表示"
+  },
+  {
+    "bundle": "org/netbeans/modules/progress/ui/Bundle.properties",
+    "key": "StatusLineComponent.extra",
+    "source": "({0} more…)",
+    "translation": "({0} 件以上…)"
+  }
+]

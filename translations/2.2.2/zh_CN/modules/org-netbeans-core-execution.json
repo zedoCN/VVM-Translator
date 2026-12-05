@@ -1,0 +1,170 @@
+[
+  {
+    "bundle": "org/netbeans/core/execution/Bundle.properties",
+    "key": "CTL_ActionInProgress",
+    "source": "{0} action in progress",
+    "translation": "{0} 操作进行中"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/Bundle.properties",
+    "key": "CTL_GeneratedName",
+    "source": "Output {0}",
+    "translation": "输出 {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/Bundle.properties",
+    "key": "CTL_PendingExternalProcess2",
+    "source": "Process - {0}",
+    "translation": "进程 - {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/Bundle.properties",
+    "key": "CTL_PendingTitle",
+    "source": "Exit IDE",
+    "translation": "退出 IDE"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/Bundle.properties",
+    "key": "CTL_ProgramIO",
+    "source": "{0} - I/O",
+    "translation": "{0} - I/O"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/Bundle.properties",
+    "key": "LAB_EndTasks",
+    "source": "&Exit IDE",
+    "translation": "退出 IDE(&E)"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/Bundle.properties",
+    "key": "LAB_PendingTasks",
+    "source": "E&xiting the IDE will terminate the following processes:",
+    "translation": "退出 IDE 将终止以下进程(&X)："
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_AddDirectory",
+    "source": "Add Director&y...",
+    "translation": "添加目录(&Y)..."
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_AddJAR",
+    "source": "Add &JAR/ZIP...",
+    "translation": "添加 JAR/ZIP(&J)..."
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Approve_Button_Title",
+    "source": "OK",
+    "translation": "确定"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Edit_Jar_Dialog_Title",
+    "source": "Edit JAR File",
+    "translation": "编辑 JAR 文件"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Edit_Local_Dialog_Title",
+    "source": "Edit Local Directory",
+    "translation": "编辑本地目录"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_FileSystemPanel.Jar_Dialog_Title",
+    "source": "Add JAR File",
+    "translation": "添加 JAR 文件"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_FileSystemPanel.Local_Dialog_Title",
+    "source": "Add Local Directory",
+    "translation": "添加本地目录"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_JarArchivesMask",
+    "source": "JAR and ZIP Archives",
+    "translation": "JAR 和 ZIP 归档"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_MoveDown",
+    "source": "Move Do&wn",
+    "translation": "下移(&W)"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_MoveUp",
+    "source": "Move &Up",
+    "translation": "上移(&U)"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_NbProcessDescriptorCustomEditor.argumentKeyLabel.text",
+    "source": "Arguments &Hint",
+    "translation": "参数提示(&H)"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_NbProcessDescriptorCustomEditor.argumentsLabel.text",
+    "source": "&Arguments:",
+    "translation": "参数(&A)："
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_NbProcessDescriptorCustomEditor.jButton1.text",
+    "source": "&Browse...",
+    "translation": "浏览(&B)..."
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_NbProcessDescriptorCustomEditor.processLabel.text",
+    "source": "&Process:",
+    "translation": "进程(&P)："
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Remove",
+    "source": "&Remove",
+    "translation": "移除(&R)"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "NbClassPathCustomEditor.pathList.AccessibleContext.accessibleDescription",
+    "source": "List of path entries to be edited.",
+    "translation": "要编辑的路径条目列表。"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "NbClassPathCustomEditor.pathList.AccessibleContext.accessibleName",
+    "source": "Path Entries",
+    "translation": "路径条目"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础设施"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Adds support for execution into the platform. Contains classes which implement the execution part of APIs and corresponding GUI.",
+    "translation": "为平台添加执行支持。包含实现 API 执行部分及相应 GUI 的类。"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Core - Execution",
+    "translation": "核心 - 执行"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Implementation of the Execution engine.",
+    "translation": "执行引擎的实现。"
+  }
+]

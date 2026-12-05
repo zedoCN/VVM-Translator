@@ -1,0 +1,290 @@
+[
+  {
+    "bundle": "org/netbeans/modules/openide/filesystems/declmime/Bundle.properties",
+    "key": "Invalid_XML_document",
+    "source": "Invalid XML document:",
+    "translation": "無効な XML ドキュメント:"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/filesystems/declmime/Bundle.properties",
+    "key": "W-003",
+    "source": "Warning: XML parser does not support lexical-handler feature.",
+    "translation": "警告: XML パーサーが lexical-handler 機能をサポートしていません。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "CTL_MultiFileSystem",
+    "source": "Multi-Filesystem",
+    "translation": "マルチファイルシステム"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_ApplicationCreateError",
+    "source": "File {1} cannot be found in folder {0}.",
+    "translation": "フォルダ {0} にファイル {1} が見つかりません。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_ApplicationCreateErrorMulti",
+    "source": "File {1} cannot be found in folder {0} (FileSystem {2}, FileObject {3}).",
+    "translation": "フォルダ {0} にファイル {1} が見つかりません (ファイルシステム {2}、FileObject {3})。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotCreateD",
+    "source": "Cannot create file {2}.{3} in folder {0} on filesystem {1}.",
+    "translation": "ファイルシステム {1} のフォルダ {0} にファイル {2}.{3} を作成できません。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotCreateF",
+    "source": "Cannot create folder {0} in {1} ({2}).",
+    "translation": "{1} ({2}) にフォルダ {0} を作成できません。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotDelete",
+    "source": "Cannot delete file {0} in {1}.",
+    "translation": "{1} のファイル {0} を削除できません。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotDeleteRoot",
+    "source": "Cannot delete root of filesystem {0}.",
+    "translation": "ファイルシステム {0} のルートを削除できません。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotLock",
+    "source": "{2} is read-only.",
+    "translation": "{2} は読み取り専用です。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotLock_JAR",
+    "source": "{0} is read-only because it is inside {1}.",
+    "translation": "{0} は {1} 内にあるため読み取り専用です。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotRename",
+    "source": "Cannot rename file {0} in {1} to {2}. New file exists: {3}. Rename result: {4}.",
+    "translation": "{1} のファイル {0} を {2} に名前変更できません。新しいファイルが存在します: {3}。名前変更の結果: {4}。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotRenameFromTo",
+    "source": "Cannot rename file {0} to {2} on {1}",
+    "translation": "{1} のファイル {0} を {2} に名前変更できません"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotRenameRoot",
+    "source": "Cannot rename root of filesystem {0}.",
+    "translation": "ファイルシステム {0} のルートを名前変更できません。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_Cannot_modify",
+    "source": "Cannot modify filesystem.attributes file:",
+    "translation": "filesystem.attributes ファイルを変更できません:"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CanntRead",
+    "source": "Cannot read from file {0}.",
+    "translation": "ファイル {0} から読み取れません。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CopyChild",
+    "source": "Can't perform the copy as {0} is child of {1}.",
+    "translation": "{0} が {1} の子であるため、コピーを実行できません。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_DataAlreadyExist",
+    "source": "File {0} already exists in filesystem {1} ({2}).",
+    "translation": "ファイル {0} はファイルシステム {1} ({2}) にすでに存在します。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_DefAttrReadErr",
+    "source": "Cannot read DefaultAttributes.",
+    "translation": "DefaultAttributes を読み取れません。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FSisRO",
+    "source": "Filesystem {0} is read-only.",
+    "translation": "ファイルシステム {0} は読み取り専用です。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FileNotExists",
+    "source": "File {0} does not exist.",
+    "translation": "ファイル {0} は存在しません。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FileOutsideModified",
+    "source": "File {0} not found. Another application may have moved the file or changed the name.",
+    "translation": "ファイル {0} が見つかりません。別のアプリケーションがファイルを移動したか、名前を変更した可能性があります。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FisRO",
+    "source": "File {0} in {1} is read-only.",
+    "translation": "{1} のファイル {0} は読み取り専用です。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FoNotFolder",
+    "source": "Cannot create file {0} because {1} on filesystem {2} is not a folder.",
+    "translation": "ファイルシステム {2} の {1} がフォルダではないため、ファイル {0} を作成できません。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FolderAlreadyExist",
+    "source": "Folder {0} already exists in {1} ({2}).",
+    "translation": "フォルダ {0} は {1} ({2}) にすでに存在します。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FolderCopy",
+    "source": "Folder copying not supported.",
+    "translation": "フォルダのコピーはサポートされていません。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_InvalidLock",
+    "source": "Invalid lock [{0}] for file {1} in {2} with current lock [{3}].",
+    "translation": "現在のロック [{3}] を持つ {2} のファイル {1} に対して無効なロック [{0}] です。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_MoveChild",
+    "source": "Can't perform the copy as {0} is child of {1}.",
+    "translation": "{0} が {1} の子であるため、コピーを実行できません。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_NotValidFile",
+    "source": "Error in file {0}.",
+    "translation": "ファイル {0} にエラーがあります。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_NotValidJarFile2",
+    "source": "Error in JAR file {1}: {0}",
+    "translation": "JAR ファイル {1} にエラーがあります: {0}"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_OperateChild",
+    "source": "Can't perform the operation as {0} is child of {1}.",
+    "translation": "{0} が {1} の子であるため、操作を実行できません。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_RootNotExist",
+    "source": "Root {0} does not exist.",
+    "translation": "ルート {0} は存在しません。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_SlashNotAllowed",
+    "source": "Slash in folder name \"{0}\" not allowed.",
+    "translation": "フォルダ名 \"{0}\" にスラッシュは使用できません。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_UnreachableCode",
+    "source": "Internal error: unreachable code.",
+    "translation": "内部エラー: 到達不能なコードです。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "JAR_UnknownJar",
+    "source": "Unknown JAR",
+    "translation": "不明な JAR"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "LAB_FileSystemInvalid",
+    "source": "Invalid {0}",
+    "translation": "無効な {0}"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "LBL_file_in_filesystem",
+    "source": "{0} in {1}",
+    "translation": "{1} 内の {0}"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "MSG_CACHED_INPUT_STREAM",
+    "source": "Opening stream for {0}",
+    "translation": "{0} のストリームを開いています"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Allows access to file like resources in a way independent on actual OS files. Supports notification of changes on disk.",
+    "translation": "実際の OS ファイルに依存しない方法で、ファイルに似たリソースへのアクセスを可能にします。ディスク上の変更の通知をサポートします。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "File System API",
+    "translation": "ファイルシステム API"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Virtual File System API.",
+    "translation": "仮想ファイルシステム API。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "XML_DuplElement",
+    "source": "Duplicated FileObject:",
+    "translation": "重複した FileObject:"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "XML_InaccurateParam",
+    "source": "Inaccurate number of parameters",
+    "translation": "パラメータ数が正確ではありません"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "XML_MisssingAttr",
+    "source": "Attribute \"name\" is missing",
+    "translation": "属性 \"name\" がありません"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "XML_NotValidXMLFileSystem",
+    "source": "Invalid XML FileSystem.",
+    "translation": "無効な XML FileSystem です。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "XML_RootInvalid",
+    "source": "FileSystem element must be the root element.",
+    "translation": "FileSystem 要素はルート要素である必要があります。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "XML_UnknownElement",
+    "source": "Unknown element.",
+    "translation": "不明な要素です。"
+  }
+]

@@ -1,0 +1,548 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "LogfileHandle",
+    "source": "Help | About | Logfile",
+    "translation": "說明 | 關於 | 記錄檔"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "LogfileHandleMac",
+    "source": "VisualVM | About VisualVM | Logfile",
+    "translation": "VisualVM | 關於 VisualVM | 記錄檔"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "Menu/Applications",
+    "source": "&Applications",
+    "translation": "應用程式(&A)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎結構"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Core",
+    "translation": "VisualVM-Core"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "VisualVM main module",
+    "translation": "VisualVM 主要模組"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "OptionsHandle",
+    "source": "Tools | Options",
+    "translation": "工具 | 選項"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "OptionsHandleMac",
+    "source": "VisualVM | Preferences...",
+    "translation": "VisualVM | 偏好設定..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "Services/AutoupdateType/org_graalvm_visualvm_core_update_center.instance",
+    "source": "VisualVM 2.2.2 Plugins Center",
+    "translation": "VisualVM 2.2.2 外掛程式中心"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "Toolbars/DataSource",
+    "source": "&Data Source",
+    "translation": "資料來源(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "Toolbars/Snapshot",
+    "source": "&Snapshot",
+    "translation": "快照(&S)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/datasource/descriptor/Bundle.properties",
+    "key": "CAP_GeneralProperties",
+    "source": "General",
+    "translation": "一般"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/datasource/descriptor/Bundle.properties",
+    "key": "DESCR_GeneralProperties",
+    "source": "General information",
+    "translation": "一般資訊"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/datasource/descriptor/Bundle.properties",
+    "key": "LBL_GeneralDescr",
+    "source": "&Description:",
+    "translation": "描述(&D)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/explorer/Bundle.properties",
+    "key": "CTL_ExplorerTopComponentAction",
+    "source": "&Applications",
+    "translation": "應用程式(&A)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/explorer/Bundle.properties",
+    "key": "LBL_Applications",
+    "source": "Applications",
+    "translation": "應用程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/explorer/Bundle.properties",
+    "key": "LBL_Computing_description",
+    "source": "Computing description...",
+    "translation": "正在計算描述..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "BTN_Reset",
+    "source": "&Reset",
+    "translation": "重設(&R)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_Charts_Cache",
+    "source": "Charts Cache",
+    "translation": "圖表快取"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_FinishedApps",
+    "source": "Finished Applications",
+    "translation": "已結束的應用程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_FinishedAppsOpened",
+    "source": "O&pened applications",
+    "translation": "已開啟的應用程式(&P)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_FinishedAppsSnapshot",
+    "source": "Applications with s&napshots",
+    "translation": "含有快照的應用程式(&N)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_Miscellaneous",
+    "source": "Miscellaneous",
+    "translation": "其他"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_Monitored_Data",
+    "source": "Monitored &Data:",
+    "translation": "監控的資料(&D)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_Monitored_Data2",
+    "source": "Monitored D&ata:",
+    "translation": "監控的資料(&A)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_Monitored_Host",
+    "source": "Monitored &Host:",
+    "translation": "監控的主機(&H)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_Monitored_Host2",
+    "source": "Monitored H&ost:",
+    "translation": "監控的主機(&O)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_Polling",
+    "source": "Polling",
+    "translation": "輪詢"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_Sec",
+    "source": "sec.",
+    "translation": "秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_Threads",
+    "source": "Thread&s:",
+    "translation": "執行緒(&S)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_min",
+    "source": "min.",
+    "translation": "分"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "MSG_Do_Not_Show_Again",
+    "source": "Reset Do Not Show Again confirmations:",
+    "translation": "重設「不要再顯示」確認："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "MSG_FinishedApps",
+    "source": "Keep finished applications in the Applications view:",
+    "translation": "在「應用程式」檢視中保留已結束的應用程式："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "OptionsCategory_Name_Core",
+    "source": "General",
+    "translation": "一般"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/properties/Bundle.properties",
+    "key": "ACT_Properties",
+    "source": "&Properties",
+    "translation": "屬性(&P)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/properties/Bundle.properties",
+    "key": "CAP_EditProperties",
+    "source": "Properties of {0}",
+    "translation": "{0} 的屬性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/properties/Bundle.properties",
+    "key": "DESCR_Properties",
+    "source": "Properties",
+    "translation": "屬性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/properties/Bundle.properties",
+    "key": "LBL_OK",
+    "source": "OK",
+    "translation": "確定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "ACT_DisplayName",
+    "source": "&Display Name",
+    "translation": "顯示名稱(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "ACT_SortSnapshots",
+    "source": "Sort &Snapshots By",
+    "translation": "快照排序依據(&S)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "ACT_TimeAdded",
+    "source": "&Time Added",
+    "translation": "新增時間(&T)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "DESCR_SourceProperties",
+    "source": "File or directory of the snapshot",
+    "translation": "快照的檔案或目錄"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "LBL_CannotSave",
+    "source": "Snapshot cannot be saved.",
+    "translation": "無法儲存快照。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "LBL_Directory",
+    "source": "Directory:",
+    "translation": "目錄："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "LBL_File",
+    "source": "File:",
+    "translation": "檔案："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "LBL_NoFile",
+    "source": "<no file>",
+    "translation": "<無檔案>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "LBL_Saving",
+    "source": "Saving {0}...",
+    "translation": "正在儲存 {0}..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "LBL_Snapshots",
+    "source": "Snapshots",
+    "translation": "快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "LBL_SourceProperties",
+    "source": "Source",
+    "translation": "來源"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "LBL_UnavailableFile",
+    "source": "<not available>",
+    "translation": "<無法使用>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/options/Bundle.properties",
+    "key": "MSG_NO_CATEGORY_FILE",
+    "source": "Cannot open file {0}",
+    "translation": "無法開啟檔案 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/options/Bundle.properties",
+    "key": "MSG_OPENFILE",
+    "source": "open file specified by <arg>, file can be .apps Application snapshot, .nps Sampler/Profiler snapshot, .tdump thread dump, HPROF heap dump, or a .jfr recording",
+    "translation": "開啟由 <arg> 指定的檔案，檔案可為 .apps 應用程式快照、.nps 取樣器/效能剖析器快照、.tdump 執行緒傾印、HPROF 堆積傾印或 .jfr 記錄"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/Bundle.properties",
+    "key": "DataSourceCaption_BTN_Reload",
+    "source": "Reload",
+    "translation": "重新載入"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/Bundle.properties",
+    "key": "DataSourceCaption_LBL_Reload",
+    "source": "The view is not up to date, click to reload obsolete data:",
+    "translation": "檢視不是最新狀態，按一下以重新載入過期資料："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/Bundle.properties",
+    "key": "DataSourceCaption_MSG_Reloading",
+    "source": "Reloading view...",
+    "translation": "正在重新載入檢視..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/Bundle.properties",
+    "key": "LBL_Opening",
+    "source": "Opening {0}...",
+    "translation": "正在開啟 {0}..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "DESCR_Open",
+    "source": "Open",
+    "translation": "開啟"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "DESCR_Remove",
+    "source": "Remove",
+    "translation": "移除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_All_Snapshots",
+    "source": "All Supported Files",
+    "translation": "所有支援的檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Delete",
+    "source": "&Delete",
+    "translation": "刪除(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Delete_Snapshot",
+    "source": "Delete Snapshot",
+    "translation": "刪除快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Load",
+    "source": "Load",
+    "translation": "載入"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Load1",
+    "source": "&Load...",
+    "translation": "載入(&L)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Load_Snapshot",
+    "source": "Load Snapshot",
+    "translation": "載入快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_New_Name",
+    "source": "New Name:",
+    "translation": "新名稱："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_OK",
+    "source": "OK",
+    "translation": "確定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Open",
+    "source": "&Open",
+    "translation": "開啟(&O)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Remove",
+    "source": "&Remove",
+    "translation": "移除(&R)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Rename",
+    "source": "Rename",
+    "translation": "重新命名"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Rename1",
+    "source": "Re&name...",
+    "translation": "重新命名(&N)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Save_As",
+    "source": "&Save As...",
+    "translation": "另存新檔(&S)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Save_Snapshot_As",
+    "source": "Save Snapshot As",
+    "translation": "另存快照為"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LoadRecentSnapshot_CannotLoadMsg",
+    "source": "Snapshot {0} cannot be loaded.",
+    "translation": "無法載入快照 {0}。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LoadRecentSnapshot_ClearRecentSnapshots",
+    "source": "&Clear Recent Snapshots",
+    "translation": "清除最近的快照(&C)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LoadRecentSnapshot_LoadRecentItem",
+    "source": "Load &Recent",
+    "translation": "載入最近的快照(&R)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LoadRecentSnapshot_NoRecentSnapshots",
+    "source": "No Recent Snapshots",
+    "translation": "沒有最近的快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LoadRecentSnapshot_NotAvailableMsg",
+    "source": "Snapshot {0} is not available.",
+    "translation": "快照 {0} 無法使用。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "MSG_Cannot_perform_action_in_this_context",
+    "source": "Cannot perform action in this context",
+    "translation": "無法在此內容中執行動作"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "MSG_Selected_file_does_not_exist",
+    "source": "Selected file does not exist.",
+    "translation": "選取的檔案不存在。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "MSG_Selected_file_does_not_match_snapshot_type",
+    "source": "Selected file does not match snapshot type.",
+    "translation": "選取的檔案與快照類型不符。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "MSG_could_not_open_any_file",
+    "source": "The files could not be opened for the following reasons:",
+    "translation": "無法開啟檔案，原因如下："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "MSG_could_not_open_some_files",
+    "source": "Some of the files could not be opened for the following reasons:",
+    "translation": "部分檔案無法開啟，原因如下："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/components/Bundle.properties",
+    "key": "MSG_JVM",
+    "source": "JVM",
+    "translation": "JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/components/Bundle.properties",
+    "key": "MSG_Not_supported",
+    "source": "Not supported for this {0}.",
+    "translation": "不支援此{0}。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/components/Bundle.properties",
+    "key": "MSG_OS",
+    "source": "OS",
+    "translation": "作業系統"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/components/Bundle.properties",
+    "key": "MSG_application",
+    "source": "application",
+    "translation": "應用程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/components/Bundle.properties",
+    "key": "MSG_host",
+    "source": "host",
+    "translation": "主機"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/components/Bundle.properties",
+    "key": "ToolTip_Hide",
+    "source": "Hide",
+    "translation": "隱藏"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/components/Bundle.properties",
+    "key": "ToolTip_HideSection",
+    "source": "Hide {0}",
+    "translation": "隱藏{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/components/Bundle.properties",
+    "key": "ToolTip_ShowSection",
+    "source": "Show {0}",
+    "translation": "顯示{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/options/Bundle.properties",
+    "key": "Argument_WindowToFront_ShortDescr",
+    "source": "bring VisualVM window to front",
+    "translation": "將 VisualVM 視窗帶到最上層"
+  }
+]

@@ -1,0 +1,3728 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HeapDumpWatch_OOME_PROTECTION_OPEN_HEAPDUMP",
+    "source": "Profiled application crashed and generated heap dump.\nDo you wish to open it in heapwalker?",
+    "translation": "プロファイル対象のアプリケーションがクラッシュし、ヒープダンプが生成されました。\nヒープウォーカーで開きますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HeapDumpWatch_OOME_PROTECTION_REMOVE_HEAPDUMP",
+    "source": "You chose not to open the generated heap dump.\nThe heap dump can take a significant amount of disk space.\nShould it be deleted?",
+    "translation": "生成されたヒープダンプを開かないことを選択しました。\nヒープダンプはかなりのディスク領域を消費する可能性があります。\n削除しますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HistoryPanel_ToolTipAllocated",
+    "source": "Allocated",
+    "translation": "割り当て済み"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HistoryPanel_ToolTipClass",
+    "source": "Class",
+    "translation": "クラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HistoryPanel_ToolTipCursor",
+    "source": "Cursor:",
+    "translation": "カーソル:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HistoryPanel_ToolTipLive",
+    "source": "Live",
+    "translation": "ライブ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HistoryPanel_ToolTipObjects",
+    "source": "Objects",
+    "translation": "オブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HistoryPanel_ToolTipSize",
+    "source": "Size",
+    "translation": "サイズ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HistoryPanel_ToolTipTime",
+    "source": "Time",
+    "translation": "時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HprofResolver",
+    "source": "Dummy Hprof Files",
+    "translation": "ダミー Hprof ファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_CannotReadSettingsDataMsg",
+    "source": "Cannot read settings data",
+    "translation": "設定データを読み取れません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_CannotReadSnapshotDataMsg",
+    "source": "Cannot read snapshot data",
+    "translation": "スナップショットデータを読み取れません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_IllegalSnapshotDataMsg",
+    "source": "Illegal snapshot data",
+    "translation": "不正なスナップショットデータ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_InvalidSnapshotFileMsg",
+    "source": "Not a valid NetBeans Profiler snapshot file",
+    "translation": "有効な NetBeans Profiler スナップショットファイルではありません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_OutOfMemoryLoadingMsg",
+    "source": "Not enough memory to load snapshot.\n\nTo avoid this error please increase the -Xmx value\nin the etc/visualvm.conf file in VisualVM directory.",
+    "translation": "スナップショットを読み込むためのメモリーが不足しています。\n\nこのエラーを回避するには、VisualVM ディレクトリの etc/visualvm.conf ファイルで\n-Xmx の値を増やしてください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_SnapshotDataCorruptedMsg",
+    "source": "Snapshot data corrupted",
+    "translation": "スナップショットデータが破損しています"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_SnapshotFileCorrupted",
+    "source": "Snapshot file corrupted",
+    "translation": "スナップショットファイルが破損しています"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_SnapshotFileCorruptedReason",
+    "source": "Snapshot file is corrupted: {0}",
+    "translation": "スナップショットファイルが破損しています: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_SnapshotFileShortMsg",
+    "source": "File too short",
+    "translation": "ファイルが短すぎます"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_UnrecognizedSnapshotTypeMsg",
+    "source": "Unrecognized snapshot type",
+    "translation": "認識できないスナップショットタイプです"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_UnsupportedSnapshotVersionMsg",
+    "source": "Unsupported file version",
+    "translation": "サポートされていないファイルバージョンです"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_WrongSnapshotTypeMsg",
+    "source": "Incorrect snapshot type",
+    "translation": "スナップショットタイプが正しくありません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "MSG_NotNPSSSnapshot",
+    "source": "Not a NPSS snapshot.",
+    "translation": "NPSS スナップショットではありません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "MSG_SavingSnapshot",
+    "source": "Saving Snapshot",
+    "translation": "スナップショットを保存しています"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "MSG_SavingSnapshots",
+    "source": "Saving Snapshots",
+    "translation": "スナップショットを保存しています"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "MSG_StartingProfilerClient",
+    "source": "Starting Profiler Client",
+    "translation": "プロファイラクライアントを起動しています"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "MSG_UnsupportedSnapshotVersion",
+    "source": "Unsupported snapshot version.",
+    "translation": "サポートされていないスナップショットバージョンです。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "MarkerMethodBuilder_ProjectRootCategory",
+    "source": "Project",
+    "translation": "プロジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_AgentFailed",
+    "source": "Make sure the process is not already being profiled.",
+    "translation": "プロセスがすでにプロファイリングされていないことを確認してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_CancelBtn",
+    "source": "&Cancel",
+    "translation": "キャンセル(&C)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_CannotFindLibsMsg",
+    "source": "Cannot find profiler libs directory",
+    "translation": "プロファイラライブラリディレクトリが見つかりません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_DirectoryDoesNotExistMessage",
+    "source": "The directory does not exist.",
+    "translation": "ディレクトリが存在しません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_DirectoryIsWriteProtectedMessage",
+    "source": "The directory is write-protected.\nPlease make it writeable.",
+    "translation": "ディレクトリは書き込み保護されています。\n書き込み可能にしてください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_EngineInitFailedMsg",
+    "source": "Failed to initialize the Profiler engine: {0}",
+    "translation": "プロファイラエンジンの初期化に失敗しました: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_EntireApplicationProfilingWarning",
+    "source": "In the Entire Application profiling mode,\nprofiling data collection will not start\nuntil your application starts a new Thread,\nand will be done only for new Threads.\n\nConsider switching to \"Part of Application\" mode\nif you want to profile already running threads.",
+    "translation": "アプリケーション全体のプロファイリングモードでは、\nアプリケーションが新しいスレッドを開始するまで\nプロファイリングデータの収集は開始されず、\n新しいスレッドに対してのみ実行されます。\n\nすでに実行中のスレッドをプロファイリングする場合は、\n「アプリケーションの一部」モードへの切り替えを検討してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_ErrorLoadingProfilingSettingsMessage",
+    "source": "Error encountered while loading profiling settings: {0}",
+    "translation": "プロファイリング設定の読み込み中にエラーが発生しました: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_ErrorSavingAttachSettingsMessage",
+    "source": "Error encountered while saving attach settings: {0}",
+    "translation": "アタッチ設定の保存中にエラーが発生しました: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_ErrorSavingFilterSetsMessage",
+    "source": "Error encountered while saving defined filter sets: {0}",
+    "translation": "定義済みフィルタセットの保存中にエラーが発生しました: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_ErrorSavingGlobalSettingsMessage",
+    "source": "Error encountered while saving global settings: {0}",
+    "translation": "グローバル設定の保存中にエラーが発生しました: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_ErrorSavingProfilingSettingsMessage",
+    "source": "Error encountered while saving global filters: {0}",
+    "translation": "グローバルフィルタの保存中にエラーが発生しました: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_InitialCalibrationMsg",
+    "source": "Profiler will now perform an initial calibration of your machine and target JVM.\n\nThis calibration needs to be performed the first time you run the profiler to\nensure that timing results are accurate when profiling your application. To\nensure the calibration data is accurate, please make sure that other\napplications are not placing a noticeable load on your machine at this time.\n\nYou can run the calibration again using\n\"Tools | Options | Profiling | Manage calibration data\"\n\nWarning: If your computer uses dynamic CPU frequency switching, please\ndisable it and do not use it when profiling.",
+    "translation": "プロファイラは、このコンピューターと対象 JVM の初回キャリブレーションを行います。\n\n初めてプロファイラを実行するときは、\nアプリケーションの実行時間を正確に計測するため、この処理が必要です。\nキャリブレーション中は、ほかのアプリケーションによる\n大きな負荷がかからないようにしてください。\n\n再度キャリブレーションを行う場合は、次の項目を選択します。\n「ツール | オプション | プロファイリング | キャリブレーションデータの管理」\n\n警告: CPU 周波数の動的切り替えを使用している場合は、\nプロファイリングを行う前に無効にしてください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_MemorySamplingJava5",
+    "source": "<html><b>Memory sampling is not supported for Java 5.</b><br><br>Please run the profiled application using Java 6+ or use memory instrumentation.</html>",
+    "translation": "<html><b>Java 5 ではメモリーサンプリングはサポートされていません。</b><br><br>プロファイル対象のアプリケーションを Java 6+ で実行するか、メモリーインストゥルメンテーションを使用してください。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_ModifyingInstrumentationMsg",
+    "source": "Modifying instrumentation...",
+    "translation": "インストゥルメンテーションを変更しています..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_MustCalibrateFirstMsg",
+    "source": "Profiling will STOP now because the calibration data is missing or is corrupt.\n\nIf this is the first time you are using the profiler or target JVM on this machine,\nyou first need to run the calibration for your target JVM.\nThe obtained calibration data will be saved and re-used\non subsequent runs, so you will not see this message again.\n\nTo perform calibration, use\n\"Tools | Options | Profiling | Manage calibration data\".\n\n",
+    "translation": "キャリブレーションデータが見つからないか破損しているため、プロファイリングを今すぐ停止します。\n\nこのマシンでプロファイラまたは対象 JVM を初めて使用する場合は、\n最初に対象 JVM のキャリブレーションを実行する必要があります。\n取得されたキャリブレーションデータは保存され、次回以降の実行で\n再利用されるため、このメッセージは再度表示されません。\n\nキャリブレーションを実行するには、\n「ツール | オプション | プロファイリング | キャリブレーションデータの管理」を使用します。\n\n"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_MustCalibrateFirstShortMsg",
+    "source": "<html><b>Calibration data missing.</b><br><br>Profiling cannot be started on this JDK. Please perform<br>profiler calibration first and start the profiling session again.</html>",
+    "translation": "<html><b>キャリブレーションデータがありません。</b><br><br>この JDK ではプロファイリングを開始できません。<br>先にプロファイラのキャリブレーションを実行してから、プロファイリングセッションを再度開始してください。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_ProgressDialogCaption",
+    "source": "Progress...",
+    "translation": "進行中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_StartingSession",
+    "source": "Starting profiling session...",
+    "translation": "プロファイリングセッションを開始しています..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_TakeSnapshotOnExitDialogTitle",
+    "source": "Application Finished",
+    "translation": "アプリケーションの終了"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_TakeSnapshotOnExitMsg",
+    "source": "<b>The profiled application has finished execution.</b>\nDo you want to take a snapshot of the collected results?",
+    "translation": "<b>プロファイリング対象のアプリケーションの実行が終了しました。</b>\n収集された結果のスナップショットを取得しますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_TargetAppNotRespondingDialogTitle",
+    "source": "Question",
+    "translation": "質問"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_TargetAppNotRespondingMsg",
+    "source": "The profiled application does not respond.\n Do you want to close the connection and stop profiling?",
+    "translation": "プロファイリング対象のアプリケーションが応答しません。\n 接続を閉じてプロファイリングを停止しますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_TerminateVMOnExitMsg",
+    "source": "<b>The profiled application has finished execution.</b>\n Press OK to terminate the VM.",
+    "translation": "<b>プロファイリング対象のアプリケーションの実行が終了しました。</b>\n OK を押して VM を終了してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NpsResolver",
+    "source": "Nps Files",
+    "translation": "Nps ファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Java SE",
+    "translation": "Java SE"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "NetBeans Profiler is a full-featured Java profiler adding CPU, Memory and Thread profiling functionality to the NetBeans IDE.",
+    "translation": "NetBeans Profiler は、NetBeans IDE に CPU、メモリー、スレッドのプロファイリング機能を追加するフル機能の Java プロファイラです。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Java Profiler Core",
+    "translation": "Java Profiler Core"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ProfilerModule_CalibrationFailedMessage",
+    "source": "Calibration failed.\nPlease check your setup and run the calibration again.",
+    "translation": "キャリブレーションに失敗しました。\n設定を確認して、キャリブレーションを再度実行してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ProfilerModule_ExitingFromAttachMessage",
+    "source": "Profiling session is currently in progress\nDo you want to detach from the target application and exit the IDE?",
+    "translation": "プロファイリングセッションが進行中です\n対象アプリケーションから切断して IDE を終了しますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ProfilerModule_ExitingFromProfileMessage",
+    "source": "Profiling session is currently in progress\nDo you want to stop the current session and exit the IDE?",
+    "translation": "プロファイリングセッションが進行中です\n現在のセッションを停止して IDE を終了しますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ProfilerModule_QuestionDialogCaption",
+    "source": "Question",
+    "translation": "質問"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ProfilingMonitor_OomeMsg",
+    "source": "<html><b>Not enough memory to store profiling data.</b><br><br>To avoid this error please increase the -Xmx value<br>in the etc/visualvm.conf file in VisualVM directory.</html>",
+    "translation": "<html><b>プロファイリングデータを格納するためのメモリーが不足しています。</b><br><br>このエラーを回避するには、VisualVM ディレクトリ内の<br>etc/visualvm.conf ファイルで -Xmx の値を増やしてください。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_CannotCompareSnapshotsMsg",
+    "source": "<html><b>Cannot compare snapshots:</b><br><br>  {0}<br>  {1}<br><br>Make sure that both snaphots are the same type.</html>",
+    "translation": "<html><b>スナップショットを比較できません:</b><br><br>  {0}<br>  {1}<br><br>両方のスナップショットが同じタイプであることを確認してください。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_CannotOpenSnapshotMsg",
+    "source": "<html><b>Cannot open profiler snapshot.</b><br><br>Attempting to open null snapshot.<br>Check the logfile for details.</html>",
+    "translation": "<html><b>プロファイラのスナップショットを開けません。</b><br><br>null のスナップショットを開こうとしています。<br>詳細はログファイルを確認してください。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_CantFindSnapshotLocationMsg",
+    "source": "Cannot find default location for snapshot in project: {0}",
+    "translation": "プロジェクト内のスナップショットのデフォルトの場所が見つかりません: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_CaptionWarning",
+    "source": "Warning",
+    "translation": "警告"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_CpuSnapshotDisplayName",
+    "source": "cpu: {0}",
+    "translation": "cpu: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_DataNotAvailableMsg",
+    "source": "Failed to obtain results snapshot. Data is not available yet.",
+    "translation": "結果のスナップショットを取得できませんでした。データはまだ利用できません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_DifferentObjectSize",
+    "source": "<html><b>Object sizes are different.</b><br><br>Size of the same objects differ for each snapshot and their comparison is invalid.<br>The snapshots have likely been taken on different architectures (32bit vs. 64bit).</html>",
+    "translation": "<html><b>オブジェクトのサイズが異なります。</b><br><br>同じオブジェクトのサイズがスナップショットごとに異なるため、比較できません。<br>スナップショットは異なるアーキテクチャ (32bit と 64bit) で取得された可能性があります。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_DirectoryDoesntExistCaption",
+    "source": "Selected Directory Does Not Exist",
+    "translation": "選択したディレクトリが存在しません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_DirectoryDoesntExistMsg",
+    "source": "The directory you have selected does not exist.\nDo you want to create the directory?",
+    "translation": "選択したディレクトリが存在しません。\nディレクトリを作成しますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_ExportSnapshotData",
+    "source": "Export Snapshot Data",
+    "translation": "スナップショットデータのエクスポート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_FileDeleteFailedMsg",
+    "source": "Cannot delete the existing file: {0}",
+    "translation": "既存のファイルを削除できません: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_HeapSnapshotDisplayName",
+    "source": "heap: {0}",
+    "translation": "heap: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_MemorySnapshotDisplayName",
+    "source": "mem: {0}",
+    "translation": "mem: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_ObtainSavedSnapshotsFailedMsg",
+    "source": "Failed to obtain list of saved snaphshots for project: {0}",
+    "translation": "プロジェクトの保存済みスナップショットの一覧を取得できませんでした: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_OutOfMemoryMsg",
+    "source": "Too much data collected - the profiler ran out of memory.\n\nCollected profiling data has been deleted and profiling resumed.\nTo avoid this error please increase the -Xmx value\nin the etc/visualvm.conf file in VisualVM directory\nor decrease the amount of detail in profiling settings.",
+    "translation": "収集データが多すぎるため、プロファイラのメモリが不足しました。\n\n収集済みのプロファイリングデータを削除し、プロファイリングを再開しました。\nこのエラーを防ぐには、VisualVM ディレクトリにある\netc/visualvm.conf の -Xmx の値を増やすか、\nプロファイリング設定で収集する情報量を減らしてください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_OutOfMemorySavingMsg",
+    "source": "<html><b>Not enough memory to save the snapshot.</b><br><br>To avoid this error please increase the -Xmx value<br>in the etc/visualvm.conf file in VisualVM directory.</html>",
+    "translation": "<html><b>スナップショットを保存するためのメモリーが不足しています。</b><br><br>このエラーを回避するには、VisualVM ディレクトリ内の<br>etc/visualvm.conf ファイルで -Xmx の値を増やしてください。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_OverwriteFileDialogCaption",
+    "source": "Overwrite Existing File?",
+    "translation": "既存のファイルを上書きしますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_OverwriteFileDialogMsg",
+    "source": "The target folder already contains file {0}\n Do you want to overwrite this file?",
+    "translation": "対象フォルダにファイル {0} がすでに存在します\n このファイルを上書きしますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_ProfiledAppTerminatedMsg",
+    "source": "Failed to obtain results snapshot. The profiled application terminated.",
+    "translation": "結果のスナップショットを取得できませんでした。プロファイリング対象のアプリケーションが終了しました。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_ProfilerHeapdumpFileFilter",
+    "source": "Heap Dump File (*.{0})",
+    "translation": "ヒープダンプファイル (*.{0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_ProfilerSnapshotFileFilter",
+    "source": "Profiler Snapshot File (*.{0})",
+    "translation": "プロファイラスナップショットファイル (*.{0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SaveButtonName",
+    "source": "Save",
+    "translation": "保存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SelectDirDialogCaption",
+    "source": "Select Target Directory",
+    "translation": "対象ディレクトリの選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SelectFileOrDirDialogCaption",
+    "source": "Select File or Directory",
+    "translation": "ファイルまたはディレクトリの選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SnapshotCreateFailedMsg",
+    "source": "Failed to create snapshot file: {0}",
+    "translation": "スナップショットファイルを作成できませんでした: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SnapshotCreateInProjectFailedMsg",
+    "source": "Failed to create snapshot file in project: {0}",
+    "translation": "プロジェクト内にスナップショットファイルを作成できませんでした: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SnapshotDeleteFailedMsg",
+    "source": "Failed to delete the snapshot file: {0}",
+    "translation": "スナップショットファイルを削除できませんでした: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SnapshotExportFailedMsg",
+    "source": "<html><b>Failed to export snapshot:</b><br><br>{0}</html>",
+    "translation": "<html><b>スナップショットのエクスポートに失敗しました:</b><br><br>{0}</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SnapshotLoadFailed",
+    "source": "Error while loading snapshot: {0}",
+    "translation": "スナップショットの読み込み中にエラーが発生しました: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SnapshotLoadFailedMsg",
+    "source": "<html><b>Snapshot {0} failed to load.</b><br><br>{1}</html>",
+    "translation": "<html><b>スナップショット {0} の読み込みに失敗しました。</b><br><br>{1}</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SnapshotSaveFailedMsg",
+    "source": "Failed to save snapshot: {0}",
+    "translation": "スナップショットを保存できませんでした: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SnapshotsLoadFailedMsg",
+    "source": "Loading snapshots failed.",
+    "translation": "スナップショットの読み込みに失敗しました。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SaveSnapshotAction_ActionDescr",
+    "source": "Save Snapshot to Project",
+    "translation": "スナップショットをプロジェクトに保存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SaveSnapshotAction_ActionName",
+    "source": "Save Snapshot",
+    "translation": "スナップショットを保存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ServerStateMonitor_ProfilerBusy",
+    "source": "Profiler Busy",
+    "translation": "プロファイラ ビジー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ServerStateMonitor_ServerInitializing",
+    "source": "Initializing...",
+    "translation": "初期化中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ServerStateMonitor_ServerInstrumenting",
+    "source": "Instrumenting...",
+    "translation": "インストゥルメント中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ServerStateMonitor_ServerPreparing",
+    "source": "Preparing data...",
+    "translation": "データを準備中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotDataLoader_DisplayName",
+    "source": "Profiler Snapshot Loader",
+    "translation": "プロファイラスナップショットローダー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoAction_ActionDescr",
+    "source": "Display snapshot information",
+    "translation": "スナップショット情報を表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoAction_ActionName",
+    "source": "Snapshot information",
+    "translation": "スナップショット情報"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoAction_WindowCaption",
+    "source": "Snapshot Information",
+    "translation": "スナップショット情報"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_BufferSizeString",
+    "source": "Buffer Size:",
+    "translation": "バッファーサイズ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_CodeRegionString",
+    "source": "Code Region",
+    "translation": "コード領域"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_CommPortString",
+    "source": "Communication Port:",
+    "translation": "通信ポート:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_CommentsString",
+    "source": "User comments:",
+    "translation": "ユーザーコメント:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_CpuEntireString",
+    "source": "CPU Profiling (Entire Application)",
+    "translation": "CPU プロファイリング (アプリケーション全体)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_CpuPartString",
+    "source": "CPU Profiling (Part of Application)",
+    "translation": "CPU プロファイリング (アプリケーションの一部)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_CpuProfilingTypeString",
+    "source": "CPU Profiling Type:",
+    "translation": "CPU プロファイリングタイプ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_CpuSamplingString",
+    "source": "CPU Profiling (Sampling Application)",
+    "translation": "CPU プロファイリング (サンプリングアプリケーション)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_CpuTimerString",
+    "source": "CPU Timer:",
+    "translation": "CPU タイマー:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_DataCollectedFromString",
+    "source": "Data collected from:",
+    "translation": "データ収集元:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_DefinedQueries",
+    "source": "Defined Queries:",
+    "translation": "定義済みクエリー:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_EagerProfSchemeString",
+    "source": "Eager",
+    "translation": "イーガー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_EditCommentsLink",
+    "source": "edit...",
+    "translation": "編集..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ExcludeSleepWaitString",
+    "source": "Exclude time spent in Thread.sleep() and Object.wait():",
+    "translation": "Thread.sleep() と Object.wait() で費やされた時間を除外:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_FileSizeString",
+    "source": "File Size:",
+    "translation": "ファイルサイズ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_FileString",
+    "source": "File:",
+    "translation": "ファイル:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InfoAreaAccessName",
+    "source": "Snapshot properties.",
+    "translation": "スナップショットのプロパティ。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InstancesCountString",
+    "source": "{0} instances",
+    "translation": "{0} 個のインスタンス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InstrumentEmptyMethodsString",
+    "source": "Instrument Empty Methods:",
+    "translation": "空のメソッドをインストゥルメント:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InstrumentGettersSettersString",
+    "source": "Instrument Getters and Setters:",
+    "translation": "ゲッターとセッターをインストゥルメント:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InstrumentMethodInvokeString",
+    "source": "Instrument Method Invoke:",
+    "translation": "インストゥルメント メソッド呼び出し:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InstrumentNewThreadsString",
+    "source": "Instrument New Threads:",
+    "translation": "インストゥルメント 新規スレッド:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InstrumentationFilterString",
+    "source": "Instrumentation Filter:",
+    "translation": "インストゥルメンテーション フィルタ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InstrumentationProfTypeString",
+    "source": "Instrumentation",
+    "translation": "インストゥルメンテーション"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InstrumentationSchemeString",
+    "source": "Instrumentation Scheme:",
+    "translation": "インストゥルメンテーション スキーム:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InvalidString",
+    "source": "<Invalid>",
+    "translation": "<無効>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_JavaPlatformString",
+    "source": "Java Platform:",
+    "translation": "Java プラットフォーム:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_JvmArgumentsString",
+    "source": "JVM Arguments:",
+    "translation": "JVM 引数:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_LazyProfSchemeString",
+    "source": "Lazy",
+    "translation": "遅延"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_LimitAllocations",
+    "source": "Limit allocation calls:",
+    "translation": "割り当て呼び出しを制限:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_LimitProfiledThreadsString",
+    "source": "Limit number of profiled threads:",
+    "translation": "プロファイリング対象スレッド数を制限:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_LimitStackDepthString",
+    "source": "Limit Stack Depth:",
+    "translation": "スタック深度を制限:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_LinesDefString",
+    "source": "{0}, lines: {1} to {2}",
+    "translation": "{0}、行: {1} から {2}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_MemoryAllocString",
+    "source": "Memory (Allocations Only)",
+    "translation": "メモリ (割り当てのみ)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_MemoryLivenessString",
+    "source": "Memory (Liveness)",
+    "translation": "メモリ (ライブネス)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_MemorySamplingString",
+    "source": "Memory (Sampling)",
+    "translation": "メモリ (サンプリング)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_MethodsAllClasses",
+    "source": "Methods - All Classes",
+    "translation": "メソッド - すべてのクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_MethodsDefinedClasses",
+    "source": "Methods - Defined Classes",
+    "translation": "メソッド - 定義済みクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_MethodsProjectClasses",
+    "source": "Methods - Project Classes",
+    "translation": "メソッド - プロジェクトクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_MethodsSelectedClasses",
+    "source": "Methods - Selected Classes",
+    "translation": "メソッド - 選択したクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_MethodsSelectedMethods",
+    "source": "Methods - Selected Methods",
+    "translation": "メソッド - 選択したメソッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_NoCommentsString",
+    "source": "none",
+    "translation": "なし"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_NoMethodsString",
+    "source": "No methods, main(String[] args) method of first loaded class becomes root method",
+    "translation": "メソッドがありません。最初にロードされたクラスの main(String[] args) メソッドがルートメソッドになります"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_NoString",
+    "source": "No",
+    "translation": "いいえ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_NotSavedString",
+    "source": "Not Saved",
+    "translation": "未保存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ObjectsAllClasses",
+    "source": "Objects - All Classes",
+    "translation": "オブジェクト - すべてのクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ObjectsProjectClasses",
+    "source": "Objects - Project Classes",
+    "translation": "オブジェクト - プロジェクトクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ObjectsSelectedClasses",
+    "source": "Objects - Selected Classes",
+    "translation": "オブジェクト - 選択したクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_OffString",
+    "source": "Off",
+    "translation": "オフ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_OnString",
+    "source": "On",
+    "translation": "オン"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_OverridenGlobalPropertiesString",
+    "source": "Overridden Global Properties:",
+    "translation": "上書きされたグローバルプロパティ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ProfiledCodeRegionString",
+    "source": "Profiled Code Region:",
+    "translation": "プロファイリング対象コード領域:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ProfilingMode",
+    "source": "Profiling Mode:",
+    "translation": "プロファイリングモード:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ProfilingTypeInstrumentation",
+    "source": "Instrumentation",
+    "translation": "インストゥルメンテーション"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ProfilingTypeSampling",
+    "source": "Sampling",
+    "translation": "サンプリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ProfilingTypeString",
+    "source": "Profiling Type:",
+    "translation": "プロファイリングタイプ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ProjectClasses",
+    "source": "Project Classes:",
+    "translation": "プロジェクトクラス:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ProjectPlatformNameString",
+    "source": "<project>",
+    "translation": "<プロジェクト>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_RecordAllocations",
+    "source": "Record allocations:",
+    "translation": "割り当てを記録:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_RecordLifecycle",
+    "source": "Track only live objects:",
+    "translation": "ライブオブジェクトのみを追跡:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_RecordStackTracesString",
+    "source": "Record Stack Traces:",
+    "translation": "スタックトレースを記録:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_RootMethodsString",
+    "source": "Root Methods:",
+    "translation": "ルートメソッド:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_RunGcString",
+    "source": "Run Garbage Collection When Getting Results:",
+    "translation": "結果取得時にガベージコレクションを実行:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SampledInstrProfTypeString",
+    "source": "Sampled Instrumentation",
+    "translation": "インストゥルメンテーションのサンプリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SampledProfTypeString",
+    "source": "Sampled",
+    "translation": "サンプリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SamplingPeriodString",
+    "source": "Sampling Period:",
+    "translation": "サンプリング周期:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SelectedClasses",
+    "source": "Selected Classes:",
+    "translation": "選択したクラス:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SelectedMethods",
+    "source": "Selected Methods:",
+    "translation": "選択したメソッド:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SettingsNameString",
+    "source": "Settings Name:",
+    "translation": "設定名:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SettingsString",
+    "source": "Settings:",
+    "translation": "設定:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SnapshotTakenAtString",
+    "source": "Snapshot taken at:",
+    "translation": "スナップショット取得日時:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SqlAllQueries",
+    "source": "SQL Queries - All Queries",
+    "translation": "SQL クエリ - すべてのクエリ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SqlDefinedQueries",
+    "source": "SQL Queries - Defined Queries",
+    "translation": "SQL クエリ - 定義済みのクエリ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_StackDepthLimitString",
+    "source": "Stack depth limit:",
+    "translation": "スタックの深さ制限:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SummaryString",
+    "source": "Summary:",
+    "translation": "概要:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_TotalProfSchemeString",
+    "source": "Total",
+    "translation": "合計"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_TrackEveryString",
+    "source": "Track Every:",
+    "translation": "記録間隔:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_TrackingAllInstancesString",
+    "source": "Tracking All Instances",
+    "translation": "すべてのインスタンスを追跡"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_UnlimitedString",
+    "source": "Unlimited",
+    "translation": "無制限"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_UserCommentsCaption",
+    "source": "Edit User Comments",
+    "translation": "ユーザーコメントを編集"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_UserCommentsLbl",
+    "source": "&User comments:",
+    "translation": "ユーザーコメント(&U):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_WorkingDirectoryString",
+    "source": "Working Directory:",
+    "translation": "作業ディレクトリ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_YesString",
+    "source": "Yes",
+    "translation": "はい"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotResultsWindow_CpuSnapshotAccessDescr",
+    "source": "Profiler snapshot with CPU results",
+    "translation": "CPU 結果を含むプロファイラスナップショット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotResultsWindow_FragmentSnapshotAccessDescr",
+    "source": "Profiler snapshot with code fragment results",
+    "translation": "コードフラグメント結果を含むプロファイラスナップショット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotResultsWindow_LoadingProgress",
+    "source": "Loading profiler snapshot...",
+    "translation": "プロファイラスナップショットを読み込み中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotResultsWindow_MemorySnapshotAccessDescr",
+    "source": "Profiler snapshot with memory results",
+    "translation": "メモリー結果を含むプロファイラスナップショット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotResultsWindow_ProfileClass",
+    "source": "Profile Class",
+    "translation": "クラスをプロファイリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotResultsWindow_ProfileMethod",
+    "source": "Profile Method",
+    "translation": "メソッドをプロファイリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotResultsWindow_SaveSnapshotDialogMsg",
+    "source": "The results snapshot is not saved. Do you want to save it?",
+    "translation": "結果のスナップショットが保存されていません。保存しますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotResultsWindow_SqlQueryCaption",
+    "source": "SQL Query Viewer",
+    "translation": "SQL クエリビューアー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotResultsWindow_SqlQueryLabel",
+    "source": "SQL Query:",
+    "translation": "SQL クエリ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ThreadDumpWindow_Caption",
+    "source": "Thread dump {0}",
+    "translation": "スレッドダンプ {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Actions/Profile",
+    "source": "Profile",
+    "translation": "プロファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Actions/Profile/profiler-website.url",
+    "source": "Profiler Project Website",
+    "translation": "プロファイラプロジェクトの Web サイト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "AdvancedOption_DisplayName",
+    "source": "EntityBean Profiler Settings",
+    "translation": "EntityBean プロファイラ設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "AdvancedOption_Tooltip",
+    "source": "Customize the profiling settings",
+    "translation": "プロファイリング設定をカスタマイズします"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CAPTION_InternalStatisticsInstrHotswap",
+    "source": "Internal Statistics of Instrumentation and Hotswapping Operations",
+    "translation": "インストゥルメンテーションおよびホットスワップ操作の内部統計"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CAPTION_JVMandMainClassCommandLineArguments",
+    "source": "JVM and Main Class Command-line Arguments",
+    "translation": "JVM およびメインクラスのコマンドライン引数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CAPTION_Question",
+    "source": "Question",
+    "translation": "確認"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_ActionDescr",
+    "source": "Computes the difference between two comparable snapshots",
+    "translation": "比較可能な 2 つのスナップショット間の差分を計算します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_ActionName",
+    "source": "&Compare Snapshots...",
+    "translation": "スナップショットを比較(&C)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_Browse2ButtonText",
+    "source": "B&rowse...",
+    "translation": "参照(&R)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_BrowseButtonAccessDescr",
+    "source": "Select snapshot file",
+    "translation": "スナップショットファイルを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_BrowseButtonText",
+    "source": "&Browse...",
+    "translation": "参照(&B)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_ComparingSameSnapshotsMsg",
+    "source": "The snapshot cannot be compared to itself.",
+    "translation": "スナップショットをそれ自体と比較することはできません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_DifferentObjectsCountsMsg",
+    "source": "\"Track every N object allocations\" values don't match!",
+    "translation": "\"N 個のオブジェクト割り当てごとに追跡\" の値が一致しません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_DifferentSnapshotsTypeMsg",
+    "source": "Snapshots must be of same type.",
+    "translation": "スナップショットは同じタイプである必要があります。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_EnterFileMsg",
+    "source": "Enter snapshot file",
+    "translation": "スナップショットファイルを入力してください"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_FromCurrentLocationRadioText",
+    "source": "From &current location:",
+    "translation": "現在の場所(&C):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_FromFileRadioText",
+    "source": "From &file:",
+    "translation": "ファイル(&F):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_FromProjectRadioText",
+    "source": "From &project:",
+    "translation": "プロジェクト(&P):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_InvalidFileMsg",
+    "source": "Invalid snapshot file",
+    "translation": "無効なスナップショットファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_InvalidFilesMsg",
+    "source": "Invalid snapshot file(s)",
+    "translation": "無効なスナップショットファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_NoComparableSnapshotsFoundMsg",
+    "source": "<No comparable snapshots found>",
+    "translation": "<比較可能なスナップショットが見つかりません>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_OkButtonText",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_OnlyComparableListedString",
+    "source": "Note: only comparable snapshots are listed",
+    "translation": "注: 比較可能なスナップショットのみが一覧表示されます"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_OnlyMemorySnapshotsMsg",
+    "source": "Only memory snapshots can be compared!",
+    "translation": "比較できるのはメモリスナップショットのみです。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_OpenChooserCaption",
+    "source": "Open Snapshot",
+    "translation": "スナップショットを開く"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_OpenChooserFilter",
+    "source": "Profiler Snapshot File (*.{0})",
+    "translation": "プロファイラスナップショットファイル (*.{0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_SelectSnapshotDialogCaption",
+    "source": "Select Snapshot to Compare",
+    "translation": "比較するスナップショットを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_SelectSnapshotString",
+    "source": "<html><b><nobr>Select snapshot to compare:</nobr></b></html>",
+    "translation": "<html><b><nobr>比較するスナップショットを選択:</nobr></b></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_SelectSnapshotsDialogCaption",
+    "source": "Select Snapshots to Compare",
+    "translation": "比較するスナップショットを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_SelectSnapshotsString",
+    "source": "Specify snapshots you want to compare",
+    "translation": "比較するスナップショットを指定してください"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_Snapshot1String",
+    "source": "Snapshot &1:",
+    "translation": "スナップショット &1:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_Snapshot2String",
+    "source": "Snapshot &2:",
+    "translation": "スナップショット &2:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_SnapshotAccessDescr",
+    "source": "Selected snapshot file",
+    "translation": "選択したスナップショットファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_SnapshotsListAccessDescr",
+    "source": "List of comparable snapshots in current project",
+    "translation": "現在のプロジェクト内の比較可能なスナップショットの一覧"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Editors/text/x-java/Popup/Profile",
+    "source": "Profile",
+    "translation": "プロファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "GetCmdLineArgumentsAction_JvmArgumentsString",
+    "source": "JVM arguments:",
+    "translation": "JVM 引数:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "GetCmdLineArgumentsAction_MainClassAndArgsString",
+    "source": "Main class (JAR) and its arguments:",
+    "translation": "メインクラス (JAR) とその引数:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "GetCmdLineArgumentsAction_TargetJvmInactiveMsg",
+    "source": "Target JVM is inactive",
+    "translation": "ターゲット JVM は非アクティブです"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_AttachAction",
+    "source": "Attach to External Process",
+    "translation": "外部プロセスにアタッチ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_CalibrateDisabled",
+    "source": "Calibration is done Automatically for remote platforms",
+    "translation": "リモートプラットフォームではキャリブレーションは自動的に行われます"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_DetachAction",
+    "source": "Detach from the Profiled Application",
+    "translation": "プロファイリング対象アプリケーションからデタッチ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_GetCmdLineArgumentsAction",
+    "source": "View Command-line Arguments",
+    "translation": "コマンドライン引数を表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_InternalStatsAction",
+    "source": "Display Internal Statistics",
+    "translation": "内部統計を表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_ProfileAction",
+    "source": "Profile...",
+    "translation": "プロファイル..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_ProfileAction_40",
+    "source": "Profile File...",
+    "translation": "ファイルをプロファイル..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_ProfileMainProjectAction",
+    "source": "Profile (Main) Project",
+    "translation": "(メイン) プロジェクトをプロファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_ResetResultsAction",
+    "source": "Reset collected results",
+    "translation": "収集した結果をリセット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_RunCalibrationAction",
+    "source": "Manage Calibration Data",
+    "translation": "キャリブレーションデータを管理"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_RunGCAction",
+    "source": "Request garbage collection in the profiled process",
+    "translation": "プロファイリング対象プロセスでガベージコレクションを要求"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_SnapshotsWindowAction",
+    "source": "Show Profiler Snapshots Window",
+    "translation": "プロファイラスナップショットウィンドウを表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_StopAction",
+    "source": "Stop (Terminate) the Profiled Application",
+    "translation": "プロファイリング対象アプリケーションを停止 (終了)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_TakeSnapshotAction",
+    "source": "Take snapshot of collected results",
+    "translation": "収集した結果のスナップショットを取得"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_TakeThreadDumpAction",
+    "source": "Take thread dump from the profiled process",
+    "translation": "プロファイリング対象プロセスからスレッドダンプを取得"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_ActionName",
+    "source": "Take &Heap Dump...",
+    "translation": "ヒープダンプを取得(&H)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_BrowseButtonText",
+    "source": "Browse",
+    "translation": "参照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_CustomLocationRadioText",
+    "source": "Custom directory:",
+    "translation": "カスタムディレクトリ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_DefaultLocationRadioText",
+    "source": "Default location",
+    "translation": "デフォルトの場所"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_DestinationDialogCaption",
+    "source": "Choose Heap Dump Destination",
+    "translation": "ヒープダンプの保存先を選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_DestinationLabelText",
+    "source": "<html><b><nobr>Choose heap dump destination:</nobr></b></html>",
+    "translation": "<html><b><nobr>ヒープダンプの保存先を選択:</nobr></b></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_DirectoryDialogCaption",
+    "source": "Choose Directory",
+    "translation": "ディレクトリを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_DumpingFailedMsg",
+    "source": "Taking heap dump failed. See NetBeans logfile for details.",
+    "translation": "ヒープダンプの取得に失敗しました。詳細は NetBeans のログファイルを参照してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_DumpingHeapText",
+    "source": "Dumping heap...",
+    "translation": "ヒープをダンプ中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_LocationGlobalString",
+    "source": "Default storage for external processes",
+    "translation": "外部プロセスのデフォルトの保存先"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_LocationProjectString",
+    "source": "Profiled project",
+    "translation": "プロファイリング対象プロジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_OkButtonText",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_RemoteUnsupportedMsg",
+    "source": "Taking heap dump on a remote machine not supported.",
+    "translation": "リモートマシンでのヒープダンプの取得はサポートされていません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_RequiredJdkMsg",
+    "source": "The profiled application must be run on JDK 1.6, 1.7 or 1.5.0_12 to take a heap dump",
+    "translation": "ヒープダンプを取得するには、プロファイリング対象アプリケーションを JDK 1.6、1.7 または 1.5.0_12 で実行する必要があります"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_SavedDialogCaption",
+    "source": "Heap Dump Saved",
+    "translation": "ヒープダンプを保存しました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_SavedDialogText",
+    "source": "<html><b>The heap has been successfuly saved to a file.</b><br>Do you want to open it in HeapWalker?</html>",
+    "translation": "<html><b>ヒープは正常にファイルに保存されました。</b><br>HeapWalker で開きますか?</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_ToolTip",
+    "source": "Take heap dump from the profiled process",
+    "translation": "プロファイリング対象プロセスからヒープダンプを取得"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_ToolTipNoRemote",
+    "source": "Take heap dump from the profiled application (not supported for remote profiling)",
+    "translation": "プロファイリング対象アプリケーションからヒープダンプを取得 (リモートプロファイリングではサポートされていません)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_WrongDestinationMsg",
+    "source": "Dumping heap failed, cannot resolve destination file.",
+    "translation": "ヒープのダンプに失敗しました。保存先ファイルを解決できません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "JavaPlatformSelector_CannotUsePlatform",
+    "source": "The Java Platform this project runs on cannot be used for profiling.",
+    "translation": "このプロジェクトの実行に使用する Java プラットフォームはプロファイリングに使用できません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "JavaPlatformSelector_ListAccessName",
+    "source": "List of Java Platforms available for profiling",
+    "translation": "プロファイリングに使用可能な Java プラットフォームの一覧"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "JavaPlatformSelector_NoSupportedPlatformMsg",
+    "source": "None of the installed Java Platforms can be used for profiling.\nNetBeans Profiler requires JDK 5.0 Update 4 and newer.\n\nPlease install a suitable Java Platform and run calibration again.",
+    "translation": "インストールされている Java プラットフォームの中にプロファイリングに使用できるものはありません。\nNetBeans プロファイラには JDK 5.0 Update 4 以降が必要です。\n\n適切な Java プラットフォームをインストールして、再度キャリブレーションを実行してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "JavaPlatformSelector_OkButtonName",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "JavaPlatformSelector_SelectPlatformCalibrateDialogCaption",
+    "source": "Select Java Platform to calibrate",
+    "translation": "キャリブレーションする Java プラットフォームを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "JavaPlatformSelector_SelectPlatformCalibrateMsg",
+    "source": "Select Java Platform to calibrate:",
+    "translation": "キャリブレーションする Java プラットフォームを選択:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "JavaPlatformSelector_SelectPlatformProfileDialogCaption",
+    "source": "Select Java Platform for Profiling",
+    "translation": "プロファイリング用の Java プラットフォームを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "JavaPlatformSelector_SelectPlatformProfileMsg",
+    "source": "Please select Java Platform to use:",
+    "translation": "使用する Java プラットフォームを選択してください:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "JavaPlatformSelector_UseSelPlatformChckBoxName",
+    "source": "Always use the selected platform for profiling",
+    "translation": "常に選択したプラットフォームをプロファイリングに使用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_AttachAction",
+    "source": "Attach to &External Process",
+    "translation": "外部プロセスにアタッチ(&E)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_AttachProjectAction",
+    "source": "Attach Profiler Using Project {0,choice,0#|1#\"{1}\"|1<}",
+    "translation": "プロジェクト {0,choice,0#|1#\"{1}\"|1<} を使用してプロファイラをアタッチ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_Calibrate",
+    "source": "&Calibrate",
+    "translation": "キャリブレーション(&C)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_DetachAction",
+    "source": "Detach...",
+    "translation": "デタッチ..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_EnableProfilingPopup",
+    "source": "Enable Profiling",
+    "translation": "プロファイリングを有効化"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_GetCmdLineArgumentsAction",
+    "source": "&View Command-line Arguments",
+    "translation": "コマンドライン引数を表示(&V)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_InternalStatsAction",
+    "source": "&Display Internal Statistics",
+    "translation": "内部統計を表示(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_JavaPlatform",
+    "source": "Java Platform",
+    "translation": "Java プラットフォーム"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_JavaPlatforms",
+    "source": "Java &Platforms...",
+    "translation": "Java プラットフォーム(&P)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_JavaPlatformsForProfiling",
+    "source": "&Java platforms available for profiling:",
+    "translation": "プロファイリングに使用可能な &Java プラットフォーム:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_LastCalibrated",
+    "source": "Last Calibrated",
+    "translation": "最終キャリブレーション"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_NotCalibrated",
+    "source": "Not calibrated",
+    "translation": "キャリブレーション未実施"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileAction",
+    "source": "Profile...",
+    "translation": "プロファイル..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileAction_40",
+    "source": "Profile File...",
+    "translation": "ファイルをプロファイル..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileMainProjectAction",
+    "source": "&Profile {0,choice,-1#Main Project|0#Project|1#Project ({1})|1<{0} Projects}",
+    "translation": "{0,choice,-1#メインプロジェクト|0#プロジェクト|1#プロジェクト ({1})|1<{0} プロジェクト}をプロファイル(&P)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileProjectAction40",
+    "source": "Profile &Project {0,choice,0#|1#\"{1}\"|1<}",
+    "translation": "プロジェクト {0,choice,0#|1#\"{1}\"|1<}をプロファイル(&P)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileProjectAction40_General",
+    "source": "Profile Project",
+    "translation": "プロジェクトをプロファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileProjectActionPopup",
+    "source": "Profile",
+    "translation": "プロファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileSingleAction40",
+    "source": "Pro&file {0,choice,0#File|1#\"{1}\"|1<File}",
+    "translation": "{0,choice,0#ファイル|1#\"{1}\"|1<ファイル}をプロファイル(&F)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileSingleAction40_General",
+    "source": "Profile File",
+    "translation": "ファイルをプロファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileSingleActionPopup",
+    "source": "Profile File",
+    "translation": "ファイルをプロファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileTestAction",
+    "source": "Profile {0,choice,0#&Test for File|1#&Test for \"{1}\"|1<&Test for Files}",
+    "translation": "{0,choice,0#このファイルのテストをプロファイリング(&T)|1#「{1}」のテストをプロファイリング(&T)|1<これらのファイルのテストをプロファイリング(&T)}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileTestAction_General",
+    "source": "Profile Test for File",
+    "translation": "ファイルのテストをプロファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ResetResultsAction",
+    "source": "R&eset Collected Results",
+    "translation": "収集した結果をリセット(&E)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_RunCalibrationAction",
+    "source": "&Manage Calibration Data",
+    "translation": "キャリブレーションデータを管理(&M)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_RunGCAction",
+    "source": "Run &GC",
+    "translation": "GC を実行(&G)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_SnapshotsWindowAction",
+    "source": "&Snapshots",
+    "translation": "スナップショット(&S)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_StopAction",
+    "source": "&Stop Profiling Session",
+    "translation": "プロファイリングセッションを停止(&S)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_TakeSnapshotAction",
+    "source": "&Take Snapshot of Collected Results",
+    "translation": "収集した結果のスナップショットを作成(&T)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_TakeThreadDumpAction",
+    "source": "&Take Thread Dump",
+    "translation": "スレッドダンプを作成(&T)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LoadSnapshotAction_ActionDescr",
+    "source": "Load profiling results snapshot from disk",
+    "translation": "ディスクからプロファイリング結果のスナップショットを読み込みます"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LoadSnapshotAction_ActionName",
+    "source": "&Load Snapshot...",
+    "translation": "スナップショットを読み込み(&L)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LoadSnapshotAction_No_Snapshot_Selected",
+    "source": "Not a .nps snapshot file",
+    "translation": ".nps スナップショットファイルではありません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LoadSnapshotAction_OpenSnapshotDialogCaption",
+    "source": "Open Snapshot File",
+    "translation": "スナップショットファイルを開く"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LoadSnapshotAction_OpenSnapshotHeapdumpDialogCaption",
+    "source": "Open Snapshot or Heap Dump",
+    "translation": "スナップショットまたはヒープダンプを開く"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LoadSnapshotAction_ProfilerSnapshotFileFilter",
+    "source": "Profiler Snapshot Files (*.{0})",
+    "translation": "プロファイラスナップショットファイル (*.{0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LoadSnapshotAction_ProfilerSnapshotHeapdumpFileFilter",
+    "source": "Profiler Snapshot or Heap Dump Files (*.{0} | *.{1})",
+    "translation": "プロファイラスナップショットまたはヒープダンプファイル (*.{0} | *.{1})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_CalibrationFailed",
+    "source": "Calibration failed.\nPlease check your setup and run the calibration again.",
+    "translation": "キャリブレーションに失敗しました。\nセットアップを確認して、もう一度キャリブレーションを実行してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_CalibrationOnAttach",
+    "source": "Profiling session is currently in progress\nDo you want to detach from the target application and perform the calibration?",
+    "translation": "プロファイリングセッションが進行中です\n対象のアプリケーションからデタッチしてキャリブレーションを実行しますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_CalibrationOnProfile",
+    "source": "Profiling session is currently in progress.\nDo you want to stop the current session and perform the calibration?",
+    "translation": "プロファイリングセッションが進行中です。\n現在のセッションを停止してキャリブレーションを実行しますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_CannotAddAbstractNativeCodeFragment",
+    "source": "Cannot add code fragment from an abstract or native method.",
+    "translation": "抽象メソッドまたはネイティブメソッドからコードフラグメントを追加することはできません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_CannotFindHelp",
+    "source": "Cannot find Profiler help",
+    "translation": "プロファイラのヘルプが見つかりません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_CannotFindHelpFile",
+    "source": "Cannot find Profiler help file:\n{0}",
+    "translation": "プロファイラのヘルプファイルが見つかりません:\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_CannotFindWhatsNew",
+    "source": "Cannot find What's New file:\n{0}",
+    "translation": "新着情報のファイルが見つかりません:\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_CollectingCategories",
+    "source": "Collecting categories. Please wait.",
+    "translation": "カテゴリを収集しています。お待ちください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_NoClassToProfile",
+    "source": "No class to profile",
+    "translation": "プロファイルするクラスがありません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_NoMainMethod",
+    "source": "Cannot start profiling.\nSelected class does not contain the \"main\" method.",
+    "translation": "プロファイリングを開始できません。\n選択したクラスに \"main\" メソッドが含まれていません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_NotAvailableNow",
+    "source": "Not available at this time: {0}",
+    "translation": "現在利用できません: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_ProblemAddingCodeFragment",
+    "source": "Cannot add selected method as a code fragment. This can happen for items placed in directory other than project sources directory (typically /src and /web). If so, please select appropriate item in project sources directory.",
+    "translation": "選択したメソッドをコードフラグメントとして追加できません。これは、プロジェクトのソースディレクトリ (通常は /src および /web) 以外のディレクトリに項目が置かれている場合に発生します。その場合は、プロジェクトのソースディレクトリ内の適切な項目を選択してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_ProblemSelectingRootMethods",
+    "source": "Cannot get list of methods for selected item. This can happen for items placed in directory other than project sources directory (typically /src and /web). If so, please select appropriate item in project sources directory.",
+    "translation": "選択した項目のメソッドのリストを取得できません。これは、プロジェクトのソースディレクトリ (通常は /src および /web) 以外のディレクトリに項目が置かれている場合に発生します。その場合は、プロジェクトのソースディレクトリ内の適切な項目を選択してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_StartingProfiler",
+    "source": "Starting Profiler",
+    "translation": "プロファイラを起動しています"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Menu/Profile",
+    "source": "&Profile",
+    "translation": "プロファイル(&P)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Menu/Profile/Advanced",
+    "source": "A&dvanced Commands",
+    "translation": "高度なコマンド(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Menu/Profile/Help",
+    "source": "&Help",
+    "translation": "ヘルプ(&H)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Menu/Profile/Help/nb-log-file.url",
+    "source": "NetBeans Lo&g File",
+    "translation": "NetBeans ログファイル(&G)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Menu/Profile/Help/profiler-website.url",
+    "source": "Profiler Project &Website...",
+    "translation": "プロファイラプロジェクトの Web サイト(&W)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Menu/Profile/View",
+    "source": "&View",
+    "translation": "表示(&V)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Menu/Window/Profile",
+    "source": "Profilin&g",
+    "translation": "プロファイリング(&G)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "ProfilingSupport_FailedLoadSettingsMsg",
+    "source": "Failed to load attach settings: {0}",
+    "translation": "アタッチ設定の読み込みに失敗しました: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "ProfilingSupport_StopStartAttachSessionMessage",
+    "source": "Profiling session is currently in progress\nDo you want to detach from the target application and start a new profiling session?",
+    "translation": "プロファイリングセッションが進行中です\n対象のアプリケーションからデタッチして、新しいプロファイリングセッションを開始しますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "ProfilingSupport_StopStartProfileSessionMessage",
+    "source": "Profiling session is currently in progress.\nDo you want to stop the current session and start a new one?",
+    "translation": "プロファイリングセッションが進行中です。\n現在のセッションを停止して、新しいセッションを開始しますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "SelfSamplerAction_ActionDescription",
+    "source": "Will take a snapshot based on the thread dump",
+    "translation": "スレッドダンプに基づいてスナップショットを作成します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "SelfSamplerAction_ActionNameStart",
+    "source": "Start sampling IDE",
+    "translation": "IDE のサンプリングを開始"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "SelfSamplerAction_ActionNameStop",
+    "source": "Stop sampling and take snapshot",
+    "translation": "サンプリングを停止してスナップショットを作成"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "SelfSamplerAction_ThreadName",
+    "source": "IDE Self Sampler",
+    "translation": "IDE セルフサンプラー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "StopAction_DoYouWantToTerminateCap",
+    "source": "Detach Profiler",
+    "translation": "プロファイラをデタッチ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "StopAction_DoYouWantToTerminateMsg",
+    "source": "Do you want to terminate the profiled application upon detach?",
+    "translation": "デタッチ時にプロファイル対象のアプリケーションを終了しますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "TTP_CalibrationDate",
+    "source": "Date of last calibration",
+    "translation": "最終キャリブレーション日時"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "TTP_PlatformName",
+    "source": "Java platform name",
+    "translation": "Java プラットフォーム名"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Toolbars/Profile",
+    "source": "Profile",
+    "translation": "プロファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/impl/Bundle.properties",
+    "key": "ProfilerDialogs_DontShowAgainMsg",
+    "source": "Do not show this message again",
+    "translation": "このメッセージを今後表示しない"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/impl/Bundle.properties",
+    "key": "ProfilerDialogs_ShowDetailsButtonText",
+    "source": "Show Details",
+    "translation": "詳細を表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "LBL_Nps_loader_name",
+    "source": "Nps Files",
+    "translation": "Nps ファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "LBL_ProfilerFiles",
+    "source": "Profiler Files",
+    "translation": "プロファイラファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_ClassNameButtonAccessDescr",
+    "source": "Selects a class from opened projects.",
+    "translation": "開いているプロジェクトからクラスを選択します。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_ClassNameComboAccessName",
+    "source": "Selected class.",
+    "translation": "選択したクラス。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_ClassNameLabelText",
+    "source": "Class Name:",
+    "translation": "クラス名:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_GettingMethodsListItem",
+    "source": "Getting list of class methods...",
+    "translation": "クラスのメソッドのリストを取得しています..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_InvalidClassListItem",
+    "source": "<invalid class>",
+    "translation": "<無効なクラス>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_MethodsLabelText",
+    "source": "Methods:",
+    "translation": "メソッド:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_MethodsListAccessDescr",
+    "source": "Select root methods from this list.",
+    "translation": "このリストからルートメソッドを選択します。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_MethodsListAccessName",
+    "source": "List of methods defined in selected class.",
+    "translation": "選択したクラスで定義されているメソッドのリスト。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_OKButtonText",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_SelectClassButtonText",
+    "source": "Select...",
+    "translation": "選択..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_SelectMethodsDialogCaption",
+    "source": "Select Methods",
+    "translation": "メソッドの選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "ProgressDisplayer_CancelButtonText",
+    "source": "Cancel",
+    "translation": "キャンセル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "ProgressDisplayer_ProgressString",
+    "source": "Progress...",
+    "translation": "進行中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/utils/Bundle.properties",
+    "key": "CTL_AvaialableMainClasses",
+    "source": "&Main classes:",
+    "translation": "メインクラス(&M):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/utils/Bundle.properties",
+    "key": "CTL_SelectAvaialableMainClasses",
+    "source": "&Select the main class for profiling:",
+    "translation": "プロファイリングするメインクラスを選択(&S):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/utils/Bundle.properties",
+    "key": "LBL_ChooseMainClass_NO_CLASSES_NODE",
+    "source": "<No main classes found>",
+    "translation": "<メインクラスが見つかりません>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/utils/Bundle.properties",
+    "key": "LBL_ChooseMainClass_WARMUP_MESSAGE",
+    "source": "Initializing view, please wait ...",
+    "translation": "ビューを初期化中です。お待ちください..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "HINT_DetachAction",
+    "source": "Finish profiler session (detach from profiled application)",
+    "translation": "プロファイラセッションを終了します (プロファイリング対象のアプリケーションからデタッチ)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "HINT_StopAction",
+    "source": "Finish profiler session (terminate profiled application)",
+    "translation": "プロファイラセッションを終了します (プロファイリング対象のアプリケーションを終了)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "LBL_StopAction",
+    "source": "Fini&sh Profiler Session",
+    "translation": "プロファイラセッションを終了(&S)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerPlugins_PluginFailed",
+    "source": "<html><b>Plugin {0} failed:</b><br><br>{1}</html>",
+    "translation": "<html><b>プラグイン {0} が失敗しました:</b><br><br>{1}</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerPlugins_PluginNotInitialized",
+    "source": "<html><b>Profiler plugin failed to initialize:</b><br><br>{0}</html>",
+    "translation": "<html><b>プロファイラプラグインの初期化に失敗しました:</b><br><br>{0}</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_actionNotSupported",
+    "source": "Action not supported by the current profiling session.",
+    "translation": "このアクションは現在のプロファイリングセッションではサポートされていません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_attachProject",
+    "source": "&Attach to project",
+    "translation": "プロジェクトにアタッチ(&A)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_cancel",
+    "source": "Cancel",
+    "translation": "キャンセル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_finishSessionCaption",
+    "source": "Profile",
+    "translation": "プロファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_finishingSession",
+    "source": "Finishing previous session...",
+    "translation": "前のセッションを終了中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_loadingFeatures",
+    "source": "Loading profiler modes...",
+    "translation": "プロファイラモードを読み込み中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_noFeature",
+    "source": "<no compatible mode available>",
+    "translation": "<互換性のあるモードがありません>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_profileProject",
+    "source": "&Profile project",
+    "translation": "プロジェクトをプロファイル(&P)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_selectFeature",
+    "source": "Select Profiler Mode",
+    "translation": "プロファイラモードを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_selectHandlingFeature",
+    "source": "S&elect profiler mode to handle the action:",
+    "translation": "このアクションを処理するプロファイラモードを選択(&E):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_selectProject",
+    "source": "&Select the project to profile:",
+    "translation": "プロファイリングするプロジェクトを選択(&S):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_selectProjectAndFeature",
+    "source": "Select Project and Profiler Mode",
+    "translation": "プロジェクトとプロファイラモードを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_accessName",
+    "source": "Profiler Window for {0}",
+    "translation": "{0} のプロファイラウィンドウ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_application",
+    "source": "Process:",
+    "translation": "プロセス:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_attach",
+    "source": "Attach",
+    "translation": "アタッチ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_captionExternal",
+    "source": "Profile External Process",
+    "translation": "外部プロセスをプロファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_configure",
+    "source": "Configure Session",
+    "translation": "セッションを構成"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_configureTooltip",
+    "source": "Configure profiling session",
+    "translation": "プロファイリングセッションを構成"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_gc",
+    "source": "GC",
+    "translation": "GC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_heapDump",
+    "source": "Heap Dump",
+    "translation": "ヒープダンプ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_loadingSession",
+    "source": "Creating session...",
+    "translation": "セッションを作成中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_mode",
+    "source": "editor",
+    "translation": "editor"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_multipleFeatures",
+    "source": "Enable Multiple Modes",
+    "translation": "複数モードを有効化"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_noFeature",
+    "source": "<html><b>No profiling feature selected.</b><br><br>Please select at least one profiling feature for the session.</html>",
+    "translation": "<html><b>プロファイリング機能が選択されていません。</b><br><br>セッションには少なくとも 1 つのプロファイリング機能を選択してください。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_pluginsSection",
+    "source": "Plugins:",
+    "translation": "プラグイン:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_profile",
+    "source": "Profile",
+    "translation": "プロファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_profileRunningTooltip",
+    "source": "Start profiling session (already running)",
+    "translation": "プロファイリングセッションを開始します (すでに実行中)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_profileSection",
+    "source": "Profile:",
+    "translation": "プロファイル:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_profileTooltip",
+    "source": "Start profiling session",
+    "translation": "プロファイリングセッションを開始します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_settings",
+    "source": "Settings",
+    "translation": "設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_settingsSection",
+    "source": "Settings:",
+    "translation": "設定:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_setupAttachProcess",
+    "source": "Setup Attach to Process...",
+    "translation": "プロセスへのアタッチを設定..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_setupAttachProject",
+    "source": "Setup Attach to Project...",
+    "translation": "プロジェクトへのアタッチを設定..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_targetSection",
+    "source": "Target:",
+    "translation": "ターゲット:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_terminateCaption",
+    "source": "Terminate Profiling Session",
+    "translation": "プロファイリングセッションを終了"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_terminateMsg",
+    "source": "Terminate profiling session?",
+    "translation": "プロファイリングセッションを終了しますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_threadDump",
+    "source": "Thread Dump",
+    "translation": "スレッドダンプ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_usePPoints",
+    "source": "Use Defined Profiling Points",
+    "translation": "定義済みプロファイリングポイントを使用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeatureUI_SqlQueryCaption",
+    "source": "SQL Query Viewer",
+    "translation": "SQL クエリビューア"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeatureUI_SqlQueryLabel",
+    "source": "SQL Query:",
+    "translation": "SQL クエリ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeatureUI_aggregationByMonitors",
+    "source": "Monitors",
+    "translation": "モニター"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeatureUI_aggregationByThreads",
+    "source": "Threads",
+    "translation": "スレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeatureUI_aggregationHint",
+    "source": "Results aggregation",
+    "translation": "結果の集計"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeatureUI_show",
+    "source": "View by:",
+    "translation": "表示方法:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeature_aggregationByMonitors",
+    "source": "Monitors",
+    "translation": "モニター"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeature_aggregationByThreads",
+    "source": "Threads",
+    "translation": "スレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeature_application",
+    "source": "Application:",
+    "translation": "アプリケーション:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeature_description",
+    "source": "Collect lock contention statistics",
+    "translation": "ロック競合の統計を収集します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeature_name",
+    "source": "Locks",
+    "translation": "ロック"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeature_show",
+    "source": "View by:",
+    "translation": "表示方法:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeature_threadDump",
+    "source": "Thread Dump",
+    "translation": "スレッドダンプ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_addClass",
+    "source": "Select class",
+    "translation": "クラスを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_addMethod",
+    "source": "Select method",
+    "translation": "メソッドを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_allClasses",
+    "source": "All classes",
+    "translation": "すべてのクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_classesHint",
+    "source": "org.mypackage.**\norg.mypackage.*\norg.mypackage.MyClass",
+    "translation": "org.mypackage.**\norg.mypackage.*\norg.mypackage.MyClass"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_classesLbl",
+    "source": "Classes:",
+    "translation": "クラス:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_classesTooltip",
+    "source": "<html>Profile methods of these classes or packages:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br></html>",
+    "translation": "<html>次のクラスまたはパッケージのメソッドをプロファイルします:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>パッケージおよびサブパッケージ内のすべてのクラス<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>パッケージ内のすべてのクラス<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>単一のクラス<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_definedClasses",
+    "source": "Defined classes",
+    "translation": "定義済みクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_doNotProfileCoreJavaToolTip",
+    "source": "Do not profile core Java classes (java.*, sun.*, com.sun.*, etc.)",
+    "translation": "コア Java クラス (java.*、sun.*、com.sun.* など) をプロファイルしません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_editLink",
+    "source": "<html><a href='#'>{0}, edit</a></html>",
+    "translation": "<html><a href='#'>{0}、編集</a></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_excludeCalls",
+    "source": "Exclude outgoing calls:",
+    "translation": "発信呼び出しを除外:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_excludeTooltip",
+    "source": "Do not profile outgoing calls of the defined classes or packages",
+    "translation": "定義済みのクラスまたはパッケージからの発信呼び出しをプロファイルしません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_filterHint",
+    "source": "org.mypackage.**\norg.mypackage.*\norg.mypackage.MyClass",
+    "translation": "org.mypackage.**\norg.mypackage.*\norg.mypackage.MyClass"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_filterOutgoingCalls",
+    "source": "Filter outgoing calls:",
+    "translation": "発信呼び出しをフィルタ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_filterOutgoingTooltip",
+    "source": "Filter calls from the selected classes or methods",
+    "translation": "選択したクラスまたはメソッドからの呼び出しをフィルタします"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_filterTooltip",
+    "source": "<html>Include/exclude profiling outgoing calls from these classes or packages:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br><br>Special case:<br><br><code>&nbsp;&lt;empty&gt;</code> or <code>*&nbsp;&nbsp;</code>include all classes<br></html>",
+    "translation": "<html>次のクラスまたはパッケージからの発信呼び出しのプロファイリングを含めるか除外します:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>パッケージおよびサブパッケージ内のすべてのクラス<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>パッケージ内のすべてのクラス<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>単一のクラス<br><br>特殊なケース:<br><br><code>&nbsp;&lt;empty&gt;</code> または <code>*&nbsp;&nbsp;</code>すべてのクラスを含める<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_includeCalls",
+    "source": "Include outgoing calls:",
+    "translation": "発信呼び出しを含める:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_includeTooltip",
+    "source": "Profile only outgoing calls of the defined classes or packages",
+    "translation": "定義済みのクラスまたはパッケージからの発信呼び出しのみをプロファイルします"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_limitCallTreeToolTip",
+    "source": "Limit depth of calls from the selected classes or methods",
+    "translation": "選択したクラスまたはメソッドからの呼び出しの深さを制限します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_multipleClassesSelected",
+    "source": "Selected {0} classes",
+    "translation": "{0} 個のクラスを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_multipleMethodsSelected",
+    "source": "Selected {0} methods",
+    "translation": "{0} 個のメソッドを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_noClassSelected",
+    "source": "No classes selected, use Profile Class action in editor or results or click the Add button:",
+    "translation": "クラスが選択されていません。エディタまたは結果で「クラスをプロファイル」アクションを使用するか、「追加」ボタンをクリックしてください:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_noFilter",
+    "source": "no filter",
+    "translation": "フィルタなし"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_noMethodSelected",
+    "source": "No methods selected, use Profile Method action in editor or results or click the Add button:",
+    "translation": "メソッドが選択されていません。エディタまたは結果で「メソッドをプロファイル」アクションを使用するか、「追加」ボタンをクリックしてください:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_oneClassSelected",
+    "source": "Selected 1 class",
+    "translation": "1 個のクラスを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_oneMethodSelected",
+    "source": "Selected 1 method",
+    "translation": "1 個のメソッドを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_outgoingCalls",
+    "source": "Limit outgoing calls:",
+    "translation": "発信呼び出しを制限:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_projectClasses",
+    "source": "Project classes",
+    "translation": "プロジェクトのクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_selectedClasses",
+    "source": "Selected classes",
+    "translation": "選択したクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_selectedMethods",
+    "source": "Selected methods",
+    "translation": "選択したメソッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_selectedProject",
+    "source": "Selected {0}",
+    "translation": "{0} を選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_selectedProjects",
+    "source": "Selected {0} projects",
+    "translation": "{0} 個のプロジェクトを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_unlimitedCalls",
+    "source": "unlimited",
+    "translation": "無制限"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_liveResults",
+    "source": "Results:",
+    "translation": "結果:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_pauseResults",
+    "source": "Pause live results",
+    "translation": "ライブ結果を一時停止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_profilingData",
+    "source": "Collected data:",
+    "translation": "収集したデータ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_resultsMode",
+    "source": "Results mode",
+    "translation": "結果モード"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_selectedMethods",
+    "source": "Selected methods",
+    "translation": "選択したメソッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_showAbsolute",
+    "source": "Show absolute values",
+    "translation": "絶対値を表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_showDeltas",
+    "source": "Show delta values",
+    "translation": "差分値を表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_snapshot",
+    "source": "Snapshot",
+    "translation": "スナップショット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_updateResults",
+    "source": "Update live results",
+    "translation": "ライブ結果を更新"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_view",
+    "source": "View:",
+    "translation": "表示:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_viewForward",
+    "source": "Forward calls",
+    "translation": "呼び出し先"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_viewHotSpots",
+    "source": "Hot spots",
+    "translation": "ホットスポット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_viewReverse",
+    "source": "Reverse calls",
+    "translation": "呼び出し元"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeature_description",
+    "source": "Profile method execution times and invocation counts, including call trees",
+    "translation": "メソッドの実行時間と呼び出し回数をプロファイリングします (コールツリーを含む)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeature_modeReset",
+    "source": "<html><b>Current mode ''{0}'' is not configured properly.</b><br><br>Default ''{1}'' mode has been selected and applied instead.<br><br></html>",
+    "translation": "<html><b>現在のモード ''{0}'' は正しく構成されていません。</b><br><br>代わりにデフォルトの ''{1}'' モードが選択され、適用されました。<br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeature_name",
+    "source": "Methods",
+    "translation": "メソッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MonitorFeatureUI_cpuGraph",
+    "source": "CPU and GC",
+    "translation": "CPU と GC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MonitorFeatureUI_gcGraph",
+    "source": "Garbage Collection",
+    "translation": "ガベージコレクション"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MonitorFeatureUI_graphs",
+    "source": "View:",
+    "translation": "表示:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MonitorFeatureUI_memoryGraph",
+    "source": "Memory",
+    "translation": "メモリ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MonitorFeatureUI_threadsGraph",
+    "source": "Threads and Classes",
+    "translation": "スレッドとクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MonitorFeature_description",
+    "source": "Monitor CPU and Memory usage, number of threads and loaded classes",
+    "translation": "CPU とメモリの使用状況、スレッド数、ロードされたクラス数をモニターします"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MonitorFeature_name",
+    "source": "Telemetry",
+    "translation": "テレメトリ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_addClass",
+    "source": "Select class",
+    "translation": "クラスを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_allClasses",
+    "source": "All classes",
+    "translation": "すべてのクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_classesHint",
+    "source": "org.mypackage.**\norg.mypackage.*\norg.mypackage.MyClass",
+    "translation": "org.mypackage.**\norg.mypackage.*\norg.mypackage.MyClass"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_classesLbl",
+    "source": "Classes:",
+    "translation": "クラス:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_classesTooltip",
+    "source": "<html>Define the classes to be profiled:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br><br>Special cases:<br><br><code>&nbsp;char[]&nbsp;&nbsp;</code>primitive array<br><code>&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes<br><code>&nbsp;[]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>(on a separate line) include arrays matching the filter<br></html>",
+    "translation": "<html>プロファイリング対象のクラスを定義します:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>パッケージとサブパッケージ内のすべてのクラス<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>パッケージ内のすべてのクラス<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>単一のクラス<br><br>特殊なケース:<br><br><code>&nbsp;char[]&nbsp;&nbsp;</code>プリミティブ配列<br><code>&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>すべてのクラス<br><code>&nbsp;[]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>(別の行に指定) フィルタに一致する配列を含める<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_collectFullStacksToolTip",
+    "source": "Unselect to collect full depth allocations call tree",
+    "translation": "選択を解除すると、フルデプスの割り当てコールツリーを収集します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_definedClasses",
+    "source": "Defined classes",
+    "translation": "定義済みクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_editLink",
+    "source": "<html><a href='#'>{0}, edit</a></html>",
+    "translation": "<html><a href='#'>{0}、編集</a></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_lblNoAllocations",
+    "source": "(no allocation calls)",
+    "translation": "(割り当て呼び出しなし)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_lblUnlimited",
+    "source": "unlimited",
+    "translation": "無制限"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_limitAllocations",
+    "source": "Limit allocations depth:",
+    "translation": "割り当ての深さを制限:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_limitAllocationsDepthToolTip",
+    "source": "Limit depth of allocations call tree (select 0 for no allocation calls)",
+    "translation": "割り当てコールツリーの深さを制限します (0 を選択すると割り当て呼び出しなし)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_multipleClassesSelected",
+    "source": "Selected {0} classes",
+    "translation": "{0} 個のクラスを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_noClassSelected",
+    "source": "No classes selected, use Profile Class action in editor or results or click the Add button:",
+    "translation": "クラスが選択されていません。エディタまたは結果で「クラスをプロファイル」アクションを使用するか、「追加」ボタンをクリックしてください:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_oneClassSelected",
+    "source": "Selected 1 class",
+    "translation": "1 個のクラスを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_profileAllObjectsToolTip",
+    "source": "Unselect to profile all created objects (including already released)",
+    "translation": "選択を解除すると、作成されたすべてのオブジェクト (すでに解放されたものを含む) をプロファイリングします"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_projectClasses",
+    "source": "Project classes",
+    "translation": "プロジェクトのクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_recordAllocations",
+    "source": "Record allocations",
+    "translation": "割り当てを記録"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_recordLifecycle",
+    "source": "Track only live objects",
+    "translation": "ライブオブジェクトのみを追跡"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_selectedClasses",
+    "source": "Selected classes",
+    "translation": "選択したクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_selectedProject",
+    "source": "Selected {0}",
+    "translation": "{0} を選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_selectedProjects",
+    "source": "Selected {0} projects",
+    "translation": "{0} 個のプロジェクトを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureUI_liveResults",
+    "source": "Results:",
+    "translation": "結果:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureUI_pauseResults",
+    "source": "Pause live results",
+    "translation": "ライブ結果を一時停止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureUI_profilingData",
+    "source": "Collected data:",
+    "translation": "収集したデータ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureUI_showAbsolute",
+    "source": "Show absolute values",
+    "translation": "絶対値を表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureUI_showDeltas",
+    "source": "Show delta values",
+    "translation": "差分値を表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureUI_snapshot",
+    "source": "Snapshot",
+    "translation": "スナップショット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureUI_updateResults",
+    "source": "Update live results",
+    "translation": "ライブ結果を更新"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeature_applyButton",
+    "source": "Apply",
+    "translation": "適用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeature_arrayWarningCaption",
+    "source": "Selected Array Warning",
+    "translation": "配列選択の警告"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeature_arrayWarningMsg",
+    "source": "<html><b>Array object selected for profiling.</b><br><br>Configuring the target application for profiling arrays can<br>take a long time when attaching to a running process or<br>changing the settings during profiling.<br><br></html>",
+    "translation": "<html><b>プロファイリング対象の配列オブジェクトが選択されています。</b><br><br>配列のプロファイリング用にターゲットアプリケーションを構成すると、<br>実行中のプロセスにアタッチするときやプロファイリング中に設定を変更するときに<br>長時間かかる場合があります。<br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeature_description",
+    "source": "Profile size and count of allocated objects, including allocation paths",
+    "translation": "割り当てられたオブジェクトのサイズと数をプロファイリングします (割り当てパスを含む)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeature_instrModes",
+    "source": "Focused (instrumented)",
+    "translation": "集中 (インストゥルメンテーション)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeature_modeReset",
+    "source": "<html><b>Current mode ''{0}'' is not configured properly.</b><br><br>Default ''{1}'' mode has been selected and applied instead.<br><br></html>",
+    "translation": "<html><b>現在のモード ''{0}'' は正しく構成されていません。</b><br><br>代わりにデフォルトの ''{1}'' モードが選択され、適用されました。<br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeature_name",
+    "source": "Objects",
+    "translation": "オブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeature_profileMode",
+    "source": "Profile:",
+    "translation": "プロファイル:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeature_samplingModes",
+    "source": "General (sampled)",
+    "translation": "一般 (サンプリング)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "SQLFeatureModes_allQueries",
+    "source": "All queries",
+    "translation": "すべてのクエリ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "SQLFeatureModes_filterHint",
+    "source": "case-insensitive query substring(s)",
+    "translation": "大文字と小文字を区別しないクエリの部分文字列"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "SQLFeatureModes_filteredQueries",
+    "source": "Defined queries",
+    "translation": "定義済みクエリ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "SQLFeatureModes_queryContains",
+    "source": "Query contains:",
+    "translation": "クエリに含む:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "SQLFeature_description",
+    "source": "Display executed SQL queries, their duration and invocation paths",
+    "translation": "実行された SQL クエリ、その実行時間、呼び出しパスを表示します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "SQLFeature_name",
+    "source": "SQL Queries",
+    "translation": "SQL クエリ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "SQLFeature_profileClass",
+    "source": "Profile Class",
+    "translation": "クラスのプロファイリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "SQLFeature_profileMethod",
+    "source": "Profile Method",
+    "translation": "メソッドのプロファイリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeatureUI_filterAll",
+    "source": "All threads",
+    "translation": "すべてのスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeatureUI_filterFinished",
+    "source": "Finished threads",
+    "translation": "終了したスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeatureUI_filterLive",
+    "source": "Live threads",
+    "translation": "ライブスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeatureUI_filterSelected",
+    "source": "Selected threads",
+    "translation": "選択したスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeatureUI_noThreadsMsg",
+    "source": "<html><b>No threads are currently selected.</b><br><br>Use the Selected column or invoke Select thread action to select threads.</html>",
+    "translation": "<html><b>現在選択されているスレッドはありません。</b><br><br>[選択]列を使用するか、[スレッドを選択]アクションを呼び出してスレッドを選択してください。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeatureUI_show",
+    "source": "Show:",
+    "translation": "表示:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeatureUI_threadsFilter",
+    "source": "Threads filter",
+    "translation": "スレッドフィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeatureUI_timeline",
+    "source": "Timeline:",
+    "translation": "タイムライン:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeature_description",
+    "source": "Monitor thread states and times",
+    "translation": "スレッドの状態と時間をモニター"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeature_name",
+    "source": "Threads",
+    "translation": "スレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodList_addClass",
+    "source": "Add class",
+    "translation": "クラスを追加"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodList_addMethod",
+    "source": "Add method",
+    "translation": "メソッドを追加"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodList_removeClasses",
+    "source": "Remove selected classes",
+    "translation": "選択したクラスを削除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodList_removeMethods",
+    "source": "Remove selected methods",
+    "translation": "選択したメソッドを削除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodList_selectedClasses",
+    "source": "Selected classes:",
+    "translation": "選択したクラス:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodList_selectedMethods",
+    "source": "Selected methods:",
+    "translation": "選択したメソッド:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_addFileOrFolder",
+    "source": "Add file or folder",
+    "translation": "ファイルまたはフォルダを追加"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_btnOk",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_capClasses",
+    "source": "Classes:",
+    "translation": "クラス:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_capFiles",
+    "source": "Files:",
+    "translation": "ファイル:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_capFromJarFolder",
+    "source": "From JAR/Folder",
+    "translation": "JAR/フォルダから"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_capFromProject",
+    "source": "From Project",
+    "translation": "プロジェクトから"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_capMethods",
+    "source": "Methods:",
+    "translation": "メソッド:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_capPackages",
+    "source": "Packages:",
+    "translation": "パッケージ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_capProjects",
+    "source": "Projects:",
+    "translation": "プロジェクト:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_jarsFoldersFilterDescr",
+    "source": ".jar files/.class folders",
+    "translation": ".jar ファイル/.class フォルダ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_lblComputing",
+    "source": "Computing...",
+    "translation": "計算中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_lblFilterItems",
+    "source": "Filter items",
+    "translation": "項目をフィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_lblNoItems",
+    "source": "No items",
+    "translation": "項目なし"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_lblNoSelection",
+    "source": "No selection",
+    "translation": "選択なし"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_removeSelectedItem",
+    "source": "Remove selected item",
+    "translation": "選択した項目を削除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_selectClass",
+    "source": "Select Class",
+    "translation": "クラスを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_selectJarOrFolder",
+    "source": "Select JAR File or Class Folder",
+    "translation": "JAR ファイルまたはクラスフォルダを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_selectMethod",
+    "source": "Select Method",
+    "translation": "メソッドを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_showAnonymousClasses",
+    "source": "Show anonymous classes",
+    "translation": "匿名クラスを表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_showDependenciesPackages",
+    "source": "Show dependencies packages",
+    "translation": "依存関係のパッケージを表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_showInheritedMethods",
+    "source": "Show inherited methods",
+    "translation": "継承されたメソッドを表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_showInnerClasses",
+    "source": "Show inner classes",
+    "translation": "内部クラスを表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_showNonPublicMethods",
+    "source": "Show non-public methods",
+    "translation": "非 public メソッドを表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_showProjectPackages",
+    "source": "Show project packages",
+    "translation": "プロジェクトのパッケージを表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_showStaticMethods",
+    "source": "Show static methods",
+    "translation": "static メソッドを表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FeaturesView_noData",
+    "source": "No data collected yet. Click the {0} button in toolbar to start profiling.",
+    "translation": "まだデータが収集されていません。プロファイリングを開始するには、ツールバーの {0} ボタンをクリックしてください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_excludeCoreJava",
+    "source": "Exclude core Java classes",
+    "translation": "コア Java クラスを除外"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_excludeCustom",
+    "source": "Exclude defined classes",
+    "translation": "定義済みクラスを除外"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_excludeCustomEx",
+    "source": "Exclude defined classes:",
+    "translation": "定義済みクラスを除外:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_filterHint",
+    "source": "org.mypackage.**\norg.mypackage.*\norg.mypackage.MyClass",
+    "translation": "org.mypackage.**\norg.mypackage.*\norg.mypackage.MyClass"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_filterTooltip",
+    "source": "<html>Include/exclude profiling outgoing calls from these classes or packages:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br></html>",
+    "translation": "<html>次のクラスまたはパッケージからの発信呼び出しをプロファイリング対象に含める/除外する:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>パッケージとサブパッケージ内のすべてのクラス<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>パッケージ内のすべてのクラス<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>単一のクラス<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_includeCustom",
+    "source": "Include defined classes",
+    "translation": "定義済みクラスを含める"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_includeCustomEx",
+    "source": "Include defined classes:",
+    "translation": "定義済みクラスを含める:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_insertFilter",
+    "source": "Insert Defined Filter",
+    "translation": "定義済みフィルタを挿入"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_noFilter",
+    "source": "No filter",
+    "translation": "フィルタなし"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_outgoingCalls",
+    "source": "Outgoing calls filter:",
+    "translation": "発信呼び出しフィルタ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProfilerStatus_profilerRunning",
+    "source": "Profiler running",
+    "translation": "プロファイラ実行中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProfilerStatus_profilerRunningClasses",
+    "source": "Profiler running, {0} classes instrumented",
+    "translation": "プロファイラ実行中、{0} 個のクラスがインストゥルメント済み"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProfilerStatus_profilerRunningMethods",
+    "source": "Profiler running, {0} methods instrumented",
+    "translation": "プロファイラ実行中、{0} 個のメソッドがインストゥルメント済み"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProfilerStatus_profilerStarting",
+    "source": "Profiler starting",
+    "translation": "プロファイラ起動中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProfilerStatus_profilerStopped",
+    "source": "Profiler stopped",
+    "translation": "プロファイラ停止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProjectsSelector_columnProject",
+    "source": "Project",
+    "translation": "プロジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProjectsSelector_columnProjectToolTip",
+    "source": "Project name",
+    "translation": "プロジェクト名"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProjectsSelector_columnSelected",
+    "source": "Selected",
+    "translation": "選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProjectsSelector_columnSelectedToolTip",
+    "source": "Selected for profiling",
+    "translation": "プロファイリング対象として選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProjectsSelector_filterProjects",
+    "source": "Filter projects",
+    "translation": "プロジェクトをフィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProjectsSelector_selectProjects",
+    "source": "Select projects:",
+    "translation": "プロジェクトを選択:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_accessDescr",
+    "source": "List of saved profiler snapshots",
+    "translation": "保存されたプロファイラスナップショットの一覧"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_actCompareSnapshots",
+    "source": "Compare",
+    "translation": "比較"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_actDeleteSnapshots",
+    "source": "Delete",
+    "translation": "削除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_actExportSnapshot",
+    "source": "Export...",
+    "translation": "エクスポート..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_actOpenSnapshots",
+    "source": "Open",
+    "translation": "開く"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_actRenameSnapshot",
+    "source": "Rename...",
+    "translation": "名前変更..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_capDeleteSnapshots",
+    "source": "Confirm Delete",
+    "translation": "削除の確認"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_capRenameSnapshot",
+    "source": "Rename Snapshot",
+    "translation": "スナップショットの名前変更"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_colName",
+    "source": "Name",
+    "translation": "名前"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_colType",
+    "source": "Type",
+    "translation": "種類"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_descCompareSnapshots",
+    "source": "Compare selected snapshots",
+    "translation": "選択したスナップショットを比較"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_descDeleteSnapshots",
+    "source": "Delete selected snapshots",
+    "translation": "選択したスナップショットを削除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_descExportSnapshot",
+    "source": "Export selected snapshots...",
+    "translation": "選択したスナップショットをエクスポート..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_descOpenSnapshots",
+    "source": "Open selected snapshots",
+    "translation": "選択したスナップショットを開く"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_descRenameSnapshot",
+    "source": "Rename selected snapshot...",
+    "translation": "選択したスナップショットの名前を変更..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_lblNewFile",
+    "source": "&New file name:",
+    "translation": "新しいファイル名(&N):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_lblProject",
+    "source": "Project:",
+    "translation": "プロジェクト:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_lblSnapshots",
+    "source": "Snapshots:",
+    "translation": "スナップショット:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_mode",
+    "source": "properties",
+    "translation": "プロパティ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_msgCannotCompareSnapshots",
+    "source": "Selected snapshots cannot be compared.",
+    "translation": "選択したスナップショットは比較できません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_msgDeleteFailed",
+    "source": "Failed to delete {0}",
+    "translation": "{0} の削除に失敗しました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_msgDeleteSnapshots",
+    "source": "Delete selected snapshots?",
+    "translation": "選択したスナップショットを削除しますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_msgNameEmpty",
+    "source": "Snapshot name cannot be empty.",
+    "translation": "スナップショット名は空にできません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_msgRenameFailed",
+    "source": "Failed to rename {0}",
+    "translation": "{0} の名前変更に失敗しました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_name",
+    "source": "Snapshots",
+    "translation": "スナップショット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_ttpSnapshotName",
+    "source": "Snapshot name",
+    "translation": "スナップショット名"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_ttpSnapshotType",
+    "source": "Snapshot type",
+    "translation": "スナップショットの種類"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "WelcomePanel_clickForSetings",
+    "source": "Click the {0} button in toolbar and select the desired profiling mode:",
+    "translation": "ツールバーの {0} ボタンをクリックし、目的のプロファイリングモードを選択してください:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "WelcomePanel_howtoCaption",
+    "source": "Configure and Start Profiling",
+    "translation": "プロファイリングの構成と開始"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "WelcomePanel_modifyProfiling",
+    "source": "Use the {0} <b>dropdown arrow</b> to change profiling settings for the session.",
+    "translation": "{0} の<b>ドロップダウン矢印</b>を使用して、セッションのプロファイリング設定を変更します。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "WelcomePanel_startProfiling",
+    "source": "Click the {0} button in toolbar once the session is configured to start profiling.",
+    "translation": "セッションを構成したら、ツールバーの {0} ボタンをクリックしてプロファイリングを開始します。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/ui/Bundle.properties",
+    "key": "ProjectSelector_ExternalProcess",
+    "source": "External process",
+    "translation": "外部プロセス"
+  }
+]

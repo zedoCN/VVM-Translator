@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/oqlsyntax/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "UI",
+    "translation": "UI"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/oqlsyntax/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provides syntax highlighting, brace matching, intendation and simple code completion",
+    "translation": "構文ハイライト、括弧の対応、インデント、および簡単なコード補完を提供します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/oqlsyntax/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "OQL Syntax Support",
+    "translation": "OQL 構文サポート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/oqlsyntax/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Enhanced UI for OQL query editor",
+    "translation": "OQL クエリエディタの拡張 UI"
+  }
+]

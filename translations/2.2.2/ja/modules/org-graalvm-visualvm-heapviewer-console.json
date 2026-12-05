@@ -1,0 +1,332 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "プロファイリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-HeapViewer-Console",
+    "translation": "VisualVM-HeapViewer-Console"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "CustomRQueries_LoadFailed",
+    "source": "Failed to load saved R scripts.",
+    "translation": "保存済みの R スクリプトをロードできませんでした。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "CustomRQueries_SaveFailed",
+    "source": "Failed to save R scripts.",
+    "translation": "R スクリプトを保存できませんでした。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_CancelAction",
+    "source": "Cancel",
+    "translation": "キャンセル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_CancelActionTooltip",
+    "source": "Cancel R script execution",
+    "translation": "R スクリプトの実行をキャンセル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_CannotResolveClassMsg",
+    "source": "Cannot resolve class",
+    "translation": "クラスを解決できません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_CannotResolveInstanceMsg",
+    "source": "Cannot resolve instance",
+    "translation": "インスタンスを解決できません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_Description",
+    "source": "R Console",
+    "translation": "R コンソール"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_EditAction",
+    "source": "Edit Scripts",
+    "translation": "スクリプトを編集"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_EditActionTooltip",
+    "source": "Edit Custom R scripts",
+    "translation": "カスタム R スクリプトを編集"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_ExecutingProgress",
+    "source": "Executing...",
+    "translation": "実行中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_LoadAction",
+    "source": "Load Script",
+    "translation": "スクリプトを読み込む"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_LoadActionTooltip",
+    "source": "Load R script",
+    "translation": "R スクリプトを読み込む"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_Name",
+    "source": "R Console",
+    "translation": "R コンソール"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_NoSaveOnCloseBtn",
+    "source": "Close Without Saving",
+    "translation": "保存せずに閉じる"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_NothingExecuted",
+    "source": "<no script executed yet>",
+    "translation": "<スクリプトはまだ実行されていません>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_RQuery",
+    "source": "R Query:",
+    "translation": "R クエリー:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_ResultsLimit",
+    "source": "Results Limit:",
+    "translation": "結果の上限:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_RunAction",
+    "source": "Run",
+    "translation": "実行"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_RunActionTooltip",
+    "source": "Execute R script - Crtl+R",
+    "translation": "R スクリプトを実行 - Ctrl+R"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_SaveAction",
+    "source": "Save Script",
+    "translation": "スクリプトを保存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_SaveActionTooltip",
+    "source": "Save R script",
+    "translation": "R スクリプトを保存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_SaveOnClosingCaption",
+    "source": "R Script Not Saved",
+    "translation": "R スクリプトが保存されていません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_SaveOnClosingMsg",
+    "source": "<html><b>The R script has been modified.</b><br><br>Save it before closing the heap viewer?</html>",
+    "translation": "<html><b>R スクリプトが変更されています。</b><br><br>ヒープビューアを閉じる前に保存しますか?</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_CurrentScriptFlag",
+    "source": "[current]",
+    "translation": "[現在]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_InvalidScript",
+    "source": "Invalid R script file.",
+    "translation": "無効な R スクリプトファイルです。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_LoadExternalCaption",
+    "source": "Load External R Script",
+    "translation": "外部 R スクリプトを読み込む"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_LoadFailed",
+    "source": "Failed to load R script.",
+    "translation": "R スクリプトの読み込みに失敗しました。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_LoadingProgress",
+    "source": "Loading Saved R scripts...",
+    "translation": "保存済みの R スクリプトを読み込み中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupDeleteAllCustom",
+    "source": "Delete All Custom Scripts",
+    "translation": "すべてのカスタムスクリプトを削除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupDeleteCustom",
+    "source": "Delete",
+    "translation": "削除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupEditCustom",
+    "source": "Edit Properties",
+    "translation": "プロパティを編集"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupLoadCustomScript",
+    "source": "Load Custom Script:",
+    "translation": "カスタムスクリプトを読み込む:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupLoadExternalScript",
+    "source": "Load External Script:",
+    "translation": "外部スクリプトを読み込む:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupLoadFromFile",
+    "source": "Load From File...",
+    "translation": "ファイルから読み込む..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupLoadPredefinedScript",
+    "source": "Load Predefined Script:",
+    "translation": "定義済みスクリプトを読み込む:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupLoadSampleScript",
+    "source": "Load Sample Script:",
+    "translation": "サンプルスクリプトを読み込む:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupLoadingScripts",
+    "source": "Loading Saved R scripts...",
+    "translation": "保存済みの R スクリプトを読み込み中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupNoCustom",
+    "source": "<no custom scripts>",
+    "translation": "<カスタムスクリプトなし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupNoSaved",
+    "source": "<no saved scripts>",
+    "translation": "<保存済みスクリプトなし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupSaveCustomScript",
+    "source": "Save Custom Script:",
+    "translation": "カスタムスクリプトを保存:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupSaveExternalScript",
+    "source": "Save External Script:",
+    "translation": "外部スクリプトを保存:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupSaveFile",
+    "source": "Save To New File...",
+    "translation": "新しいファイルに保存..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupSaveNew",
+    "source": "Save As New...",
+    "translation": "新規として保存..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_RFileFilter",
+    "source": "R Script Files ({0})",
+    "translation": "R スクリプトファイル ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_SaveExternalCaption",
+    "source": "Save External R Script",
+    "translation": "外部 R スクリプトを保存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_SaveFailed",
+    "source": "Failed to save R script.",
+    "translation": "R スクリプトの保存に失敗しました。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_CloseButtonText",
+    "source": "Close",
+    "translation": "閉じる"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_DefaultQueryName",
+    "source": "Custom Script",
+    "translation": "カスタムスクリプト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_DescriptionLabelText",
+    "source": "&Description (optional):",
+    "translation": "説明 (任意)(&D):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_EditQueryCaption",
+    "source": "Edit Custom R Script Properties",
+    "translation": "カスタム R スクリプトのプロパティを編集"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_NameLabelText",
+    "source": "&Name:",
+    "translation": "名前(&N):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_OkButtonText",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_SaveQueryCaption",
+    "source": "Save Custom R Script",
+    "translation": "カスタム R スクリプトを保存"
+  }
+]

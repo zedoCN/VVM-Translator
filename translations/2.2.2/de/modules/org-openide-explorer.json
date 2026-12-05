@@ -1,0 +1,938 @@
+[
+  {
+    "bundle": "org/netbeans/modules/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObject",
+    "source": "Are you sure you want to delete {0}?",
+    "translation": "Möchten Sie {0} wirklich löschen?"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObjectTitle",
+    "source": "Confirm Object Deletion",
+    "translation": "Löschen von Objekten bestätigen"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObjects",
+    "source": "Are you sure you want to delete these {0} items?",
+    "translation": "Möchten Sie diese {0} Elemente wirklich löschen?"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObjectsTitle",
+    "source": "Confirm Multiple Object Deletion",
+    "translation": "Löschen mehrerer Objekte bestätigen"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_CannotHaveNullRootContext",
+    "source": "Cannot have null root context.",
+    "translation": "Der Wurzelkontext darf nicht null sein."
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_ContextMustBeWithinRootContext",
+    "source": "An explored context ({0}) must be within the root context ({1}).",
+    "translation": "Ein durchsuchter Kontext ({0}) muss innerhalb des Wurzelkontexts ({1}) liegen."
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_MustNotVetoEmptySelection",
+    "source": "An Explorer view must not veto the empty selection.",
+    "translation": "Eine Explorer-Ansicht darf die leere Auswahl nicht ablehnen."
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_NoElementOfNodeSelectionMayBeNull",
+    "source": "No element of a node selection may be null.",
+    "translation": "Kein Element einer Knotenauswahl darf null sein."
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_NodeCannotBeNull",
+    "source": "Cannot use null for node selection.",
+    "translation": "Für die Knotenauswahl darf nicht null verwendet werden."
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_NodeSelectionCannotContainNodes",
+    "source": "A node selection cannot contain nodes ({0}) not underneath the root ({1}).",
+    "translation": "Eine Knotenauswahl darf keine Knoten ({0}) enthalten, die nicht unterhalb der Wurzel ({1}) liegen."
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_handle_failed",
+    "source": "Could not restore Explorer window; the root node \"{0}\" could not be restored correctly.",
+    "translation": "Explorer-Fenster konnte nicht wiederhergestellt werden; der Wurzelknoten \"{0}\" konnte nicht korrekt wiederhergestellt werden."
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteFolder",
+    "source": "Are you sure you want to delete {0} and all of its contents?",
+    "translation": "Möchten Sie {0} und den gesamten Inhalt wirklich löschen?"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteFolderTitle",
+    "source": "Confirm Package Deletion",
+    "translation": "Löschen von Paketen bestätigen"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObject",
+    "source": "Are you sure you want to delete {0}?",
+    "translation": "Möchten Sie {0} wirklich löschen?"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObjectTitle",
+    "source": "Confirm Object Deletion",
+    "translation": "Löschen von Objekten bestätigen"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObjects",
+    "source": "Are you sure you want to delete these {0} items?",
+    "translation": "Möchten Sie diese {0} Elemente wirklich löschen?"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObjectsTitle",
+    "source": "Confirm Multiple Object Deletion",
+    "translation": "Löschen mehrerer Objekte bestätigen"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteShadow",
+    "source": "Are you sure you want to delete {0} (link to {3})?",
+    "translation": "Möchten Sie {0} (Link zu {3}) wirklich löschen?"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteShadowTitle",
+    "source": "Confirm Link Deletion",
+    "translation": "Löschen von Verknüpfungen bestätigen"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Allows definition of new views that display structures created using Nodes API.",
+    "translation": "Ermöglicht die Definition neuer Ansichten, die mit der Nodes-API erstellte Strukturen anzeigen."
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Explorer & Property Sheet API",
+    "translation": "Explorer- & Eigenschaftenfenster-API"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Various view for displaying node structures.",
+    "translation": "Verschiedene Ansichten zur Anzeige von Knotenstrukturen."
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "explorerTitle",
+    "source": "Explorer [{0}]",
+    "translation": "Explorer [{0}]"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_CTL_Help",
+    "source": "Provides help about the object whose properties are displayed in the property sheet",
+    "translation": "Bietet Hilfe zum Objekt, dessen Eigenschaften im Eigenschaftenfenster angezeigt werden"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_Description",
+    "source": "Description of the currently selected property",
+    "translation": "Beschreibung der aktuell ausgewählten Eigenschaft"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_DescriptionTitle",
+    "source": "Name of the property currently being edited",
+    "translation": "Name der aktuell bearbeiteten Eigenschaft"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_PropertyPanelReadComponent",
+    "source": "{0} Type: {1}{2,choice,0#|1# Bean: {3}|2# Beans: {3}}",
+    "translation": "{0} Typ: {1}{2,choice,0#|1# Bean: {3}|2# Beans: {3}}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_SHEET_TABBED_PANE",
+    "source": "Can select different sets of properties of the current object to display in the property sheet",
+    "translation": "Ermöglicht die Auswahl verschiedener Eigenschaftssätze des aktuellen Objekts zur Anzeige im Eigenschaftenfenster"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_SHEET_TABLE",
+    "source": "Table of editable properties representing the current object",
+    "translation": "Tabelle der bearbeitbaren Eigenschaften, die das aktuelle Objekt darstellen"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_Splitter",
+    "source": "Visual divider between the properties table and the description area.",
+    "translation": "Visuelle Trennlinie zwischen der Eigenschaftstabelle und dem Beschreibungsbereich."
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSN_SHEET_TABBED_PANE",
+    "source": "Property categories",
+    "translation": "Eigenschaftskategorien"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSN_SHEET_TABLE",
+    "source": "Properties table",
+    "translation": "Eigenschaftstabelle"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACST_No_Selection",
+    "source": "Nothing selected",
+    "translation": "Nichts ausgewählt"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_CTL_AlphaSort",
+    "source": "Sort by Name",
+    "translation": "Nach Name sortieren"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_CTL_Customize",
+    "source": "Customizer",
+    "translation": "Anpassen"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_CTL_Help",
+    "source": "Help",
+    "translation": "Hilfe"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_CTL_NoSort",
+    "source": "Sort by Category",
+    "translation": "Nach Kategorie sortieren"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_CTL_TypeSort",
+    "source": "Sort by Type",
+    "translation": "Nach Typ sortieren"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_CTL_VisibleWritableOnly",
+    "source": "Show Editable Properties Only",
+    "translation": "Nur bearbeitbare Eigenschaften anzeigen"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_Description",
+    "source": "Description",
+    "translation": "Beschreibung"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_DescriptionTitle",
+    "source": "Property name",
+    "translation": "Eigenschaftsname"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_SheetButton",
+    "source": "{0,choice,0#Invalid value {1}|1#{1}}",
+    "translation": "{0,choice,0#Ungültiger Wert {1}|1#{1}}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_Splitter",
+    "source": "Splitter",
+    "translation": "Trennlinie"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "COLUMN_NAMES",
+    "source": "Names",
+    "translation": "Namen"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "COLUMN_VALUES",
+    "source": "Values",
+    "translation": "Werte"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_AlphaSort",
+    "source": "Sort by Name",
+    "translation": "Nach Name sortieren"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Cancel",
+    "source": "Cancel",
+    "translation": "Abbrechen"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Close",
+    "source": "Close",
+    "translation": "Schließen"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Customize",
+    "source": "Customizer",
+    "translation": "Anpassen"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Default",
+    "source": "Reset to &Default",
+    "translation": "Auf Stan&dard zurücksetzen"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Delete",
+    "source": "&Delete",
+    "translation": "Löschen(&D)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Desc_Different_Values",
+    "source": "The selected nodes have different values for this property.",
+    "translation": "Die ausgewählten Knoten haben unterschiedliche Werte für diese Eigenschaft."
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Different_Values",
+    "source": "<Different Values>",
+    "translation": "<Unterschiedliche Werte>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_EDBUTTON_TIP",
+    "source": "Click, or select and press CTRL-SPACE to open custom editor; right click for menu",
+    "translation": "Klicken oder auswählen und STRG-LEERTASTE drücken, um den benutzerdefinierten Editor zu öffnen; Rechtsklick für Menü"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_ElipsisHint",
+    "source": "Invokes customizer.",
+    "translation": "Ruft den Anpassungsdialog auf."
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Help",
+    "source": "Help",
+    "translation": "Hilfe"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_HideDescription",
+    "source": "Hide Description Area",
+    "translation": "Beschreibungsbereich ausblenden"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_HideDetails",
+    "source": "&Hide Details",
+    "translation": "Details ausblenden(&H)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Index",
+    "source": "Property Index:",
+    "translation": "Eigenschaftsindex:"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_InvalidValue",
+    "source": "Invalid value: {0}",
+    "translation": "Ungültiger Wert: {0}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_MoveDown",
+    "source": "Move &down",
+    "translation": "Nach unten verschieben(&D)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_MoveUp",
+    "source": "Move &up",
+    "translation": "Nach oben verschieben(&U)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Multiple_Selection",
+    "source": "Multiple objects selected",
+    "translation": "Mehrere Objekte ausgewählt"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_NO_DESCRIPTION",
+    "source": "No description available.",
+    "translation": "Keine Beschreibung verfügbar."
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_NO_SELECTION",
+    "source": "Nothing selected",
+    "translation": "Nichts ausgewählt"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_New",
+    "source": "&New",
+    "translation": "&Neu"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_NoItem",
+    "source": "No Item Available",
+    "translation": "Kein Element verfügbar"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_NoProperties",
+    "source": "<No Properties>",
+    "translation": "<Keine Eigenschaften>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_NoPropertyEditor",
+    "source": "(No Property Editor)",
+    "translation": "(Kein Eigenschafteneditor)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_NoSort",
+    "source": "Sort by Category",
+    "translation": "Nach Kategorie sortieren"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_No_custom_editor",
+    "source": "<no custom editor>",
+    "translation": "<kein benutzerdefinierter Editor>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_No_properties",
+    "source": "<No Properties>",
+    "translation": "<Keine Eigenschaften>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_No_property_editor",
+    "source": "<no property editor>",
+    "translation": "<kein Eigenschafteneditor>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_No_type",
+    "source": "<No type>",
+    "translation": "<Kein Typ>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_No_value",
+    "source": "<No Value>",
+    "translation": "<Kein Wert>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_OK",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Paste",
+    "source": "Paste",
+    "translation": "Einfügen"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Properties",
+    "source": "&Properties",
+    "translation": "Eigenschaften(&P)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_PropertiesNoMnemonic",
+    "source": "Properties",
+    "translation": "Eigenschaften"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Property_Read_Yes",
+    "source": "(r/",
+    "translation": "(r/"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Property_Write_Yes",
+    "source": "w)",
+    "translation": "w)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Property_sheet_option",
+    "source": "Property Sheet",
+    "translation": "Eigenschaftenfenster"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_RestoreDefaultValue",
+    "source": "Restore Default Value",
+    "translation": "Standardwert wiederherstellen"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_ShowDescription",
+    "source": "Show Description Area",
+    "translation": "Beschreibungsbereich anzeigen"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_ShowDetails",
+    "source": "&Show Details",
+    "translation": "Detail&s anzeigen"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_TypeSort",
+    "source": "Sort by Type",
+    "translation": "Nach Typ sortieren"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Unknown",
+    "source": "Unknown",
+    "translation": "Unbekannt"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Unnamed_Property",
+    "source": "The property",
+    "translation": "Die Eigenschaft"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_VisibleWritableOnly",
+    "source": "Show Editable Properties Only",
+    "translation": "Nur bearbeitbare Eigenschaften anzeigen"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ERRDLG_TITLE",
+    "source": "Error setting value",
+    "translation": "Fehler beim Festlegen des Werts"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "EXC_DesignTimeUse",
+    "source": "[PropertyPanel:UserInfo]Using property >>{0}<< at design time throws an exception.",
+    "translation": "[PropertyPanel:UserInfo]Die Verwendung der Eigenschaft >>{0}<< zur Entwurfszeit löst eine Ausnahme aus."
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "EXC_ErrorInIndexedSetter",
+    "source": "Indexed property value cannot be set",
+    "translation": "Der Wert der indizierten Eigenschaft kann nicht festgelegt werden"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "EXC_Setter",
+    "source": "Exception in setter method of property: {0}",
+    "translation": "Ausnahme in der Setter-Methode der Eigenschaft: {0}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "EXC_Setter_localized",
+    "source": "Exception in setter method of property {0}:\n{1}",
+    "translation": "Ausnahme in der Setter-Methode der Eigenschaft {0}:\n{1}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "EXC_Unknown_sorting_mode",
+    "source": "Unknown Sorting Mode",
+    "translation": "Unbekannter Sortiermodus"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "FMT_ACST_SheetProperty",
+    "source": "{0} equals {1}",
+    "translation": "{0} entspricht {1}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "FMT_ACST_SheetSet",
+    "source": "Property group {0}",
+    "translation": "Eigenschaftsgruppe {0}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "FMT_BAD_NUMBER_FORMAT",
+    "source": "Illegal number format: \"{0}\"",
+    "translation": "Ungültiges Zahlenformat: \"{0}\""
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "FMT_CUSTOM_DLG_NOPROPNAME_TITLE",
+    "source": "Custom editor: {0}",
+    "translation": "Benutzerdefinierter Editor: {0}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "FMT_CannotUpdateProperty",
+    "source": "{0} is not a valid value for {1}.",
+    "translation": "{0} ist kein gültiger Wert für {1}."
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "FMT_ErrorSettingProperty",
+    "source": "The property could not be set. {0} is not a valid value for {1}.",
+    "translation": "Die Eigenschaft konnte nicht gesetzt werden. {0} ist kein gültiger Wert für {1}."
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "LBL_BasicTab",
+    "source": "Properties",
+    "translation": "Eigenschaften"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "LBL_QUICKSEARCH",
+    "source": "Quick Search:",
+    "translation": "Schnellsuche:"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "MSG_SetAsText_InvalidValue",
+    "source": "Invalid value: {0}",
+    "translation": "Ungültiger Wert: {0}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "MSG_unknown_property_name",
+    "source": "this property",
+    "translation": "diese Eigenschaft"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "PS_ArrayOf",
+    "source": "Array of",
+    "translation": "Array von"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "PS_Editor",
+    "source": "Property Editor",
+    "translation": "Eigenschaftseditor"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "PS_ExcIn",
+    "source": "Exception in",
+    "translation": "Ausnahme in"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "UNREADABLE",
+    "source": "<unreadable>",
+    "translation": "<nicht lesbar>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "cancel",
+    "source": "Cancel",
+    "translation": "Abbrechen"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "close",
+    "source": "Close",
+    "translation": "Schließen"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "default",
+    "source": "Restore default value",
+    "translation": "Standardwert wiederherstellen"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ok",
+    "source": "Ok",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACD_ColumnsSelector",
+    "source": "Select visible columns",
+    "translation": "Sichtbare Spalten auswählen"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACN_ColumnsSelector",
+    "source": "Columns Selector",
+    "translation": "Spaltenauswahl"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACSD_ColumnDialog",
+    "source": "Choose the Columns to Display in the List",
+    "translation": "Wählen Sie die in der Liste anzuzeigenden Spalten"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACSD_NullPanel",
+    "source": "No property. Bean: {0}",
+    "translation": "Keine Eigenschaft. Bean: {0}"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACSD_PropertyPanelRenderer",
+    "source": "{0} Type: {1} Bean: {2}",
+    "translation": "{0} Typ: {1} Bean: {2}"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACSD_TreeViewCellEditor",
+    "source": "In-place editor of node name in the tree view",
+    "translation": "In-place-Editor für den Knotennamen in der Baumansicht"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACSN_ColumnDialog",
+    "source": "Change Visible Columns",
+    "translation": "Sichtbare Spalten ändern"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACSN_TreeViewCellEditor",
+    "source": "Rename editor",
+    "translation": "Umbenennungseditor"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACS_NullPanel",
+    "source": "No property",
+    "translation": "Keine Eigenschaft"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACS_TableSheet",
+    "source": "Table of properties",
+    "translation": "Tabelle der Eigenschaften"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "CTL_ColumnsSelector",
+    "source": "Change Visible Columns",
+    "translation": "Sichtbare Spalten ändern"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "CTL_ColumnsToSearch",
+    "source": "Select Columns to Search in:",
+    "translation": "Spalten zum Suchen auswählen in:"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "CTL_MatchCase",
+    "source": "Match Case",
+    "translation": "Groß-/Kleinschreibung beachten"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "CTL_No_type",
+    "source": "<No type>",
+    "translation": "<Kein Typ>"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "CTL_No_value",
+    "source": "<No Value>",
+    "translation": "<Kein Wert>"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ColumnsSelectorHint",
+    "source": "Choose the Columns to Display in the List",
+    "translation": "Wählen Sie die in der Liste anzuzeigenden Spalten"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "EmptySubMenu",
+    "source": "Empty",
+    "translation": "Leer"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "FMT_BAD_NUMBER_FORMAT",
+    "source": "Illegal number format: \"{0}\"",
+    "translation": "Ungültiges Zahlenformat: \"{0}\""
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "FMT_ErrorSettingValue",
+    "source": "The value could not be set. {0} is not a valid value for {1}.",
+    "translation": "Der Wert konnte nicht gesetzt werden. {0} ist kein gültiger Wert für {1}."
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_Ascending",
+    "source": "Ascending",
+    "translation": "Aufsteigend"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_ChangeColumns",
+    "source": "Change Visible Columns...",
+    "translation": "Sichtbare Spalten ändern..."
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_ColsMenu",
+    "source": "Column",
+    "translation": "Spalte"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_ColumnDialogDesc",
+    "source": "Choose the Columns to Display in the List",
+    "translation": "Wählen Sie die in der Liste anzuzeigenden Spalten"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_ColumnDialogTitle",
+    "source": "Change Visible Columns",
+    "translation": "Sichtbare Spalten ändern"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_Descending",
+    "source": "Descending",
+    "translation": "Absteigend"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_ListOptions",
+    "source": "List Options",
+    "translation": "Listenoptionen"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_MoveLeft",
+    "source": "Move Left",
+    "translation": "Nach links verschieben"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_MoveRight",
+    "source": "Move Right",
+    "translation": "Nach rechts verschieben"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_NoSort",
+    "source": "None",
+    "translation": "Keine"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_QUICKSEARCH",
+    "source": "Search:",
+    "translation": "Suchen:"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_QuickFilter",
+    "source": "Show only rows where",
+    "translation": "Nur Zeilen anzeigen, bei denen"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_SortMenu",
+    "source": "Sort",
+    "translation": "Sortieren"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LOG_NO_READ_ACCESS",
+    "source": "Accessing {0} without Children.MUTEX read access",
+    "translation": "Zugriff auf {0} ohne Children.MUTEX-Lesezugriff"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "MSG_ABORT",
+    "source": "Cancel",
+    "translation": "Abbrechen"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "MSG_NoColumnsToChange",
+    "source": "There are no columns to change their visibility.",
+    "translation": "Es sind keine Spalten vorhanden, deren Sichtbarkeit geändert werden kann."
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "MSG_NoPasteTypes",
+    "source": "Target did not accept the content of the transfer.",
+    "translation": "Das Ziel hat den Inhalt der Übertragung nicht akzeptiert."
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "MenuViewStartFromCurrent",
+    "source": "Browse from current point",
+    "translation": "Vom aktuellen Punkt aus durchsuchen"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "MenuViewStartFromRoot",
+    "source": "Browse from root",
+    "translation": "Von der Wurzel aus durchsuchen"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "NodeOutlineModel_NodesColumnLabel",
+    "source": "Nodes",
+    "translation": "Knoten"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "RenameFailed",
+    "source": "This object cannot be renamed from {0} to {1}.",
+    "translation": "Dieses Objekt kann nicht von {0} in {1} umbenannt werden."
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "TabView_RootTab",
+    "source": "Root",
+    "translation": "Wurzel"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "VetoSelectedNodes",
+    "source": "Selected Nodes",
+    "translation": "Ausgewählte Knoten"
+  }
+]

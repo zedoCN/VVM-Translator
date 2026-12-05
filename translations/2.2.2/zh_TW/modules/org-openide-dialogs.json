@@ -1,0 +1,194 @@
+[
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "ACSD_InputPanel",
+    "source": "Input line",
+    "translation": "輸入行"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "ACSD_NEXT",
+    "source": "{0,choice,1#Moves to next step of the wizard.|2#Next step: {0}. {1}}",
+    "translation": "{0,choice,1#移至精靈的下一步。|2#下一步：{0}。{1}}"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "ACSD_PREVIOUS",
+    "source": "{0,choice,-1#Moves to previous step of the wizard.|0#Previous step: {0}. {1}}",
+    "translation": "{0,choice,-1#移至精靈的上一步。|0#上一步：{0}。{1}}"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "ACSD_WizardPanel",
+    "source": "{0,choice,0#{1}: {2}|1#{0}. {1}: {2}}",
+    "translation": "{0,choice,0#{1}：{2}|1#{0}。{1}：{2}}"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "CTL_ArrayIteratorName",
+    "source": "{0} of {1}",
+    "translation": "{1} 的 {0}"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "CTL_CANCEL",
+    "source": "Cancel",
+    "translation": "取消"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "CTL_CLOSE",
+    "source": "Close",
+    "translation": "關閉"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "CTL_ContentName",
+    "source": "Steps",
+    "translation": "步驟"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "CTL_FINISH",
+    "source": "&Finish",
+    "translation": "完成(&F)"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "CTL_HelpName",
+    "source": "Help",
+    "translation": "說明"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "CTL_InstantiateProgress_Title",
+    "source": "Please wait.",
+    "translation": "請稍候。"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "CTL_NEXT",
+    "source": "Next >",
+    "translation": "下一步 >"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "CTL_NO",
+    "source": "No",
+    "translation": "否"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "CTL_OK",
+    "source": "OK",
+    "translation": "確定"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "CTL_PREVIOUS",
+    "source": "< &Back",
+    "translation": "< 上一步(&B)"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "CTL_WizardName",
+    "source": "{0} wizard ({1})",
+    "translation": "{0} 精靈 ({1})"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "CTL_YES",
+    "source": "Yes",
+    "translation": "是"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "EXC_OptionsAlign",
+    "source": "Options Align",
+    "translation": "選項對齊"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "Lbl_CopyToClipboard",
+    "source": "Copy to clipboard",
+    "translation": "複製到剪貼簿"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "NTF_ErrorTitle",
+    "source": "Error",
+    "translation": "錯誤"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "NTF_ExceptionTitle",
+    "source": "Exception",
+    "translation": "例外狀況"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "NTF_ExceptionalException",
+    "source": "A {0} exception has occurred.\nPlease report this at http://www.netbeans.org/issues.html, including a copy of your messages.log file.\nThe messages.log file is located in your {1} folder.",
+    "translation": "發生 {0} 例外狀況。\n請至 http://www.netbeans.org/issues.html 回報，並附上您的 messages.log 檔案副本。\nmessages.log 檔案位於您的 {1} 資料夾中。"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "NTF_ExceptionalExceptionTitle",
+    "source": "Unexpected Exception",
+    "translation": "未預期的例外狀況"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "NTF_InformationTitle",
+    "source": "Information",
+    "translation": "資訊"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "NTF_PlainTitle",
+    "source": "Message",
+    "translation": "訊息"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "NTF_QuestionTitle",
+    "source": "Question",
+    "translation": "問題"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "NTF_WarningTitle",
+    "source": "Warning",
+    "translation": "警告"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This module handles the dialog and wizard infrastructure used in NetBeans.",
+    "translation": "此模組負責處理 NetBeans 中使用的對話方塊與精靈基礎架構。"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Dialogs API",
+    "translation": "Dialogs API"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Handles dialogs and wizards.",
+    "translation": "處理對話方塊與精靈。"
+  },
+  {
+    "bundle": "org/openide/Bundle.properties",
+    "key": "STRING_WizardImageAlignment",
+    "source": "South",
+    "translation": "南"
+  }
+]

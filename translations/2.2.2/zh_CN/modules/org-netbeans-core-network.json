@@ -1,0 +1,20 @@
+[
+  {
+    "bundle": "org/netbeans/core/network/proxy/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础架构"
+  },
+  {
+    "bundle": "org/netbeans/core/network/proxy/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Core Network",
+    "translation": "核心网络"
+  },
+  {
+    "bundle": "org/netbeans/core/network/proxy/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Support for outgoing network connections (ProxySelector, ...)",
+    "translation": "支持传出网络连接（ProxySelector 等）"
+  }
+]

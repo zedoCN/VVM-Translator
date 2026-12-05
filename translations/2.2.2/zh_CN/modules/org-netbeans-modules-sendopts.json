@@ -1,0 +1,110 @@
+[
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_AddionalArgs",
+    "source": "<arg1>...<argN>",
+    "translation": "<arg1>...<argN>"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_CannotTogether",
+    "source": "Option {0} cannot be used together with option {1}",
+    "translation": "选项 {0} 不能与选项 {1} 一起使用"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_MissingArgument",
+    "source": "Option {0} needs an argument",
+    "translation": "选项 {0} 需要一个参数"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_MissingOptions",
+    "source": "Need to use also {0}",
+    "translation": "还需要使用 {0}"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_NOT_PROCESSED_PARAMS",
+    "source": "There are parameters but nobody wants to proces them: {0}",
+    "translation": "存在参数，但没有任何组件想要处理它们：{0}"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_NeedAtLeastOne",
+    "source": "Need at least one of {0}",
+    "translation": "至少需要 {0} 中的一个"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_NeedBoth",
+    "source": "Option {0} needs also option {1}",
+    "translation": "选项 {0} 还需要选项 {1}"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_OPTION_CANNOT_HAVE_VALUE",
+    "source": "Option {0} cannot have value {1}",
+    "translation": "选项 {0} 不能具有值 {1}"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_OneArg",
+    "source": "<arg>",
+    "translation": "<arg>"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_OptionalArg",
+    "source": "[<arg>]",
+    "translation": "[<arg>]"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_TWO_DEFAULT_OPTIONS",
+    "source": "There cannot be two default options: {0} and {1}",
+    "translation": "不能有两个默认选项：{0} 和 {1}"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_UNKNOWN_OPTION",
+    "source": "Unknown option {0}",
+    "translation": "未知选项 {0}"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_Unknown",
+    "source": "Unrecognized option {0}",
+    "translation": "无法识别的选项 {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/sendopts/Bundle.properties",
+    "key": "MSG_OptionsHeader",
+    "source": "\nAdditional module options:\n",
+    "translation": "\n其他模块选项：\n"
+  },
+  {
+    "bundle": "org/netbeans/modules/sendopts/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础设施"
+  },
+  {
+    "bundle": "org/netbeans/modules/sendopts/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "GetOpts compliant API to parse command line. It is focused on the case when each part of the command line is going to be parsed by different module.",
+    "translation": "兼容 GetOpts 的命令行解析 API。它主要针对命令行各部分由不同模块解析的情形。"
+  },
+  {
+    "bundle": "org/netbeans/modules/sendopts/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Command Line Parsing API",
+    "translation": "命令行解析 API"
+  },
+  {
+    "bundle": "org/netbeans/modules/sendopts/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "GetOpts compliant API for parsing command line",
+    "translation": "兼容 GetOpts 的命令行解析 API"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/modules/queries/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/modules/queries/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Hosts queries which are not particularly domain-specific. Permits different modules to obtain information about files in a flexible way.",
+    "translation": "Beherbergt Abfragen, die nicht besonders domänenspezifisch sind. Ermöglicht verschiedenen Modulen, auf flexible Weise Informationen über Dateien zu erhalten."
+  },
+  {
+    "bundle": "org/netbeans/modules/queries/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "General Queries API",
+    "translation": "Allgemeine Abfragen-API"
+  },
+  {
+    "bundle": "org/netbeans/modules/queries/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Acts as a general communication channel between modules.",
+    "translation": "Dient als allgemeiner Kommunikationskanal zwischen Modulen."
+  }
+]

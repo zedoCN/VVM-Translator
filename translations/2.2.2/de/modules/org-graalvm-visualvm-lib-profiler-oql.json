@@ -1,0 +1,212 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Java Profiler (OQL)",
+    "translation": "Java Profiler (OQL)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/Bundle.properties",
+    "key": "Services/MIMEResolver/text-x-oql-mime-resolver.xml",
+    "source": "OQL query language",
+    "translation": "OQL-Abfragesprache"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/Bundle.properties",
+    "key": "text/x-oql",
+    "source": "OQL",
+    "translation": "OQL"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_EMPTY_SELECT",
+    "source": "query syntax error: 'select' expression can not be empty",
+    "translation": "Abfragesyntaxfehler: 'select'-Ausdruck darf nicht leer sein"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_EMPTY_WHERE",
+    "source": "query syntax error: 'where' clause cannot have empty expression",
+    "translation": "Abfragesyntaxfehler: 'where'-Klausel darf keinen leeren Ausdruck enthalten"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_EXPECTING_WHERE",
+    "source": "query syntax error: 'where' clause expected after 'from' clause",
+    "translation": "Abfragesyntaxfehler: 'where'-Klausel nach 'from'-Klausel erwartet"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_FROM_NO_CLASSNAME",
+    "source": "query syntax error: class name must follow 'from'",
+    "translation": "Abfragesyntaxfehler: Klassenname muss auf 'from' folgen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_INSTANCEOF_NO_CLASSNAME",
+    "source": "no class name after 'instanceof'",
+    "translation": "kein Klassenname nach 'instanceof'"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_NO_IDENTIFIER",
+    "source": "query syntax error: identifier should follow class name",
+    "translation": "Abfragesyntaxfehler: Auf den Klassennamen muss ein Bezeichner folgen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_NO_SELECT_CLAUSE",
+    "source": "query syntax error: no 'select' clause",
+    "translation": "Abfragesyntaxfehler: keine 'select'-Klausel"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "BootstrapCount.desc",
+    "source": "The count of bootstrap classes (i.e., Java platform classes loaded by JVM without using any java.lang.ClassLoader instance)",
+    "translation": "Die Anzahl der Bootstrap-Klassen (d. h. Java-Plattformklassen, die von der JVM ohne Verwendung einer java.lang.ClassLoader-Instanz geladen werden)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "CLChildParent.desc",
+    "source": "Shows entire child-parent chain for each class loader",
+    "translation": "Zeigt die vollständige Kind-Eltern-Kette für jeden ClassLoader"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "CLHisto.desc",
+    "source": "Lists class loaders and shows the number of classes loaded by each of them",
+    "translation": "Listet ClassLoader auf und zeigt die Anzahl der von jedem geladenen Klassen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "CLLiveness.desc",
+    "source": "Shows liveness paths for each class loader. !!! Can take a long time to finish !!!",
+    "translation": "Zeigt Lebendigkeitspfade für jeden ClassLoader. !!! Kann lange dauern !!!"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "CLLoadedClasses.desc",
+    "source": "Shows each class loader and classes loaded by it",
+    "translation": "Zeigt jeden ClassLoader und die von ihm geladenen Klassen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "CLReflection.desc",
+    "source": "Shows the number of synthetic speed up classes for reflection access.",
+    "translation": "Zeigt die Anzahl der synthetischen Beschleunigungsklassen für Reflexionszugriffe."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "CLTypes.desc",
+    "source": "Shows different types of class loaders in the system",
+    "translation": "Zeigt verschiedene Typen von ClassLoadern im System"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen",
+    "source": "PermGen Analysis",
+    "translation": "PermGen-Analyse"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/BootstrapCount.oql",
+    "source": "Bootstrap Count",
+    "translation": "Bootstrap-Anzahl"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/CLChildParent.oql",
+    "source": "ClassLoader Child-Parent Chain",
+    "translation": "ClassLoader-Kind-Eltern-Kette"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/CLHisto.oql",
+    "source": "ClassLoader Loaded Classes Histo",
+    "translation": "ClassLoader-Histogramm geladener Klassen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/CLLiveness.oql",
+    "source": "ClassLoader Liveness",
+    "translation": "ClassLoader-Lebendigkeit"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/CLLoadedClasses.oql",
+    "source": "ClassLoader Loaded Classes",
+    "translation": "Vom ClassLoader geladene Klassen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/CLReflection.oql",
+    "source": "Reflection Speedup Classes Count",
+    "translation": "Anzahl der Reflexions-Beschleunigungsklassen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/CLTypes.oql",
+    "source": "ClassLoader Types",
+    "translation": "ClassLoader-Typen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "AllFiles.desc",
+    "source": "Sample OQL query to list all instances of java.io.File allocated on the heap.",
+    "translation": "Beispiel-OQL-Abfrage zum Auflisten aller auf dem Heap allozierten Instanzen von java.io.File."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "AllFiles.name",
+    "source": "List java.io.File instances",
+    "translation": "java.io.File-Instanzen auflisten"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/samplesDescr",
+    "source": "Sample OQL queries.",
+    "translation": "Beispiel-OQL-Abfragen."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/samplesName",
+    "source": "Samples",
+    "translation": "Beispiele"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "OverallocatedStrings.desc",
+    "source": "Computes overhead of Strings that have their backing char[] larger than necessary (for example result of String.substring()).",
+    "translation": "Berechnet den Overhead von Strings, deren zugrundeliegendes char[] größer als nötig ist (z. B. Ergebnis von String.substring())."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "OverallocatedStrings.name",
+    "source": "Overallocated Strings",
+    "translation": "Überdimensionierte Strings"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "OverallocatedStringsJS.desc",
+    "source": "Computes overhead of Strings that have their backing char[] larger than necessary (for example result of String.substring()). This time it uses JavaScript functions.",
+    "translation": "Berechnet den Overhead von Strings, deren zugrundeliegendes char[] größer als nötig ist (z. B. Ergebnis von String.substring()). Diesmal werden JavaScript-Funktionen verwendet."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "OverallocatedStringsJS.name",
+    "source": "Overallocated Strings (JS)",
+    "translation": "Überdimensionierte Strings (JS)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "TooManyBooleans.desc",
+    "source": "Checks if there are more than two instances of Boolean on the heap (only Boolean.TRUE and Boolean.FALSE are necessary).",
+    "translation": "Prüft, ob mehr als zwei Boolean-Instanzen auf dem Heap vorhanden sind (nur Boolean.TRUE und Boolean.FALSE sind nötig)."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "TooManyBooleans.name",
+    "source": "Too many Booleans",
+    "translation": "Zu viele Booleans"
+  }
+]

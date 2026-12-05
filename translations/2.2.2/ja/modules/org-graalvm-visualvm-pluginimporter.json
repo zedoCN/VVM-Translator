@@ -1,0 +1,134 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ClusterUpdateProvider_Description",
+    "source": "Import plugins installed in specified VisualVM",
+    "translation": "指定したVisualVMにインストールされているプラグインをインポートします"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ClusterUpdateProvider_DisplayName",
+    "source": "Import plugin from {0}",
+    "translation": "{0}からプラグインをインポート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ClusterUpdateProvider_DisplayName_disabled",
+    "source": "Import plugins (disabled)",
+    "translation": "プラグインをインポート(無効)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportManager.Progress.Label",
+    "source": "Please wait while importing plugins...",
+    "translation": "プラグインをインポートしています。しばらくお待ちください..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportManager.Progress.Name",
+    "source": "Importing plugins...",
+    "translation": "プラグインをインポート中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportManager.lBroken.text",
+    "source": "Plugins that are not &compatible with new version of VisualVM and cannot be imported:",
+    "translation": "新しいバージョンの VisualVM と互換性がなく、インポートできないプラグイン(&C):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportManager.lDesc.text",
+    "source": "Plugins installed in previous version were found on your system at {0}.",
+    "translation": "以前のバージョンでインストールされたプラグインが{0}に見つかりました。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportManager.lToImport.text",
+    "source": "&Plugins that have not been updated for the new version of VisualVM and so might be incompatible with it (restart needed):",
+    "translation": "新しいバージョンの VisualVM 向けに更新されておらず、互換性がない可能性のあるプラグイン（再起動が必要）(&P):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportManager.lToInstall.text",
+    "source": "Plugins that were found in previous installation and are &available for the new version of VisualVM:",
+    "translation": "以前のインストールで見つかったプラグインで、新しいバージョンの VisualVM で利用可能なもの(&A):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportNotifier_Install",
+    "source": "Install",
+    "translation": "インストール"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportNotifier_Plugin",
+    "source": "Plugin",
+    "translation": "プラグイン"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportNotifier_PluginAvailableForImport",
+    "source": "{0} plugins were found in previous installation.",
+    "translation": "以前のインストールで{0}個のプラグインが見つかりました。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportNotifier_PluginAvailableForImport_Details",
+    "source": "Do you want to import selected plugins from {0}?",
+    "translation": "{0}から選択したプラグインをインポートしますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportNotifier_bImport",
+    "source": "&Import",
+    "translation": "インポート(&I)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportNotifier_bNo",
+    "source": "Do&n't Import",
+    "translation": "インポートしない(&N)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportNotifier_bRemindLater",
+    "source": "Remind &Later",
+    "translation": "後で通知(&L)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "Installer_DialogTitle",
+    "source": "Import Plugins",
+    "translation": "プラグインのインポート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Plugin Importer",
+    "translation": "VisualVM-プラグインインポーター"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Import plugins installed in specified VisualVM",
+    "translation": "指定したVisualVMにインストールされているプラグインをインポートします"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "PluginImporter.Importing.Plugin",
+    "source": "Importing {0}...",
+    "translation": "{0}をインポート中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "PluginImporter.Importing.RestartNeeded",
+    "source": "Restart needed to import plugins. Do you want to restart VisualVM now?",
+    "translation": "プラグインをインポートするには再起動が必要です。今すぐVisualVMを再起動しますか?"
+  }
+]

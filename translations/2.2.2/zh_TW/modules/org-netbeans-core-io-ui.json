@@ -1,0 +1,38 @@
+[
+  {
+    "bundle": "org/netbeans/core/io/ui/Bundle.properties",
+    "key": "IOWindow",
+    "source": "&Output",
+    "translation": "輸出(&O)"
+  },
+  {
+    "bundle": "org/netbeans/core/io/ui/Bundle.properties",
+    "key": "LBL_Close",
+    "source": "Close Tab",
+    "translation": "關閉索引標籤"
+  },
+  {
+    "bundle": "org/netbeans/core/io/ui/Bundle.properties",
+    "key": "LBL_CloseAll",
+    "source": "Close All Tabs",
+    "translation": "關閉所有索引標籤"
+  },
+  {
+    "bundle": "org/netbeans/core/io/ui/Bundle.properties",
+    "key": "LBL_CloseOthers",
+    "source": "Close Other Tabs",
+    "translation": "關閉其他索引標籤"
+  },
+  {
+    "bundle": "org/netbeans/core/io/ui/Bundle.properties",
+    "key": "LBL_IO_WINDOW",
+    "source": "Output",
+    "translation": "輸出"
+  },
+  {
+    "bundle": "org/netbeans/core/io/ui/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "I/O UI",
+    "translation": "I/O UI"
+  }
+]

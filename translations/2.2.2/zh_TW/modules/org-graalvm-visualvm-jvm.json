@@ -1,0 +1,38 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/jvm/Bundle.properties",
+    "key": "LBL_Heap",
+    "source": "Heap",
+    "translation": "堆積"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvm/Bundle.properties",
+    "key": "LBL_Meta",
+    "source": "Metaspace",
+    "translation": "中繼空間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvm/Bundle.properties",
+    "key": "LBL_PermGen",
+    "source": "PermGen",
+    "translation": "PermGen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvm/Bundle.properties",
+    "key": "MSG_ThreadDumpfailed",
+    "source": "Take Thread Dump failed",
+    "translation": "取得執行緒傾印失敗"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvm/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvm/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-JVM",
+    "translation": "VisualVM-JVM"
+  }
+]

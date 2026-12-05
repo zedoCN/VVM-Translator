@@ -1,0 +1,572 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/Bundle.properties",
+    "key": "CTL_AboutAction",
+    "source": "&About",
+    "translation": "關於(&A)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/Bundle.properties",
+    "key": "LBL_About_VisualVM",
+    "source": "About VisualVM",
+    "translation": "關於 VisualVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/Bundle.properties",
+    "key": "LBL_Version_Build",
+    "source": "Version: {0}",
+    "translation": "版本：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/Bundle.properties",
+    "key": "MSG_Html_License",
+    "source": "<b>VisualVM</b> has been licensed under the GNU General Public License (GPL) Version 2 with Classpath Exception. ",
+    "translation": "<b>VisualVM</b> 已依 GNU General Public License (GPL) Version 2 with Classpath Exception 授權。 "
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/Bundle.properties",
+    "key": "MSG_Html_License1",
+    "source": "Visit <a href=\"https://visualvm.github.io\"><nobr>https://visualvm.github.io</nobr></a> for more information. Built on <nobr>NetBeans Platform</nobr>.",
+    "translation": "如需詳細資訊，請造訪 <a href=\"https://visualvm.github.io\"><nobr>https://visualvm.github.io</nobr></a>。建構於 <nobr>NetBeans Platform</nobr>。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/Bundle.properties",
+    "key": "MSG_License",
+    "source": "<b>VisualVM</b> has been licensed under the GNU General Public License (GPL) Version 2 with Classpath Exception. ",
+    "translation": "<b>VisualVM</b> 已依 GNU General Public License (GPL) Version 2 with Classpath Exception 授權。 "
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/Bundle.properties",
+    "key": "MSG_License1",
+    "source": "Visit <nobr>https://visualvm.github.io</nobr> for more information. Built on <nobr>NetBeans Platform</nobr>.",
+    "translation": "如需詳細資訊，請造訪 <nobr>https://visualvm.github.io</nobr>。建構於 <nobr>NetBeans Platform</nobr>。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Customizes NetBeans platform/application UI using the layer.xml to show only items applicable for VisualVM.",
+    "translation": "使用 layer.xml 自訂 NetBeans 平台/應用程式 UI，僅顯示適用於 VisualVM 的項目。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-AppUI",
+    "translation": "VisualVM-AppUI"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "UI customizations for VisualVM",
+    "translation": "VisualVM 的 UI 自訂"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "BTN_Copy_Clipboard",
+    "source": "C&opy to Clipboard",
+    "translation": "複製到剪貼簿(&O)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "BTN_Save_file",
+    "source": "&Save to File",
+    "translation": "儲存至檔案(&S)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "CAPTION_Copy_Clipboard",
+    "source": "Copy To Clipboard",
+    "translation": "複製到剪貼簿"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "CAPTION_Save_logfile",
+    "source": "Save Logfile As",
+    "translation": "另存記錄檔"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "CAPTION_Save_logfile_failed",
+    "source": "Save Logfile Failed",
+    "translation": "儲存記錄檔失敗"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "DESCR_Details",
+    "source": "VisualVM runtime details",
+    "translation": "VisualVM 執行階段詳細資料"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "DESCR_Logfile",
+    "source": "Opens VisualVM logfile viewer",
+    "translation": "開啟 VisualVM 記錄檔檢視器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "LBL_About",
+    "source": "About",
+    "translation": "關於"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "LBL_Cannot_open_the_logfile",
+    "source": "Cannot open the logfile {0}",
+    "translation": "無法開啟記錄檔 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "LBL_Close",
+    "source": "&Close",
+    "translation": "關閉(&C)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "LBL_Details",
+    "source": "&Details",
+    "translation": "詳細資料(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "LBL_Error",
+    "source": "Error",
+    "translation": "錯誤"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "LBL_Logfile",
+    "source": "&Logfile",
+    "translation": "記錄檔(&L)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "LBL_Logfile_Viewer_",
+    "source": "Logfile Viewer ({0})",
+    "translation": "記錄檔檢視器 ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "MSG_Copy_Clipboard",
+    "source": "<html>Details copied to the clipboard.</html>",
+    "translation": "<html>詳細資料已複製到剪貼簿。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "MSG_Logfile_notready",
+    "source": "Logfile is not ready yet.\nPlease close the logfile viewer and open it again after a while.",
+    "translation": "記錄檔尚未就緒。\n請關閉記錄檔檢視器，稍後再重新開啟。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "MSG_Save_logfile_failed",
+    "source": "Saving the logfile to the selected destination failed.",
+    "translation": "儲存記錄檔至所選目的地失敗。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "MSG_Saving_logfile",
+    "source": "Saving logfile to {0}",
+    "translation": "正在儲存記錄檔至 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "TITLE_Details",
+    "source": "Details",
+    "translation": "詳細資料"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "TextViewerComponent_CopyString",
+    "source": "Copy",
+    "translation": "複製"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "TextViewerComponent_CutString",
+    "source": "Cut",
+    "translation": "剪下"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "TextViewerComponent_DeleteString",
+    "source": "Delete",
+    "translation": "刪除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "TextViewerComponent_PasteString",
+    "source": "Paste",
+    "translation": "貼上"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/about/Bundle.properties",
+    "key": "TextViewerComponent_SelectAllString",
+    "source": "Select All",
+    "translation": "全選"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "ColorCustomizer_AddCaption",
+    "source": "Add Filter",
+    "translation": "新增篩選器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "ColorCustomizer_Color",
+    "source": "Color:",
+    "translation": "色彩："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "ColorCustomizer_ColorCaption",
+    "source": "Choose Filter Color",
+    "translation": "選擇篩選器色彩"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "ColorCustomizer_ColorHint",
+    "source": "Select to define custom color, unselect to use the default color",
+    "translation": "選取以定義自訂色彩，取消選取以使用預設色彩"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "ColorCustomizer_CustomColor",
+    "source": "Custom color [{0},{1},{2}]",
+    "translation": "自訂色彩 [{0},{1},{2}]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "ColorCustomizer_DefaultColor",
+    "source": "Default color",
+    "translation": "預設色彩"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "ColorCustomizer_EditCaption",
+    "source": "Edit Filter",
+    "translation": "編輯篩選器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "ColorCustomizer_Name",
+    "source": "Name:",
+    "translation": "名稱："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "ColorCustomizer_Value",
+    "source": "Value:",
+    "translation": "值："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "FiltersOptionsCategory_Name",
+    "source": "Filters",
+    "translation": "篩選器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "FiltersOptionsPanel_AddFilter",
+    "source": "Add new filter",
+    "translation": "新增篩選器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "FiltersOptionsPanel_ColoringResults",
+    "source": "&Use defined filters for coloring results (Sampler, Profiler, Heap Viewer, JFR Viewer, etc.)",
+    "translation": "使用已定義的篩選器為結果著色（取樣器、效能剖析器、堆積檢視器、JFR 檢視器等）(&U)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "FiltersOptionsPanel_ColumnColor",
+    "source": "Color",
+    "translation": "色彩"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "FiltersOptionsPanel_ColumnFilter",
+    "source": "Filter",
+    "translation": "篩選器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "FiltersOptionsPanel_ColumnPackages",
+    "source": "Packages",
+    "translation": "套件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "FiltersOptionsPanel_DefinedFilters",
+    "source": "Defined &Filters:",
+    "translation": "已定義的篩選器(&F)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "FiltersOptionsPanel_DeleteFilter",
+    "source": "Delete selected filter",
+    "translation": "刪除選取的篩選器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "FiltersOptionsPanel_EditFilter",
+    "source": "Edit selected filter",
+    "translation": "編輯選取的篩選器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "FiltersOptionsPanel_MoveDown",
+    "source": "Move selected filter down",
+    "translation": "將選取的篩選器下移"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "FiltersOptionsPanel_MoveUp",
+    "source": "Move selected filter up",
+    "translation": "將選取的篩選器上移"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "FiltersOptionsPanel_Name",
+    "source": "Filters",
+    "translation": "篩選器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsModel_PortError",
+    "source": "Port number must be an integer value.",
+    "translation": "連接埠號碼必須是整數值。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_AuthCheckbox",
+    "source": "Proxy re&quires authentication:",
+    "translation": "Proxy re&quires authentication:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_HttpProxy",
+    "source": "&HTTP Proxy:",
+    "translation": "&HTTP Proxy："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_HttpProxyPort",
+    "source": "&Port:",
+    "translation": "&Port:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_HttpsProxy",
+    "source": "HTTP&S Proxy:",
+    "translation": "HTTP&S Proxy："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_HttpsProxyPort",
+    "source": "P&ort:",
+    "translation": "P&ort:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_JavaScript_Install_Caption",
+    "source": "Download & Install JavaScript Engine",
+    "translation": "下載並安裝 JavaScript 引擎"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_JavaScript_Install_Msg",
+    "source": "JavaScript engine is not available in the host JDK,\nbut may be required to resolve the proxy server.\n\nDo you want to download and install the GraalJS engine?",
+    "translation": "主機 JDK 中沒有可用的 JavaScript 引擎，\n但解析 Proxy 伺服器時可能需要用到。\n\n是否要下載並安裝 GraalJS 引擎？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_JavaScript_Required_Msg",
+    "source": "JavaScript engine may be required",
+    "translation": "可能需要 JavaScript 引擎"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_JavaScript_Required_Tooltip",
+    "source": "Download & install JavaScript engine required to resolve the proxy using PAC",
+    "translation": "下載並安裝使用 PAC 解析 Proxy 所需的 JavaScript 引擎"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_ManualProxyRadio",
+    "source": "&Manual proxy settings:",
+    "translation": "&Manual proxy settings:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_NoProxyHint",
+    "source": "(e.g. localhost, *.java.net, 127.0.0.1)",
+    "translation": "(例如 localhost、*.java.net、127.0.0.1)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_NoProxyHosts",
+    "source": "No Pro&xy hosts:",
+    "translation": "不使用 Pro&xy 的主機："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_NoProxyRadio",
+    "source": "&No proxy",
+    "translation": "&No proxy"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_Password",
+    "source": "Pass&word:",
+    "translation": "Pass&word:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_Password_Description",
+    "source": "Proxy password",
+    "translation": "Proxy 密碼"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_ProxySettingsCaption",
+    "source": "Proxy Settings",
+    "translation": "Proxy 設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_SameSettingsCheckbox",
+    "source": "Use the same proxy settings for &all protocols",
+    "translation": "對所有通訊協定使用相同的代理設定(&A)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_SocksProxy",
+    "source": "SOC&KS Proxy:",
+    "translation": "SOC&KS Proxy："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_SocksProxyPort",
+    "source": "Po&rt:",
+    "translation": "連接埠(&R):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_SystemProxyRadio",
+    "source": "&Use system proxy settings",
+    "translation": "使用系統代理設定(&U)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "NetworkOptionsPanel_Username",
+    "source": "Us&ername:",
+    "translation": "使用者名稱(&E):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "OptionsCategory_Name_Network",
+    "source": "Network",
+    "translation": "網路"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "ProxySettings.password.description",
+    "source": "Proxy password",
+    "translation": "Proxy 密碼"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/options/Bundle.properties",
+    "key": "StaticNonProxyHosts",
+    "source": "localhost|127.0.0.1",
+    "translation": "localhost|127.0.0.1"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/welcome/Bundle.properties",
+    "key": "ACS_Welcome_DESC",
+    "source": "Welcome window providing basic howto information on VisualVM.",
+    "translation": "歡迎視窗，提供 VisualVM 的基本使用說明資訊。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/welcome/Bundle.properties",
+    "key": "LBL_Action",
+    "source": "Start &Page",
+    "translation": "開始頁面(&P)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/welcome/Bundle.properties",
+    "key": "LBL_Tab_Title",
+    "source": "Start Page",
+    "translation": "開始頁面"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/welcome/resources/Bundle.properties",
+    "key": "ACD_ShowOnStartup",
+    "source": "Checkbox to show or hide the Welcome Screen on next NetBeans startup",
+    "translation": "核取方塊，用來在下次啟動 NetBeans 時顯示或隱藏歡迎畫面"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/welcome/resources/Bundle.properties",
+    "key": "ACN_ShowOnStartup",
+    "source": "Show Welcome Screen on startup",
+    "translation": "啟動時顯示歡迎畫面"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/welcome/resources/Bundle.properties",
+    "key": "LBL_Link1",
+    "source": "VisualVM Home",
+    "translation": "VisualVM 首頁"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/welcome/resources/Bundle.properties",
+    "key": "LBL_Link2",
+    "source": "GraalVM Home",
+    "translation": "GraalVM 首頁"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/welcome/resources/Bundle.properties",
+    "key": "LBL_Link3",
+    "source": "Getting Started with VisualVM",
+    "translation": "VisualVM 入門"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/welcome/resources/Bundle.properties",
+    "key": "LBL_Link4",
+    "source": "Getting Started with GraalVM",
+    "translation": "GraalVM 入門"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/welcome/resources/Bundle.properties",
+    "key": "LBL_Link5",
+    "source": "VisualVM Troubleshooting Guide",
+    "translation": "VisualVM 疑難排解指南"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/welcome/resources/Bundle.properties",
+    "key": "LBL_Link6",
+    "source": "GraalVM Reference Manual",
+    "translation": "GraalVM 參考手冊"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/welcome/resources/Bundle.properties",
+    "key": "LBL_Link7",
+    "source": "Getting Started Extending VisualVM",
+    "translation": "VisualVM 擴充入門"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/welcome/resources/Bundle.properties",
+    "key": "LBL_Link8",
+    "source": "GraalVM Tools Reference",
+    "translation": "GraalVM 工具參考"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/appui/welcome/resources/Bundle.properties",
+    "key": "LBL_ShowOnStartup",
+    "source": "Show On Startup",
+    "translation": "啟動時顯示"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/modules/editor/mimelookup/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/netbeans/modules/editor/mimelookup/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "The MIME Lookup module provides API for looking up MIME type dependent settings, services and other objects. It also provides SPI for implementing additional MIME type related data provider.",
+    "translation": "MIME Lookup 模組提供 API，可查詢與 MIME 類型相關的設定、服務及其他物件。它也提供 SPI，用來實作其他與 MIME 類型相關的資料提供者。"
+  },
+  {
+    "bundle": "org/netbeans/modules/editor/mimelookup/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "MIME Lookup API",
+    "translation": "MIME Lookup API"
+  },
+  {
+    "bundle": "org/netbeans/modules/editor/mimelookup/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "The MIME lookup API.",
+    "translation": "MIME lookup API。"
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "bundle": "org/openjdk/btrace/visualvm/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "プロファイリング"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "With this plugin you can create, deploy and save BTrace tracing scripts directly from the VisualVM.\nFor more information, user guide and tracing samples visit BTrace homepage https://github.com/btraceio/btrace",
+    "translation": "このプラグインを使用すると、VisualVM から直接 BTrace トレーススクリプトを作成、配備、保存できます。\n詳細、ユーザーガイド、トレースのサンプルについては、BTrace のホームページ https://github.com/btraceio/btrace を参照してください。"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "BTrace Workbench",
+    "translation": "BTrace ワークベンチ"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "VisualVM support for BTrace",
+    "translation": "BTrace の VisualVM サポート"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/actions/Bundle.properties",
+    "key": "TraceApplicationAction.title",
+    "source": "Trace application...",
+    "translation": "アプリケーションをトレース..."
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/ui/components/Bundle.properties",
+    "key": "BTraceScriptDesignerPanel.jLabel1.text",
+    "source": "Class:",
+    "translation": "クラス:"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/ui/components/Bundle.properties",
+    "key": "BTraceScriptDesignerPanel.jLabel2.text",
+    "source": "Method:",
+    "translation": "メソッド:"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/ui/components/Bundle.properties",
+    "key": "BTraceScriptDesignerPanel.jLabel3.text",
+    "source": "Location:",
+    "translation": "場所:"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/ui/components/Bundle.properties",
+    "key": "BTraceScriptDesignerPanel.jLabel4.text",
+    "source": "Event:",
+    "translation": "イベント:"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/ui/components/Bundle.properties",
+    "key": "BTraceScriptDesignerPanel.jLabel5.text",
+    "source": "Probe:",
+    "translation": "プローブ:"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/ui/components/Bundle.properties",
+    "key": "BTraceScriptDesignerPanel.jLabel6.text",
+    "source": "Probe:",
+    "translation": "プローブ:"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/ui/components/Bundle.properties",
+    "key": "BTraceScriptDesignerPanel.jPanel1.TabConstraints.tabTitle",
+    "source": "OnMethod",
+    "translation": "OnMethod"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/ui/components/Bundle.properties",
+    "key": "BTraceScriptDesignerPanel.jPanel2.TabConstraints.tabTitle",
+    "source": "OnEvent",
+    "translation": "OnEvent"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/ui/components/Bundle.properties",
+    "key": "BTraceScriptDesignerPanel.jPanel3.TabConstraints.tabTitle",
+    "source": "OnException",
+    "translation": "OnException"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/ui/components/Bundle.properties",
+    "key": "BTraceScriptDesignerPanel.jPanel4.TabConstraints.tabTitle",
+    "source": "OnTimer",
+    "translation": "OnTimer"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/ui/components/Bundle.properties",
+    "key": "BTraceScriptDesignerPanel.jRadioButton1.text",
+    "source": "Before",
+    "translation": "前"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/ui/components/Bundle.properties",
+    "key": "BTraceScriptDesignerPanel.jRadioButton2.text",
+    "source": "After",
+    "translation": "後"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/ui/components/Bundle.properties",
+    "key": "BTraceScriptDesignerPanel.jTextField1.text",
+    "source": "jTextField1",
+    "translation": "jTextField1"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/ui/components/Bundle.properties",
+    "key": "BTraceScriptDesignerPanel.jTextField2.text",
+    "source": "jTextField2",
+    "translation": "jTextField2"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/ui/components/Bundle.properties",
+    "key": "BTraceScriptDesignerPanel.jTextField3.text",
+    "source": "jTextField3",
+    "translation": "jTextField3"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/ui/components/Bundle.properties",
+    "key": "Error",
+    "source": "reading included file Templates/Other/../Licenses/license-GPLv2CPE.txt",
+    "translation": "読み取り中のインクルードファイル Templates/Other/../Licenses/license-GPLv2CPE.txt でエラー"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/ui/components/Bundle.properties",
+    "key": "EventChooser.jLabel1.text",
+    "source": "Event:",
+    "translation": "イベント:"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/views/Bundle.properties",
+    "key": "*",
+    "source": "have any questions.",
+    "translation": "質問がある場合。"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/views/Bundle.properties",
+    "key": "BTraceTaskEditorPanel.btnEvent.text",
+    "source": "Event...",
+    "translation": "イベント..."
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/views/Bundle.properties",
+    "key": "BTraceTaskEditorPanel.btnStart.text",
+    "source": "Start",
+    "translation": "開始"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/views/Bundle.properties",
+    "key": "BTraceTaskEditorPanel.btnStop.text",
+    "source": "Stop",
+    "translation": "停止"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/views/Bundle.properties",
+    "key": "BTraceTaskEditorPanel.openScript.text",
+    "source": "Open...",
+    "translation": "開く..."
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/views/Bundle.properties",
+    "key": "BTraceTaskEditorPanel.saveScript.text",
+    "source": "Save As...",
+    "translation": "名前を付けて保存..."
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/views/Bundle.properties",
+    "key": "BTraceTaskEditorPanel.unsafeCheck.text",
+    "source": "Trusted",
+    "translation": "信頼済み"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/views/Bundle.properties",
+    "key": "BTraceTaskEditorPanel.unsafeCheck.toolTipText",
+    "source": "<html><body>All BTrace safety checks <b>OFF</b></body></html>",
+    "translation": "<html><body>BTrace の安全性チェックをすべて <b>オフ</b> にします</body></html>"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/views/classpath/Bundle.properties",
+    "key": "BTraceClassPathPanel.jButton1.text",
+    "source": "Add JAR...",
+    "translation": "JAR を追加..."
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/views/classpath/Bundle.properties",
+    "key": "BTraceClassPathPanel.jButton2.text",
+    "source": "Add folder...",
+    "translation": "フォルダを追加..."
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/views/classpath/Bundle.properties",
+    "key": "BTraceClassPathPanel.jButton3.text",
+    "source": "Remove",
+    "translation": "削除"
+  }
+]

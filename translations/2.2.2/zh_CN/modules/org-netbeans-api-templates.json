@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础设施"
+  },
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provides API to create files based on templates. Supports scripting in templates and allows to plug in code that handles file creation, or supplies project or environment data for template creation.",
+    "translation": "提供基于模板创建文件的 API。支持模板中的脚本，并允许插入处理文件创建或为模板创建提供项目或环境数据的代码。"
+  },
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "File Templates",
+    "translation": "文件模板"
+  },
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Supports file creation based on templates",
+    "translation": "支持基于模板创建文件"
+  }
+]

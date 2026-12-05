@@ -1,0 +1,182 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/Bundle.properties",
+    "key": "LBL_Meta",
+    "source": "Metaspace",
+    "translation": "メタスペース"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Jvmstat",
+    "translation": "VisualVM-Jvmstat"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "ACT_AddJstatdConnection",
+    "source": "Add js&tatd Connection...",
+    "translation": "jstatd 接続を追加(&T)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "BTN_AddCustom",
+    "source": "Add &Custom",
+    "translation": "カスタムを追加(&C)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "BTN_AddDefault",
+    "source": "Add &Default",
+    "translation": "デフォルトを追加(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "BTN_Remove",
+    "source": "&Remove",
+    "translation": "削除(&R)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "CAP_JstatdProperties",
+    "source": "jstatd Connections",
+    "translation": "jstatd 接続"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "DESCR_AddJstatdConnection",
+    "source": "Adds new jstatd connection.",
+    "translation": "新しい jstatd 接続を追加します。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "DESCR_ConnectionProperties",
+    "source": "Connection used to discover and manage the application",
+    "translation": "アプリケーションの検出と管理に使用する接続"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "DESCR_JstatdAppProperties",
+    "source": "jstatd connection setup",
+    "translation": "jstatd 接続の設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "DESCR_JstatdProperties",
+    "source": "Connections to jstatd running on the host",
+    "translation": "ホストで実行中の jstatd への接続"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "LBL_Connection",
+    "source": "&Connection:",
+    "translation": "接続(&C):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "LBL_ConnectionProperties",
+    "source": "Connection",
+    "translation": "接続"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "LBL_JstatdAppProperties",
+    "source": "jstatd Connection",
+    "translation": "jstatd 接続"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "LBL_NoConnection",
+    "source": "<No jstatd connection defined>",
+    "translation": "<jstatd 接続が定義されていません>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "LBL_Port1",
+    "source": "Port:",
+    "translation": "ポート:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "LBL_Port2",
+    "source": "&Port:",
+    "translation": "ポート(&P):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "LBL_Refresh1",
+    "source": "Refresh interval:",
+    "translation": "更新間隔:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "LBL_Refresh2",
+    "source": "Re&fresh interval:",
+    "translation": "更新間隔(&F):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "LBL_RefreshUnits",
+    "source": "sec.",
+    "translation": "秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "MSG_Broken_Jps",
+    "source": "<html><b>Local Java applications cannot be detected.</b><br><br>Please see the VisualVM Troubleshooting Guide for more<br>information and steps to fix the problem.<br><br>{0}</html>",
+    "translation": "<html><b>ローカルの Java アプリケーションを検出できません。</b><br><br>詳細と問題を解決する手順については、VisualVM<br>トラブルシューティングガイドを参照してください。<br><br>{0}</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "MSG_Broken_Jps2",
+    "source": "<html><b>Local Java applications cannot be monitored.</b><br><br>Please see the VisualVM Troubleshooting Guide for more<br>information and steps to fix the problem.<br><br>{0}</html>",
+    "translation": "<html><b>ローカルの Java アプリケーションを監視できません。</b><br><br>詳細と問題を解決する手順については、VisualVM<br>トラブルシューティングガイドを参照してください。<br><br>{0}</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "MSG_Broken_Jps2_Link",
+    "source": "<a href=\"https://visualvm.github.io/troubleshooting.html#jpswin2\">https://visualvm.github.io/troubleshooting.html#jpswin2</a>",
+    "translation": "<a href=\"https://visualvm.github.io/troubleshooting.html#jpswin2\">https://visualvm.github.io/troubleshooting.html#jpswin2</a>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "MSG_Broken_Jps2_NoLink",
+    "source": "<nobr>https://visualvm.github.io/troubleshooting.html#jpswin2</nobr>",
+    "translation": "<nobr>https://visualvm.github.io/troubleshooting.html#jpswin2</nobr>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "MSG_Broken_Jps_Link",
+    "source": "<a href=\"https://visualvm.github.io/troubleshooting.html#jpswin\">https://visualvm.github.io/troubleshooting.html#jpswin</a>",
+    "translation": "<a href=\"https://visualvm.github.io/troubleshooting.html#jpswin\">https://visualvm.github.io/troubleshooting.html#jpswin</a>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "MSG_Broken_Jps_NoLink",
+    "source": "<nobr>https://visualvm.github.io/troubleshooting.html#jpswin</nobr>",
+    "translation": "<nobr>https://visualvm.github.io/troubleshooting.html#jpswin</nobr>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "MSG_Broken_Jvmstat",
+    "source": "<html><b>Failed to create jvmstat connection to {0}.</b><br><br>Check the VisualVM logfile for details.</html>",
+    "translation": "<html><b>{0} への jvmstat 接続を作成できませんでした。</b><br><br>詳細は VisualVM のログファイルを確認してください。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "MSG_ConnectionPropertiesCustom",
+    "source": "The application is managed by a jvmstat connection. See the jstatd Connection tab for details.",
+    "translation": "アプリケーションは jvmstat 接続で管理されています。詳細は jstatd 接続タブを参照してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jvmstat/application/Bundle.properties",
+    "key": "MSG_ConnectionPropertiesDefault",
+    "source": "The application is managed by a local jvmstat connection.",
+    "translation": "アプリケーションはローカルの jvmstat 接続で管理されています。"
+  }
+]

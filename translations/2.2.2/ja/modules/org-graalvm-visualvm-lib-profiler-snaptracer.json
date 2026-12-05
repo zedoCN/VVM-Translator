@@ -1,0 +1,290 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "プロファイリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Java Profiler (Snapshots Tracer)",
+    "translation": "Java プロファイラ (スナップショットトレーサー)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ACTION_IdeSnapshot_dialog",
+    "source": "Load IDE Snapshot",
+    "translation": "IDE スナップショットをロード"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ACTION_IdeSnapshot_filter",
+    "source": "IDE Snapshots",
+    "translation": "IDE スナップショット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ACTION_IdeSnapshot_name",
+    "source": "L&oad IDE Snapshot...",
+    "translation": "IDE スナップショットをロード(&O)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_ActionDescr",
+    "source": "Export IDE snapshot...",
+    "translation": "IDE スナップショットをエクスポート..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_ActionName",
+    "source": "Export IDE snapshot...",
+    "translation": "IDE スナップショットをエクスポート..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_CannotReplaceMsg",
+    "source": "File {0} cannot be replaced.\nCheck file permissions.",
+    "translation": "ファイル {0} を置き換えることはできません。\nファイルのアクセス許可を確認してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_ExportButtonText",
+    "source": "Export",
+    "translation": "エクスポート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_ExportFailedMsg",
+    "source": "Exporting snapshot failed:",
+    "translation": "スナップショットのエクスポートに失敗しました:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_ExportToItselfMsg",
+    "source": "Exporting the snapshot to itself.",
+    "translation": "スナップショットをそれ自体にエクスポートしています。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_FileChooserCaption",
+    "source": "Select File or Directory",
+    "translation": "ファイルまたはディレクトリを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_NpssFileFilter",
+    "source": "IDE Snapshots (*{0})",
+    "translation": "IDE スナップショット (*{0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_OverwriteFileCaption",
+    "source": "Overwrite Existing File",
+    "translation": "既存のファイルを上書き"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_OverwriteFileMsg",
+    "source": "File {0} already exists.\nDo you want to replace it?",
+    "translation": "ファイル {0} はすでに存在します。\n置き換えますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_ProgressMsg",
+    "source": "Exporting snapshot...",
+    "translation": "スナップショットをエクスポートしています..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_EntireSnapshot",
+    "source": "entire snapshot",
+    "translation": "スナップショット全体"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_FindMethod",
+    "source": "Select Intervals",
+    "translation": "間隔を選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_None",
+    "source": "<none>",
+    "translation": "<なし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_ProfileClass",
+    "source": "Profile Class",
+    "translation": "クラスをプロファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_ProfileMethod",
+    "source": "Profile Method",
+    "translation": "メソッドをプロファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_SelectingIntervals",
+    "source": "Selecting method intervals...",
+    "translation": "メソッドの間隔を選択しています..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_Selection",
+    "source": "Selection:",
+    "translation": "選択:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_SingleSample",
+    "source": "sample #{0}",
+    "translation": "サンプル #{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_TwoSamples",
+    "source": "samples #{0} to #{1}",
+    "translation": "サンプル #{0} から #{1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_TwoTimes",
+    "source": "{0} to {1}",
+    "translation": "{0} から {1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "MSG_LoadingSnapshot",
+    "source": "Loading snapshot...",
+    "translation": "スナップショットを読み込んでいます..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "MSG_ProcessingSelection",
+    "source": "Processing selection...",
+    "translation": "選択項目を処理しています..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "MSG_SnapshotLoadFailedMsg",
+    "source": "Error while loading snapshot {0}:\n{1}",
+    "translation": "スナップショット {0} の読み込み中にエラーが発生しました:\n{1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "NpssResolver",
+    "source": "Npss Files",
+    "translation": "Npss ファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tracer",
+    "translation": "トレーサー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Tracer-Framework module is a framework and graphical user interface for visual tracing of applications or other data sources using Tracer probes.\n<BR>\n<BR>\nNote: the public API of this module is not stable, incompatible changes may happen at any time!",
+    "translation": "Tracer-Framework モジュールは、Tracer プローブを使用してアプリケーションやその他のデータソースを視覚的にトレースするためのフレームワークとグラフィカルユーザーインタフェースです。\n<BR>\n<BR>\n注意: このモジュールの公開 API は安定していません。互換性のない変更がいつでも発生する可能性があります。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Tracer-Framework",
+    "translation": "Tracer-Framework"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Tracer framework and GUI",
+    "translation": "トレーサーフレームワークと GUI"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "TOOLTIP_ClearMarks",
+    "source": "Clear marks",
+    "translation": "マークをクリア"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "TOOLTIP_SelectAll",
+    "source": "Select all",
+    "translation": "すべて選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "Warning_NegativeValue",
+    "source": "<html><b>One or more probes returned negative value.</b><br><br>Currently this is not supported in Tracer,<br>all negative values will be displayed as 0.</html>",
+    "translation": "<html><b>1 つ以上のプローブが負の値を返しました。</b><br><br>現在 Tracer ではこれはサポートされていません。<br>すべての負の値は 0 として表示されます。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "ACTION_FixedScale_name",
+    "source": "Fixed scale",
+    "translation": "固定スケール"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "ACTION_ScaleToFit_name",
+    "source": "Scale to fit",
+    "translation": "スケールに合わせる"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "ACTION_WheelHScrolls_name",
+    "source": "Mouse wheel scrolls horizontally",
+    "translation": "マウスホイールで水平スクロール"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "ACTION_WheelVScrolls_name",
+    "source": "Mouse wheel scrolls vertically",
+    "translation": "マウスホイールで垂直スクロール"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "ACTION_WheelZooms_name",
+    "source": "Mouse wheel zooms",
+    "translation": "マウスホイールでズーム"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "ACTION_ZoomIn_name",
+    "source": "Zoom in",
+    "translation": "ズームイン"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "ACTION_ZoomOut_name",
+    "source": "Zoom out",
+    "translation": "ズームアウト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "LBL_Probes",
+    "source": "Probes",
+    "translation": "プローブ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "TOOLTIP_DecreaseRowsHeight",
+    "source": "Decrease rows height",
+    "translation": "行の高さを減らす"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "TOOLTIP_IncreaseRowsHeight",
+    "source": "Increase rows height",
+    "translation": "行の高さを増やす"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "TOOLTIP_ResetRowsHeight",
+    "source": "Reset rows height",
+    "translation": "行の高さをリセット"
+  }
+]

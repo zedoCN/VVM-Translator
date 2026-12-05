@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/extensions/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Platform",
+    "translation": "Plattform"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/extensions/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "The intent of this module is to add support for additional functionality (such as new JDKs, JVMs, HotSpot versions, ...) not supported by the VisualVM core modules at the time this VisualVM was released.",
+    "translation": "Der Zweck dieses Moduls ist es, Unterstützung für zusätzliche Funktionalität (wie neue JDKs, JVMs, HotSpot-Versionen, ...) hinzuzufügen, die von den VisualVM-Kernmodulen zum Zeitpunkt der Veröffentlichung dieser VisualVM-Version nicht unterstützt wurde."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/extensions/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Extensions",
+    "translation": "VisualVM-Extensions"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/extensions/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Extends VisualVM core functionality.",
+    "translation": "Erweitert die VisualVM-Kernfunktionalität."
+  }
+]

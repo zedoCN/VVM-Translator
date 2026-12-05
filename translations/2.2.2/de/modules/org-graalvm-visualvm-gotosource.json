@@ -1,0 +1,422 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_ClassName",
+    "source": "Class Name",
+    "translation": "Klassenname"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_Language",
+    "source": "Source Language",
+    "translation": "Quellsprache"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_MethodName",
+    "source": "Method Name",
+    "translation": "Methodenname"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_MethodSignature",
+    "source": "Method Signature",
+    "translation": "Methodensignatur"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_SourceColumn",
+    "source": "Source Column",
+    "translation": "Quellspalte"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_SourceFile",
+    "source": "Source File",
+    "translation": "Quelldatei"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_SourceLine",
+    "source": "Source Line",
+    "translation": "Quellzeile"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_SourceOffset",
+    "source": "Source Offset",
+    "translation": "Quelloffset"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_SourceText",
+    "source": "Source Text",
+    "translation": "Quelltext"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "SourceHandle_SourceUri",
+    "source": "Source URI",
+    "translation": "Quell-URI"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "VisualVMGoToSource_ClassSourceNotFound",
+    "source": "No source found for {0}",
+    "translation": "Keine Quelle für {0} gefunden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "VisualVMGoToSource_MethodSourceNotFound",
+    "source": "No source found for {0}.{1}",
+    "translation": "Keine Quelle für {0}.{1} gefunden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "VisualVMGoToSource_NoSourceRoots",
+    "source": "<html><br><b>Source roots have not been defined yet.</b><br><br>Use Options | Sources | Definitions to define the directories or archives containing the sources.</html>",
+    "translation": "<html><br><b>Quellstammverzeichnisse wurden noch nicht definiert.</b><br><br>Verwenden Sie Optionen | Quellen | Definitionen, um die Verzeichnisse oder Archive mit den Quellen zu definieren.</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "VisualVMGoToSource_NoSourceRootsCaption",
+    "source": "Go To Source",
+    "translation": "Zur Quelle springen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/Bundle.properties",
+    "key": "VisualVMGoToSource_OpenSourceFailed",
+    "source": "Failed to open source for {0}",
+    "translation": "Quelle für {0} konnte nicht geöffnet werden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/arguments/Bundle.properties",
+    "key": "Argument_SourceConfig_ShortDescr",
+    "source": "set the path to sources configuration file containing source roots and viewer definition",
+    "translation": "legt den Pfad zur Quellenkonfigurationsdatei fest, die Quellstammverzeichnisse und Viewer-Definition enthält"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/arguments/Bundle.properties",
+    "key": "Argument_SourceRoots_ShortDescr",
+    "source": "set the source roots to be searched by Go To Source",
+    "translation": "legt die Quellstammverzeichnisse fest, die von \"Zur Quelle springen\" durchsucht werden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/arguments/Bundle.properties",
+    "key": "Argument_SourceViewer_ShortDescr",
+    "source": "set the source viewer command to be executed by Go To Source",
+    "translation": "legt den Quellen-Viewer-Befehl fest, der von \"Zur Quelle springen\" ausgeführt wird"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_Add",
+    "source": "Add new source root(s)",
+    "translation": "Neue Quellstammverzeichnisse hinzufügen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_Config",
+    "source": "Viewer settings:",
+    "translation": "Viewer-Einstellungen:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_CustomSubpathsChoice",
+    "source": "&Custom subpaths:",
+    "translation": "Benutzerdefinierte Unterpfade(&C):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_CustomSubpathsToolTip",
+    "source": "<html>Sources are in the defined subpaths of the source root(s) - no wildcards allowed<br>Use <code>{0}</code> to search source root(s) including module subfolders</html>",
+    "translation": "<html>Quellen befinden sich in den definierten Unterpfaden der Quellstammverzeichnisse - keine Platzhalter erlaubt<br>Verwenden Sie <code>{0}</code>, um Quellstammverzeichnisse einschließlich Modulunterordnern zu durchsuchen</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_DefinitionsCaption",
+    "source": "Definitions",
+    "translation": "Definitionen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_Delete",
+    "source": "Delete selected source root(s)",
+    "translation": "Ausgewählte Quellstammverzeichnisse löschen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_ForcedRoots",
+    "source": "Source roots have been set automatically for this session",
+    "translation": "Quellstammverzeichnisse wurden für diese Sitzung automatisch festgelegt"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_ForcedViewer",
+    "source": "Sources viewer has been set automatically for this session",
+    "translation": "Quellen-Viewer wurde für diese Sitzung automatisch festgelegt"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_MoveDown",
+    "source": "Move selected source root down",
+    "translation": "Ausgewähltes Quellstammverzeichnis nach unten verschieben"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_MoveUp",
+    "source": "Move selected source root up",
+    "translation": "Ausgewähltes Quellstammverzeichnis nach oben verschieben"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_OpenIn",
+    "source": "&Open sources in:",
+    "translation": "Quellen öffnen in(&O):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_SelectButton",
+    "source": "Select",
+    "translation": "Auswählen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_SelectRootsCaption",
+    "source": "Select Source Roots",
+    "translation": "Quellstammverzeichnisse auswählen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_SelectedRootsChoice",
+    "source": "&Selected root(s)",
+    "translation": "Ausgewähltes &Stammverzeichnis"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_SelectedRootsToolTip",
+    "source": "Sources are directly in the source root(s)",
+    "translation": "Quellen befinden sich direkt in den Stammverzeichnissen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_SourceDirectoriesFilter",
+    "source": "Directories or Archives",
+    "translation": "Verzeichnisse oder Archive"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_Sources",
+    "source": "&Source Roots:",
+    "translation": "Quell&stammverzeichnisse:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_SourcesEncoding",
+    "source": "Sources Encoding:",
+    "translation": "Kodierung der Quellen:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_SourcesLocation",
+    "source": "Sources Location:",
+    "translation": "Speicherort der Quellen:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_SubdirectoriesChoice",
+    "source": "S&ubdirectories:",
+    "translation": "&Unterverzeichnisse:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_SubdirectoriesToolTip",
+    "source": "Sources are in the selected subdirectories of the source root(s)",
+    "translation": "Quellen befinden sich in den ausgewählten Unterverzeichnissen der Stammverzeichnisse"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptionsPanel_ViewerCaption",
+    "source": "Viewer",
+    "translation": "Viewer"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/options/Bundle.properties",
+    "key": "SourcesOptions_Name",
+    "source": "Sources",
+    "translation": "Quellen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-GoToSource",
+    "translation": "VisualVM-GoToSource"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/truffle/Bundle.properties",
+    "key": "TruffleSourceHandleProvider_ObjectsNotSupported",
+    "source": "Opening {0} objects source not supported yet.",
+    "translation": "Das Öffnen der Quelle von {0}-Objekten wird noch nicht unterstützt."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_CommandFailed",
+    "source": "Failed to open source in external viewer.\n\n{0}",
+    "translation": "Quelle konnte nicht im externen Viewer geöffnet werden.\n\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_CommandHint",
+    "source": "<select a predefined command or define a custom one>",
+    "translation": "<vordefinierten Befehl auswählen oder eigenen definieren>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_CommandLabel",
+    "source": "&Command:",
+    "translation": "Befehl(&C):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_Description",
+    "source": "custom command to launch an external viewer",
+    "translation": "benutzerdefinierter Befehl zum Starten eines externen Viewers"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_InsertCommandToolTip",
+    "source": "Insert predefined command or parameter",
+    "translation": "Vordefinierten Befehl oder Parameter einfügen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_Name",
+    "source": "External Viewer",
+    "translation": "Externer Viewer"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_NotConfigured",
+    "source": "<html><br><b>Sources viewer has not been configured yet.</b><br><br>Use Options | Sources | Viewer to define the external IDE or editor to open the sources.<br><br>Customize a predefined template from the popup list or define a custom command using<br>the available parameters to launch the external sources viewer.<br><br>Alternatively choose to use a viewer registered in the OS (preselecting line not supported).</html>",
+    "translation": "<html><br><b>Quellen-Viewer wurde noch nicht konfiguriert.</b><br><br>Verwenden Sie Optionen | Quellen | Viewer, um die externe IDE oder den Editor zum Öffnen der Quellen festzulegen.<br><br>Passen Sie eine vordefinierte Vorlage aus der Popup-Liste an oder definieren Sie einen benutzerdefinierten Befehl mit<br>den verfügbaren Parametern, um den externen Quellen-Viewer zu starten.<br><br>Alternativ können Sie einen im Betriebssystem registrierten Viewer verwenden (Vorauswahl der Zeile wird nicht unterstützt).</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_NotConfiguredCaption",
+    "source": "Go To Source",
+    "translation": "Zu Quelle springen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_OpenRootsDialogToolTip",
+    "source": "Insert file or directory",
+    "translation": "Datei oder Verzeichnis einfügen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_RootsDialogButton",
+    "source": "Select",
+    "translation": "Auswählen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "ExternalSourcesViewer_RootsDialogCaption",
+    "source": "Select File Or Directory",
+    "translation": "Datei oder Verzeichnis auswählen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "RegisteredSourcesViewer_CommandFailed",
+    "source": "Failed to open source in registered viewer.\n\n{0}",
+    "translation": "Quelle konnte nicht im registrierten Viewer geöffnet werden.\n\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "RegisteredSourcesViewer_Description",
+    "source": "viewer registered in the operating system",
+    "translation": "im Betriebssystem registrierter Viewer"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "RegisteredSourcesViewer_EditChoice",
+    "source": "&Edit",
+    "translation": "B&earbeiten"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "RegisteredSourcesViewer_ModeLabel",
+    "source": "Mode:",
+    "translation": "Modus:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "RegisteredSourcesViewer_Name",
+    "source": "Registered Viewer",
+    "translation": "Registrierter Viewer"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/Bundle.properties",
+    "key": "RegisteredSourcesViewer_OpenChoice",
+    "source": "O&pen",
+    "translation": "Öffnen(&P)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/internal/Bundle.properties",
+    "key": "InternalSourceAppearance_FontBold",
+    "source": "Bold",
+    "translation": "Fett"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/internal/Bundle.properties",
+    "key": "InternalSourceAppearance_FontBoldItalic",
+    "source": "Bold Italic",
+    "translation": "Fett kursiv"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/internal/Bundle.properties",
+    "key": "InternalSourceAppearance_FontItalic",
+    "source": "Italic",
+    "translation": "Kursiv"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/internal/Bundle.properties",
+    "key": "InternalSourceAppearance_FontLabel",
+    "source": "&Font:",
+    "translation": "Schri&ftart:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/internal/Bundle.properties",
+    "key": "InternalSourceAppearance_FontPlain",
+    "source": "Plain",
+    "translation": "Normal"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/internal/Bundle.properties",
+    "key": "InternalSourceAppearance_SizeLabel",
+    "source": "S&ize:",
+    "translation": "Größe(&I):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/internal/Bundle.properties",
+    "key": "InternalSourceAppearance_StyleLabel",
+    "source": "S&tyle:",
+    "translation": "S&til:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/internal/Bundle.properties",
+    "key": "InternalSourcesViewer_Description",
+    "source": "simple built-in text viewer",
+    "translation": "einfacher integrierter Text-Viewer"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/gotosource/viewer/internal/Bundle.properties",
+    "key": "InternalSourcesViewer_Name",
+    "source": "Internal Viewer",
+    "translation": "Interner Viewer"
+  }
+]

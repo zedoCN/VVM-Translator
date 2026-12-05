@@ -1,0 +1,188 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "ACT_DisplayName",
+    "source": "&Display Name",
+    "translation": "顯示名稱(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "ACT_SortHosts",
+    "source": "Sort &Hosts By",
+    "translation": "主機排序方式(&H)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "ACT_TimeAdded",
+    "source": "&Time Added",
+    "translation": "新增時間(&T)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "DESCR_Local",
+    "source": "Local system.",
+    "translation": "本機系統。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "DESCR_Remote",
+    "source": "Remote host.",
+    "translation": "遠端主機。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "DESCR_Unknown",
+    "source": "Container for applications running on an unknown host.",
+    "translation": "在未知主機上執行之應用程式的容器。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "LBL_Add_Remote_Host",
+    "source": "Add Remote &Host...",
+    "translation": "新增遠端主機(&H)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "LBL_Local",
+    "source": "Local",
+    "translation": "本機"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "LBL_Remote",
+    "source": "Remote",
+    "translation": "遠端"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "LBL_Unknown",
+    "source": "<Unknown>",
+    "translation": "<未知>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "LBL_Unknown_Host",
+    "source": "<Unknown Host>",
+    "translation": "<未知主機>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎結構"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Host",
+    "translation": "VisualVM-Host"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/Bundle.properties",
+    "key": "ToolTip_Add_Remote_Host",
+    "source": "Add Remote Host",
+    "translation": "新增遠端主機"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "BTN_AdvancedSettings",
+    "source": "&Advanced Settings",
+    "translation": "進階設定(&A)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "DESCR_HostProperties",
+    "source": "Basic host information",
+    "translation": "主機基本資訊"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "LBL_Display_name",
+    "source": "&Display name:",
+    "translation": "顯示名稱(&D)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "LBL_DnsName",
+    "source": "DNS name:",
+    "translation": "DNS 名稱："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "LBL_HostProperties",
+    "source": "Host",
+    "translation": "主機"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "LBL_Host_name",
+    "source": "&Host name:",
+    "translation": "主機名稱(&H)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "LBL_IpAddress",
+    "source": "IP address:",
+    "translation": "IP 位址："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "LBL_OK",
+    "source": "OK",
+    "translation": "確定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "LBL_RememberAction",
+    "source": "&Remember selected action",
+    "translation": "記住選取的動作(&R)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "LBL_Resolving",
+    "source": "resolving...",
+    "translation": "解析中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "LBL_Searching_for_host",
+    "source": "Searching for host ",
+    "translation": "正在搜尋主機 "
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "MSG_Already_Monitored",
+    "source": "<html>Host {0} already monitored as {1}</html>",
+    "translation": "<html>主機 {0} 已以 {1} 的身分監控</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "MSG_Unresolved_Hosts",
+    "source": "<html><b>These hosts could not be resolved:</b><br>Do you want to resolve them on next VisualVM session?<br><br></html>",
+    "translation": "<html><b>無法解析這些主機：</b><br>是否要在下次 VisualVM 工作階段中解析它們？<br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "MSG_Wrong_Host",
+    "source": "<html><b>Cannot resolve host {0}</b><br><br>Make sure you have entered correct<br>host name or address.</html>",
+    "translation": "<html><b>無法解析主機 {0}</b><br><br>請確定您已輸入正確的<br>主機名稱或位址。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "TTP_RememberAction",
+    "source": "Select to perform the action automatically on subsequent sessions. Can be reset using {0} | General | Reset Do Not Show Again confirmations.",
+    "translation": "選取此項以在後續工作階段中自動執行動作。可使用 {0} | 一般 | 重設「不要再顯示」確認對話方塊來重設。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "Title_Add_Remote_Host",
+    "source": "Add Remote Host",
+    "translation": "新增遠端主機"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/impl/Bundle.properties",
+    "key": "Title_Unresolved_Hosts",
+    "source": "Could Not Resolve Hosts",
+    "translation": "無法解析主機"
+  }
+]

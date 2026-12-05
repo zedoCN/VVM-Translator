@@ -1,0 +1,14 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/dynamic/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tracer",
+    "translation": "トレーサー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/dynamic/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Tracer-Dynamic",
+    "translation": "トレーサー - Dynamic"
+  }
+]

@@ -1,0 +1,1148 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "性能分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-HeapViewer-Truffle",
+    "translation": "VisualVM-HeapViewer-Truffle"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleInstancePropertyProvider_ComputingNodes",
+    "source": "<computing {0}...>",
+    "translation": "<正在计算 {0}...>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleInstancePropertyProvider_MoreNodes",
+    "source": "<another {0} {1} left>",
+    "translation": "<还剩 {0} 个{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleInstancePropertyProvider_SamplesContainer",
+    "source": "<sample {0} {1}>",
+    "translation": "<{1}样本 {0}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleLanguageHeapFragment_InitializingLanguageModel",
+    "source": "Initializing {0} Model...",
+    "translation": "正在初始化 {0} 模型..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleLanguageHeapFragment_Language",
+    "source": "Language",
+    "translation": "语言"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectMergedReferences_NoReferences",
+    "source": "<no references>",
+    "translation": "<无引用>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPreviewPlugin_Description",
+    "source": "Preview",
+    "translation": "预览"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPreviewPlugin_Name",
+    "source": "Preview",
+    "translation": "预览"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPreviewPlugin_NoDetails",
+    "source": "<no details>",
+    "translation": "<无详细信息>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyPlugin_AutoComputeMergedReferencesLbl",
+    "source": "Compute Merged {0} Automatically",
+    "translation": "自动计算合并的{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyPlugin_AutoComputeMergedReferencesTtp",
+    "source": "Compute merged {0} automatically for each selected type",
+    "translation": "为每种选中类型自动计算合并的 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyPlugin_AutoShowMergedSwitch",
+    "source": "Compute merged {0} automatically",
+    "translation": "自动计算合并的 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyPlugin_ComputeMergedReferencesLbl",
+    "source": "Compute Merged {0}",
+    "translation": "计算合并的 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyPlugin_ComputeMergedReferencesTtp",
+    "source": "Compute merged {0} for the selected type",
+    "translation": "为选中类型计算合并的 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyPlugin_NoItems",
+    "source": "<no {0}>",
+    "translation": "<无 {0}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyPlugin_NoSelection",
+    "source": "<no object selected>",
+    "translation": "<未选择对象>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyPlugin_NoSelectionEx",
+    "source": "<no object or type selected>",
+    "translation": "<未选择对象或类型>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_ComputingNodes",
+    "source": "<computing {0}...>",
+    "translation": "<正在计算 {0}...>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_FieldHistogramMoreNodes",
+    "source": "<another {0} values left>",
+    "translation": "<剩余另外 {0} 个值>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_FieldHistogramNodesContainer",
+    "source": "<values {0}-{1}>",
+    "translation": "<值 {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_FieldHistogramSamplesContainer",
+    "source": "<sample {0} values>",
+    "translation": "<样本 {0} 个值>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_IMoreNodes",
+    "source": "<another {0} objects left>",
+    "translation": "<剩余另外 {0} 个对象>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_INodesContainer",
+    "source": "<objects {0}-{1}>",
+    "translation": "<对象 {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_ISamplesContainer",
+    "source": "<sample {0} objects>",
+    "translation": "<样本 {0} 个对象>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_MoreNodes",
+    "source": "<another {0} {1} left>",
+    "translation": "<剩余另外 {0} 个 {1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_SamplesContainer",
+    "source": "<sample {0} {1}>",
+    "translation": "<样本 {0} 个 {1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_ValuesCountHint",
+    "source": "({0} values)",
+    "translation": "（{0} 个值）"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_MoreNodesDominators",
+    "source": "<another {0} dominators left>",
+    "translation": "<剩余另外 {0} 个支配对象>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_MoreNodesGcRoots",
+    "source": "<another {0} GC roots left>",
+    "translation": "<剩余另外 {0} 个 GC 根>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_MoreNodesObjects",
+    "source": "<another {0} objects left>",
+    "translation": "<剩余另外 {0} 个对象>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_MoreNodesTypes",
+    "source": "<another {0} types left>",
+    "translation": "<剩余另外 {0} 个类型>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_NoDominators",
+    "source": "<no dominators found>",
+    "translation": "<未找到支配对象>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_NoGcRoots",
+    "source": "<no GC roots found>",
+    "translation": "<未找到 GC 根>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_NoObjects",
+    "source": "<no objects found>",
+    "translation": "<未找到对象>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_NoRetainedSizes",
+    "source": "<retained sizes not computed yet>",
+    "translation": "<尚未计算保留大小>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_NodesContainerDominators",
+    "source": "<dominators {0}-{1}>",
+    "translation": "<支配对象 {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_NodesContainerGcRoots",
+    "source": "<GC roots {0}-{1}>",
+    "translation": "<GC 根 {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_NodesContainerObjects",
+    "source": "<objects {0}-{1}>",
+    "translation": "<对象 {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_NodesContainerTypes",
+    "source": "<types {0}-{1}>",
+    "translation": "<类型 {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_SamplesContainerDominators",
+    "source": "<sample {0} dominators>",
+    "translation": "<样本 {0} 支配对象>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_SamplesContainerGcRoots",
+    "source": "<sample {0} GC roots>",
+    "translation": "<样本 {0} GC 根>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_SamplesContainerObjects",
+    "source": "<sample {0} objects>",
+    "translation": "<样本 {0} 对象>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_SamplesContainerTypes",
+    "source": "<sample {0} types>",
+    "translation": "<样本 {0} 类型>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleThreadsProvider_CannotResolveClassMsg",
+    "source": "Cannot resolve class",
+    "translation": "无法解析类"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleThreadsProvider_CannotResolveInstanceMsg",
+    "source": "Cannot resolve instance",
+    "translation": "无法解析实例"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleThreadsProvider_LocalObjectPrefix",
+    "source": "local object:",
+    "translation": "本地对象："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleThreadsProvider_StackFramePrefix",
+    "source": "at",
+    "translation": "位于"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleThreadsProvider_ThreadNamePrefix",
+    "source": "Thread \"{0}\"",
+    "translation": "线程 \"{0}\""
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleThreadsProvider_ThreadNotAvailable",
+    "source": "Thread not available",
+    "translation": "线程不可用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleThreadsProvider_Unknown",
+    "source": "<unknown>",
+    "translation": "<未知>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/details/Bundle.properties",
+    "key": "SourceSectionView_All",
+    "source": "Show All",
+    "translation": "全部显示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/details/Bundle.properties",
+    "key": "SourceSectionView_OutOfMemory",
+    "source": "Out of memory - value too long.",
+    "translation": "内存不足 - 值过长。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/details/Bundle.properties",
+    "key": "SourceSectionView_Save",
+    "source": "Save to File",
+    "translation": "保存到文件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/details/Bundle.properties",
+    "key": "SourceSectionView_Truncated",
+    "source": "... <truncated>",
+    "translation": "... <已截断>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/details/Bundle.properties",
+    "key": "SourceSectionView_Value",
+    "source": "Value:",
+    "translation": "值："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TTruffleReferencesProvider_NodesContainer",
+    "source": "<truffle references {0}-{1}>",
+    "translation": "<Truffle 引用 {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleFieldsProvider_MoreNodes",
+    "source": "<another {0} truffle fields left>",
+    "translation": "<剩余 {0} 个 Truffle 字段>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleFieldsProvider_Name",
+    "source": "truffle fields",
+    "translation": "Truffle 字段"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleFieldsProvider_NodesContainer",
+    "source": "<truffle fields {0}-{1}>",
+    "translation": "<Truffle 字段 {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleFieldsProvider_SamplesContainer",
+    "source": "<sample {0} truffle fields>",
+    "translation": "<样本 {0} 的 Truffle 字段>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleJavaViewPlugin_Description",
+    "source": "Java Object",
+    "translation": "Java 对象"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleJavaViewPlugin_Name",
+    "source": "Java Object",
+    "translation": "Java 对象"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleJavaViewPlugin_NoSelection",
+    "source": "<no object selected>",
+    "translation": "<未选择对象>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TrufflePrimitiveArrayItemsProvider_MoreNodes",
+    "source": "<another {0} items left>",
+    "translation": "<还剩 {0} 个项>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TrufflePrimitiveArrayItemsProvider_Name",
+    "source": "items",
+    "translation": "项"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TrufflePrimitiveArrayItemsProvider_NodesContainer",
+    "source": "<items {0}-{1}>",
+    "translation": "<项 {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TrufflePrimitiveArrayItemsProvider_SamplesContainer",
+    "source": "<sample {0} items>",
+    "translation": "<样本 {0} 的项>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleReferencesProvider_MoreNodes",
+    "source": "<another {0} truffle references left>",
+    "translation": "<还剩 {0} 个 Truffle 引用>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleReferencesProvider_Name",
+    "source": "truffle references",
+    "translation": "Truffle 引用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleReferencesProvider_SamplesContainer",
+    "source": "<sample {0} truffle references>",
+    "translation": "<样本 {0} 的 Truffle 引用>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleViewPlugin_Description",
+    "source": "Truffle Object",
+    "translation": "Truffle 对象"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleViewPlugin_Name",
+    "source": "Truffle Object",
+    "translation": "Truffle 对象"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleViewPlugin_NoSelection",
+    "source": "<no DynamicObject or TruffleFrame selected>",
+    "translation": "<未选择 DynamicObject 或 TruffleFrame>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptHeapFragment_AnonymousPrototype",
+    "source": "<anonymous prototype>",
+    "translation": "<匿名原型>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptHeapFragment_Name",
+    "source": "JavaScript Heap",
+    "translation": "JavaScript 堆"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptHeapFragment_NoPrototype",
+    "source": "<no prototype>",
+    "translation": "<无原型>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptHeapFragment_UnknownPrototype",
+    "source": "<unknown prototype>",
+    "translation": "<未知原型>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptHeapFragment_UnknownType",
+    "source": "<unknown type>",
+    "translation": "<未知类型>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptObjectProperties_Items",
+    "source": "items",
+    "translation": "项"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptObjectProperties_Properties",
+    "source": "properties",
+    "translation": "属性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptObjectProperties_References",
+    "source": "references",
+    "translation": "引用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptViewPlugins_PropertiesDescription",
+    "source": "Properties",
+    "translation": "属性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptViewPlugins_PropertiesName",
+    "source": "Properties",
+    "translation": "属性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptViewPlugins_ReferencesDescription",
+    "source": "References",
+    "translation": "引用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptViewPlugins_ReferencesName",
+    "source": "References",
+    "translation": "引用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptViews_NotPresent",
+    "source": "<not present>",
+    "translation": "<不存在>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptViews_Platform",
+    "source": "Platform:",
+    "translation": "平台："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptViews_Unknown",
+    "source": "<unknown>",
+    "translation": "<未知>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonHeapFragment_Name",
+    "source": "Python Heap",
+    "translation": "Python 堆"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonObjectProperties_Items",
+    "source": "items",
+    "translation": "元素"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonObjectProperties_Properties",
+    "source": "attributes",
+    "translation": "属性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonObjectProperties_References",
+    "source": "references",
+    "translation": "引用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonViewPlugins_ItemsDescription",
+    "source": "Items",
+    "translation": "元素"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonViewPlugins_ItemsName",
+    "source": "Items",
+    "translation": "元素"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonViewPlugins_PropertiesDescription",
+    "source": "Attributes",
+    "translation": "属性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonViewPlugins_PropertiesName",
+    "source": "Attributes",
+    "translation": "属性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonViewPlugins_ReferencesDescription",
+    "source": "References",
+    "translation": "引用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonViewPlugins_ReferencesName",
+    "source": "References",
+    "translation": "引用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonViews_Platform",
+    "source": "Platform:",
+    "translation": "平台："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonViews_Unknown",
+    "source": "<unknown>",
+    "translation": "<未知>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonViews_Version",
+    "source": "Version:",
+    "translation": "版本："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RHeapFragment_Name",
+    "source": "R Heap",
+    "translation": "R 堆"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RObjectProperties_Items",
+    "source": "items",
+    "translation": "元素"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RObjectProperties_Properties",
+    "source": "attributes",
+    "translation": "属性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RObjectProperties_References",
+    "source": "references",
+    "translation": "引用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RViewPlugins_ItemsDescription",
+    "source": "Items",
+    "translation": "元素"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RViewPlugins_ItemsName",
+    "source": "Items",
+    "translation": "项目"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RViewPlugins_PropertiesDescription",
+    "source": "Attributes",
+    "translation": "属性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RViewPlugins_PropertiesName",
+    "source": "Attributes",
+    "translation": "属性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RViewPlugins_ReferencesDescription",
+    "source": "References",
+    "translation": "引用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RViewPlugins_ReferencesName",
+    "source": "References",
+    "translation": "引用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RViews_Platform",
+    "source": "Platform:",
+    "translation": "平台："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RViews_Unknown",
+    "source": "<unknown>",
+    "translation": "<未知>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RViews_Version",
+    "source": "Version:",
+    "translation": "版本："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyHeapFragment_Name",
+    "source": "Ruby Heap",
+    "translation": "Ruby 堆"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyObjectProperties_Items",
+    "source": "items",
+    "translation": "项"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyObjectProperties_Properties",
+    "source": "variables",
+    "translation": "变量"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyObjectProperties_References",
+    "source": "references",
+    "translation": "引用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyViewPlugins_PropertiesDescription",
+    "source": "Variables",
+    "translation": "变量"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyViewPlugins_PropertiesName",
+    "source": "Variables",
+    "translation": "变量"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyViewPlugins_ReferencesDescription",
+    "source": "References",
+    "translation": "引用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyViewPlugins_ReferencesName",
+    "source": "References",
+    "translation": "引用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyViews_Platform",
+    "source": "Platform:",
+    "translation": "平台："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyViews_Unknown",
+    "source": "<unknown>",
+    "translation": "<未知>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/nodes/Bundle.properties",
+    "key": "TruffleObjectFieldNodeRenderer_LoopTo",
+    "source": "loop to",
+    "translation": "循环至"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/nodes/Bundle.properties",
+    "key": "TruffleObjectReferenceNodeRenderer_LoopTo",
+    "source": "loop to",
+    "translation": "循环至"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/nodes/Bundle.properties",
+    "key": "TruffleOpenNodeActionProvider_OpenTypeTab",
+    "source": "Open Type in New Tab",
+    "translation": "在新标签页中打开类型"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/nodes/Bundle.properties",
+    "key": "TruffleStackFrameNode_Unknown",
+    "source": "<unknown>",
+    "translation": "<未知>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/nodes/Bundle.properties",
+    "key": "TruffleTypeNode_MoreNodes",
+    "source": "<another {0} objects left>",
+    "translation": "<剩余 {0} 个对象>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/nodes/Bundle.properties",
+    "key": "TruffleTypeNode_NodesContainer",
+    "source": "<objects {0}-{1}>",
+    "translation": "<对象 {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/nodes/Bundle.properties",
+    "key": "TruffleTypeNode_SamplesContainer",
+    "source": "<sample {0} objects>",
+    "translation": "<样本 {0} 个对象>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_ActionFilter",
+    "source": "Filter",
+    "translation": "过滤"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_Close",
+    "source": "Close Filter sidebar ({0})",
+    "translation": "关闭筛选侧边栏 ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_FilterContains",
+    "source": "Contains",
+    "translation": "包含"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_FilterNotContains",
+    "source": "Does Not Contain",
+    "translation": "不包含"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_FilterRegExp",
+    "source": "Regular Expression",
+    "translation": "正则表达式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_FilterResults",
+    "source": "Filter results ({0})",
+    "translation": "筛选结果 ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_FilterType",
+    "source": "Filter type: {0}",
+    "translation": "筛选类型：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_InsertFilter",
+    "source": "Insert Defined Filter",
+    "translation": "插入已定义的筛选器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_InvalidRegexp",
+    "source": "Entered regular expression is invalid:\n{0}",
+    "translation": "输入的正则表达式无效：\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_MatchCase",
+    "source": "Match case",
+    "translation": "区分大小写"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_TypeFilter",
+    "source": "Type Filter:",
+    "translation": "类型筛选："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_ClassesInstancesCount",
+    "source": "Types by Number of Objects",
+    "translation": "按对象数量统计的类型"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_ClassesInstancesSize",
+    "source": "Types by Size of Objects",
+    "translation": "按对象大小统计的类型"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_ComputeRetainedSizesBtn",
+    "source": "Compute Retained Sizes",
+    "translation": "计算保留大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_ComputeRetainedSizesLbl",
+    "source": "Retained sizes must be computed first:",
+    "translation": "必须先计算保留大小："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_ComputingProgress",
+    "source": "computing...",
+    "translation": "正在计算..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_ComputingRetainedSizes",
+    "source": "computing retained sizes...",
+    "translation": "正在计算保留大小..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_Description",
+    "source": "Statistics",
+    "translation": "统计信息"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_DominatorsRetainedSize",
+    "source": "Dominators by Retained Size",
+    "translation": "按保留大小排序的支配对象"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_HeapSection",
+    "source": "Heap",
+    "translation": "堆"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_InstancesSize",
+    "source": "Objects by Size",
+    "translation": "按大小排序的对象"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_Name",
+    "source": "Statistics",
+    "translation": "统计信息"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_NameColumn",
+    "source": "Name",
+    "translation": "名称"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_NoDominators",
+    "source": "<no dominators found>",
+    "translation": "<未找到支配对象>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_ValueColumn",
+    "source": "Value",
+    "translation": "值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_ViewAll",
+    "source": "view all",
+    "translation": "查看全部"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_Aggregation",
+    "source": "Aggregation:",
+    "translation": "聚合："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_AllObjects",
+    "source": "All Objects",
+    "translation": "所有对象"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_Compare",
+    "source": "Compare with another heap dump...",
+    "translation": "与另一个堆转储比较..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_Description",
+    "source": "Objects",
+    "translation": "对象"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_Details",
+    "source": "Details:",
+    "translation": "详细信息："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_Dominators",
+    "source": "Dominators",
+    "translation": "支配对象"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_FilterSubclasses",
+    "source": "Filter Subclasses",
+    "translation": "过滤子类"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_GcRoots",
+    "source": "GC Roots",
+    "translation": "GC 根"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_Name",
+    "source": "Objects",
+    "translation": "对象"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_Objects",
+    "source": "Objects",
+    "translation": "对象"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_Preset",
+    "source": "Preset:",
+    "translation": "预设："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_Types",
+    "source": "Types",
+    "translation": "类型"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleOverviewSection_Description",
+    "source": "Overview",
+    "translation": "概览"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleOverviewSection_EnvironmentSection",
+    "source": "Environment",
+    "translation": "环境"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleOverviewSection_HeapSection",
+    "source": "Heap",
+    "translation": "堆"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleOverviewSection_LanguageItem",
+    "source": "Language:",
+    "translation": "语言："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleOverviewSection_Name",
+    "source": "Overview",
+    "translation": "概览"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleOverviewSection_ObjectsItem",
+    "source": "Objects:",
+    "translation": "对象："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleOverviewSection_SizeItem",
+    "source": "Size:",
+    "translation": "大小："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleOverviewSection_TypesItem",
+    "source": "Types:",
+    "translation": "类型："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleSummaryView_ComputingProgress",
+    "source": "computing...",
+    "translation": "正在计算..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleSummaryView_Description",
+    "source": "Summary",
+    "translation": "摘要"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleSummaryView_Name",
+    "source": "Summary",
+    "translation": "摘要"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleSummaryView_NameColumn",
+    "source": "Name",
+    "translation": "名称"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleSummaryView_ValueColumn",
+    "source": "Value",
+    "translation": "值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleThreadsView_ComputingThreads",
+    "source": "computing threads...",
+    "translation": "正在计算线程..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleThreadsView_Description",
+    "source": "Threads",
+    "translation": "线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleThreadsView_Details",
+    "source": "Details:",
+    "translation": "详细信息："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleThreadsView_Name",
+    "source": "Threads",
+    "translation": "线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleThreadsView_Results",
+    "source": "Results:",
+    "translation": "结果："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleThreadsView_ViewHtml",
+    "source": "HTML",
+    "translation": "HTML"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleThreadsView_ViewObjects",
+    "source": "Objects",
+    "translation": "对象"
+  }
+]

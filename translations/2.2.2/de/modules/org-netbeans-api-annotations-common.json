@@ -1,0 +1,20 @@
+[
+  {
+    "bundle": "org/netbeans/annotations/common/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Contains annotations useful for static analysis, such as a @SuppressWarnings.",
+    "translation": "Enthält Annotationen, die für die statische Analyse nützlich sind, z. B. @SuppressWarnings."
+  },
+  {
+    "bundle": "org/netbeans/annotations/common/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Common Annotations",
+    "translation": "Gemeinsame Annotationen"
+  },
+  {
+    "bundle": "org/netbeans/annotations/common/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Common annotations, namely for defect detection.",
+    "translation": "Gemeinsame Annotationen, und zwar zur Fehlererkennung."
+  }
+]

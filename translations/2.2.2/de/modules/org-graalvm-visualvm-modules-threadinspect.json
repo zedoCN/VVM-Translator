@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/threadinspect/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "Tools"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/threadinspect/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Threads Inspector adds a new section to the Threads tab showing stack traces for the selected live threads.",
+    "translation": "Der Threads Inspector fügt dem Threads-Tab einen neuen Abschnitt hinzu, der Stacktraces für die ausgewählten laufenden Threads anzeigt."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/threadinspect/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Threads Inspector",
+    "translation": "Threads Inspector"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/threadinspect/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Threads Inspector plugin for VisualVM",
+    "translation": "Threads Inspector-Plugin für VisualVM"
+  }
+]

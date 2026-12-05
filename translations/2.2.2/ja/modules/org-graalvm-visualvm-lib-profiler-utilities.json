@@ -1,0 +1,8 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/utilities/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Java Profiler (Utilities)",
+    "translation": "Java プロファイラ (ユーティリティ)"
+  }
+]

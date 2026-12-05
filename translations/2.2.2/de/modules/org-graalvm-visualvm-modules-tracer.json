@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/impl/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tracer",
+    "translation": "Tracer"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/impl/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Tracer-Framework module is a framework and graphical user interface for visual tracing of applications or other data sources using Tracer probes.\n<BR>\n<BR>\nNote: the public API of this module is not stable, incompatible changes may happen at any time!",
+    "translation": "Das Tracer-Framework-Modul ist ein Framework und eine grafische Benutzeroberfläche zur visuellen Verfolgung von Anwendungen oder anderen Datenquellen mithilfe von Tracer-Probes.\n<BR>\n<BR>\nHinweis: Die öffentliche API dieses Moduls ist nicht stabil, inkompatible Änderungen können jederzeit auftreten!"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/impl/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Tracer-Framework",
+    "translation": "Tracer-Framework"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/impl/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Tracer framework and GUI",
+    "translation": "Tracer-Framework und GUI"
+  }
+]

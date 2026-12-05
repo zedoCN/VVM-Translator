@@ -1,0 +1,512 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_BasicExportActionDescr",
+    "source": "Export to...",
+    "translation": "エクスポート..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_BasicExportActionName",
+    "source": "Export to...",
+    "translation": "エクスポート..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_CannotWriteFileMsg",
+    "source": "Failed to export File. Reason: {0}.",
+    "translation": "ファイルのエクスポートに失敗しました。理由: {0}。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_ExportDialogBINFilter",
+    "source": "Binary File (*.bin)",
+    "translation": "バイナリファイル (*.bin)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_ExportDialogButton",
+    "source": "Export",
+    "translation": "エクスポート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_ExportDialogCSVFilter",
+    "source": "CSV File (*.csv)",
+    "translation": "CSV ファイル (*.csv)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_ExportDialogTXTFilter",
+    "source": "Text File (*.txt)",
+    "translation": "テキストファイル (*.txt)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_ExportDialogTitle",
+    "source": "Select File or Directory",
+    "translation": "ファイルまたはディレクトリを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_ExportingViewMsg",
+    "source": "Exporting...",
+    "translation": "エクスポートしています..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_IOException_Exporting_Msg",
+    "source": "<html>IOException occurred during export, see IDE log for details</html>",
+    "translation": "<html>エクスポート中に IOException が発生しました。詳細は IDE ログを参照してください</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_NoViewMsg",
+    "source": "No view to export.",
+    "translation": "エクスポートするビューがありません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_OomeExportingMsg",
+    "source": "<html><b>Not enough memory to save the file.</b><br><br>To avoid this error please increase the -Xmx value<br>in the etc/visualvm.conf file in VisualVM directory.</html>",
+    "translation": "<html><b>ファイルを保存するためのメモリが不足しています。</b><br><br>このエラーを回避するには、VisualVM ディレクトリの etc/visualvm.conf ファイルで<br>-Xmx の値を増やしてください。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_OverwriteFileCaption",
+    "source": "Overwrite Existing File",
+    "translation": "既存のファイルを上書き"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_OverwriteFileMsg",
+    "source": "<html><b>File {0} already exists.</b><br><br>Do you want to replace it?</html>",
+    "translation": "<html><b>ファイル {0} は既に存在します。</b><br><br>置き換えますか?</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/basic/Bundle.properties",
+    "key": "ArrayDetailsProvider_ItemsNumberString",
+    "source": "{0} items",
+    "translation": "{0} 個の項目"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/basic/Bundle.properties",
+    "key": "ArrayDetailsProvider_OneItemString",
+    "source": "1 item",
+    "translation": "1 個の項目"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/basic/Bundle.properties",
+    "key": "ArrayValueView_All",
+    "source": "Show All",
+    "translation": "すべて表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/basic/Bundle.properties",
+    "key": "ArrayValueView_Items",
+    "source": "Array items:",
+    "translation": "配列の項目:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/basic/Bundle.properties",
+    "key": "ArrayValueView_OutOfMemory",
+    "source": "Out of memory - value too long.",
+    "translation": "メモリ不足 - 値が長すぎます。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/basic/Bundle.properties",
+    "key": "ArrayValueView_Save",
+    "source": "Save to File",
+    "translation": "ファイルに保存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/basic/Bundle.properties",
+    "key": "ArrayValueView_Truncated",
+    "source": "... <truncated>",
+    "translation": "... <切り捨て>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/basic/Bundle.properties",
+    "key": "ArrayValueView_Value",
+    "source": "Value:",
+    "translation": "値:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/Bundle.properties",
+    "key": "UtilDetailsProvider_ItemsNumberString",
+    "source": "{0} elements",
+    "translation": "{0} 個の要素"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/Bundle.properties",
+    "key": "UtilDetailsProvider_OneItemString",
+    "source": "1 element",
+    "translation": "1 個の要素"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageDetailProvider_Action_Export",
+    "source": "Export image",
+    "translation": "画像をエクスポート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageDetailProvider_Action_Show",
+    "source": "Open in window",
+    "translation": "ウィンドウで開く"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageDetailProvider_Dimension",
+    "source": "Dimension: {0}x{1}",
+    "translation": "サイズ: {0}x{1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageDetailProvider_ImageDescr",
+    "source": "{0}x{1}",
+    "translation": "{0}x{1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageDetailProvider_ImageDescrColors",
+    "source": "size={0}x{1}, {2} colors",
+    "translation": "サイズ={0}x{1}、{2} 色"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageDetailProvider_NotSupported",
+    "source": "Unsupported image",
+    "translation": "サポートされていない画像"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageDetailProvider_Toolbar",
+    "source": "Export toolbar",
+    "translation": "ツールバーをエクスポート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageDetailProvider_Zoom",
+    "source": "Zoom: 1/{0}",
+    "translation": "ズーム: 1/{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageExportAction_Failed",
+    "source": "<html>Failed to export File.<br>Reason: {0}</html>",
+    "translation": "<html>ファイルのエクスポートに失敗しました。<br>理由: {0}</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageExportAction_InvalidLoc",
+    "source": "Invalid location for file.",
+    "translation": "ファイルの場所が無効です。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageExportAction_Ok",
+    "source": "Export",
+    "translation": "エクスポート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageExportAction_OverwriteFileCaption",
+    "source": "Overwrite Existing File",
+    "translation": "既存のファイルを上書き"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageExportAction_OverwriteFileMsg",
+    "source": "<html><b>File {0} already exists.</b><br><br>Do you want to replace it?</html>",
+    "translation": "<html><b>ファイル {0} は既に存在します。</b><br><br>置き換えますか?</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageExportAction_PNG",
+    "source": "Portable Network Graphics (*.png)",
+    "translation": "Portable Network Graphics (*.png)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageExportAction_Title",
+    "source": "Export Image",
+    "translation": "画像をエクスポート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageExportAction_WrongFormat",
+    "source": "File type {0} is not supported.",
+    "translation": "ファイルの種類 {0} はサポートされていません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/ui/Bundle.properties",
+    "key": "ComponentDetailsProvider_InvisibleComponentPrefix",
+    "source": "[invisible]",
+    "translation": "[非表示]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/ui/Bundle.properties",
+    "key": "ComponentDetailsProvider_NewWindow",
+    "source": "Analyze in new window",
+    "translation": "新しいウィンドウで分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/ui/Bundle.properties",
+    "key": "FontView_Preview",
+    "source": "ABCabc123",
+    "translation": "ABCabc123"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/ui/Bundle.properties",
+    "key": "Utils_NoDetails",
+    "source": "<No details>",
+    "translation": "<詳細なし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/spi/Bundle.properties",
+    "key": "BrowserUtils_Loading",
+    "source": "<loading content...>",
+    "translation": "<コンテンツを読み込んでいます...>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/Bundle.properties",
+    "key": "FMT_DistEntry",
+    "source": "{0} objects ({1}B):\n",
+    "translation": "{0} 個のオブジェクト ({1}B):\n"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/Bundle.properties",
+    "key": "FMT_HistogramSum",
+    "source": "Total instance count: {0}, size: {1}<br>",
+    "translation": "インスタンスの総数: {0}、サイズ: {1}<br>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/Bundle.properties",
+    "key": "LBL_UnknownClass",
+    "source": "unknown class",
+    "translation": "不明なクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "FMT_CHM_Record",
+    "source": "{0}: {1} {2,number} entries are allocated to {3,choice,1#'<b>one bucket</b>'|2#{3,number,integer} buckets}",
+    "translation": "{0}: {1} {2,number} 個のエントリが {3,choice,1#'<b>1 個のバケット</b>'|2#{3,number,integer} 個のバケット}に割り当てられています"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "FMT_DupStr_Result",
+    "source": "<b>Total waste: {0}B</b>, distributed by domain source:<br>",
+    "translation": "<b>総無駄サイズ: {0}B</b>、ドメインソース別の内訳:<br>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "FMT_OverStr_Result",
+    "source": "<b>Wasted {0}B</b> on overallocated Strings<br>",
+    "translation": "過剰に割り当てられた String で<b>{0}B を無駄にしています</b><br>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "FMT_TMB_Result",
+    "source": "There are {0} Boolean instances wasting {1}B<br>",
+    "translation": "{0} 個の Boolean インスタンスが {1}B を無駄にしています<br>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "FMT_TMB_ResultOK",
+    "source": "There are not more than two Boolean instances: OK",
+    "translation": "Boolean インスタンスが 2 つ以下です: OK"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "FMT_WWHM_Entry",
+    "source": "{0}: {1} is wrong: key {2} is reachable from value {3}<br>",
+    "translation": "{0}: {1} が不正です: キー {2} は値 {3} から到達可能です<br>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_CHM_Desc",
+    "source": "HashMaps populated by entries with poorly distributed hashcode",
+    "translation": "エントリのハッシュコード分散が悪い HashMap"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_CHM_LongDesc",
+    "source": "<html><body>This rule checks for (<code>Weak</code>)<code>HashMap</code>s that have bad distribution of entries among allocated buckets,like in the illustration: <br><img src='res/wrongmap.png'><br> This can be caused by bad implementation of <code>hashcode()</code> or <code>equals()</code> methods of the objects used as map keys</body></html>",
+    "translation": "<html><body>このルールは、割り当てられたバケット間でのエントリの分散が悪い (<code>Weak</code>)<code>HashMap</code> をチェックします。例: <br><img src='res/wrongmap.png'><br> これは、マップのキーとして使用されるオブジェクトの <code>hashcode()</code> または <code>equals()</code> メソッドの実装が悪いことが原因である可能性があります。</body></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_CHM_Name",
+    "source": "Collapsed (Weak)HashMaps",
+    "translation": "縮退した (Weak)HashMap"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_ClassName",
+    "source": "Class name:",
+    "translation": "クラス名:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_DS_Desc",
+    "source": "Computes deep size of all instances of given class",
+    "translation": "指定したクラスのすべてのインスタンスのディープサイズを計算します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_DS_LongDesc",
+    "source": "<html><body>Computes reachable (deep) size of all instances of given class.</body></html>",
+    "translation": "<html><body>指定したクラスのすべてのインスタンスの到達可能 (ディープ) サイズを計算します。</body></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_DS_Name",
+    "source": "Reachable size",
+    "translation": "到達可能サイズ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_DS_ResHeader",
+    "source": "<h2>Reachable size (all instances of {0})</h2>",
+    "translation": "<h2>到達可能サイズ ({0} のすべてのインスタンス)</h2>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_DupStr_Desc",
+    "source": "Find String duplicates and measure their cost",
+    "translation": "String の重複を検出し、そのコストを測定します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_DupStr_LongDesc",
+    "source": "<html><body>Computes total memory wasted by duplicated <code>String</code>s and tries to identify their referrers.</body></html>",
+    "translation": "<html><body>重複した <code>String</code> によって無駄にされている合計メモリーを計算し、それらの参照元を特定しようとします。</body></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_DupStr_Name",
+    "source": "Duplicated Strings",
+    "translation": "重複した String"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_HMH_Desc",
+    "source": "Scans all HashMap instances and prints statistics of their usage",
+    "translation": "すべての HashMap インスタンスをスキャンし、使用状況の統計を出力します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_HMH_LongDesc",
+    "source": "<html><body>Computes memory used by <code>HashMap</code> structures and <code>String</code>s referenced from the <code>HashMap</code>s.</body></html>",
+    "translation": "<html><body><code>HashMap</code> 構造と、<code>HashMap</code> から参照される <code>String</code> によって使用されているメモリーを計算します。</body></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_HMH_Name",
+    "source": "HashMap histograms",
+    "translation": "HashMap ヒストグラム"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_OverStr_Desc",
+    "source": "Covers long living results of String.substring(), computes amount of wasted memory",
+    "translation": "String.substring() の長期間保持される結果を対象とし、無駄にされているメモリー量を計算します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_OverStr_LongDesc",
+    "source": "<html><body>Computes overhead of <code>String</code>s that have their backing <code>char[]</code> larger than necessary (for example result of <code>String.substring()</code>).</body></html>",
+    "translation": "<html><body>背後の <code>char[]</code> が必要以上に大きい <code>String</code> (たとえば <code>String.substring()</code> の結果) のオーバーヘッドを計算します。</body></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_OverStr_Name",
+    "source": "Overallocated Strings",
+    "translation": "過剰に割り当てられた String"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_RSBC_Desc",
+    "source": "Prints histogram of retained set held by every class",
+    "translation": "各クラスが保持する保持セットのヒストグラムを出力します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_RSBC_LongDesc",
+    "source": "<html><body><b>Warning!</b><br><br>This rule takes a long time to compute and can use a big amout of memory on large heaps!</body></html>",
+    "translation": "<html><body><b>警告!</b><br><br>このルールは計算に時間がかかり、大きなヒープでは大量のメモリーを使用する可能性があります!</body></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_RSBC_Name",
+    "source": "Retained sets by class histograms",
+    "translation": "クラス別保持セットのヒストグラム"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_RSBI_Desc",
+    "source": "Prints histogram of retained set held by instances of class",
+    "translation": "クラスのインスタンスが保持する保持セットのヒストグラムを出力します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_RSBI_LongDesc",
+    "source": "<html><body>Computes retained set for each instance of given class.</body></html>",
+    "translation": "<html><body>指定したクラスの各インスタンスの保持セットを計算します。</body></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_RSBI_Name",
+    "source": "Histograms of retained sets",
+    "translation": "保持セットのヒストグラム"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_TMB_Desc",
+    "source": "Checks instances of Boolean other than Boolean.TRUE and Boolean.FALSE",
+    "translation": "Boolean.TRUE と Boolean.FALSE 以外の Boolean インスタンスをチェックします"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_TMB_LongDesc",
+    "source": "<html><body>Checks if there are more than two instances of <code>Boolean</code> on the heap (only <code>Boolean.TRUE</code> and <code>Boolean.FALSE</code> are necessary).</body></html>",
+    "translation": "<html><body>ヒープ上に 2 つを超える <code>Boolean</code> インスタンスが存在するかどうかをチェックします (<code>Boolean.TRUE</code> と <code>Boolean.FALSE</code> のみが必要です)。</body></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_TMB_Name",
+    "source": "Too many Booleans",
+    "translation": "Boolean が多すぎます"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_WWHM_Desc",
+    "source": "WeakHashMap with values strong referencing the keys",
+    "translation": "値がキーを強参照している WeakHashMap"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_WWHM_LongDesc",
+    "source": "<html><body>Identifies improperly used <code>WeakHashMap</code>s where a value strongly references its key.</body></html>",
+    "translation": "<html><body>値がキーを強参照している、不適切に使用された <code>WeakHashMap</code> を特定します。</body></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_WWHM_Name",
+    "source": "Leaking WeakHashMap",
+    "translation": "リークしている WeakHashMap"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalker/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "プロファイリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalker/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Java Profiler (HeapWalker)",
+    "translation": "Java プロファイラ (HeapWalker)"
+  }
+]

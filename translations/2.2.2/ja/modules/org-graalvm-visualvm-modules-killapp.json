@@ -1,0 +1,38 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/killapp/Bundle.properties",
+    "key": "CTL_KillAction",
+    "source": "Kill Application",
+    "translation": "アプリケーションの強制終了"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/killapp/Bundle.properties",
+    "key": "MSG_Kill",
+    "source": "Killing application with PID {0}",
+    "translation": "PID {0} のアプリケーションを強制終了しています"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/killapp/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "ツール"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/killapp/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This simple module adds ability to quicky kill locally running Java application.",
+    "translation": "このシンプルなモジュールは、ローカルで実行中の Java アプリケーションをすばやく強制終了する機能を追加します。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/killapp/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Kill Application",
+    "translation": "VisualVM - アプリケーションの強制終了"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/killapp/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Kill Application",
+    "translation": "アプリケーションの強制終了"
+  }
+]

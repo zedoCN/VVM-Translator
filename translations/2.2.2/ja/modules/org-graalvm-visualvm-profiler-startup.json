@@ -1,0 +1,212 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "BTN_Clipboard",
+    "source": "Copy to clipboard",
+    "translation": "クリップボードにコピー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "BTN_Profile",
+    "source": "Profile",
+    "translation": "プロファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "CAP_Clipboard",
+    "source": "Copy to Clipboard",
+    "translation": "クリップボードにコピー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "CAP_InvalidSettings",
+    "source": "Invalid Profiler Settings",
+    "translation": "無効なプロファイラ設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "CAP_OnlineHelp",
+    "source": "Online Help",
+    "translation": "オンラインヘルプ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "CAP_ProfileStartup",
+    "source": "Profile Startup",
+    "translation": "起動のプロファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "DESC_ProfileStartup",
+    "source": "Start new process and profile its startup",
+    "translation": "新しいプロセスを開始し、その起動をプロファイルします"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "HINT_ConfigureApp",
+    "source": "Configure the application to run using {0} {1} and add the following parameter to its JVM arguments:",
+    "translation": "{0} {1} を使用して実行するようにアプリケーションを構成し、次のパラメータをその JVM 引数に追加してください:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "HINT_ProfileStartup",
+    "source": "Profile manually started local application from its startup. Follow these steps to start the profiling session.",
+    "translation": "手動で起動したローカルアプリケーションをその起動時からプロファイルします。プロファイリングセッションを開始するには、次の手順に従ってください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "HINT_StartApp",
+    "source": "Click the Profile button to submit this dialog and then start the application as {0}.",
+    "translation": "プロファイルボタンをクリックしてこのダイアログを確定し、アプリケーションを {0} として起動します。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "LBL_Architecture",
+    "source": "Architecture:",
+    "translation": "アーキテクチャ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "LBL_CPU",
+    "source": "CPU",
+    "translation": "CPU"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "LBL_Continue",
+    "source": "Continue >>>",
+    "translation": "続行 >>>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "LBL_JDBC",
+    "source": "JDBC",
+    "translation": "JDBC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "LBL_Memory",
+    "source": "Memory",
+    "translation": "メモリー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "LBL_OnlineHelp",
+    "source": "Online help",
+    "translation": "オンラインヘルプ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "LBL_Platform",
+    "source": "Platform:",
+    "translation": "プラットフォーム:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "LBL_Port",
+    "source": "Port:",
+    "translation": "ポート:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "LBL_Profile",
+    "source": "Profile:",
+    "translation": "プロファイル:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "MSG_AnotherSessionRunning",
+    "source": "<html><b>Another profiling session in progress.</b><br><br>Please finish profiling of {0}<br>before starting a new profiling session.</html>",
+    "translation": "<html><b>別のプロファイリングセッションを実行中です。</b><br><br>新しいセッションを開始する前に、{0} の<br>プロファイリングを終了してください。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "MSG_Clipboard",
+    "source": "Profiler parameter copied to clipboard",
+    "translation": "プロファイラパラメータをクリップボードにコピーしました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "MSG_InvalidCPUSettings",
+    "source": "Provided CPU settings are invalid.",
+    "translation": "指定された CPU 設定は無効です。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "MSG_InvalidMemorySettings",
+    "source": "Provided memory settings are invalid.",
+    "translation": "指定されたメモリー設定は無効です。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "MSG_OnlineHelp",
+    "source": "Please open the following address in your browser:",
+    "translation": "ブラウザで次のアドレスを開いてください:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "NAME_ProfileStartup",
+    "source": "Prof&ile Startup",
+    "translation": "起動のプロファイル(&I)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "プロファイリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Startup Profiler plugin enables instrumented profiling of local applications from their startup. Java 5+ applications started by the user running VisualVM are supported. See the <a href=\"https://visualvm.github.io/startupprofiler.html\">online documentation</a> for more.",
+    "translation": "起動プロファイラプラグインを使用すると、ローカルアプリケーションの起動時からのインストゥルメンテーションによるプロファイリングが可能になります。VisualVM を実行しているユーザーが起動した Java 5 以降のアプリケーションがサポートされます。詳細については、<a href=\"https://visualvm.github.io/startupprofiler.html\">オンラインドキュメント</a>を参照してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Startup Profiler",
+    "translation": "起動プロファイラ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Startup Profiler",
+    "translation": "起動プロファイラ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "STEP_1",
+    "source": "1. Specify application configuration:",
+    "translation": "1. アプリケーション構成を指定:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "STEP_2",
+    "source": "2. Define profiler settings:",
+    "translation": "2. プロファイラ設定を定義:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "STEP_3",
+    "source": "3. Setup profiled application:",
+    "translation": "3. プロファイリング対象のアプリケーションを設定:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "STR_CurrentUser",
+    "source": "the current user",
+    "translation": "現在のユーザー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "STR_User",
+    "source": "user {0}",
+    "translation": "ユーザー {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "Toolbars/StartupProfiler",
+    "source": "S&tartup Profiler",
+    "translation": "スタートアッププロファイラ(&T)"
+  }
+]

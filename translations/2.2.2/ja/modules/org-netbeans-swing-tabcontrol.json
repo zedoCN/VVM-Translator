@@ -1,0 +1,110 @@
+[
+  {
+    "bundle": "org/netbeans/swing/tabcontrol/Bundle.properties",
+    "key": "ACSD_TabbedContainer",
+    "source": "Tab control to switch between tabs.",
+    "translation": "タブを切り替えるタブコントロール。"
+  },
+  {
+    "bundle": "org/netbeans/swing/tabcontrol/Bundle.properties",
+    "key": "ACS_TabbedContainer",
+    "source": "Tab Control",
+    "translation": "タブコントロール"
+  },
+  {
+    "bundle": "org/netbeans/swing/tabcontrol/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Libraries",
+    "translation": "ライブラリ"
+  },
+  {
+    "bundle": "org/netbeans/swing/tabcontrol/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "The NetBeans windowing system's tab control bean library",
+    "translation": "NetBeansウィンドウシステムのタブコントロールBeanライブラリ"
+  },
+  {
+    "bundle": "org/netbeans/swing/tabcontrol/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Tab Control",
+    "translation": "タブコントロール"
+  },
+  {
+    "bundle": "org/netbeans/swing/tabcontrol/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "The tab control used by the window system",
+    "translation": "ウィンドウシステムで使用されるタブコントロール"
+  },
+  {
+    "bundle": "org/netbeans/swing/tabcontrol/Bundle.properties",
+    "key": "TT_TabDisplayer_Close",
+    "source": "<html>Shift + click to close all documents<br>Alt + click to close other documents",
+    "translation": "<html>Shift + クリックですべてのドキュメントを閉じる<br>Alt + クリックで他のドキュメントを閉じる"
+  },
+  {
+    "bundle": "org/netbeans/swing/tabcontrol/plaf/Bundle.properties",
+    "key": "Tip_Close_Window",
+    "source": "Close Window",
+    "translation": "ウィンドウを閉じる"
+  },
+  {
+    "bundle": "org/netbeans/swing/tabcontrol/plaf/Bundle.properties",
+    "key": "Tip_Close_Window_Group",
+    "source": "Close Window Group",
+    "translation": "ウィンドウグループを閉じる"
+  },
+  {
+    "bundle": "org/netbeans/swing/tabcontrol/plaf/Bundle.properties",
+    "key": "Tip_Maximize_Window",
+    "source": "Maximize Window",
+    "translation": "ウィンドウを最大化"
+  },
+  {
+    "bundle": "org/netbeans/swing/tabcontrol/plaf/Bundle.properties",
+    "key": "Tip_Minimize_Window",
+    "source": "Minimize Window",
+    "translation": "ウィンドウを最小化"
+  },
+  {
+    "bundle": "org/netbeans/swing/tabcontrol/plaf/Bundle.properties",
+    "key": "Tip_Minimize_Window_Group",
+    "source": "Minimize Window Group",
+    "translation": "ウィンドウグループを最小化"
+  },
+  {
+    "bundle": "org/netbeans/swing/tabcontrol/plaf/Bundle.properties",
+    "key": "Tip_Pin",
+    "source": "Dock",
+    "translation": "ドック"
+  },
+  {
+    "bundle": "org/netbeans/swing/tabcontrol/plaf/Bundle.properties",
+    "key": "Tip_Restore_Window",
+    "source": "Restore Window",
+    "translation": "ウィンドウを元に戻す"
+  },
+  {
+    "bundle": "org/netbeans/swing/tabcontrol/plaf/Bundle.properties",
+    "key": "Tip_Restore_Window_Group",
+    "source": "Restore Window Group",
+    "translation": "ウィンドウグループを元に戻す"
+  },
+  {
+    "bundle": "org/netbeans/swing/tabcontrol/plaf/Bundle.properties",
+    "key": "Tip_Scroll_Documents_Left",
+    "source": "Scroll Documents Left",
+    "translation": "ドキュメントを左にスクロール"
+  },
+  {
+    "bundle": "org/netbeans/swing/tabcontrol/plaf/Bundle.properties",
+    "key": "Tip_Scroll_Documents_Right",
+    "source": "Scroll Documents Right",
+    "translation": "ドキュメントを右にスクロール"
+  },
+  {
+    "bundle": "org/netbeans/swing/tabcontrol/plaf/Bundle.properties",
+    "key": "Tip_Show_Opened_Documents_List",
+    "source": "Show Opened Documents List",
+    "translation": "開いているドキュメントの一覧を表示"
+  }
+]

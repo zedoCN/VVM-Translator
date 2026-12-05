@@ -1,0 +1,902 @@
+[
+  {
+    "bundle": "org/netbeans/modules/openide/loaders/Bundle.properties",
+    "key": "ASK_OnClosing",
+    "source": "ask",
+    "translation": "fragen"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/loaders/Bundle.properties",
+    "key": "ASK_OnSaving",
+    "source": "ask",
+    "translation": "fragen"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/loaders/Bundle.properties",
+    "key": "MSG_FileReadOnlyChanging",
+    "source": "File {0} was changed to read-only!",
+    "translation": "Datei {0} wurde in schreibgeschützt geändert!"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/loaders/Bundle.properties",
+    "key": "MSG_FileReadOnlyClosing",
+    "source": "File {0} was changed to read-only! All changes will be discarded.",
+    "translation": "Datei {0} wurde in schreibgeschützt geändert! Alle Änderungen werden verworfen."
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/loaders/Bundle.properties",
+    "key": "MSG_FileReadOnlySaving",
+    "source": "File {0} was changed to read-only! Can not save it.",
+    "translation": "Datei {0} wurde in schreibgeschützt geändert! Sie kann nicht gespeichert werden."
+  },
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This module binds the Datasystems API with Scripting API. As a result it is possible to use any scripting and templating language to generate templates.",
+    "translation": "Dieses Modul verbindet die Datasystems-API mit der Scripting-API. Dadurch ist es möglich, beliebige Skript- und Vorlagensprachen zum Generieren von Vorlagen zu verwenden."
+  },
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Advanced Templating",
+    "translation": "Erweiterte Vorlagen"
+  },
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Advanced Templating not only for Datasystems",
+    "translation": "Erweiterte Vorlagen nicht nur für Datasystems"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "ACT_FileSystemAction",
+    "source": "Filesystem Action",
+    "translation": "Dateisystemaktion"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_EmptyMenu",
+    "source": "Empty",
+    "translation": "Leer"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_NewFolder",
+    "source": "Folder",
+    "translation": "Ordner"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_NewFolderName",
+    "source": "&Name:",
+    "translation": "&Name:"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_NewFolderTitle",
+    "source": "Create New Folder",
+    "translation": "Neuen Ordner erstellen"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_NewFolderValue",
+    "source": "NewFolder",
+    "translation": "NeuerOrdner"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_NewObjectName",
+    "source": "&Name:",
+    "translation": "&Name:"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_ObjectOpen",
+    "source": "Opening {0} ...",
+    "translation": "{0} wird geöffnet..."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_SaveAsAction",
+    "source": "Sa&ve As...",
+    "translation": "Speichern unter(&V)..."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_SaveAsTemplate",
+    "source": "&Select the category in which the new template will appear:",
+    "translation": "Wählen &Sie die Kategorie aus, in der die neue Vorlage angezeigt werden soll:"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_SaveAsTemplate_TemplatesRoot",
+    "source": "Templates",
+    "translation": "Vorlagen"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_SettingsFile",
+    "source": "Settings Files",
+    "translation": "Einstellungsdateien"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_Source",
+    "source": "Source",
+    "translation": "Quelle"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_TemplateTitle",
+    "source": "New Wizard",
+    "translation": "Neuer Assistent"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_TemplateTitle2",
+    "source": "New Wizard - {0}",
+    "translation": "Neuer Assistent - {0}"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "ERROR_extension",
+    "source": "Cannot change extension. File is modified.",
+    "translation": "Erweiterung kann nicht geändert werden. Die Datei wurde geändert."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "ERR_NoFilesystem",
+    "source": "No enabled filesystem. Make sure that you have at least one filesystem that is not read-only and is not hidden.",
+    "translation": "Kein aktiviertes Dateisystem. Stellen Sie sicher, dass mindestens ein Dateisystem vorhanden ist, das weder schreibgeschützt noch ausgeblendet ist."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_CannotCopySubfolder",
+    "source": "Cannot copy {0}: The destination folder is a subfolder of the source folder.",
+    "translation": "Kann {0} nicht kopieren: Der Zielordner ist ein Unterordner des Quellordners."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_CannotCopyTheSame",
+    "source": "Cannot copy {0}: The destination folder is the same as the source folder.",
+    "translation": "Kann {0} nicht kopieren: Der Zielordner entspricht dem Quellordner."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_CannotDelete2",
+    "source": "Cannot delete file {0}.",
+    "translation": "Datei {0} kann nicht gelöscht werden."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_CannotSaveBean",
+    "source": "There are problems with saving the {0} bean.",
+    "translation": "Beim Speichern des Beans {0} sind Probleme aufgetreten."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_FIND_4_INVALID",
+    "source": "The file {0} seems no longer valid!",
+    "translation": "Die Datei {0} scheint nicht mehr gültig zu sein!"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_NO_LONGER_VALID",
+    "source": "Copied file {0} is no longer valid!",
+    "translation": "Die kopierte Datei {0} ist nicht mehr gültig!"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_ReorderFailed",
+    "source": "Cannot save new ordering.",
+    "translation": "Neue Sortierreihenfolge kann nicht gespeichert werden."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_SharedAccess",
+    "source": "Shared access",
+    "translation": "Gemeinsamer Zugriff"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_TemplateFailed",
+    "source": "Creation of the object from template failed.",
+    "translation": "Erstellung des Objekts aus der Vorlage fehlgeschlagen."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_WrongName",
+    "source": "Cannot create folder; {0} is not a valid name.",
+    "translation": "Ordner kann nicht erstellt werden; {0} ist kein gültiger Name."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_folder_delete_failed",
+    "source": "Could not remove source folder while moving.",
+    "translation": "Quellordner konnte beim Verschieben nicht entfernt werden."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_missing_actions_in_loader",
+    "source": "The popup menu for objects of type {0} could not be restored; using default settings.",
+    "translation": "Das Popup-Menü für Objekte des Typs {0} konnte nicht wiederhergestellt werden; Standardeinstellungen werden verwendet."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_CannotCopyDo",
+    "source": "Warning: Object {0} cannot be copied.",
+    "translation": "Warnung: Objekt {0} kann nicht kopiert werden."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_CannotMoveDo",
+    "source": "Warning: Object {0} cannot be moved.",
+    "translation": "Warnung: Objekt {0} kann nicht verschoben werden."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_DefaultNewObject",
+    "source": "<default>",
+    "translation": "<Standard>"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_DefaultNewObjectName",
+    "source": "<default name>",
+    "translation": "<Standardname>"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_TemplateDefaultRootFolderName",
+    "source": "<top folder> [{0}]",
+    "translation": "<oberster Ordner> [{0}]"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_brokenShadowName",
+    "source": "{0} (Broken Link)",
+    "translation": "{0} (Fehlerhafter Link)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_shadowHint",
+    "source": "Link to {3}",
+    "translation": "Link zu {3}"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_DefaultDataObject",
+    "source": "Unrecognized File",
+    "translation": "Unbekannte Datei"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_SaveAll",
+    "source": "Save all files (if the Compile on Save feature is on, this will also compile/build your files)",
+    "translation": "Alle Dateien speichern (wenn die Funktion 'Beim Speichern kompilieren' aktiviert ist, werden Ihre Dateien auch kompiliert/gebaut)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_ShadowOriginalFileSystem",
+    "source": "Name of the filesystem of the original object.",
+    "translation": "Name des Dateisystems des Originalobjekts."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_ShadowOriginalName",
+    "source": "Name of the object this link refers to.",
+    "translation": "Name des Objekts, auf das dieser Link verweist."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_brokenShadowFileSystem",
+    "source": "Broken Link Filesystem",
+    "translation": "Dateisystem für fehlerhafte Links"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_brokenShadowOriginalName",
+    "source": "Broken Link",
+    "translation": "Fehlerhafter Link"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_extension",
+    "source": "Primary file extension.",
+    "translation": "Primäre Dateierweiterung."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_files",
+    "source": "A list of files represented by this object.",
+    "translation": "Eine Liste der Dateien, die durch dieses Objekt dargestellt werden."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_instance_class",
+    "source": "Java class name of the object being represented.",
+    "translation": "Java-Klassenname des dargestellten Objekts."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_lastModified",
+    "source": "When this file was last modified. (Only applies to the first file listed in All Files.)",
+    "translation": "Zeitpunkt der letzten Änderung dieser Datei. (Gilt nur für die erste in 'Alle Dateien' aufgeführte Datei.)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_name",
+    "source": "Name of this object.",
+    "translation": "Name dieses Objekts."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_size",
+    "source": "Length of this file in bytes. (Only applies to the first file listed in All Files.)",
+    "translation": "Länge dieser Datei in Bytes. (Gilt nur für die erste in 'Alle Dateien' aufgeführte Datei.)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_sort",
+    "source": "Determines how objects in the package should be sorted.",
+    "translation": "Bestimmt, wie Objekte im Paket sortiert werden sollen."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_sorting",
+    "source": "Sorting and ordering settings.",
+    "translation": "Sortier- und Anordnungseinstellungen."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_template",
+    "source": "If True, this object is a template (can make instances of itself).",
+    "translation": "Wenn True, ist dieses Objekt eine Vorlage (kann Instanzen von sich selbst erzeugen)."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "Instantiate",
+    "source": "Instantiate",
+    "translation": "Instanziieren"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_EditorName",
+    "source": "{0,choice,0#{1} [r/o]|1#{1} *|2#{1} [r/o] *|3#{1}}",
+    "translation": "{0,choice,0#{1} [r/o]|1#{1} *|2#{1} [r/o] *|3#{1}}"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_NewObjectPanelName",
+    "source": "New Object Name",
+    "translation": "Neuer Objektname"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_Refresh",
+    "source": "Refresh Folder",
+    "translation": "Ordner aktualisieren"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_SelectTemplateBorder",
+    "source": "&Select a Template:",
+    "translation": "Vorlage au&swählen:"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_TargetLocationDescription",
+    "source": "Please select a folder for the newly created object or enter the folder name below:",
+    "translation": "Bitte wählen Sie einen Ordner für das neu erstellte Objekt aus oder geben Sie den Ordnernamen unten ein:"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_TargetLocationPanelName",
+    "source": "Target Location",
+    "translation": "Zielspeicherort"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_TemplateChooserPanelName",
+    "source": "Choose Template",
+    "translation": "Vorlage auswählen"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_TemplateDescriptionBorder",
+    "source": "&Template Description:",
+    "translation": "Vorlagenbeschreibung(&T):"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_BrokenSettings",
+    "source": "<Unrecognized setting>",
+    "translation": "<Unbekannte Einstellung>"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_Copying",
+    "source": "Copying {0}",
+    "translation": "{0} wird kopiert"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_DOcopy",
+    "source": "Data Object Copy Flavor",
+    "translation": "Datenobjekt-Copy-Flavor"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_DOcut",
+    "source": "Data Object Cut Flavor",
+    "translation": "Datenobjekt-Cut-Flavor"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_Deleting",
+    "source": "Deleting {0}",
+    "translation": "{0} wird gelöscht"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_Moving",
+    "source": "Moving {0}",
+    "translation": "{0} wird verschoben"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_PasteToParent",
+    "source": " (to parent)",
+    "translation": " (zum übergeordneten Element)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_SaveAsTitle",
+    "source": "Save As",
+    "translation": "Speichern unter"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_default_loader_display_name",
+    "source": "Unrecognized Objects",
+    "translation": "Unbekannte Objekte"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_folder_loader_display_name",
+    "source": "Folders",
+    "translation": "Ordner"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_instance_loader_display_name",
+    "source": "Action Instances",
+    "translation": "Aktionsinstanzen"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_loader_display_name",
+    "source": "Loader",
+    "translation": "Loader"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_separator_instance",
+    "source": "(separator)",
+    "translation": "(Trennzeichen)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_settingsNodeName",
+    "source": "Settings",
+    "translation": "Einstellungen"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_shadow_loader_display_name",
+    "source": "Links",
+    "translation": "Links"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_BinaryFileQuestion",
+    "source": "This file appears to contain binary data. Are you sure you want to open it in the text editor?",
+    "translation": "Diese Datei scheint Binärdaten zu enthalten. Sind Sie sicher, dass Sie sie im Texteditor öffnen möchten?"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_BinaryFileWarning",
+    "source": "Binary File Detected",
+    "translation": "Binärdatei erkannt"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_CannotCreateTargetFolder",
+    "source": "Cannot create the target folder.",
+    "translation": "Der Zielordner kann nicht erstellt werden."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_EncodingProblem",
+    "source": "The file {1} cannot be safely opened with encoding {0}. Do you want to continue opening it?",
+    "translation": "Die Datei {1} kann nicht sicher mit der Kodierung {0} geöffnet werden. Möchten Sie sie trotzdem öffnen?"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_FMT_FileExists",
+    "source": "File {0} already exists in folder {1}.",
+    "translation": "Datei {0} existiert bereits im Ordner {1}."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_FMT_FolderExists",
+    "source": "Folder {0} already exists in folder {1}.",
+    "translation": "Ordner {0} existiert bereits im Ordner {1}."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_InitDescription",
+    "source": "Initializing description...",
+    "translation": "Beschreibung wird initialisiert..."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_MarkModified",
+    "source": "Locking {0}",
+    "translation": "{0} wird gesperrt"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_MarkModifiedCancel",
+    "source": "Locking of {0} has been cancelled",
+    "translation": "Das Sperren von {0} wurde abgebrochen"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_NoDescription",
+    "source": "No description",
+    "translation": "Keine Beschreibung"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_NotValidName",
+    "source": "Cannot give {0} an empty name.",
+    "translation": "{0} kann kein leerer Name gegeben werden."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_ObjectIsTooBig",
+    "source": "The file {1} seems to be too large ({2,choice,0#{2}b|1024#{3} Kb|1100000#{4} Mb|1100000000#{5} Gb}) to safely open. \nOpening the file could cause OutOfMemoryError, which would make the IDE unusable. Do you really want to open it?",
+    "translation": "Die Datei {1} scheint zu groß zu sein ({2,choice,0#{2}b|1024#{3} Kb|1100000#{4} Mb|1100000000#{5} Gb}), um sie sicher zu öffnen. \nDas Öffnen der Datei könnte einen OutOfMemoryError verursachen, wodurch die IDE unbrauchbar würde. Möchten Sie sie wirklich öffnen?"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_SaveAsFailed",
+    "source": "There were some problems while saving {0}\nCause: {1}",
+    "translation": "Beim Speichern von {0} sind Probleme aufgetreten\nUrsache: {1}"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_SaveAs_OverwriteQuestion",
+    "source": "Are you sure you want to overwrite {0}?",
+    "translation": "Sind Sie sicher, dass Sie {0} überschreiben möchten?"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_SaveAs_OverwriteQuestion_Title",
+    "source": "Save As",
+    "translation": "Speichern unter"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_SaveAs_SameFileSelected",
+    "source": "Please, select a different file name.",
+    "translation": "Bitte wählen Sie einen anderen Dateinamen."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_SaveAs_SameFileSelected_Title",
+    "source": "Save As",
+    "translation": "Speichern unter"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_SaveFile",
+    "source": "File {0} is modified. Save it ?",
+    "translation": "Die Datei {0} wurde geändert. Speichern?"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_file_already_exist",
+    "source": "The file {0} already exists.",
+    "translation": "Die Datei {0} existiert bereits."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_fs_is_readonly",
+    "source": "The target filesystem is read-only.",
+    "translation": "Das Zieldateisystem ist schreibgeschützt."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_fs_or_folder_does_not_exist",
+    "source": "The target filesystem or folder does not exist.",
+    "translation": "Das Zieldateisystem oder der Zielordner existiert nicht."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_renameError",
+    "source": "This object cannot be renamed from {0} to {1}.",
+    "translation": "Dieses Objekt kann nicht von {0} nach {1} umbenannt werden."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "NewTemplate",
+    "source": "&New",
+    "translation": "&Neu"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "NewTemplateAction",
+    "source": "All Templates...",
+    "translation": "Alle Vorlagen..."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "The Datasystems API is a layer atop the Filesystems API which recognizes and groups data objects and gives them particular semantics. Once a part of the general Open APIs, it is now split into an independent module.",
+    "translation": "Die Datasystems-API ist eine Ebene über der Filesystems-API, die Datenobjekte erkennt und gruppiert und ihnen bestimmte Semantik verleiht. Sie war einst Teil der allgemeinen Open-APIs und ist nun in ein unabhängiges Modul aufgeteilt."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Datasystems API",
+    "translation": "Datasystems-API"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "NetBeans Open API for manipulating data objects.",
+    "translation": "NetBeans Open API zur Bearbeitung von Datenobjekten."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_ShadowOriginalFileSystem",
+    "source": "Original Filesystem Name",
+    "translation": "Name des ursprünglichen Dateisystems"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_ShadowOriginalName",
+    "source": "Original Name",
+    "translation": "Ursprünglicher Name"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_XmlError",
+    "source": "Error (recoverable)",
+    "translation": "Fehler (behebbar)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_XmlFatalError",
+    "source": "Fatal Error",
+    "translation": "Schwerwiegender Fehler"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_XmlLoader_Name",
+    "source": "XML Configuration Files",
+    "translation": "XML-Konfigurationsdateien"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_XmlWarning",
+    "source": "Warning",
+    "translation": "Warnung"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_brokenShadowFileSystem",
+    "source": "Broken Link Filesystem",
+    "translation": "Dateisystem für defekte Verknüpfungen"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_brokenShadowOriginalName",
+    "source": "Broken Link",
+    "translation": "Defekte Verknüpfung"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_extension",
+    "source": "Extension",
+    "translation": "Erweiterung"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_files",
+    "source": "All Files",
+    "translation": "Alle Dateien"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_instance_class",
+    "source": "Class Name",
+    "translation": "Klassenname"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_lastModified",
+    "source": "Modification Time",
+    "translation": "Änderungszeit"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_name",
+    "source": "Name",
+    "translation": "Name"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_size",
+    "source": "File Size",
+    "translation": "Dateigröße"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_sort",
+    "source": "Sort Mode",
+    "translation": "Sortiermodus"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_sorting",
+    "source": "Sorting",
+    "translation": "Sortierung"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_template",
+    "source": "Template",
+    "translation": "Vorlage"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PT_copy",
+    "source": "&Copy",
+    "translation": "Kopieren(&C)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PT_instance",
+    "source": "&Default instance",
+    "translation": "Stan&dardinstanz"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PT_instantiate",
+    "source": "&Instantiate",
+    "translation": "&Instanziieren"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PT_move",
+    "source": "&Move",
+    "translation": "Verschieben(&M)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PT_serialize",
+    "source": "&Serialize",
+    "translation": "&Serialisieren"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PT_shadow",
+    "source": "Create &Link",
+    "translation": "Verknüpfung erste&llen"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "SaveAll",
+    "source": "Save &All",
+    "translation": "&Alle speichern"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "SaveAsTemplate",
+    "source": "Save As Template...",
+    "translation": "Als Vorlage speichern..."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "SerializeBean_Text",
+    "source": "&Name of file to serialize the instance to",
+    "translation": "&Name der Datei, in die die Instanz serialisiert werden soll"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "SerializeBean_Title",
+    "source": "Instance Serialization",
+    "translation": "Instanzserialisierung"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "TIP_editor_modified",
+    "source": " (modified)",
+    "translation": " (geändert)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "TIP_editor_ro",
+    "source": " (read-only)",
+    "translation": " (schreibgeschützt)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "Title_SaveAsTemplate",
+    "source": "Save As Template",
+    "translation": "Als Vorlage speichern"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_class",
+    "source": "By Class",
+    "translation": "Nach Klasse"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_extensions",
+    "source": "By Extension",
+    "translation": "Nach Erweiterung"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_folder_names",
+    "source": "By Name (Packages First)",
+    "translation": "Nach Name (Pakete zuerst)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_last_modified",
+    "source": "By Modification Time",
+    "translation": "Nach Änderungszeit"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_names",
+    "source": "By Name",
+    "translation": "Nach Name"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_natural",
+    "source": "Naturally By Name",
+    "translation": "Natürlich nach Name"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_none",
+    "source": "Unsorted",
+    "translation": "Unsortiert"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_size",
+    "source": "By File Size",
+    "translation": "Nach Dateigröße"
+  }
+]

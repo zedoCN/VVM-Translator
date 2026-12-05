@@ -1,0 +1,494 @@
+[
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "CTL_About_Detail",
+    "source": "Detail",
+    "translation": "Details"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "CTL_About_Title",
+    "source": "About",
+    "translation": "Info"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "CTL_CannotCreateSysDir_text",
+    "source": "Cannot create system directory in {0}.",
+    "translation": "Systemverzeichnis kann nicht in {0} erstellt werden."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "CTL_CannotCreate_text",
+    "source": "Cannot create system directory in {0}. A file with the same name already exists.",
+    "translation": "Systemverzeichnis kann nicht in {0} erstellt werden. Eine Datei mit demselben Namen existiert bereits."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "CTL_Cannot_mount_system_fs",
+    "source": "Cannot add System filesystem, exiting...",
+    "translation": "System-Dateisystem kann nicht hinzugefügt werden, Beenden..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "CTL_Netbeanshome1",
+    "source": "netbeans.home does not point to a directory.",
+    "translation": "netbeans.home verweist nicht auf ein Verzeichnis."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "CTL_Netbeanshome2",
+    "source": "netbeans.user points to a non-existent directory.",
+    "translation": "netbeans.user verweist auf ein nicht existierendes Verzeichnis."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "CTL_Netbeanshome3",
+    "source": "netbeans.user does not point to a directory.",
+    "translation": "netbeans.user verweist nicht auf ein Verzeichnis."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "CTL_Netbeanshome_notexists",
+    "source": "netbeans.home points to a non-existent directory.",
+    "translation": "netbeans.home verweist auf ein nicht existierendes Verzeichnis."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "ERR_BadFontSize",
+    "source": "Bad format of the font size, using default font size...",
+    "translation": "Ungültiges Format der Schriftgröße, Standard-Schriftgröße wird verwendet..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "ERR_BrandingNeedsArgument",
+    "source": "Option --branding requires one argument",
+    "translation": "Option --branding erfordert ein Argument"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "ERR_FontSizeExpected",
+    "source": "Font size expected, using default font size...",
+    "translation": "Schriftgröße erwartet, Standard-Schriftgröße wird verwendet..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "ERR_LocaleExpected",
+    "source": "Locale specification expected after --locale switch",
+    "translation": "Gebietsschema-Angabe nach dem Schalter --locale erwartet"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "ERR_UIExpected",
+    "source": "UI class name expected, using default UI...",
+    "translation": "UI-Klassenname erwartet, Standard-UI wird verwendet..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "ERR_UINotFound",
+    "source": "UI class {0} not found, using default UI...",
+    "translation": "UI-Klasse {0} nicht gefunden, Standard-UI wird verwendet..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "ERR_UserDirExpected",
+    "source": "Directory expected after --userdir or --cachedir switch",
+    "translation": "Verzeichnis nach dem Schalter --userdir oder --cachedir erwartet"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "ERR_no_user_directory",
+    "source": "netbeans.user is not set.\nPlease check your NetBeans startup script.",
+    "translation": "netbeans.user ist nicht gesetzt.\nBitte überprüfen Sie Ihr NetBeans-Startskript."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "ERR_user_dir_is_inside_home",
+    "source": "Your user directory ({0}) cannot reside inside your NetBeans installation directory ({1}).",
+    "translation": "Ihr Benutzerverzeichnis ({0}) darf nicht innerhalb Ihres NetBeans-Installationsverzeichnisses ({1}) liegen."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "EXC_GraphicsStartFails1",
+    "source": "Error: {0}",
+    "translation": "Fehler: {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "EXC_GraphicsStartFails2",
+    "source": "See the {0} for details.",
+    "translation": "Details finden Sie unter {0}."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "EXC_MissingResourceException_class_name",
+    "source": "Missing resource from class: {0}",
+    "translation": "Fehlende Ressource aus Klasse: {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "EXC_MissingResourceException_key",
+    "source": "Key which was not found: {0}",
+    "translation": "Nicht gefundener Schlüssel: {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "EXC_nbres_cannot_connect",
+    "source": "Could not connect to URL {0}. No such resource was found.",
+    "translation": "Verbindung zu URL {0} nicht möglich. Eine solche Ressource wurde nicht gefunden."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "EXC_sax_parse",
+    "source": "Parse error in file {1} (PUBLIC {0})",
+    "translation": "Analysefehler in Datei {1} (PUBLIC {0})"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "EXC_sax_parse_col_line",
+    "source": "Parse error in file {1} line {3} column {2} (PUBLIC {0})",
+    "translation": "Analysefehler in Datei {1}, Zeile {3}, Spalte {2} (PUBLIC {0})"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "GTK_FONTSIZE_UNSUPPORTED",
+    "source": "--fontsize is not supported on GTK look and feel. Adjust your desktop font size instead.",
+    "translation": "--fontsize wird im GTK-Look-and-Feel nicht unterstützt. Passen Sie stattdessen Ihre Desktop-Schriftgröße an."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "LBL_no_impl_version",
+    "source": "[no version specified]",
+    "translation": "[keine Version angegeben]"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "LBL_splash_window_title",
+    "source": "Starting Apache NetBeans Platform",
+    "translation": "Apache NetBeans Platform wird gestartet"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_IDEInit",
+    "source": "Initializing...",
+    "translation": "Initialisierung..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_also_dep_modules",
+    "source": "{0,choice,1#Another module|1<{0} further modules} could not be installed due to the above problems.",
+    "translation": "{0,choice,1#Ein weiteres Modul|1<{0} weitere Module} konnten aufgrund der oben genannten Probleme nicht installiert werden."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_continue",
+    "source": "Disable Modules and Continue",
+    "translation": "Module deaktivieren und fortfahren"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_exit",
+    "source": "Exit",
+    "translation": "Beenden"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_failed_install_new",
+    "source": "Warning - could not install some modules:",
+    "translation": "Warnung - einige Module konnten nicht installiert werden:"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_failed_install_new_unexpected",
+    "source": "Warning - could not install module {0}",
+    "translation": "Warnung - Modul {0} konnte nicht installiert werden"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_finish_auto_restore",
+    "source": "Done loading modules.",
+    "translation": "Module geladen."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_finish_disable_modules",
+    "source": "Turning off modules...done.",
+    "translation": "Module werden deaktiviert...fertig."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_finish_enable_modules",
+    "source": "Turning on modules...done.",
+    "translation": "Module werden aktiviert...fertig."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_finish_load_boot_modules",
+    "source": "Loading core...done.",
+    "translation": "Kern wird geladen...fertig."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_finish_read",
+    "source": "Reading module storage...done.",
+    "translation": "Modulspeicher wird gelesen...fertig."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_info",
+    "source": "Information",
+    "translation": "Information"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_install",
+    "source": "Installing {0}",
+    "translation": "{0} wird installiert"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_load_layers",
+    "source": "Loading module services...",
+    "translation": "Moduldienste werden geladen..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_load_section",
+    "source": "Loading modules...",
+    "translation": "Module werden geladen..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_problem_class_not_loaded",
+    "source": "The package containing the class {0} was not loaded.",
+    "translation": "Das Paket, das die Klasse {0} enthält, wurde nicht geladen."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_problem_java_too_old",
+    "source": "The Java platform version {0} or higher was requested but only {1} is running.",
+    "translation": "Java-Plattformversion {0} oder höher wurde angefordert, aber nur {1} läuft."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_problem_other_disabled",
+    "source": "The module {0} would also need to be installed.",
+    "translation": "Das Modul {0} müsste ebenfalls installiert werden."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_problem_other_needed_not_found",
+    "source": "The module named {0} was needed and not found.",
+    "translation": "Das Modul mit dem Namen {0} wurde benötigt und nicht gefunden."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_problem_other_too_old",
+    "source": "The module {0} was requested in version >= {1} but only {2} was found.",
+    "translation": "Das Modul {0} wurde in Version >= {1} angefordert, aber nur {2} wurde gefunden."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_problem_other_wrong_version",
+    "source": "The module {0} was requested in implementation version \"{1}\" but only \"{2}\" was found.",
+    "translation": "Das Modul {0} wurde in Implementierungsversion \"{1}\" angefordert, aber nur \"{2}\" wurde gefunden."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_problem_package_not_loaded_or_old",
+    "source": "The package {0} was not loaded or was an outdated version.",
+    "translation": "Das Paket {0} wurde nicht geladen oder war eine veraltete Version."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_problem_require_disabled",
+    "source": "None of the modules providing the capability {0} could be installed.",
+    "translation": "Keines der Module, die die Fähigkeit {0} bereitstellen, konnte installiert werden."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_problem_require_not_found",
+    "source": "No module providing the capability {0} could be found.",
+    "translation": "Kein Modul, das die Fähigkeit {0} bereitstellt, konnte gefunden werden."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_restore",
+    "source": "Starting modules...",
+    "translation": "Module werden gestartet..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_start_auto_restore",
+    "source": "Loading modules...",
+    "translation": "Module werden geladen..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_start_disable_modules",
+    "source": "Turning off modules...",
+    "translation": "Module werden deaktiviert..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_start_enable_modules",
+    "source": "Turning on modules...",
+    "translation": "Module werden aktiviert..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_start_load_boot_modules",
+    "source": "Loading core...",
+    "translation": "Kern wird geladen..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_start_read",
+    "source": "Reading module storage...",
+    "translation": "Modulspeicher wird gelesen..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_startlevelinfo",
+    "source": ", startlevel={0}",
+    "translation": ", startlevel={0}"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_uninstall",
+    "source": "Stopping {0}",
+    "translation": "{0} wird beendet"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_update",
+    "source": "Starting a new version of {0}",
+    "translation": "Eine neue Version von {0} wird gestartet"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "MSG_warning",
+    "source": "Warning",
+    "translation": "Warnung"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This module provides the central additional functionality to Bootstrap to locate and enable the right modules.",
+    "translation": "Dieses Modul stellt dem Bootstrap die zentrale Zusatzfunktionalität zur Verfügung, um die richtigen Module zu finden und zu aktivieren."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Startup",
+    "translation": "Startup"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Loads and enables modules.",
+    "translation": "Lädt und aktiviert Module."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "SplashRunningTextFontType",
+    "source": "Dialog",
+    "translation": "Dialog"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_cant_delete_enabled_autoload",
+    "source": "The module {0} could not be deleted as it was an autoload or eager module and still in use.",
+    "translation": "Das Modul {0} konnte nicht gelöscht werden, da es ein Autoload- oder Eager-Modul war und noch verwendet wird."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_finish_deploy_test_module",
+    "source": "Finished deploying test module.",
+    "translation": "Testmodul wurde bereitgestellt."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_finish_disable_modules",
+    "source": "Turning off modules:",
+    "translation": "Module werden ausgeschaltet:"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_finish_enable_modules",
+    "source": "Turning on modules:",
+    "translation": "Module werden eingeschaltet:"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_install",
+    "source": "Installing new module: {0}",
+    "translation": "Neues Modul wird installiert: {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_misc_prop_mismatch",
+    "source": "An attempt was made to change the property {1} of the module {0} in the system/Modules folder.\nThe actual value is \"{3}\" but it was changed on disk to read \"{2}\".\nThis property cannot be changed while the IDE is running, so this attempt had no effect.",
+    "translation": "Es wurde versucht, die Eigenschaft {1} des Moduls {0} im Ordner system/Modules zu ändern.\nDer tatsächliche Wert ist \"{3}\", aber auf dem Datenträger wurde er in \"{2}\" geändert.\nDiese Eigenschaft kann nicht geändert werden, während die IDE läuft, daher hatte dieser Versuch keine Auswirkung."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_missing_jar_file",
+    "source": "Warning: the module {0} could not be found, ignoring...",
+    "translation": "Warnung: Das Modul {0} wurde nicht gefunden und wird ignoriert..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_patch",
+    "source": "Module patch or custom extension: {0}",
+    "translation": "Modul-Patch oder benutzerdefinierte Erweiterung: {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_start_deploy_test_module",
+    "source": "Deploying test module in {0} ...",
+    "translation": "Testmodul wird in {0} bereitgestellt ..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "TEXT_update",
+    "source": "Updating module: {0}",
+    "translation": "Modul wird aktualisiert: {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle.properties",
+    "key": "currentVersion",
+    "source": "Apache NetBeans Platform Dev (Build {0})",
+    "translation": "Apache NetBeans Platform Dev (Build {0})"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/impl/Bundle.properties",
+    "key": "MSG_end_load_cache",
+    "source": "Loading cached objects...done.",
+    "translation": "Zwischengespeicherte Objekte werden geladen...fertig."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/impl/Bundle.properties",
+    "key": "MSG_start_load_cache",
+    "source": "Loading cached objects...",
+    "translation": "Zwischengespeicherte Objekte werden geladen..."
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle_visualvm.properties",
+    "key": "LBL_splash_window_title",
+    "source": "Starting VisualVM",
+    "translation": "VisualVM wird gestartet"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/Bundle_visualvm.properties",
+    "key": "currentVersion",
+    "source": "VisualVM 2.2.2",
+    "translation": "VisualVM 2.2.2"
+  }
+]

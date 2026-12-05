@@ -1,0 +1,74 @@
+[
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "EXC_not_a_module",
+    "source": "{0} is not a valid NetBeans module.",
+    "translation": "{0} は有効な NetBeans モジュールではありません。"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "MSG_AlreadyRunning",
+    "source": "An instance of the program seems to be already running with your user directory.\nEither a previous session of the program did not exit correctly, or another instance\nof the program is running on a different computer and using the same user directory.\n\nIf another session of the program is running with the same user directory, please click\nCancel to prevent the corruption of the user directory. If you are sure that no other\ninstances of the program are running with your user directory, click OK to continue.",
+    "translation": "このユーザーディレクトリを使うインスタンスがすでに実行されているようです。\n前回のセッションが正常に終了していないか、\n別のコンピューターで同じユーザーディレクトリを使用しているインスタンスが実行されています。\n\n同じユーザーディレクトリを使用している別のセッションがある場合は、\nユーザーディレクトリの破損を防ぐために「キャンセル」をクリックしてください。\n別のインスタンスがこのディレクトリを使用していないことを確認したら、「OK」をクリックして続行します。"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "MSG_AlreadyRunningTitle",
+    "source": "Warning",
+    "translation": "警告"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "MSG_CannotWrite",
+    "source": "An instance of the program cannot access specified user directory.\nThis is a serious problem that may prevent the program to function properly.\nMake sure {0} is writable.\n\nClick OK to continue in spite of previous error.",
+    "translation": "プログラムのインスタンスが指定されたユーザーディレクトリにアクセスできません。\nこれはプログラムの正常な動作を妨げる可能性がある重大な問題です。\n{0} が書き込み可能であることを確認してください。\n\n前のエラーにもかかわらず続行するには「OK」をクリックしてください。"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "MSG_CannotWriteTitle",
+    "source": "Warning",
+    "translation": "警告"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "MSG_ENABLE_MISSING",
+    "source": "Cannot enable {0}",
+    "translation": "{0} を有効にできません"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "MSG_InstallJava7",
+    "source": "Cannot run on older versions of Java than Java 7 Standard Edition.\nPlease install Java 7 Standard Edition or newer or use --jdkhome\nswitch to point to its installation directory.",
+    "translation": "Java 7 Standard Edition より古いバージョンの Java では実行できません。\nJava 7 Standard Edition 以降をインストールするか、--jdkhome\nスイッチを使用してインストールディレクトリを指定してください。"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "MSG_NeedsJava7",
+    "source": "Java 7 Standard Edition or newer required",
+    "translation": "Java 7 Standard Edition 以降が必要です"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This module provides the initial infrastructure that loads all other parts of the application. It cannot be disabled.",
+    "translation": "このモジュールは、アプリケーションの他のすべての部分を読み込む初期インフラストラクチャを提供します。無効にすることはできません。"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Bootstrap",
+    "translation": "ブートストラップ"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "The core bootstrap of NetBeans-based applications.",
+    "translation": "NetBeans ベースのアプリケーションのコアブートストラップ。"
+  }
+]

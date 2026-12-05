@@ -1,0 +1,212 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Java Profiler (OQL)",
+    "translation": "Java プロファイラ (OQL)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/Bundle.properties",
+    "key": "Services/MIMEResolver/text-x-oql-mime-resolver.xml",
+    "source": "OQL query language",
+    "translation": "OQL クエリ言語"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/Bundle.properties",
+    "key": "text/x-oql",
+    "source": "OQL",
+    "translation": "OQL"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_EMPTY_SELECT",
+    "source": "query syntax error: 'select' expression can not be empty",
+    "translation": "クエリ構文エラー: 'select' 式を空にすることはできません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_EMPTY_WHERE",
+    "source": "query syntax error: 'where' clause cannot have empty expression",
+    "translation": "クエリ構文エラー: 'where' 句に空の式を含めることはできません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_EXPECTING_WHERE",
+    "source": "query syntax error: 'where' clause expected after 'from' clause",
+    "translation": "クエリ構文エラー: 'from' 句の後に 'where' 句が必要です"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_FROM_NO_CLASSNAME",
+    "source": "query syntax error: class name must follow 'from'",
+    "translation": "クエリ構文エラー: 'from' の後にクラス名が必要です"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_INSTANCEOF_NO_CLASSNAME",
+    "source": "no class name after 'instanceof'",
+    "translation": "'instanceof' の後にクラス名がありません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_NO_IDENTIFIER",
+    "source": "query syntax error: identifier should follow class name",
+    "translation": "クエリ構文エラー: クラス名の後に識別子が必要です"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/engine/api/impl/Bundle.properties",
+    "key": "ERROR_NO_SELECT_CLAUSE",
+    "source": "query syntax error: no 'select' clause",
+    "translation": "クエリ構文エラー: 'select' 句がありません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "BootstrapCount.desc",
+    "source": "The count of bootstrap classes (i.e., Java platform classes loaded by JVM without using any java.lang.ClassLoader instance)",
+    "translation": "ブートストラップクラス (つまり、java.lang.ClassLoader インスタンスを一切使用せずに JVM によってロードされた Java プラットフォームクラス) の数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "CLChildParent.desc",
+    "source": "Shows entire child-parent chain for each class loader",
+    "translation": "各クラスローダーの子-親チェーン全体を表示します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "CLHisto.desc",
+    "source": "Lists class loaders and shows the number of classes loaded by each of them",
+    "translation": "クラスローダーを一覧表示し、それぞれがロードしたクラスの数を表示します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "CLLiveness.desc",
+    "source": "Shows liveness paths for each class loader. !!! Can take a long time to finish !!!",
+    "translation": "各クラスローダーの生存パスを表示します。!!! 完了するまでに長い時間がかかる場合があります !!!"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "CLLoadedClasses.desc",
+    "source": "Shows each class loader and classes loaded by it",
+    "translation": "各クラスローダーと、それがロードしたクラスを表示します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "CLReflection.desc",
+    "source": "Shows the number of synthetic speed up classes for reflection access.",
+    "translation": "リフレクションアクセス用の合成高速化クラスの数を表示します。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "CLTypes.desc",
+    "source": "Shows different types of class loaders in the system",
+    "translation": "システム内のさまざまな種類のクラスローダーを表示します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen",
+    "source": "PermGen Analysis",
+    "translation": "PermGen 分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/BootstrapCount.oql",
+    "source": "Bootstrap Count",
+    "translation": "ブートストラップ数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/CLChildParent.oql",
+    "source": "ClassLoader Child-Parent Chain",
+    "translation": "ClassLoader 子-親チェーン"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/CLHisto.oql",
+    "source": "ClassLoader Loaded Classes Histo",
+    "translation": "ClassLoader ロード済みクラスヒストグラム"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/CLLiveness.oql",
+    "source": "ClassLoader Liveness",
+    "translation": "ClassLoader 生存性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/CLLoadedClasses.oql",
+    "source": "ClassLoader Loaded Classes",
+    "translation": "ClassLoader ロード済みクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/CLReflection.oql",
+    "source": "Reflection Speedup Classes Count",
+    "translation": "リフレクション高速化クラス数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/permgen/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/permgen/CLTypes.oql",
+    "source": "ClassLoader Types",
+    "translation": "ClassLoader の種類"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "AllFiles.desc",
+    "source": "Sample OQL query to list all instances of java.io.File allocated on the heap.",
+    "translation": "ヒープに割り当てられた java.io.File のすべてのインスタンスを一覧表示するサンプル OQL クエリ。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "AllFiles.name",
+    "source": "List java.io.File instances",
+    "translation": "java.io.File インスタンスを一覧表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/samplesDescr",
+    "source": "Sample OQL queries.",
+    "translation": "サンプル OQL クエリ。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "NBProfiler/Config/OQL/samplesName",
+    "source": "Samples",
+    "translation": "サンプル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "OverallocatedStrings.desc",
+    "source": "Computes overhead of Strings that have their backing char[] larger than necessary (for example result of String.substring()).",
+    "translation": "背後の char[] が必要以上に大きい String (たとえば String.substring() の結果) のオーバーヘッドを計算します。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "OverallocatedStrings.name",
+    "source": "Overallocated Strings",
+    "translation": "過剰に割り当てられた String"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "OverallocatedStringsJS.desc",
+    "source": "Computes overhead of Strings that have their backing char[] larger than necessary (for example result of String.substring()). This time it uses JavaScript functions.",
+    "translation": "背後の char[] が必要以上に大きい String (たとえば String.substring() の結果) のオーバーヘッドを計算します。今回は JavaScript 関数を使用します。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "OverallocatedStringsJS.name",
+    "source": "Overallocated Strings (JS)",
+    "translation": "過剰に割り当てられた String (JS)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "TooManyBooleans.desc",
+    "source": "Checks if there are more than two instances of Boolean on the heap (only Boolean.TRUE and Boolean.FALSE are necessary).",
+    "translation": "ヒープ上に 2 つを超える Boolean インスタンスが存在するかどうかをチェックします (Boolean.TRUE と Boolean.FALSE のみが必要です)。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/oql/repository/resources/Bundle.properties",
+    "key": "TooManyBooleans.name",
+    "source": "Too many Booleans",
+    "translation": "Boolean が多すぎます"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/Bundle.properties",
+    "key": "DESCR_ThreadDump",
+    "source": "Thread dump.",
+    "translation": "Thread-Dump."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/Bundle.properties",
+    "key": "MSG_Save_Thread_Dump_As",
+    "source": "Save Thread Dump As",
+    "translation": "Thread-Dump speichern unter"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-ThreadDump",
+    "translation": "VisualVM-ThreadDump"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "Argument_ShortDescr",
+    "source": "take thread dump of the provided process",
+    "translation": "Thread-Dump des angegebenen Prozesses erstellen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "LBL_Thread_Dump",
+    "source": "Thread Dump",
+    "translation": "Thread-Dump"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "MSG_Cannot_take_thread_dump_for_",
+    "source": "Cannot take thread dump for ",
+    "translation": "Thread-Dump kann nicht erstellt werden für "
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "MSG_Creating_Thread_Dump",
+    "source": "Creating Thread Dump...",
+    "translation": "Thread-Dump wird erstellt..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "MSG_Loading_Thread_Dump",
+    "source": "Loading Thread Dump...",
+    "translation": "Thread-Dump wird geladen..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "MSG_NO_APP_PID",
+    "source": "Cannot find application with pid {0}.",
+    "translation": "Anwendung mit PID {0} wurde nicht gefunden."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "MSG_Thread_Dump",
+    "source": "&Thread Dump",
+    "translation": "&Thread-Dump"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "MSG_Thread_Dumps",
+    "source": "Thread Dumps",
+    "translation": "Thread-Dumps"
+  }
+]

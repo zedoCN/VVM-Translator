@@ -1,0 +1,110 @@
+[
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_AddionalArgs",
+    "source": "<arg1>...<argN>",
+    "translation": "<arg1>...<argN>"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_CannotTogether",
+    "source": "Option {0} cannot be used together with option {1}",
+    "translation": "オプション {0} はオプション {1} と同時に使用できません"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_MissingArgument",
+    "source": "Option {0} needs an argument",
+    "translation": "オプション {0} には引数が必要です"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_MissingOptions",
+    "source": "Need to use also {0}",
+    "translation": "{0} も使用する必要があります"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_NOT_PROCESSED_PARAMS",
+    "source": "There are parameters but nobody wants to proces them: {0}",
+    "translation": "パラメータがありますが、処理するモジュールがありません: {0}"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_NeedAtLeastOne",
+    "source": "Need at least one of {0}",
+    "translation": "{0} のうち少なくとも 1 つが必要です"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_NeedBoth",
+    "source": "Option {0} needs also option {1}",
+    "translation": "オプション {0} にはオプション {1} も必要です"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_OPTION_CANNOT_HAVE_VALUE",
+    "source": "Option {0} cannot have value {1}",
+    "translation": "オプション {0} に値 {1} を指定できません"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_OneArg",
+    "source": "<arg>",
+    "translation": "<arg>"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_OptionalArg",
+    "source": "[<arg>]",
+    "translation": "[<arg>]"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_TWO_DEFAULT_OPTIONS",
+    "source": "There cannot be two default options: {0} and {1}",
+    "translation": "既定のオプションを 2 つ指定できません: {0} と {1}"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_UNKNOWN_OPTION",
+    "source": "Unknown option {0}",
+    "translation": "不明なオプション {0}"
+  },
+  {
+    "bundle": "org/netbeans/api/sendopts/Bundle.properties",
+    "key": "MSG_Unknown",
+    "source": "Unrecognized option {0}",
+    "translation": "認識できないオプション {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/sendopts/Bundle.properties",
+    "key": "MSG_OptionsHeader",
+    "source": "\nAdditional module options:\n",
+    "translation": "\n追加のモジュールオプション:\n"
+  },
+  {
+    "bundle": "org/netbeans/modules/sendopts/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/netbeans/modules/sendopts/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "GetOpts compliant API to parse command line. It is focused on the case when each part of the command line is going to be parsed by different module.",
+    "translation": "コマンドラインを解析するための GetOpts 準拠 API。コマンドラインの各部分が異なるモジュールによって解析されるケースに重点を置いています。"
+  },
+  {
+    "bundle": "org/netbeans/modules/sendopts/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Command Line Parsing API",
+    "translation": "コマンドライン解析 API"
+  },
+  {
+    "bundle": "org/netbeans/modules/sendopts/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "GetOpts compliant API for parsing command line",
+    "translation": "コマンドライン解析用の GetOpts 準拠 API"
+  }
+]

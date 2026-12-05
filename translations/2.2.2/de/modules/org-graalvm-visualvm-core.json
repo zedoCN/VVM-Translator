@@ -1,0 +1,548 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "LogfileHandle",
+    "source": "Help | About | Logfile",
+    "translation": "Hilfe | Info | Logdatei"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "LogfileHandleMac",
+    "source": "VisualVM | About VisualVM | Logfile",
+    "translation": "VisualVM | Info zu VisualVM | Logdatei"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "Menu/Applications",
+    "source": "&Applications",
+    "translation": "&Anwendungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Core",
+    "translation": "VisualVM-Core"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "VisualVM main module",
+    "translation": "VisualVM-Hauptmodul"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "OptionsHandle",
+    "source": "Tools | Options",
+    "translation": "Extras | Einstellungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "OptionsHandleMac",
+    "source": "VisualVM | Preferences...",
+    "translation": "VisualVM | Einstellungen..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "Services/AutoupdateType/org_graalvm_visualvm_core_update_center.instance",
+    "source": "VisualVM 2.2.2 Plugins Center",
+    "translation": "VisualVM 2.2.2 Plugin-Center"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "Toolbars/DataSource",
+    "source": "&Data Source",
+    "translation": "&Datenquelle"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/Bundle.properties",
+    "key": "Toolbars/Snapshot",
+    "source": "&Snapshot",
+    "translation": "Momentaufnahme(&S)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/datasource/descriptor/Bundle.properties",
+    "key": "CAP_GeneralProperties",
+    "source": "General",
+    "translation": "Allgemein"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/datasource/descriptor/Bundle.properties",
+    "key": "DESCR_GeneralProperties",
+    "source": "General information",
+    "translation": "Allgemeine Informationen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/datasource/descriptor/Bundle.properties",
+    "key": "LBL_GeneralDescr",
+    "source": "&Description:",
+    "translation": "Beschreibung(&D):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/explorer/Bundle.properties",
+    "key": "CTL_ExplorerTopComponentAction",
+    "source": "&Applications",
+    "translation": "&Anwendungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/explorer/Bundle.properties",
+    "key": "LBL_Applications",
+    "source": "Applications",
+    "translation": "Anwendungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/explorer/Bundle.properties",
+    "key": "LBL_Computing_description",
+    "source": "Computing description...",
+    "translation": "Beschreibung wird berechnet..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "BTN_Reset",
+    "source": "&Reset",
+    "translation": "Zu&rücksetzen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_Charts_Cache",
+    "source": "Charts Cache",
+    "translation": "Diagramm-Cache"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_FinishedApps",
+    "source": "Finished Applications",
+    "translation": "Beendete Anwendungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_FinishedAppsOpened",
+    "source": "O&pened applications",
+    "translation": "Geöffnete Anwendungen(&P)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_FinishedAppsSnapshot",
+    "source": "Applications with s&napshots",
+    "translation": "A&nwendungen mit Momentaufnahmen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_Miscellaneous",
+    "source": "Miscellaneous",
+    "translation": "Sonstiges"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_Monitored_Data",
+    "source": "Monitored &Data:",
+    "translation": "Überwachte &Daten:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_Monitored_Data2",
+    "source": "Monitored D&ata:",
+    "translation": "Überwachte D&aten:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_Monitored_Host",
+    "source": "Monitored &Host:",
+    "translation": "Überwachter &Host:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_Monitored_Host2",
+    "source": "Monitored H&ost:",
+    "translation": "Überwachter H&ost:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_Polling",
+    "source": "Polling",
+    "translation": "Abfrageintervall"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_Sec",
+    "source": "sec.",
+    "translation": "Sek."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_Threads",
+    "source": "Thread&s:",
+    "translation": "Thread&s:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "LBL_min",
+    "source": "min.",
+    "translation": "Min."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "MSG_Do_Not_Show_Again",
+    "source": "Reset Do Not Show Again confirmations:",
+    "translation": "Bestätigungen für \"Nicht mehr anzeigen\" zurücksetzen:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "MSG_FinishedApps",
+    "source": "Keep finished applications in the Applications view:",
+    "translation": "Beendete Anwendungen in der Ansicht \"Anwendungen\" behalten:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/options/Bundle.properties",
+    "key": "OptionsCategory_Name_Core",
+    "source": "General",
+    "translation": "Allgemein"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/properties/Bundle.properties",
+    "key": "ACT_Properties",
+    "source": "&Properties",
+    "translation": "Eigenschaften(&P)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/properties/Bundle.properties",
+    "key": "CAP_EditProperties",
+    "source": "Properties of {0}",
+    "translation": "Eigenschaften von {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/properties/Bundle.properties",
+    "key": "DESCR_Properties",
+    "source": "Properties",
+    "translation": "Eigenschaften"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/properties/Bundle.properties",
+    "key": "LBL_OK",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "ACT_DisplayName",
+    "source": "&Display Name",
+    "translation": "Anzeigename(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "ACT_SortSnapshots",
+    "source": "Sort &Snapshots By",
+    "translation": "Momentaufnahmen &sortieren nach"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "ACT_TimeAdded",
+    "source": "&Time Added",
+    "translation": "Hinzugefüg&t am"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "DESCR_SourceProperties",
+    "source": "File or directory of the snapshot",
+    "translation": "Datei oder Verzeichnis der Momentaufnahme"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "LBL_CannotSave",
+    "source": "Snapshot cannot be saved.",
+    "translation": "Momentaufnahme kann nicht gespeichert werden."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "LBL_Directory",
+    "source": "Directory:",
+    "translation": "Verzeichnis:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "LBL_File",
+    "source": "File:",
+    "translation": "Datei:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "LBL_NoFile",
+    "source": "<no file>",
+    "translation": "<keine Datei>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "LBL_Saving",
+    "source": "Saving {0}...",
+    "translation": "{0} wird gespeichert..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "LBL_Snapshots",
+    "source": "Snapshots",
+    "translation": "Momentaufnahmen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "LBL_SourceProperties",
+    "source": "Source",
+    "translation": "Quelle"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/Bundle.properties",
+    "key": "LBL_UnavailableFile",
+    "source": "<not available>",
+    "translation": "<nicht verfügbar>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/options/Bundle.properties",
+    "key": "MSG_NO_CATEGORY_FILE",
+    "source": "Cannot open file {0}",
+    "translation": "Datei {0} kann nicht geöffnet werden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/snapshot/options/Bundle.properties",
+    "key": "MSG_OPENFILE",
+    "source": "open file specified by <arg>, file can be .apps Application snapshot, .nps Sampler/Profiler snapshot, .tdump thread dump, HPROF heap dump, or a .jfr recording",
+    "translation": "mit <arg> angegebene Datei öffnen; Datei kann eine .apps-Anwendungsmomentaufnahme, eine .nps-Sampler/Profiler-Momentaufnahme, ein .tdump-Thread-Dump, ein HPROF-Heap-Dump oder eine .jfr-Aufzeichnung sein"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/Bundle.properties",
+    "key": "DataSourceCaption_BTN_Reload",
+    "source": "Reload",
+    "translation": "Neu laden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/Bundle.properties",
+    "key": "DataSourceCaption_LBL_Reload",
+    "source": "The view is not up to date, click to reload obsolete data:",
+    "translation": "Die Ansicht ist nicht aktuell. Klicken Sie, um veraltete Daten neu zu laden:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/Bundle.properties",
+    "key": "DataSourceCaption_MSG_Reloading",
+    "source": "Reloading view...",
+    "translation": "Ansicht wird neu geladen..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/Bundle.properties",
+    "key": "LBL_Opening",
+    "source": "Opening {0}...",
+    "translation": "{0} wird geöffnet..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "DESCR_Open",
+    "source": "Open",
+    "translation": "Öffnen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "DESCR_Remove",
+    "source": "Remove",
+    "translation": "Entfernen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_All_Snapshots",
+    "source": "All Supported Files",
+    "translation": "Alle unterstützten Dateien"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Delete",
+    "source": "&Delete",
+    "translation": "Löschen(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Delete_Snapshot",
+    "source": "Delete Snapshot",
+    "translation": "Momentaufnahme löschen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Load",
+    "source": "Load",
+    "translation": "Laden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Load1",
+    "source": "&Load...",
+    "translation": "&Laden..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Load_Snapshot",
+    "source": "Load Snapshot",
+    "translation": "Momentaufnahme laden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_New_Name",
+    "source": "New Name:",
+    "translation": "Neuer Name:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_OK",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Open",
+    "source": "&Open",
+    "translation": "Öffnen(&O)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Remove",
+    "source": "&Remove",
+    "translation": "Entfe&rnen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Rename",
+    "source": "Rename",
+    "translation": "Umbenennen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Rename1",
+    "source": "Re&name...",
+    "translation": "Umbe&nennen..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Save_As",
+    "source": "&Save As...",
+    "translation": "&Speichern unter..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LBL_Save_Snapshot_As",
+    "source": "Save Snapshot As",
+    "translation": "Momentaufnahme speichern unter"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LoadRecentSnapshot_CannotLoadMsg",
+    "source": "Snapshot {0} cannot be loaded.",
+    "translation": "Momentaufnahme {0} kann nicht geladen werden."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LoadRecentSnapshot_ClearRecentSnapshots",
+    "source": "&Clear Recent Snapshots",
+    "translation": "Zuletzt verwendete Momentaufnahmen leeren(&C)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LoadRecentSnapshot_LoadRecentItem",
+    "source": "Load &Recent",
+    "translation": "Zuletzt ve&rwendet laden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LoadRecentSnapshot_NoRecentSnapshots",
+    "source": "No Recent Snapshots",
+    "translation": "Keine zuletzt verwendeten Momentaufnahmen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "LoadRecentSnapshot_NotAvailableMsg",
+    "source": "Snapshot {0} is not available.",
+    "translation": "Momentaufnahme {0} ist nicht verfügbar."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "MSG_Cannot_perform_action_in_this_context",
+    "source": "Cannot perform action in this context",
+    "translation": "Aktion kann in diesem Kontext nicht ausgeführt werden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "MSG_Selected_file_does_not_exist",
+    "source": "Selected file does not exist.",
+    "translation": "Ausgewählte Datei existiert nicht."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "MSG_Selected_file_does_not_match_snapshot_type",
+    "source": "Selected file does not match snapshot type.",
+    "translation": "Ausgewählte Datei entspricht nicht dem Momentaufnahmetyp."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "MSG_could_not_open_any_file",
+    "source": "The files could not be opened for the following reasons:",
+    "translation": "Die Dateien konnten aus folgenden Gründen nicht geöffnet werden:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/actions/Bundle.properties",
+    "key": "MSG_could_not_open_some_files",
+    "source": "Some of the files could not be opened for the following reasons:",
+    "translation": "Einige der Dateien konnten aus folgenden Gründen nicht geöffnet werden:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/components/Bundle.properties",
+    "key": "MSG_JVM",
+    "source": "JVM",
+    "translation": "JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/components/Bundle.properties",
+    "key": "MSG_Not_supported",
+    "source": "Not supported for this {0}.",
+    "translation": "Nicht unterstützt für diese {0}."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/components/Bundle.properties",
+    "key": "MSG_OS",
+    "source": "OS",
+    "translation": "Betriebssystem"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/components/Bundle.properties",
+    "key": "MSG_application",
+    "source": "application",
+    "translation": "Anwendung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/components/Bundle.properties",
+    "key": "MSG_host",
+    "source": "host",
+    "translation": "Host"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/components/Bundle.properties",
+    "key": "ToolTip_Hide",
+    "source": "Hide",
+    "translation": "Ausblenden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/components/Bundle.properties",
+    "key": "ToolTip_HideSection",
+    "source": "Hide {0}",
+    "translation": "{0} ausblenden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/components/Bundle.properties",
+    "key": "ToolTip_ShowSection",
+    "source": "Show {0}",
+    "translation": "{0} anzeigen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/core/ui/options/Bundle.properties",
+    "key": "Argument_WindowToFront_ShortDescr",
+    "source": "bring VisualVM window to front",
+    "translation": "VisualVM-Fenster in den Vordergrund bringen"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/core/nativeaccess/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础架构"
+  },
+  {
+    "bundle": "org/netbeans/core/nativeaccess/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Uses native bindings via JNA library to provide advanced visual effects for window system.",
+    "translation": "通过 JNA 库使用本地绑定，为窗口系统提供高级视觉效果。"
+  },
+  {
+    "bundle": "org/netbeans/core/nativeaccess/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Native Access",
+    "translation": "本地访问"
+  },
+  {
+    "bundle": "org/netbeans/core/nativeaccess/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Uses native bindings via JNA library to provide advanced visual effects for window system.",
+    "translation": "通过 JNA 库使用本机绑定，为窗口系统提供高级视觉效果。"
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "bundle": "org/netbeans/modules/applemenu/Bundle.properties",
+    "key": "CTL_ShowInFinder",
+    "source": "Show In Finder",
+    "translation": "在 Finder 中顯示"
+  },
+  {
+    "bundle": "org/netbeans/modules/applemenu/Bundle.properties",
+    "key": "MSG_MinimizeWindowAction",
+    "source": "&Minimize Window",
+    "translation": "最小化視窗(&M)"
+  },
+  {
+    "bundle": "org/netbeans/modules/applemenu/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/netbeans/modules/applemenu/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Enables Apple menu items to work properly, and moves some standard menu items there - Tools | Options becomes Preferences, Help | About becomes about, File | Exit becomes Quit.",
+    "translation": "讓 Apple 功能表項目可正常運作，並將部分標準功能表項目移至該處：工具 | 選項 變成 偏好設定，說明 | 關於 變成 關於，檔案 | 結束 變成 結束。"
+  },
+  {
+    "bundle": "org/netbeans/modules/applemenu/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Apple Application Menu",
+    "translation": "Apple 應用程式功能表"
+  },
+  {
+    "bundle": "org/netbeans/modules/applemenu/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Enables proper support for the Apple Application menu",
+    "translation": "啟用 Apple 應用程式功能表的正確支援"
+  },
+  {
+    "bundle": "org/netbeans/modules/applemenu/Bundle.properties",
+    "key": "TXT_NoLocalFile",
+    "source": "Cannot find selected file.",
+    "translation": "找不到選取的檔案。"
+  },
+  {
+    "bundle": "org/netbeans/modules/applemenu/Bundle.properties",
+    "key": "Toolbars/QuickSearch",
+    "source": "&Quick Search",
+    "translation": "快速搜尋(&Q)"
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "bundle": "org/netbeans/core/execution/Bundle.properties",
+    "key": "CTL_ActionInProgress",
+    "source": "{0} action in progress",
+    "translation": "{0} アクションを実行中"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/Bundle.properties",
+    "key": "CTL_GeneratedName",
+    "source": "Output {0}",
+    "translation": "出力 {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/Bundle.properties",
+    "key": "CTL_PendingExternalProcess2",
+    "source": "Process - {0}",
+    "translation": "プロセス - {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/Bundle.properties",
+    "key": "CTL_PendingTitle",
+    "source": "Exit IDE",
+    "translation": "IDE の終了"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/Bundle.properties",
+    "key": "CTL_ProgramIO",
+    "source": "{0} - I/O",
+    "translation": "{0} - I/O"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/Bundle.properties",
+    "key": "LAB_EndTasks",
+    "source": "&Exit IDE",
+    "translation": "IDE を終了(&E)"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/Bundle.properties",
+    "key": "LAB_PendingTasks",
+    "source": "E&xiting the IDE will terminate the following processes:",
+    "translation": "IDE を終了(&X)すると、次のプロセスが終了します:"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_AddDirectory",
+    "source": "Add Director&y...",
+    "translation": "ディレクトリを追加(&Y)..."
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_AddJAR",
+    "source": "Add &JAR/ZIP...",
+    "translation": "JAR/ZIP を追加(&J)..."
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Approve_Button_Title",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Edit_Jar_Dialog_Title",
+    "source": "Edit JAR File",
+    "translation": "JAR ファイルを編集"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Edit_Local_Dialog_Title",
+    "source": "Edit Local Directory",
+    "translation": "ローカルディレクトリを編集"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_FileSystemPanel.Jar_Dialog_Title",
+    "source": "Add JAR File",
+    "translation": "JAR ファイルを追加"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_FileSystemPanel.Local_Dialog_Title",
+    "source": "Add Local Directory",
+    "translation": "ローカルディレクトリを追加"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_JarArchivesMask",
+    "source": "JAR and ZIP Archives",
+    "translation": "JAR および ZIP アーカイブ"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_MoveDown",
+    "source": "Move Do&wn",
+    "translation": "下へ移動(&W)"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_MoveUp",
+    "source": "Move &Up",
+    "translation": "上へ移動(&U)"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_NbProcessDescriptorCustomEditor.argumentKeyLabel.text",
+    "source": "Arguments &Hint",
+    "translation": "引数ヒント(&H)"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_NbProcessDescriptorCustomEditor.argumentsLabel.text",
+    "source": "&Arguments:",
+    "translation": "引数(&A):"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_NbProcessDescriptorCustomEditor.jButton1.text",
+    "source": "&Browse...",
+    "translation": "参照(&B)..."
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_NbProcessDescriptorCustomEditor.processLabel.text",
+    "source": "&Process:",
+    "translation": "プロセス(&P):"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Remove",
+    "source": "&Remove",
+    "translation": "削除(&R)"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "NbClassPathCustomEditor.pathList.AccessibleContext.accessibleDescription",
+    "source": "List of path entries to be edited.",
+    "translation": "編集するパスエントリのリスト。"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/beaninfo/editors/Bundle.properties",
+    "key": "NbClassPathCustomEditor.pathList.AccessibleContext.accessibleName",
+    "source": "Path Entries",
+    "translation": "パスエントリ"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Adds support for execution into the platform. Contains classes which implement the execution part of APIs and corresponding GUI.",
+    "translation": "プラットフォームに実行のサポートを追加します。API の実行部分と対応する GUI を実装するクラスが含まれます。"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Core - Execution",
+    "translation": "コア - 実行"
+  },
+  {
+    "bundle": "org/netbeans/core/execution/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Implementation of the Execution engine.",
+    "translation": "実行エンジンの実装。"
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "ConfigurePlugins",
+    "source": "Configure Plugins",
+    "translation": "Plugins konfigurieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "InstallPluginHint",
+    "source": "To install a JConsole plugin, click the Configure Plugins button and provide full path to the plugin file/directory.",
+    "translation": "Um ein JConsole-Plugin zu installieren, klicken Sie auf die Schaltfläche Plugins konfigurieren und geben Sie den vollständigen Pfad zur Plugin-Datei bzw. zum Plugin-Verzeichnis an."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "JConsole_Plugins",
+    "source": "JConsole Plugins",
+    "translation": "JConsole-Plugins"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "JMX_Not_Available",
+    "source": "Data not available because JMX connection to the JMX agent could not be established.",
+    "translation": "Daten nicht verfügbar, da keine JMX-Verbindung zum JMX-Agenten hergestellt werden konnte."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "NoPluginInstalled",
+    "source": "No JConsole plugin installed.",
+    "translation": "Kein JConsole-Plugin installiert."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "Werkzeuge"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "A plugin to enable using custom JConsole plugins in VisualVM. Use \"Tools | Options | JConsole Plugins\" to manage the JConsole plugins.",
+    "translation": "Ein Plugin, das die Verwendung benutzerdefinierter JConsole-Plugins in VisualVM ermöglicht. Verwenden Sie \"Extras | Optionen | JConsole-Plugins\", um die JConsole-Plugins zu verwalten."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-JConsole",
+    "translation": "VisualVM-JConsole"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "JConsole Plugins Container",
+    "translation": "JConsole-Plugin-Container"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "BTN_Add",
+    "source": "&Add JAR/Folder",
+    "translation": "J&AR/Ordner hinzufügen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "BTN_MoveDown",
+    "source": "Move &Down",
+    "translation": "Nach unten verschieben(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "BTN_MoveUp",
+    "source": "Move &Up",
+    "translation": "Nach oben (&U)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "BTN_Remove",
+    "source": "&Remove",
+    "translation": "Entfe&rnen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "CAP_PluginsContainer",
+    "source": "JConsole Plugins Container",
+    "translation": "JConsole-Plugin-Container"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "FIL_PluginFileFilterDescr",
+    "source": "JConsole plugin (*.jar or directory)",
+    "translation": "JConsole-Plugin (*.jar oder Verzeichnis)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "LAB_PluginsPath",
+    "source": "P&lugins path:",
+    "translation": "P&lugins-Pfad:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "LAB_PollingPeriod",
+    "source": "&Polling period:",
+    "translation": "Abfrageintervall(&P):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "LAB_PollingUnits",
+    "source": "sec.",
+    "translation": "Sek."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "MSG_ReopenTab",
+    "source": "The application needs to be (re)opened for the changes to take effect.",
+    "translation": "Die Anwendung muss (erneut) geöffnet werden, damit die Änderungen wirksam werden."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "OptionsCategory_Name_JConsole",
+    "source": "JConsole Plugins",
+    "translation": "JConsole-Plugins"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "OptionsCategory_Title_JConsole",
+    "source": "JConsole Plugins Settings",
+    "translation": "Einstellungen für JConsole-Plugins"
+  }
+]

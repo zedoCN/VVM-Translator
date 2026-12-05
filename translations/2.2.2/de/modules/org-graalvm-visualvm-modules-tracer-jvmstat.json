@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvmstat/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tracer",
+    "translation": "Tracer"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvmstat/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "A plugin to add Jvmstat counters as Tracer probes.\n<BR>\n<BR>\n<B>Technologies:</B>\n<BR>\nJvmstat",
+    "translation": "Ein Plugin zum Hinzufügen von Jvmstat-Zählern als Tracer-Probes.\n<BR>\n<BR>\n<B>Technologien:</B>\n<BR>\nJvmstat"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvmstat/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Tracer-Jvmstat Probes",
+    "translation": "Tracer-Jvmstat-Probes"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvmstat/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Tracer Jvmstat probes",
+    "translation": "Tracer-Jvmstat-Probes"
+  }
+]

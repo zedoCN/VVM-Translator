@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/dtrace/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tracer",
+    "translation": "Tracer"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/dtrace/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "A plugin to provide low level system metrics using the DTrace technology.\n<BR>\n<BR>\n<B>Technologies:</B>\n<BR>\nDTrace\n<BR>\n<BR>\n<B>Requirements:</B>\n<BR>\nThis plugin currently supports only the Solaris and OpenSolaris OS.",
+    "translation": "Ein Plugin zur Bereitstellung vonSystemmetriken auf niedriger Ebene mithilfe der DTrace-Technologie.\n<BR>\n<BR>\n<B>Technologien:</B>\n<BR>\nDTrace\n<BR>\n<BR>\n<B>Voraussetzungen:</B>\n<BR>\nDieses Plugin unterstützt derzeit nur die Betriebssysteme Solaris und OpenSolaris."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/dtrace/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Tracer-DTrace Probes",
+    "translation": "Tracer-DTrace-Probes"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/dtrace/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Tracer DTrace Probes",
+    "translation": "Tracer-DTrace-Probes"
+  }
+]

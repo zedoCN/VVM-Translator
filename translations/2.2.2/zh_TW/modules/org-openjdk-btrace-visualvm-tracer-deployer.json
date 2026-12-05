@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/openjdk/btrace/visualvm/tracer/deployer/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tracer",
+    "translation": "追蹤器"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/tracer/deployer/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This module enables tracer probes depending on BTrace scripts being deployed before collection of performance data starts.",
+    "translation": "此模組會啟用追蹤器探測，視 BTrace 指令碼是否在效能資料收集開始前完成部署而定。"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/tracer/deployer/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "BTrace Deployer",
+    "translation": "BTrace 部署器"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/tracer/deployer/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Tracer deployer for BTrace engine",
+    "translation": "BTrace 引擎的追蹤器部署器"
+  }
+]

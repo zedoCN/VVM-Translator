@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/openjdk/btrace/visualvm/tracer/deployer/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tracer",
+    "translation": "Tracer"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/tracer/deployer/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This module enables tracer probes depending on BTrace scripts being deployed before collection of performance data starts.",
+    "translation": "Dieses Modul aktiviert Tracer-Probes in Abhängigkeit von BTrace-Skripten, die bereitgestellt werden, bevor die Erfassung von Leistungsdaten beginnt."
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/tracer/deployer/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "BTrace Deployer",
+    "translation": "BTrace-Deployer"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/tracer/deployer/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Tracer deployer for BTrace engine",
+    "translation": "Tracer-Deployer für BTrace-Engine"
+  }
+]

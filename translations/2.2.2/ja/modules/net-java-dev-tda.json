@@ -1,0 +1,302 @@
+[
+  {
+    "bundle": "net/java/dev/tda/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "ツール"
+  },
+  {
+    "bundle": "net/java/dev/tda/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "VisualVM TDA Library Component, needed by TDA Module",
+    "translation": "VisualVM TDA ライブラリコンポーネント。TDA モジュールに必要です"
+  },
+  {
+    "bundle": "net/java/dev/tda/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-TDA-Library-Component",
+    "translation": "VisualVM-TDA-Library-Component"
+  },
+  {
+    "bundle": "net/java/dev/tda/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "TDALibraryComponent",
+    "translation": "TDALibraryComponent"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "cancel.button",
+    "source": "Cancel",
+    "translation": "キャンセル"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "customcategory.add.button",
+    "source": "< Add",
+    "translation": "< 追加"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "customcategory.availfilter.label",
+    "source": "Available Filters",
+    "translation": "使用可能なフィルタ"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "customcategory.catfilter.label",
+    "source": "Category Filters",
+    "translation": "カテゴリフィルタ"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "customcategory.name.label",
+    "source": "Name",
+    "translation": "名前"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "customcategory.remove.button",
+    "source": "Remove >",
+    "translation": "削除 >"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.close",
+    "source": "Close...",
+    "translation": "閉じる..."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.close.description",
+    "source": "Close currently selected dump file.",
+    "translation": "現在選択されているダンプファイルを閉じます。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.closeall",
+    "source": "Close all...",
+    "translation": "すべて閉じる..."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.closeall.description",
+    "source": "Close all open dump files.",
+    "translation": "開いているすべてのダンプファイルを閉じます。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.exit",
+    "source": "Exit TDA",
+    "translation": "TDA を終了"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.exit.description",
+    "source": "Exit TDA.",
+    "translation": "TDA を終了します。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.getfromclipboard",
+    "source": "Get Logfile from clipboard",
+    "translation": "ログファイルをクリップボードから取得"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.getfromclipboard.description",
+    "source": "Fetch a logfile with dumps from clipboard",
+    "translation": "ダンプを含むログファイルをクリップボードから取得します"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.menu",
+    "source": "File",
+    "translation": "ファイル"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.menu.description",
+    "source": "File Menu",
+    "translation": "ファイルメニュー"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.open",
+    "source": "Open...",
+    "translation": "開く..."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.open.description",
+    "source": "Open Log File with dumps.",
+    "translation": "ダンプを含むログファイルを開きます。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.opensession",
+    "source": "Open Session...",
+    "translation": "セッションを開く..."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.opensession.description",
+    "source": "Open a stored session of logfiles.",
+    "translation": "保存されたログファイルのセッションを開きます。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.preferences",
+    "source": "Preferences",
+    "translation": "設定"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.preferences.description",
+    "source": "Set Preferences.",
+    "translation": "設定を指定します。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.recentfiles",
+    "source": "Open recent file",
+    "translation": "最近のファイルを開く"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.recentfiles.description",
+    "source": "Open recent file.",
+    "translation": "最近のファイルを開きます。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.recentsessions",
+    "source": "Open recent session",
+    "translation": "最近のセッションを開く"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.recentsessions.description",
+    "source": "Open recent session.",
+    "translation": "最近のセッションを開きます。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.savesession",
+    "source": "Save Session...",
+    "translation": "セッションを保存..."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.savesession.description",
+    "source": "Save the current session of loaded log files.",
+    "translation": "読み込まれたログファイルの現在のセッションを保存します。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "help.contents",
+    "source": "Contents",
+    "translation": "目次"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "help.contents.description",
+    "source": "Help Contents",
+    "translation": "ヘルプの目次"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "help.menu",
+    "source": "Help",
+    "translation": "ヘルプ"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "help.menu.description",
+    "source": "Help Menu",
+    "translation": "ヘルプメニュー"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "ok.button",
+    "source": "Ok",
+    "translation": "OK"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "tools.filters",
+    "source": "Filters",
+    "translation": "フィルタ"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "tools.filters.description",
+    "source": "Thread Filters.",
+    "translation": "スレッドフィルタ。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "tools.longrunning",
+    "source": "Find long running threads...",
+    "translation": "長時間実行されているスレッドを検索..."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "tools.longrunning.description",
+    "source": "Find long running threads.",
+    "translation": "長時間実行されているスレッドを検索します。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "tools.menu",
+    "source": "Tools",
+    "translation": "ツール"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "tools.menu.description",
+    "source": "Tools Menu",
+    "translation": "ツールメニュー"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.collapse",
+    "source": "Collapse all Dump nodes",
+    "translation": "すべてのダンプノードを折りたたむ"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.collapse.description",
+    "source": "Collapse all Dump nodes.",
+    "translation": "すべてのダンプノードを折りたたみます。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.expand",
+    "source": "Expand all Dump nodes",
+    "translation": "すべてのダンプノードを展開"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.expand.description",
+    "source": "Expand all Dump nodes.",
+    "translation": "すべてのダンプノードを展開します。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.menu",
+    "source": "View",
+    "translation": "表示"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.menu.description",
+    "source": "View Menu",
+    "translation": "表示メニュー"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.showtoolbar",
+    "source": "Show Toolbar",
+    "translation": "ツールバーを表示"
+  }
+]

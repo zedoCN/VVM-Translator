@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/tools/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/tools/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Tools",
+    "translation": "VisualVM-Tools"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/tools/jvmstat/Bundle.properties",
+    "key": "LBL_Heap",
+    "source": "Heap",
+    "translation": "ヒープ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/tools/jvmstat/Bundle.properties",
+    "key": "LBL_PermGen",
+    "source": "PermGen",
+    "translation": "PermGen"
+  }
+]

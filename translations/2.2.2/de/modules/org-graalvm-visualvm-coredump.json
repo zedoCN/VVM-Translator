@@ -1,0 +1,254 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "ACT_DisplayName",
+    "source": "&Display Name",
+    "translation": "Anzeigename(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "ACT_SortCoreDumps",
+    "source": "Sort &Core Dumps By",
+    "translation": "Kernabbilder sortieren nach(&C)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "ACT_TimeAdded",
+    "source": "&Time Added",
+    "translation": "Hinzugefüg&t am"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "DESCR_CoreDump",
+    "source": "Core dump.",
+    "translation": "Kernabbild."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "LBL_Save_Core_Dump_As",
+    "source": "Save Core Dump As",
+    "translation": "Kernabbild speichern unter"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "LBL_VM_Coredumps",
+    "source": "VM Coredumps",
+    "translation": "VM-Kernabbilder"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-CoreDump",
+    "translation": "VisualVM-CoreDump"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Add_VM_Coredump",
+    "source": "Add VM C&oredump...",
+    "translation": "VM-Kernabbild hinzufügen(&O)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Arguments",
+    "source": "Arguments",
+    "translation": "Argumente"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Browse",
+    "source": "&Browse...",
+    "translation": "Durchsuchen(&B)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Browse1",
+    "source": "B&rowse...",
+    "translation": "Du&rchsuchen..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Core_Dumps",
+    "source": "Core Dumps",
+    "translation": "Kernabbilder"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Delete_source_file",
+    "source": "&Delete source file",
+    "translation": "Quell&datei löschen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Details",
+    "source": "Details",
+    "translation": "Details"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Display_name",
+    "source": "Display &name:",
+    "translation": "Anzeige&name:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Inspecting_core_dump",
+    "source": "Inspecting core dump",
+    "translation": "Kernabbild wird untersucht"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_JDK_home",
+    "source": "&JDK home:",
+    "translation": "&JDK-Verzeichnis:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_JVM",
+    "source": "JVM",
+    "translation": "JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_JVM_Flags",
+    "source": "JVM Flags",
+    "translation": "JVM-Flags"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_JVM_arguments",
+    "source": "JVM arguments",
+    "translation": "JVM-Argumente"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Java",
+    "source": "Java",
+    "translation": "Java"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Java_Home",
+    "source": "Java Home",
+    "translation": "Java-Verzeichnis"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Java_Vendor",
+    "source": "vendor",
+    "translation": "Hersteller"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Java_Version",
+    "source": "version",
+    "translation": "Version"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Main_class",
+    "source": "Main class",
+    "translation": "Hauptklasse"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_OK",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Overview",
+    "source": "Overview",
+    "translation": "Übersicht"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Saved_data",
+    "source": "Saved data",
+    "translation": "Gespeicherte Daten"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Select_JDK_Home",
+    "source": "Select JDK Home",
+    "translation": "JDK-Verzeichnis auswählen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_Select_VM_Coredump",
+    "source": "Select VM Coredump",
+    "translation": "VM-Kernabbild auswählen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_System_properties",
+    "source": "System properties",
+    "translation": "Systemeigenschaften"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_VM_Coredump_file",
+    "source": "VM &Coredump file:",
+    "translation": "VM-Kernabbilddatei(&C):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "LBL_none",
+    "source": "&lt;none&gt;",
+    "translation": "&lt;keine&gt;"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "MSG_Adding",
+    "source": "Adding {0}...",
+    "translation": "{0} wird hinzugefügt..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "MSG_CoreDump_Failed",
+    "source": "<b>Failed to read the VM coredump file.</b><br><br>Check the VisualVM logfile ({0}).",
+    "translation": "<b>Die VM-Kernabbilddatei konnte nicht gelesen werden.</b><br><br>Überprüfe die VisualVM-Protokolldatei ({0})."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "MSG_Core_dump_already_added",
+    "source": "<html>Core dump {0} already added as {1}</html>",
+    "translation": "<html>Kernabbild {0} wurde bereits als {1} hinzugefügt</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "MSG_Unresolved_CoreDumps",
+    "source": "<html><b>These core dumps could not be found:</b><br>Do you want to load them on next VisualVM session?<br><br></html>",
+    "translation": "<html><b>Diese Kernabbilder konnten nicht gefunden werden:</b><br>Sollen sie beim nächsten Start von VisualVM geladen werden?<br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "MSG_not_valid_core_dump",
+    "source": "{0} is not a valid core dump!",
+    "translation": "{0} ist kein gültiges Kernabbild!"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "Title_Add_VM_Coredump",
+    "source": "Add VM Coredump",
+    "translation": "VM-Kernabbild hinzufügen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "Title_Unresolved_CoreDumps",
+    "source": "Could Not Load Core Dump",
+    "translation": "Kernabbild konnte nicht geladen werden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/coredump/impl/Bundle.properties",
+    "key": "ToolTip_Add_VM_Coredump",
+    "source": "Add VM Coredump",
+    "translation": "VM-Kernabbild hinzufügen"
+  }
+]

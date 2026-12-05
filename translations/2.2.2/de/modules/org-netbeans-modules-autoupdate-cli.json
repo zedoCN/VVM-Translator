@@ -1,0 +1,230 @@
+[
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "ERR_AlreadyInstalled",
+    "source": "Module with code base {1} is already installed. Cannot install {0}",
+    "translation": "Modul mit Codebasis {1} ist bereits installiert. {0} kann nicht installiert werden"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "ERR_FileNotFound",
+    "source": "File {0} cannot be found",
+    "translation": "Datei {0} wurde nicht gefunden"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "ERR_ModuleChanged",
+    "source": "No change applied to module {0}. The config file was:\n{1}\n",
+    "translation": "Keine Änderung an Modul {0} angewendet. Die Konfigurationsdatei war:\n{1}\n"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "ERR_ModuleNotFound",
+    "source": "Module with code base {0} not found",
+    "translation": "Modul mit Codebasis {0} nicht gefunden"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "ERR_NotModule",
+    "source": "File {0} does not seem to be a module",
+    "translation": "Datei {0} scheint kein Modul zu sein"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "ERR_TimeOut",
+    "source": "Time out while waiting for module {0} to be {1,choice,0#disabled|1#enabled}",
+    "translation": "Zeitüberschreitung beim Warten darauf, dass Modul {0} {1,choice,0#deaktiviert|1#aktiviert} wird"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_AlreadyPresent",
+    "source": "Module {0} is already installed.",
+    "translation": "Modul {0} ist bereits installiert."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_CannotFindAnyPattern",
+    "source": "Cannot find any module matching {0}\n",
+    "translation": "Kein Modul gefunden, das mit {0} übereinstimmt\n"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_CantCompileRegex",
+    "source": "Invalid regular expession ''{0}''",
+    "translation": "Ungültiger regulärer Ausdruck ''{0}''"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_DirectDisableModule",
+    "source": "Disable module immediately",
+    "translation": "Modul sofort deaktivieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_DisableModules",
+    "source": "Disable modules for specified codebase names",
+    "translation": "Module für angegebene Codebasisnamen deaktivieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Disabled",
+    "source": "Installed",
+    "translation": "Installiert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Download",
+    "source": "Downloading {0}",
+    "translation": "{0} wird heruntergeladen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_EnableModules",
+    "source": "Enable modules for specified codebase names",
+    "translation": "Module für angegebene Codebasisnamen aktivieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Enabled",
+    "source": "Enabled",
+    "translation": "Aktiviert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_ExtraUC",
+    "source": "Add a extra Update Center (URL)",
+    "translation": "Zusätzliches Update-Center (URL) hinzufügen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_FoundButNotInstalled",
+    "source": "Found {0}, but not installed",
+    "translation": "{0} gefunden, aber nicht installiert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_InstallModules",
+    "source": "Installs provided JAR files as modules",
+    "translation": "Installiert bereitgestellte JAR-Dateien als Module"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Installing",
+    "source": "Installing {0}@{1}",
+    "translation": "{0}@{1} wird installiert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_ListHeader_CodeName",
+    "source": "Code Name",
+    "translation": "Codename"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_ListHeader_State",
+    "source": "State",
+    "translation": "Status"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_ListHeader_Version",
+    "source": "Version",
+    "translation": "Version"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_ListModules",
+    "source": "Prints the list of all modules, their versions and enablement status",
+    "translation": "Gibt die Liste aller Module, ihrer Versionen und ihres Aktivierungsstatus aus"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_NoURL",
+    "source": "None extra Update Center (URL) specified.",
+    "translation": "Kein zusätzliches Update-Center (URL) angegeben."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Refresh",
+    "source": "Refresh all catalogs",
+    "translation": "Alle Kataloge aktualisieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_RefreshingUpdateCenter",
+    "source": "Refreshing {0}",
+    "translation": "{0} wird aktualisiert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Unknown",
+    "source": "Unknown state",
+    "translation": "Unbekannter Status"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Update",
+    "source": "Will update {0}@{1} to version {2}",
+    "translation": "{0}@{1} wird auf Version {2} aktualisiert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_UpdateAll",
+    "source": "Updates all modules",
+    "translation": "Aktualisiert alle Module"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_UpdateAvailable",
+    "source": "Upgrade to {0}",
+    "translation": "Auf {0} aktualisieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_UpdateModules",
+    "source": "Updates all or specified modules",
+    "translation": "Aktualisiert alle oder angegebene Module"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_UpdateNoMatchPattern",
+    "source": "Nothing to update. The pattern {0} has no match among available updates.",
+    "translation": "Nichts zu aktualisieren. Das Muster {0} stimmt mit keinem der verfügbaren Updates überein."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_UpdateNotFound",
+    "source": "Updates not found.",
+    "translation": "Keine Updates gefunden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "MSG_Updateable",
+    "source": "Available",
+    "translation": "Verfügbar"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Allows to query and administer already running IDE from command line. It is possible to query the list all modules with their state, query state of an individual module, change state of a module, etc.",
+    "translation": "Ermöglicht das Abfragen und Verwalten einer bereits laufenden IDE über die Befehlszeile. Es ist möglich, die Liste aller Module mit ihrem Status abzufragen, den Status eines einzelnen Moduls abzufragen, den Status eines Moduls zu ändern usw."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Command-line Serviceability",
+    "translation": "Befehlszeilen-Dienstprogramm"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/cli/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Provides CLI interface to administrate running NetBeans system",
+    "translation": "Stellt eine CLI-Schnittstelle zur Verwaltung eines laufenden NetBeans-Systems bereit"
+  }
+]

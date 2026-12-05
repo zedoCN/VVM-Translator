@@ -1,0 +1,1304 @@
+[
+  {
+    "bundle": "org/netbeans/core/windows/Bundle.properties",
+    "key": "LBL_FakeWorkspace",
+    "source": "<Only Workspace>",
+    "translation": "<仅工作区>"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/Bundle.properties",
+    "key": "WinSys.TabControl.SimpleTabs.Placement",
+    "source": "top",
+    "translation": "顶部"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_CloneDocumentAction",
+    "source": "C&lone Document",
+    "translation": "克隆文档(&L)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_CloseAllButThisAction",
+    "source": "Close &Other",
+    "translation": "关闭其他(&O)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_CloseAllButThisAction_MainMenu",
+    "source": "Close Ot&her Documents",
+    "translation": "关闭其他文档(&H)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_CloseAllDocumentsAction",
+    "source": "Close &All Documents",
+    "translation": "关闭所有文档(&A)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_CloseModeAction",
+    "source": "Close Group",
+    "translation": "关闭组"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_CloseWindowAction",
+    "source": "&Close",
+    "translation": "关闭(&C)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_CloseWindowAction_MainMenu",
+    "source": "Close W&indow",
+    "translation": "关闭窗口(&I)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_CollapseTabGroupAction",
+    "source": "&Collapse Document Tab Group",
+    "translation": "折叠文档标签组(&C)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_DocumentsAction",
+    "source": "&Documents...",
+    "translation": "文档(&D)..."
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_MaximizeWindowAction",
+    "source": "Maximi&ze",
+    "translation": "最大化(&Z)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_MinimizeModeAction",
+    "source": "Minimize Grou&p",
+    "translation": "最小化组(&P)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_MinimizeWindowAction",
+    "source": "&Minimize",
+    "translation": "最小化(&M)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_MoveModeAction",
+    "source": "Mo&ve Group",
+    "translation": "移动组(&V)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_MoveWindowAction",
+    "source": "&Move",
+    "translation": "移动(&M)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_MoveWindowLeftAction",
+    "source": "Shift Window Tab Left",
+    "translation": "向左移动窗口标签"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_MoveWindowLeftContextAction",
+    "source": "Shift Left",
+    "translation": "向左移动"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_MoveWindowRightAction",
+    "source": "Shift Window Tab Right",
+    "translation": "向右移动窗口标签"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_MoveWindowRightContextAction",
+    "source": "Shift Right",
+    "translation": "向右移动"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_NewTabGroupAction",
+    "source": "New Document Ta&b Group",
+    "translation": "新建文档标签组(&B)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_NextTabAction",
+    "source": "Next Tab",
+    "translation": "下一个标签"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_PreviousTabAction",
+    "source": "Previous Tab",
+    "translation": "上一个标签页"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_RecentDocumentListAction",
+    "source": "Go to Previous Document",
+    "translation": "转到上一个文档"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_RecentViewListAction",
+    "source": "Go to P&revious Window",
+    "translation": "转到上一个窗口(&R)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_ReloadWindows",
+    "source": "Reload Windows",
+    "translation": "重新加载窗口"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_ResetWindows",
+    "source": "Reset &Windows",
+    "translation": "重置窗口(&W)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_ResizeModeAction",
+    "source": "&Size Group",
+    "translation": "调整组大小(&S)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_SaveWindowsAction",
+    "source": "Save Window Setup",
+    "translation": "保存窗口设置"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_ShowOnlyEditor",
+    "source": "Show &Only Editor",
+    "translation": "仅显示编辑器(&O)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_SwitchRoleKeepDocumentsAction",
+    "source": "Switch Role",
+    "translation": "切换角色"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_SwitchToRecentDocumentAction",
+    "source": "&Editor",
+    "translation": "编辑器(&E)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_ToggleFullScreenAction",
+    "source": "&Full Screen",
+    "translation": "全屏(&F)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_ToolbarsListAction",
+    "source": "&Toolbars",
+    "translation": "工具栏(&T)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_UndockModeAction",
+    "source": "Float &Group",
+    "translation": "浮动组(&G)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_UndockModeAction_Dock",
+    "source": "&Dock Group",
+    "translation": "停靠组(&D)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_UndockWindowAction",
+    "source": "&Float",
+    "translation": "浮动(&F)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_UndockWindowAction_Dock",
+    "source": "Doc&k",
+    "translation": "停靠(&K)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "CTL_UnmaximizeWindowAction",
+    "source": "&Restore",
+    "translation": "还原(&R)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "GlobalProperties",
+    "source": "P&roperties",
+    "translation": "属性(&R)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "LBL_AutoHideWindowAction",
+    "source": "M&inimize",
+    "translation": "最小化(&I)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "LBL_CloneDocumentAction",
+    "source": "C&lone",
+    "translation": "克隆(&L)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "LBL_CloseAllDocumentsAction",
+    "source": "Close &All",
+    "translation": "全部关闭(&A)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "LBL_SaveDocumentAction",
+    "source": "&Save",
+    "translation": "保存(&S)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "LBL_ToggleWindowTransparencyAction",
+    "source": "&Transparent Window",
+    "translation": "透明窗口(&T)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/actions/Bundle.properties",
+    "key": "LBL_WindowTransparencyHint",
+    "source": "Press and hold [Ctrl+NumPad 0] key to make minimized window transparent.",
+    "translation": "按住 [Ctrl+NumPad 0] 键可使最小化的窗口透明。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/design/Bundle.properties",
+    "key": "CTL_DesignViewComponentTopComponent",
+    "source": "Mode Component",
+    "translation": "模式组件"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/design/Bundle.properties",
+    "key": "CTL_NewMode",
+    "source": "New Mode",
+    "translation": "新建模式"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/design/Bundle.properties",
+    "key": "DesignViewComponent.jLabel1.text",
+    "source": "Mode Name:",
+    "translation": "模式名称："
+  },
+  {
+    "bundle": "org/netbeans/core/windows/design/Bundle.properties",
+    "key": "HINT_DesignViewComponentTopComponent",
+    "source": "Represents a mode and allows its rename",
+    "translation": "表示一个模式，并允许重命名"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/documentgroup/Bundle.properties",
+    "key": "Btn_SELECT",
+    "source": "Select",
+    "translation": "选择"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/documentgroup/Bundle.properties",
+    "key": "CTL_CloseDocumentGroupAction",
+    "source": "<none>",
+    "translation": "<无>"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/documentgroup/Bundle.properties",
+    "key": "CTL_ManageGroupsAction",
+    "source": "Manage...",
+    "translation": "管理..."
+  },
+  {
+    "bundle": "org/netbeans/core/windows/documentgroup/Bundle.properties",
+    "key": "CTL_NewGroupAction",
+    "source": "New Document Group...",
+    "translation": "新建文档组..."
+  },
+  {
+    "bundle": "org/netbeans/core/windows/documentgroup/Bundle.properties",
+    "key": "Dlg_DOCUMENT_GROUPS",
+    "source": "Document Groups",
+    "translation": "文档组"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/documentgroup/Bundle.properties",
+    "key": "Dlg_NEW_GROUP",
+    "source": "Create New Document Group",
+    "translation": "创建新文档组"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/documentgroup/Bundle.properties",
+    "key": "ManageGroupsPanel.btnRemove.text",
+    "source": "Remove",
+    "translation": "移除"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/documentgroup/Bundle.properties",
+    "key": "ManageGroupsPanel.btnRemoveAll.text",
+    "source": "Remove All",
+    "translation": "全部移除"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/documentgroup/Bundle.properties",
+    "key": "Menu_DOCUMENT_GROUPS",
+    "source": "Document Groups",
+    "translation": "文档组"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/documentgroup/Bundle.properties",
+    "key": "NewGroupPanel.cbKeepOpenedDocuments.text",
+    "source": "Keep currently opened documents",
+    "translation": "保留当前打开的文档"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/documentgroup/Bundle.properties",
+    "key": "NewGroupPanel.lblName.text",
+    "source": "Name:",
+    "translation": "名称："
+  },
+  {
+    "bundle": "org/netbeans/core/windows/documentgroup/Bundle.properties",
+    "key": "Txt_NEW_GROUP_NAME",
+    "source": "<new group>",
+    "translation": "<新组>"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "AdvancedOption_DisplayName_WinSys",
+    "source": "Windows",
+    "translation": "窗口"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "AdvancedOption_Tooltip_WinSys",
+    "source": "Window System related options",
+    "translation": "窗口系统相关选项"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "Descr_Restart",
+    "source": "<html><a href=\"#\">Click here to restart IDE and apply your selected look and feel.",
+    "translation": "<html><a href=\"#\">单击此处重新启动 IDE 并应用所选的界面外观。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "Hint_ChangeEditorColors",
+    "source": "Switch to matching editor colors profile.",
+    "translation": "切换到匹配的编辑器颜色配置。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "Hint_RESTART_IDE",
+    "source": "Restart IDE",
+    "translation": "重新启动 IDE"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "IsAlphaDragTooltip",
+    "source": "Enables transparency in drag window image",
+    "translation": "启用拖动窗口图像的透明效果"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "IsAlphaFloatingTooltip",
+    "source": "Makes unfocused floating windows semi-transparent after few seconds",
+    "translation": "在几秒后使未聚焦的浮动窗口变为半透明"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "IsDragWindowTooltip",
+    "source": "Enables \"ghost\" window image during drag and drop of a window",
+    "translation": "在拖动和放置窗口时启用“幽灵”窗口图像"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "IsSnapScreenEdgesTooltip",
+    "source": "Enables snapping of floating windows to screen edges",
+    "translation": "启用浮动窗口吸附到屏幕边缘"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "IsSnappingTooltip",
+    "source": "Enables automatic snapping of floating windows for easier layout handling",
+    "translation": "启用浮动窗口自动吸附，便于布局操作"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "KW_LafOptions",
+    "source": "look, feel, Look and feel",
+    "translation": "外观，感觉，外观"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "KW_TabsOptions",
+    "source": "editor tabs, multi-row",
+    "translation": "编辑器标签页，多行"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "KW_WindowOptions",
+    "source": "Window Options,Appearance, Editor tab placement, Multi-row tabs, Window dragging, Floating Windows, Look and Feel",
+    "translation": "窗口选项，外观，编辑器标签页位置，多行标签页，窗口拖动，浮动窗口，外观"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "LBL_CloseActivatesRecentDocument",
+    "source": "&Close activates most recent document",
+    "translation": "关闭时激活最近文档(&C)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "LBL_DragWindowImage",
+    "source": "&Drag window image",
+    "translation": "拖动窗口图像(&D)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "LBL_SnapFloatingWindows",
+    "source": "&Snapping floating windows",
+    "translation": "浮动窗口吸附(&S)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "LBL_SnapToScreenEdges",
+    "source": "Snap to screen &edges",
+    "translation": "吸附到屏幕边缘(&E)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "LBL_TransparentDragWindow",
+    "source": "Transparent drag &window image",
+    "translation": "透明拖动窗口图像(&W)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "LBL_TransparentFloatingWindows",
+    "source": "Transparent &floating windows",
+    "translation": "透明浮动窗口(&F)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "LafPanel.checkMaximizeNativeLaF.text",
+    "source": "M&aximize use of native look and feel",
+    "translation": "充分利用本机外观(&A)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "LafPanel.checkMaximizeNativeLaF.toolTipText",
+    "source": "<html>NetBeans uses native UI components when those components offer sufficient\nfunctionality.  <br>Select this option to force use of native components, even when\nthat may limit functionality (e.g. standard Mac OS file chooser).",
+    "translation": "<html>NetBeans 在原生界面组件功能足够时\n会优先使用这些组件。<br>选中后，即使\n原生组件的功能有限（例如标准 macOS 文件选择器），也会强制使用。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "LafPanel.lblLaf.text",
+    "source": "&Preferred look and feel:",
+    "translation": "首选外观(&P)："
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "LafPanel.lblRestart.text",
+    "source": "(needs restart)",
+    "translation": "（需要重启）"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "Laf_DARK_METAL",
+    "source": "Dark Metal",
+    "translation": "深色 Metal"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "Laf_DARK_NIMBUS",
+    "source": "Dark Nimbus",
+    "translation": "深色 Nimbus"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "Laf_DisplayName",
+    "source": "Look and Feel",
+    "translation": "外观"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "NoAlphaSupport",
+    "source": "Window transparency is not supported by OS",
+    "translation": "操作系统不支持窗口透明"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "OptionsCategory_Keywords_Appearance",
+    "source": "look and feel, windows, document tab",
+    "translation": "外观，感觉，窗口，文档标签页"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "OptionsCategory_Name_Appearance",
+    "source": "Appearance",
+    "translation": "外观"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "TIP_CloseActivatesMostRecentDocument",
+    "source": "When a document is closed then the most recent document becomes active instead of its neighbor",
+    "translation": "关闭文档后，将激活最近的文档而不是相邻文档"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "TabsPanel.checkMultiRow.text",
+    "source": "&Multi-row tabs",
+    "translation": "多行标签页(&M)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "TabsPanel.isCloseActivatesMostRecentDocument.AccessibleContext.accessibleDescription",
+    "source": "When a document is closed then the most recent document becomes active",
+    "translation": "关闭文档后，将激活最近的文档"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "TabsPanel.isNewDocumentOpensNextToActiveTab.text",
+    "source": "&New document opens next to active document tab",
+    "translation": "新文档在活动文档标签页旁打开(&N)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "TabsPanel.jLabel1.text",
+    "source": "Tabs placement:",
+    "translation": "标签页位置："
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "TabsPanel.radioBottom.text",
+    "source": "&bottom",
+    "translation": "底部(&B)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "TabsPanel.radioLeft.text",
+    "source": "&left",
+    "translation": "左侧(&L)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "TabsPanel.radioRight.text",
+    "source": "&right",
+    "translation": "右侧(&R)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "TabsPanel.radioSortFileName.text",
+    "source": "Sort by file &name",
+    "translation": "按文件名称排序(&N)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "TabsPanel.radioSortFileNameWithParent.text",
+    "source": "Sort by file name with &parent directory",
+    "translation": "按文件名及其父目录排序(&P)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "TabsPanel.radioSortFullFilePath.text",
+    "source": "Sort by &full file path",
+    "translation": "按完整文件路径排序(&F)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "TabsPanel.radioSortNothing.text",
+    "source": "&Sort nothing",
+    "translation": "不排序(&S)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "TabsPanel.radioTop.text",
+    "source": "&top",
+    "translation": "顶部(&T)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "TabsPanel.sortTabsLabel.text",
+    "source": "Sort tabs when a document opens:",
+    "translation": "文档打开时对标签页排序："
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle.properties",
+    "key": "Tabs_DisplayName",
+    "source": "Document Tabs",
+    "translation": "文档标签页"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/persistence/Bundle.properties",
+    "key": "EXC_BrokenTCSetting",
+    "source": "Top component {0} could not be loaded, either owning module was disabled, has incompatible version or top component's settings file format is broken.",
+    "translation": "无法加载 TopComponent {0}，可能是所属模块已被禁用、版本不兼容，或 TopComponent 的设置文件格式已损坏。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/persistence/Bundle.properties",
+    "key": "EXC_CannotSaveTCSettings",
+    "source": "Settings of top component {0} could not be saved",
+    "translation": "无法保存 TopComponent {0} 的设置"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/persistence/Bundle.properties",
+    "key": "EXC_CompsFolder",
+    "source": "Cannot create components folder {0}",
+    "translation": "无法创建组件文件夹 {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/persistence/Bundle.properties",
+    "key": "EXC_CopyFails",
+    "source": "Cannot copy component settings file to folder {0}.",
+    "translation": "无法将组件设置文件复制到文件夹 {0}。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/persistence/Bundle.properties",
+    "key": "EXC_FailedLocateTC",
+    "source": "Top component {0} could not be located or loaded from 'Components' folder.",
+    "translation": "无法定位或从“Components”文件夹加载 TopComponent {0}。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/persistence/Bundle.properties",
+    "key": "EXC_GroupParse",
+    "source": "Cannot parse configuration of Group {0}.",
+    "translation": "无法解析 Group {0} 的配置。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/persistence/Bundle.properties",
+    "key": "EXC_GroupsFolder",
+    "source": "Cannot create groups folder {0}",
+    "translation": "无法创建组文件夹 {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/persistence/Bundle.properties",
+    "key": "EXC_ModeParse",
+    "source": "Cannot parse configuration of mode {0}.",
+    "translation": "无法解析模式 {0} 的配置。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/persistence/Bundle.properties",
+    "key": "EXC_ModesFolder",
+    "source": "Cannot create modes folder {0}",
+    "translation": "无法创建模式文件夹 {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/persistence/Bundle.properties",
+    "key": "EXC_RootFolder",
+    "source": "Cannot create root folder {0}",
+    "translation": "无法创建根文件夹 {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/persistence/Bundle.properties",
+    "key": "EXC_TCGroupParse",
+    "source": "Cannot parse configuration of TCGroup {0}.",
+    "translation": "无法解析 TCGroup {0} 的配置。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/persistence/Bundle.properties",
+    "key": "EXC_TCRefParse",
+    "source": "Cannot parse configuration of TCRef {0}.",
+    "translation": "无法解析 TCRef {0} 的配置。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/persistence/Bundle.properties",
+    "key": "EXC_WindowManagerParse",
+    "source": "Cannot parse configuration of window manager {0}.",
+    "translation": "无法解析窗口管理器 {0} 的配置。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/persistence/Bundle.properties",
+    "key": "FMT_TCReadError",
+    "source": "Component {0} could not be opened due to problems with its deserialization.",
+    "translation": "由于组件 {0} 的反序列化出现问题，无法打开该组件。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/persistence/Bundle.properties",
+    "key": "FMT_TCWriteError",
+    "source": "Component {0} could not be saved due to problems with its serialization.",
+    "translation": "由于组件 {0} 的序列化出现问题，无法保存该组件。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/resources/Bundle.properties",
+    "key": "Actions/Window",
+    "source": "Window",
+    "translation": "窗口"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/resources/Bundle.properties",
+    "key": "Menu/Window",
+    "source": "&Window",
+    "translation": "窗口(&W)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/resources/Bundle.properties",
+    "key": "Menu/Window/ConfigureWindow",
+    "source": "Config&ure Window",
+    "translation": "配置窗口(&U)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础设施"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Adds classes implementing the window system part of the APIs.",
+    "translation": "添加实现 API 窗口系统部分的类。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Core - Windows",
+    "translation": "核心 - 窗口"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Implementation for windowing support.",
+    "translation": "窗口支持实现。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/resources/Bundle.properties",
+    "key": "Toolbars.Options.Export.displayName",
+    "source": "Toolbars",
+    "translation": "工具栏"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACSD_ErrorMessage",
+    "source": "Error: {0}",
+    "translation": "错误：{0}"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACSD_FileSelectorCancelButton",
+    "source": "Cancel",
+    "translation": "取消"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACSD_FileSelectorDialog",
+    "source": "File selector dialog",
+    "translation": "文件选择器对话框"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACSD_FileSelectorOkButton",
+    "source": "OK",
+    "translation": "确定"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACSD_FileSelectorTreeView",
+    "source": "Tree view in file selector",
+    "translation": "文件选择器中的树视图"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACSD_InformationMessage",
+    "source": "Information {0}",
+    "translation": "信息 {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACSD_QuestionMessage",
+    "source": "Question {0}",
+    "translation": "问题 {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACSD_WarningMessage",
+    "source": "Warning: {0}",
+    "translation": "警告：{0}"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACSN_FileSelectorTreeView",
+    "source": "Tree View",
+    "translation": "树视图"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACS_CANCEL_OPTION_DESC",
+    "source": "Cancel button",
+    "translation": "取消按钮"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACS_CANCEL_OPTION_NAME",
+    "source": "Cancel",
+    "translation": "取消"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACS_CLOSED_OPTION_DESC",
+    "source": "Close button",
+    "translation": "关闭按钮"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACS_CLOSED_OPTION_NAME",
+    "source": "Close",
+    "translation": "关闭"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACS_HELP_OPTION_DESC",
+    "source": "Help button",
+    "translation": "帮助按钮"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACS_HELP_OPTION_NAME",
+    "source": "Help",
+    "translation": "帮助"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACS_NO_OPTION_DESC",
+    "source": "No button",
+    "translation": "否按钮"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACS_NO_OPTION_NAME",
+    "source": "No",
+    "translation": "否"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACS_OK_OPTION_DESC",
+    "source": "OK button",
+    "translation": "确定按钮"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACS_OK_OPTION_NAME",
+    "source": "OK",
+    "translation": "确定"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACS_YES_OPTION_DESC",
+    "source": "Yes button",
+    "translation": "是按钮"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "ACS_YES_OPTION_NAME",
+    "source": "Yes",
+    "translation": "是"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "CANCEL_OPTION_CAPTION",
+    "source": "Cancel",
+    "translation": "取消"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "CLOSED_OPTION_CAPTION",
+    "source": "Close",
+    "translation": "关闭"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "CTL_Button",
+    "source": "Button",
+    "translation": "按钮"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "CTL_Customizer_dialog_title",
+    "source": "Customizer Dialog",
+    "translation": "自定义对话框"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "CTL_FileSelectorCancelButton",
+    "source": "Cancel",
+    "translation": "取消"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "CTL_FileSelectorOkButton",
+    "source": "OK",
+    "translation": "确定"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "CancelButton",
+    "source": "Cancel",
+    "translation": "取消"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "CloseButton",
+    "source": "Close",
+    "translation": "关闭"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "DetailsButton",
+    "source": "Details",
+    "translation": "详细信息"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "HELP_OPTION_CAPTION",
+    "source": "&Help",
+    "translation": "帮助(&H)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "Lbl_CopyToClipboard",
+    "source": "Copy to clipboard",
+    "translation": "复制到剪贴板"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "NO_OPTION_CAPTION",
+    "source": "No",
+    "translation": "否"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "NoButton",
+    "source": "No",
+    "translation": "否"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "OKButton",
+    "source": "OK",
+    "translation": "确定"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "OK_OPTION_CAPTION",
+    "source": "OK",
+    "translation": "确定"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "YES_OPTION_CAPTION",
+    "source": "Yes",
+    "translation": "是"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/services/Bundle.properties",
+    "key": "YesButton",
+    "source": "Yes",
+    "translation": "是"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "ACSD_MainWindow",
+    "source": "Main Window",
+    "translation": "主窗口"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "ACSD_PropertiesSheet",
+    "source": "View shows properties for given node.",
+    "translation": "显示给定节点的属性。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "ACSN_PropertiesSheet",
+    "source": "Property sheet",
+    "translation": "属性表"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "CTL_DocumentsTitle",
+    "source": "Documents",
+    "translation": "文档"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "CTL_FMT_GlobalProperties",
+    "source": "{0,choice,0#No Properties|1#{1} - Properties|2#Multiple Objects - Properties}",
+    "translation": "{0,choice,0#无属性|1#{1} - 属性|2#多个对象 - 属性}"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "CTL_FMT_LocalProperties",
+    "source": "{0,choice,0#Properties|1#{1} - Properties|2#Multiple Objects - Properties}",
+    "translation": "{0,choice,0#属性|1#{1} - 属性|2#多个对象 - 属性}"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "CTL_MainWindow_Title",
+    "source": "Apache NetBeans Platform {0}",
+    "translation": "Apache NetBeans 平台 {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "CTL_MainWindow_Title_No_Project",
+    "source": "Apache NetBeans Platform {0}",
+    "translation": "Apache NetBeans 平台 {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "CTL_PropertiesWindow",
+    "source": "Properties",
+    "translation": "属性"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "CTL_SeparateEditorTitle",
+    "source": "{0} - Editor",
+    "translation": "{0} - 编辑器"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "EXC_CannotLoadNodes",
+    "source": "Nodes cannot be loaded into the property sheet. They probably no longer exist.",
+    "translation": "无法将节点加载到属性表中。它们可能已不存在。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "LBL_Activate",
+    "source": "Swi&tch to Document",
+    "translation": "切换到文档(&T)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "LBL_Close",
+    "source": "&Close",
+    "translation": "关闭(&C)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "LBL_CloseDocuments",
+    "source": "C&lose Document(s)",
+    "translation": "关闭文档(&L)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "LBL_Description",
+    "source": "Descri&ption:",
+    "translation": "描述(&P)："
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "LBL_Documents",
+    "source": "&Documents:",
+    "translation": "文档(&D)："
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "LBL_EditorAreaFrameTitle",
+    "source": "Editor",
+    "translation": "编辑器"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "LBL_SaveDocuments",
+    "source": "&Save Documents(s)",
+    "translation": "保存文档(&S)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "Lbl_OrderBy",
+    "source": "Order by",
+    "translation": "排序方式"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "Lbl_OrderByName",
+    "source": "&name",
+    "translation": "名称(&N)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle.properties",
+    "key": "Lbl_OrderByUsage",
+    "source": "&recent usage",
+    "translation": "最近使用(&R)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/popupswitcher/Bundle.properties",
+    "key": "ACD_OTHER_EDITORS",
+    "source": "Other Editors",
+    "translation": "其他编辑器"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/tabcontrol/tabbedpane/Bundle.properties",
+    "key": "BtnClose_Tooltip",
+    "source": "<html>Shift + click to close all documents<br>Alt + click to close other documents",
+    "translation": "<html>按住 Shift 单击可关闭所有文档<br>按住 Alt 单击可关闭其他文档"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "ACSD_ActionsScrollBar",
+    "source": "Actions Pool Scrollbar",
+    "translation": "操作池滚动条"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "ACSD_ActionsTree",
+    "source": "Drag items from here to toolbars.",
+    "translation": "将项目从这里拖到工具栏。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "ACSD_Close",
+    "source": "Close Button",
+    "translation": "关闭按钮"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "ACSD_NewToolbar",
+    "source": "New Toolbar Button",
+    "translation": "新建工具栏按钮"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "ACSD_SmallIcons",
+    "source": "Small Icons Checkbox",
+    "translation": "小图标复选框"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "ACSD_ToolbarCustomizer",
+    "source": "Toolbar Customizer",
+    "translation": "工具栏定制器"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "ACSN_ActionsScrollBar",
+    "source": "Actions Pool Scrollbar",
+    "translation": "操作池滚动条"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "ACSN_ActionsTree",
+    "source": "Actions Pool",
+    "translation": "操作池"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "CTL_Close",
+    "source": "&Close",
+    "translation": "关闭(&C)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "CTL_CustomizeToolbars",
+    "source": "&Customize",
+    "translation": "定制(&C)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "CTL_NewToolbar",
+    "source": "&New Toolbar...",
+    "translation": "新建工具栏(&N)..."
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "CTL_ResetToolbarsAction",
+    "source": "Reset &Toolbars",
+    "translation": "重置工具栏(&T)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "CTL_ResetToolbarsButton",
+    "source": "Reset &Toolbars",
+    "translation": "重置工具栏(&T)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "CTL_SmallIcons",
+    "source": "&Small Toolbar Icons",
+    "translation": "小工具栏图标(&S)"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "CTL_TreeLabel",
+    "source": "Drag items to or from the toolbars to add or remove them...",
+    "translation": "将项目拖到工具栏或从工具栏拖出，以添加或移除项目..."
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "CustomizerTitle",
+    "source": "Customize Toolbars",
+    "translation": "定制工具栏"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "LBL_PleaseWait",
+    "source": "Please wait...",
+    "translation": "请稍候..."
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "MSG_ToolbarExists",
+    "source": "Toolbar {0} already exists.",
+    "translation": "工具栏 {0} 已存在。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "MSG_ToolbarsInitializing",
+    "source": "Initializing...",
+    "translation": "正在初始化..."
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "PROP_newToolbar",
+    "source": "Toolbar",
+    "translation": "工具栏"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "PROP_newToolbarDialog",
+    "source": "New Toolbar",
+    "translation": "新建工具栏"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/toolbars/Bundle.properties",
+    "key": "PROP_newToolbarLabel",
+    "source": "&Name:",
+    "translation": "名称(&N)："
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle_visualvm.properties",
+    "key": "Descr_Restart",
+    "source": "<html><a href=\"#\">Click here to restart VisualVM and apply your selected look and feel.",
+    "translation": "<html><a href=\"#\">单击此处重启 VisualVM 并应用所选的界面外观。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle_visualvm.properties",
+    "key": "Hint_RESTART_IDE",
+    "source": "Restart VisualVM",
+    "translation": "重启 VisualVM"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/options/Bundle_visualvm.properties",
+    "key": "LafPanel.checkMaximizeNativeLaF.toolTipText",
+    "source": "<html>VisualVM uses native UI components when those components offer sufficient\nfunctionality.  <br>Select this option to force use of native components, even when\nthat may limit functionality (e.g. standard macOS file chooser).",
+    "translation": "<html>VisualVM 在原生界面组件功能足够时\n会优先使用这些组件。<br>选中后，即使\n原生组件的功能有限（例如标准 macOS 文件选择器），也会强制使用。"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle_visualvm.properties",
+    "key": "CTL_MainWindow_Title",
+    "source": "VisualVM 2.2.2",
+    "translation": "VisualVM 2.2.2"
+  },
+  {
+    "bundle": "org/netbeans/core/windows/view/ui/Bundle_visualvm.properties",
+    "key": "CTL_MainWindow_Title_No_Project",
+    "source": "VisualVM 2.2.2",
+    "translation": "VisualVM 2.2.2"
+  }
+]

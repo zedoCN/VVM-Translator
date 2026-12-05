@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/oqlsyntax/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "UI",
+    "translation": "界面"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/oqlsyntax/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provides syntax highlighting, brace matching, intendation and simple code completion",
+    "translation": "提供语法高亮、括号匹配、缩进和简单的代码补全"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/oqlsyntax/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "OQL Syntax Support",
+    "translation": "OQL 语法支持"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/oqlsyntax/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Enhanced UI for OQL query editor",
+    "translation": "增强的 OQL 查询编辑器界面"
+  }
+]

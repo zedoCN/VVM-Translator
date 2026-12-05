@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/modules/editor/mimelookup/impl/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/modules/editor/mimelookup/impl/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "The MIME Lookup On SystemFS module implements MimeDataProvider that looks up objects in the folder hierarchy on the System filesystem.",
+    "translation": "Das Modul MIME-Lookup auf SystemFS implementiert MimeDataProvider, der Objekte in der Ordnerhierarchie des System-Dateisystems nachschlägt."
+  },
+  {
+    "bundle": "org/netbeans/modules/editor/mimelookup/impl/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "MIME Lookup On SystemFS",
+    "translation": "MIME-Lookup auf SystemFS"
+  },
+  {
+    "bundle": "org/netbeans/modules/editor/mimelookup/impl/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "The default implementation of MimeDataProvider.",
+    "translation": "Die Standardimplementierung von MimeDataProvider."
+  }
+]

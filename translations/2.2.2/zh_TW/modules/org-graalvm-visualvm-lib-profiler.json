@@ -1,0 +1,3728 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HeapDumpWatch_OOME_PROTECTION_OPEN_HEAPDUMP",
+    "source": "Profiled application crashed and generated heap dump.\nDo you wish to open it in heapwalker?",
+    "translation": "受剖析的應用程式當機並產生堆積傾印。\n您要在堆積檢視器中開啟它嗎？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HeapDumpWatch_OOME_PROTECTION_REMOVE_HEAPDUMP",
+    "source": "You chose not to open the generated heap dump.\nThe heap dump can take a significant amount of disk space.\nShould it be deleted?",
+    "translation": "您選擇不開啟產生的堆積傾印。\n堆積傾印可能會佔用大量磁碟空間。\n是否要刪除它？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HistoryPanel_ToolTipAllocated",
+    "source": "Allocated",
+    "translation": "已配置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HistoryPanel_ToolTipClass",
+    "source": "Class",
+    "translation": "類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HistoryPanel_ToolTipCursor",
+    "source": "Cursor:",
+    "translation": "游標："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HistoryPanel_ToolTipLive",
+    "source": "Live",
+    "translation": "存活"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HistoryPanel_ToolTipObjects",
+    "source": "Objects",
+    "translation": "物件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HistoryPanel_ToolTipSize",
+    "source": "Size",
+    "translation": "大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HistoryPanel_ToolTipTime",
+    "source": "Time",
+    "translation": "時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "HprofResolver",
+    "source": "Dummy Hprof Files",
+    "translation": "虛擬 Hprof 檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_CannotReadSettingsDataMsg",
+    "source": "Cannot read settings data",
+    "translation": "無法讀取設定資料"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_CannotReadSnapshotDataMsg",
+    "source": "Cannot read snapshot data",
+    "translation": "無法讀取快照資料"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_IllegalSnapshotDataMsg",
+    "source": "Illegal snapshot data",
+    "translation": "快照資料不合法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_InvalidSnapshotFileMsg",
+    "source": "Not a valid NetBeans Profiler snapshot file",
+    "translation": "不是有效的 NetBeans Profiler 快照檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_OutOfMemoryLoadingMsg",
+    "source": "Not enough memory to load snapshot.\n\nTo avoid this error please increase the -Xmx value\nin the etc/visualvm.conf file in VisualVM directory.",
+    "translation": "記憶體不足，無法載入快照。\n\n若要避免此錯誤，請增加 VisualVM 目錄中\netc/visualvm.conf 檔案的 -Xmx 值。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_SnapshotDataCorruptedMsg",
+    "source": "Snapshot data corrupted",
+    "translation": "快照資料已損毀"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_SnapshotFileCorrupted",
+    "source": "Snapshot file corrupted",
+    "translation": "快照檔案已損毀"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_SnapshotFileCorruptedReason",
+    "source": "Snapshot file is corrupted: {0}",
+    "translation": "快照檔案已損毀：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_SnapshotFileShortMsg",
+    "source": "File too short",
+    "translation": "檔案太短"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_UnrecognizedSnapshotTypeMsg",
+    "source": "Unrecognized snapshot type",
+    "translation": "無法辨識的快照類型"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_UnsupportedSnapshotVersionMsg",
+    "source": "Unsupported file version",
+    "translation": "不支援的檔案版本"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "LoadedSnapshot_WrongSnapshotTypeMsg",
+    "source": "Incorrect snapshot type",
+    "translation": "快照類型不正確"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "MSG_NotNPSSSnapshot",
+    "source": "Not a NPSS snapshot.",
+    "translation": "不是 NPSS 快照。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "MSG_SavingSnapshot",
+    "source": "Saving Snapshot",
+    "translation": "正在儲存快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "MSG_SavingSnapshots",
+    "source": "Saving Snapshots",
+    "translation": "正在儲存快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "MSG_StartingProfilerClient",
+    "source": "Starting Profiler Client",
+    "translation": "正在啟動效能剖析器用戶端"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "MSG_UnsupportedSnapshotVersion",
+    "source": "Unsupported snapshot version.",
+    "translation": "不支援的快照版本。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "MarkerMethodBuilder_ProjectRootCategory",
+    "source": "Project",
+    "translation": "專案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_AgentFailed",
+    "source": "Make sure the process is not already being profiled.",
+    "translation": "請確認該處理程序尚未在進行效能剖析。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_CancelBtn",
+    "source": "&Cancel",
+    "translation": "取消(&C)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_CannotFindLibsMsg",
+    "source": "Cannot find profiler libs directory",
+    "translation": "找不到效能剖析器程式庫目錄"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_DirectoryDoesNotExistMessage",
+    "source": "The directory does not exist.",
+    "translation": "目錄不存在。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_DirectoryIsWriteProtectedMessage",
+    "source": "The directory is write-protected.\nPlease make it writeable.",
+    "translation": "目錄受到寫入保護。\n請將其設為可寫入。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_EngineInitFailedMsg",
+    "source": "Failed to initialize the Profiler engine: {0}",
+    "translation": "無法初始化效能剖析器引擎：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_EntireApplicationProfilingWarning",
+    "source": "In the Entire Application profiling mode,\nprofiling data collection will not start\nuntil your application starts a new Thread,\nand will be done only for new Threads.\n\nConsider switching to \"Part of Application\" mode\nif you want to profile already running threads.",
+    "translation": "在整個應用程式效能剖析模式下，\n效能剖析資料收集不會開始，\n直到您的應用程式啟動新的執行緒，\n且僅會對新的執行緒進行。\n\n如果您想要對已在執行的執行緒進行效能剖析，\n請考慮切換至「應用程式部分」模式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_ErrorLoadingProfilingSettingsMessage",
+    "source": "Error encountered while loading profiling settings: {0}",
+    "translation": "載入效能剖析設定時發生錯誤：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_ErrorSavingAttachSettingsMessage",
+    "source": "Error encountered while saving attach settings: {0}",
+    "translation": "儲存附加設定時發生錯誤：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_ErrorSavingFilterSetsMessage",
+    "source": "Error encountered while saving defined filter sets: {0}",
+    "translation": "儲存定義的篩選器集時發生錯誤：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_ErrorSavingGlobalSettingsMessage",
+    "source": "Error encountered while saving global settings: {0}",
+    "translation": "儲存全域設定時發生錯誤：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_ErrorSavingProfilingSettingsMessage",
+    "source": "Error encountered while saving global filters: {0}",
+    "translation": "儲存全域篩選條件時發生錯誤：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_InitialCalibrationMsg",
+    "source": "Profiler will now perform an initial calibration of your machine and target JVM.\n\nThis calibration needs to be performed the first time you run the profiler to\nensure that timing results are accurate when profiling your application. To\nensure the calibration data is accurate, please make sure that other\napplications are not placing a noticeable load on your machine at this time.\n\nYou can run the calibration again using\n\"Tools | Options | Profiling | Manage calibration data\"\n\nWarning: If your computer uses dynamic CPU frequency switching, please\ndisable it and do not use it when profiling.",
+    "translation": "效能剖析器即將對這台電腦和目標 JVM 進行初始校正。\n\n首次執行效能剖析器時需要先校正，\n以便取得準確的應用程式效能計時結果。\n為了讓校正資料準確，請確認目前沒有其他\n應用程式對這台電腦造成明顯的負載。\n\n你可以在下列位置重新執行校正：\n「工具 | 選項 | 效能剖析 | 管理校正資料」\n\n警告：如果這台電腦使用動態 CPU 頻率切換，\n請在進行效能剖析之前關閉這項功能。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_MemorySamplingJava5",
+    "source": "<html><b>Memory sampling is not supported for Java 5.</b><br><br>Please run the profiled application using Java 6+ or use memory instrumentation.</html>",
+    "translation": "<html><b>Java 5 不支援記憶體取樣。</b><br><br>請使用 Java 6+ 執行要剖析的應用程式，或使用記憶體插樁。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_ModifyingInstrumentationMsg",
+    "source": "Modifying instrumentation...",
+    "translation": "正在修改插樁..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_MustCalibrateFirstMsg",
+    "source": "Profiling will STOP now because the calibration data is missing or is corrupt.\n\nIf this is the first time you are using the profiler or target JVM on this machine,\nyou first need to run the calibration for your target JVM.\nThe obtained calibration data will be saved and re-used\non subsequent runs, so you will not see this message again.\n\nTo perform calibration, use\n\"Tools | Options | Profiling | Manage calibration data\".\n\n",
+    "translation": "效能剖析現在將停止，因為校準資料遺失或損毀。\n\n如果這是您第一次在這台機器上使用效能剖析器或目標 JVM，\n您必須先對目標 JVM 執行校準。\n取得的校準資料將會儲存並在後續執行時重複使用，\n因此您不會再看到此訊息。\n\n若要執行校準，請使用\n「工具 | 選項 | 效能剖析 | 管理校準資料」。\n\n"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_MustCalibrateFirstShortMsg",
+    "source": "<html><b>Calibration data missing.</b><br><br>Profiling cannot be started on this JDK. Please perform<br>profiler calibration first and start the profiling session again.</html>",
+    "translation": "<html><b>校準資料遺失。</b><br><br>無法在此 JDK 上啟動效能剖析。請先執行<br>效能剖析器校準，然後再次啟動效能剖析工作階段。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_ProgressDialogCaption",
+    "source": "Progress...",
+    "translation": "進度..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_StartingSession",
+    "source": "Starting profiling session...",
+    "translation": "正在啟動效能剖析工作階段..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_TakeSnapshotOnExitDialogTitle",
+    "source": "Application Finished",
+    "translation": "應用程式已結束"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_TakeSnapshotOnExitMsg",
+    "source": "<b>The profiled application has finished execution.</b>\nDo you want to take a snapshot of the collected results?",
+    "translation": "<b>已剖析的應用程式已完成執行。</b>\n您要為收集的結果建立快照嗎？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_TargetAppNotRespondingDialogTitle",
+    "source": "Question",
+    "translation": "問題"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_TargetAppNotRespondingMsg",
+    "source": "The profiled application does not respond.\n Do you want to close the connection and stop profiling?",
+    "translation": "已剖析的應用程式沒有回應。\n 您要關閉連線並停止效能剖析嗎？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NetBeansProfiler_TerminateVMOnExitMsg",
+    "source": "<b>The profiled application has finished execution.</b>\n Press OK to terminate the VM.",
+    "translation": "<b>已剖析的應用程式已完成執行。</b>\n 按確定以終止 VM。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "NpsResolver",
+    "source": "Nps Files",
+    "translation": "Nps 檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Java SE",
+    "translation": "Java SE"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "NetBeans Profiler is a full-featured Java profiler adding CPU, Memory and Thread profiling functionality to the NetBeans IDE.",
+    "translation": "NetBeans Profiler 是功能完整的 Java 效能剖析器，可為 NetBeans IDE 增加 CPU、記憶體和執行緒效能剖析功能。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Java Profiler Core",
+    "translation": "Java 效能剖析器核心"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ProfilerModule_CalibrationFailedMessage",
+    "source": "Calibration failed.\nPlease check your setup and run the calibration again.",
+    "translation": "校準失敗。\n請檢查您的設定並再次執行校準。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ProfilerModule_ExitingFromAttachMessage",
+    "source": "Profiling session is currently in progress\nDo you want to detach from the target application and exit the IDE?",
+    "translation": "效能剖析工作階段目前正在進行中\n您要中斷與目標應用程式的連線並結束 IDE 嗎？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ProfilerModule_ExitingFromProfileMessage",
+    "source": "Profiling session is currently in progress\nDo you want to stop the current session and exit the IDE?",
+    "translation": "效能剖析工作階段目前正在進行中\n您要停止目前的工作階段並結束 IDE 嗎？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ProfilerModule_QuestionDialogCaption",
+    "source": "Question",
+    "translation": "問題"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ProfilingMonitor_OomeMsg",
+    "source": "<html><b>Not enough memory to store profiling data.</b><br><br>To avoid this error please increase the -Xmx value<br>in the etc/visualvm.conf file in VisualVM directory.</html>",
+    "translation": "<html><b>記憶體不足，無法儲存效能剖析資料。</b><br><br>若要避免此錯誤，請增加 VisualVM 目錄中<br>etc/visualvm.conf 檔案的 -Xmx 值。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_CannotCompareSnapshotsMsg",
+    "source": "<html><b>Cannot compare snapshots:</b><br><br>  {0}<br>  {1}<br><br>Make sure that both snaphots are the same type.</html>",
+    "translation": "<html><b>無法比較快照：</b><br><br>  {0}<br>  {1}<br><br>請確認這兩個快照是相同類型。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_CannotOpenSnapshotMsg",
+    "source": "<html><b>Cannot open profiler snapshot.</b><br><br>Attempting to open null snapshot.<br>Check the logfile for details.</html>",
+    "translation": "<html><b>無法開啟效能剖析器快照。</b><br><br>嘗試開啟空值快照。<br>請檢查記錄檔以取得詳細資料。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_CantFindSnapshotLocationMsg",
+    "source": "Cannot find default location for snapshot in project: {0}",
+    "translation": "在專案中找不到快照的預設位置：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_CaptionWarning",
+    "source": "Warning",
+    "translation": "警告"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_CpuSnapshotDisplayName",
+    "source": "cpu: {0}",
+    "translation": "cpu: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_DataNotAvailableMsg",
+    "source": "Failed to obtain results snapshot. Data is not available yet.",
+    "translation": "無法取得結果快照。資料尚無法使用。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_DifferentObjectSize",
+    "source": "<html><b>Object sizes are different.</b><br><br>Size of the same objects differ for each snapshot and their comparison is invalid.<br>The snapshots have likely been taken on different architectures (32bit vs. 64bit).</html>",
+    "translation": "<html><b>物件大小不同。</b><br><br>相同物件在每個快照中的大小不同，因此無法進行比較。<br>這些快照可能是在不同的架構上建立 (32 位元與 64 位元)。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_DirectoryDoesntExistCaption",
+    "source": "Selected Directory Does Not Exist",
+    "translation": "所選目錄不存在"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_DirectoryDoesntExistMsg",
+    "source": "The directory you have selected does not exist.\nDo you want to create the directory?",
+    "translation": "您所選取的目錄不存在。\n是否要建立此目錄？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_ExportSnapshotData",
+    "source": "Export Snapshot Data",
+    "translation": "匯出快照資料"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_FileDeleteFailedMsg",
+    "source": "Cannot delete the existing file: {0}",
+    "translation": "無法刪除現有檔案：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_HeapSnapshotDisplayName",
+    "source": "heap: {0}",
+    "translation": "堆積: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_MemorySnapshotDisplayName",
+    "source": "mem: {0}",
+    "translation": "記憶體: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_ObtainSavedSnapshotsFailedMsg",
+    "source": "Failed to obtain list of saved snaphshots for project: {0}",
+    "translation": "無法取得專案已儲存的快照清單: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_OutOfMemoryMsg",
+    "source": "Too much data collected - the profiler ran out of memory.\n\nCollected profiling data has been deleted and profiling resumed.\nTo avoid this error please increase the -Xmx value\nin the etc/visualvm.conf file in VisualVM directory\nor decrease the amount of detail in profiling settings.",
+    "translation": "收集的資料過多 - 效能剖析器記憶體不足。\n\n已刪除收集的效能剖析資料並繼續剖析。\n若要避免此錯誤，請增加 VisualVM 目錄中\netc/visualvm.conf 檔案的 -Xmx 值，\n或降低效能剖析設定中的詳細程度。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_OutOfMemorySavingMsg",
+    "source": "<html><b>Not enough memory to save the snapshot.</b><br><br>To avoid this error please increase the -Xmx value<br>in the etc/visualvm.conf file in VisualVM directory.</html>",
+    "translation": "<html><b>記憶體不足，無法儲存快照。</b><br><br>若要避免此錯誤，請增加 VisualVM 目錄中<br>etc/visualvm.conf 檔案的 -Xmx 值。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_OverwriteFileDialogCaption",
+    "source": "Overwrite Existing File?",
+    "translation": "覆寫現有檔案？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_OverwriteFileDialogMsg",
+    "source": "The target folder already contains file {0}\n Do you want to overwrite this file?",
+    "translation": "目標資料夾已包含檔案 {0}\n 是否要覆寫此檔案？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_ProfiledAppTerminatedMsg",
+    "source": "Failed to obtain results snapshot. The profiled application terminated.",
+    "translation": "無法取得結果快照。受剖析的應用程式已終止。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_ProfilerHeapdumpFileFilter",
+    "source": "Heap Dump File (*.{0})",
+    "translation": "堆積傾印檔案 (*.{0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_ProfilerSnapshotFileFilter",
+    "source": "Profiler Snapshot File (*.{0})",
+    "translation": "效能剖析器快照檔案 (*.{0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SaveButtonName",
+    "source": "Save",
+    "translation": "儲存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SelectDirDialogCaption",
+    "source": "Select Target Directory",
+    "translation": "選取目標目錄"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SelectFileOrDirDialogCaption",
+    "source": "Select File or Directory",
+    "translation": "選取檔案或目錄"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SnapshotCreateFailedMsg",
+    "source": "Failed to create snapshot file: {0}",
+    "translation": "無法建立快照檔案: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SnapshotCreateInProjectFailedMsg",
+    "source": "Failed to create snapshot file in project: {0}",
+    "translation": "無法在專案中建立快照檔案: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SnapshotDeleteFailedMsg",
+    "source": "Failed to delete the snapshot file: {0}",
+    "translation": "無法刪除快照檔案: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SnapshotExportFailedMsg",
+    "source": "<html><b>Failed to export snapshot:</b><br><br>{0}</html>",
+    "translation": "<html><b>無法匯出快照:</b><br><br>{0}</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SnapshotLoadFailed",
+    "source": "Error while loading snapshot: {0}",
+    "translation": "載入快照時發生錯誤: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SnapshotLoadFailedMsg",
+    "source": "<html><b>Snapshot {0} failed to load.</b><br><br>{1}</html>",
+    "translation": "<html><b>快照 {0} 載入失敗。</b><br><br>{1}</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SnapshotSaveFailedMsg",
+    "source": "Failed to save snapshot: {0}",
+    "translation": "無法儲存快照: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ResultsManager_SnapshotsLoadFailedMsg",
+    "source": "Loading snapshots failed.",
+    "translation": "載入快照失敗。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SaveSnapshotAction_ActionDescr",
+    "source": "Save Snapshot to Project",
+    "translation": "將快照儲存至專案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SaveSnapshotAction_ActionName",
+    "source": "Save Snapshot",
+    "translation": "儲存快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ServerStateMonitor_ProfilerBusy",
+    "source": "Profiler Busy",
+    "translation": "效能剖析器忙碌中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ServerStateMonitor_ServerInitializing",
+    "source": "Initializing...",
+    "translation": "初始化中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ServerStateMonitor_ServerInstrumenting",
+    "source": "Instrumenting...",
+    "translation": "插樁中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ServerStateMonitor_ServerPreparing",
+    "source": "Preparing data...",
+    "translation": "準備資料中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotDataLoader_DisplayName",
+    "source": "Profiler Snapshot Loader",
+    "translation": "效能剖析快照載入器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoAction_ActionDescr",
+    "source": "Display snapshot information",
+    "translation": "顯示快照資訊"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoAction_ActionName",
+    "source": "Snapshot information",
+    "translation": "快照資訊"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoAction_WindowCaption",
+    "source": "Snapshot Information",
+    "translation": "快照資訊"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_BufferSizeString",
+    "source": "Buffer Size:",
+    "translation": "緩衝區大小："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_CodeRegionString",
+    "source": "Code Region",
+    "translation": "程式碼區域"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_CommPortString",
+    "source": "Communication Port:",
+    "translation": "通訊埠："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_CommentsString",
+    "source": "User comments:",
+    "translation": "使用者註解："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_CpuEntireString",
+    "source": "CPU Profiling (Entire Application)",
+    "translation": "CPU 效能剖析 (整個應用程式)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_CpuPartString",
+    "source": "CPU Profiling (Part of Application)",
+    "translation": "CPU 效能剖析 (部分應用程式)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_CpuProfilingTypeString",
+    "source": "CPU Profiling Type:",
+    "translation": "CPU 效能剖析類型："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_CpuSamplingString",
+    "source": "CPU Profiling (Sampling Application)",
+    "translation": "CPU 效能剖析 (取樣應用程式)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_CpuTimerString",
+    "source": "CPU Timer:",
+    "translation": "CPU 計時器："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_DataCollectedFromString",
+    "source": "Data collected from:",
+    "translation": "資料收集來源："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_DefinedQueries",
+    "source": "Defined Queries:",
+    "translation": "已定義查詢："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_EagerProfSchemeString",
+    "source": "Eager",
+    "translation": "積極"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_EditCommentsLink",
+    "source": "edit...",
+    "translation": "編輯..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ExcludeSleepWaitString",
+    "source": "Exclude time spent in Thread.sleep() and Object.wait():",
+    "translation": "排除 Thread.sleep() 和 Object.wait() 花費的時間："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_FileSizeString",
+    "source": "File Size:",
+    "translation": "檔案大小："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_FileString",
+    "source": "File:",
+    "translation": "檔案："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InfoAreaAccessName",
+    "source": "Snapshot properties.",
+    "translation": "快照屬性。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InstancesCountString",
+    "source": "{0} instances",
+    "translation": "{0} 個執行個體"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InstrumentEmptyMethodsString",
+    "source": "Instrument Empty Methods:",
+    "translation": "插樁空方法："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InstrumentGettersSettersString",
+    "source": "Instrument Getters and Setters:",
+    "translation": "插樁 Getter 與 Setter："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InstrumentMethodInvokeString",
+    "source": "Instrument Method Invoke:",
+    "translation": "插樁方法叫用："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InstrumentNewThreadsString",
+    "source": "Instrument New Threads:",
+    "translation": "插樁新執行緒："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InstrumentationFilterString",
+    "source": "Instrumentation Filter:",
+    "translation": "插樁篩選器："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InstrumentationProfTypeString",
+    "source": "Instrumentation",
+    "translation": "插樁"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InstrumentationSchemeString",
+    "source": "Instrumentation Scheme:",
+    "translation": "插樁配置："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_InvalidString",
+    "source": "<Invalid>",
+    "translation": "<無效>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_JavaPlatformString",
+    "source": "Java Platform:",
+    "translation": "Java 平台："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_JvmArgumentsString",
+    "source": "JVM Arguments:",
+    "translation": "JVM 引數："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_LazyProfSchemeString",
+    "source": "Lazy",
+    "translation": "延遲"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_LimitAllocations",
+    "source": "Limit allocation calls:",
+    "translation": "限制配置呼叫："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_LimitProfiledThreadsString",
+    "source": "Limit number of profiled threads:",
+    "translation": "限制效能剖析執行緒數："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_LimitStackDepthString",
+    "source": "Limit Stack Depth:",
+    "translation": "限制堆疊深度："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_LinesDefString",
+    "source": "{0}, lines: {1} to {2}",
+    "translation": "{0}，行：{1} 至 {2}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_MemoryAllocString",
+    "source": "Memory (Allocations Only)",
+    "translation": "記憶體 (僅配置)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_MemoryLivenessString",
+    "source": "Memory (Liveness)",
+    "translation": "記憶體 (存活性)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_MemorySamplingString",
+    "source": "Memory (Sampling)",
+    "translation": "記憶體 (取樣)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_MethodsAllClasses",
+    "source": "Methods - All Classes",
+    "translation": "方法 - 所有類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_MethodsDefinedClasses",
+    "source": "Methods - Defined Classes",
+    "translation": "方法 - 已定義類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_MethodsProjectClasses",
+    "source": "Methods - Project Classes",
+    "translation": "方法 - 專案類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_MethodsSelectedClasses",
+    "source": "Methods - Selected Classes",
+    "translation": "方法 - 選取的類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_MethodsSelectedMethods",
+    "source": "Methods - Selected Methods",
+    "translation": "方法 - 選取的方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_NoCommentsString",
+    "source": "none",
+    "translation": "無"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_NoMethodsString",
+    "source": "No methods, main(String[] args) method of first loaded class becomes root method",
+    "translation": "沒有方法，第一個載入類別的 main(String[] args) 方法將成為根方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_NoString",
+    "source": "No",
+    "translation": "否"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_NotSavedString",
+    "source": "Not Saved",
+    "translation": "未儲存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ObjectsAllClasses",
+    "source": "Objects - All Classes",
+    "translation": "物件 - 所有類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ObjectsProjectClasses",
+    "source": "Objects - Project Classes",
+    "translation": "物件 - 專案類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ObjectsSelectedClasses",
+    "source": "Objects - Selected Classes",
+    "translation": "物件 - 選取的類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_OffString",
+    "source": "Off",
+    "translation": "關閉"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_OnString",
+    "source": "On",
+    "translation": "開啟"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_OverridenGlobalPropertiesString",
+    "source": "Overridden Global Properties:",
+    "translation": "覆寫的全域屬性:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ProfiledCodeRegionString",
+    "source": "Profiled Code Region:",
+    "translation": "剖析的程式碼區域:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ProfilingMode",
+    "source": "Profiling Mode:",
+    "translation": "效能剖析模式:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ProfilingTypeInstrumentation",
+    "source": "Instrumentation",
+    "translation": "插樁"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ProfilingTypeSampling",
+    "source": "Sampling",
+    "translation": "取樣"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ProfilingTypeString",
+    "source": "Profiling Type:",
+    "translation": "效能剖析類型:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ProjectClasses",
+    "source": "Project Classes:",
+    "translation": "專案類別:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_ProjectPlatformNameString",
+    "source": "<project>",
+    "translation": "<專案>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_RecordAllocations",
+    "source": "Record allocations:",
+    "translation": "記錄配置:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_RecordLifecycle",
+    "source": "Track only live objects:",
+    "translation": "僅追蹤存活物件:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_RecordStackTracesString",
+    "source": "Record Stack Traces:",
+    "translation": "記錄堆疊追蹤:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_RootMethodsString",
+    "source": "Root Methods:",
+    "translation": "根方法:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_RunGcString",
+    "source": "Run Garbage Collection When Getting Results:",
+    "translation": "取得結果時執行垃圾收集:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SampledInstrProfTypeString",
+    "source": "Sampled Instrumentation",
+    "translation": "取樣插樁"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SampledProfTypeString",
+    "source": "Sampled",
+    "translation": "取樣"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SamplingPeriodString",
+    "source": "Sampling Period:",
+    "translation": "取樣期間:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SelectedClasses",
+    "source": "Selected Classes:",
+    "translation": "選取的類別:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SelectedMethods",
+    "source": "Selected Methods:",
+    "translation": "選取的方法:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SettingsNameString",
+    "source": "Settings Name:",
+    "translation": "設定名稱:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SettingsString",
+    "source": "Settings:",
+    "translation": "設定:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SnapshotTakenAtString",
+    "source": "Snapshot taken at:",
+    "translation": "快照擷取時間:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SqlAllQueries",
+    "source": "SQL Queries - All Queries",
+    "translation": "SQL 查詢 - 所有查詢"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SqlDefinedQueries",
+    "source": "SQL Queries - Defined Queries",
+    "translation": "SQL 查詢 - 已定義查詢"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_StackDepthLimitString",
+    "source": "Stack depth limit:",
+    "translation": "堆疊深度限制:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_SummaryString",
+    "source": "Summary:",
+    "translation": "摘要:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_TotalProfSchemeString",
+    "source": "Total",
+    "translation": "總計"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_TrackEveryString",
+    "source": "Track Every:",
+    "translation": "追蹤間隔:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_TrackingAllInstancesString",
+    "source": "Tracking All Instances",
+    "translation": "追蹤所有執行個體"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_UnlimitedString",
+    "source": "Unlimited",
+    "translation": "無限制"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_UserCommentsCaption",
+    "source": "Edit User Comments",
+    "translation": "編輯使用者註解"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_UserCommentsLbl",
+    "source": "&User comments:",
+    "translation": "使用者註解(&U)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_WorkingDirectoryString",
+    "source": "Working Directory:",
+    "translation": "工作目錄："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotInfoPanel_YesString",
+    "source": "Yes",
+    "translation": "是"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotResultsWindow_CpuSnapshotAccessDescr",
+    "source": "Profiler snapshot with CPU results",
+    "translation": "含 CPU 結果的效能剖析器快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotResultsWindow_FragmentSnapshotAccessDescr",
+    "source": "Profiler snapshot with code fragment results",
+    "translation": "含程式碼片段結果的效能剖析器快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotResultsWindow_LoadingProgress",
+    "source": "Loading profiler snapshot...",
+    "translation": "正在載入效能剖析器快照..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotResultsWindow_MemorySnapshotAccessDescr",
+    "source": "Profiler snapshot with memory results",
+    "translation": "含記憶體結果的效能剖析器快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotResultsWindow_ProfileClass",
+    "source": "Profile Class",
+    "translation": "剖析類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotResultsWindow_ProfileMethod",
+    "source": "Profile Method",
+    "translation": "剖析方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotResultsWindow_SaveSnapshotDialogMsg",
+    "source": "The results snapshot is not saved. Do you want to save it?",
+    "translation": "結果快照尚未儲存。要儲存嗎？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotResultsWindow_SqlQueryCaption",
+    "source": "SQL Query Viewer",
+    "translation": "SQL 查詢檢視器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "SnapshotResultsWindow_SqlQueryLabel",
+    "source": "SQL Query:",
+    "translation": "SQL 查詢："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/Bundle.properties",
+    "key": "ThreadDumpWindow_Caption",
+    "source": "Thread dump {0}",
+    "translation": "執行緒傾印 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Actions/Profile",
+    "source": "Profile",
+    "translation": "效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Actions/Profile/profiler-website.url",
+    "source": "Profiler Project Website",
+    "translation": "效能剖析器專案網站"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "AdvancedOption_DisplayName",
+    "source": "EntityBean Profiler Settings",
+    "translation": "EntityBean 效能剖析器設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "AdvancedOption_Tooltip",
+    "source": "Customize the profiling settings",
+    "translation": "自訂效能剖析設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CAPTION_InternalStatisticsInstrHotswap",
+    "source": "Internal Statistics of Instrumentation and Hotswapping Operations",
+    "translation": "插樁與熱替換操作的內部統計"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CAPTION_JVMandMainClassCommandLineArguments",
+    "source": "JVM and Main Class Command-line Arguments",
+    "translation": "JVM 與主類別命令列引數"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CAPTION_Question",
+    "source": "Question",
+    "translation": "問題"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_ActionDescr",
+    "source": "Computes the difference between two comparable snapshots",
+    "translation": "計算兩個可比較快照之間的差異"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_ActionName",
+    "source": "&Compare Snapshots...",
+    "translation": "比較快照(&C)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_Browse2ButtonText",
+    "source": "B&rowse...",
+    "translation": "瀏覽(&R)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_BrowseButtonAccessDescr",
+    "source": "Select snapshot file",
+    "translation": "選取快照檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_BrowseButtonText",
+    "source": "&Browse...",
+    "translation": "瀏覽(&B)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_ComparingSameSnapshotsMsg",
+    "source": "The snapshot cannot be compared to itself.",
+    "translation": "快照無法與自身比較。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_DifferentObjectsCountsMsg",
+    "source": "\"Track every N object allocations\" values don't match!",
+    "translation": "「追蹤每 N 個物件配置」的值不相符！"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_DifferentSnapshotsTypeMsg",
+    "source": "Snapshots must be of same type.",
+    "translation": "快照必須是相同類型。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_EnterFileMsg",
+    "source": "Enter snapshot file",
+    "translation": "輸入快照檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_FromCurrentLocationRadioText",
+    "source": "From &current location:",
+    "translation": "從目前位置(&C)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_FromFileRadioText",
+    "source": "From &file:",
+    "translation": "從檔案(&F)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_FromProjectRadioText",
+    "source": "From &project:",
+    "translation": "從專案(&P)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_InvalidFileMsg",
+    "source": "Invalid snapshot file",
+    "translation": "無效的快照檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_InvalidFilesMsg",
+    "source": "Invalid snapshot file(s)",
+    "translation": "無效的快照檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_NoComparableSnapshotsFoundMsg",
+    "source": "<No comparable snapshots found>",
+    "translation": "<找不到可比較的快照>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_OkButtonText",
+    "source": "OK",
+    "translation": "確定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_OnlyComparableListedString",
+    "source": "Note: only comparable snapshots are listed",
+    "translation": "注意：僅列出可比較的快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_OnlyMemorySnapshotsMsg",
+    "source": "Only memory snapshots can be compared!",
+    "translation": "僅能比較記憶體快照！"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_OpenChooserCaption",
+    "source": "Open Snapshot",
+    "translation": "開啟快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_OpenChooserFilter",
+    "source": "Profiler Snapshot File (*.{0})",
+    "translation": "效能剖析器快照檔案 (*.{0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_SelectSnapshotDialogCaption",
+    "source": "Select Snapshot to Compare",
+    "translation": "選取要比較的快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_SelectSnapshotString",
+    "source": "<html><b><nobr>Select snapshot to compare:</nobr></b></html>",
+    "translation": "<html><b><nobr>選取要比較的快照：</nobr></b></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_SelectSnapshotsDialogCaption",
+    "source": "Select Snapshots to Compare",
+    "translation": "選取要比較的快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_SelectSnapshotsString",
+    "source": "Specify snapshots you want to compare",
+    "translation": "指定您要比較的快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_Snapshot1String",
+    "source": "Snapshot &1:",
+    "translation": "快照 &1："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_Snapshot2String",
+    "source": "Snapshot &2:",
+    "translation": "快照 &2："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_SnapshotAccessDescr",
+    "source": "Selected snapshot file",
+    "translation": "選取的快照檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "CompareSnapshotsAction_SnapshotsListAccessDescr",
+    "source": "List of comparable snapshots in current project",
+    "translation": "目前專案中可比較的快照清單"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Editors/text/x-java/Popup/Profile",
+    "source": "Profile",
+    "translation": "效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "GetCmdLineArgumentsAction_JvmArgumentsString",
+    "source": "JVM arguments:",
+    "translation": "JVM 引數："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "GetCmdLineArgumentsAction_MainClassAndArgsString",
+    "source": "Main class (JAR) and its arguments:",
+    "translation": "主類別 (JAR) 及其引數："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "GetCmdLineArgumentsAction_TargetJvmInactiveMsg",
+    "source": "Target JVM is inactive",
+    "translation": "目標 JVM 未運作"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_AttachAction",
+    "source": "Attach to External Process",
+    "translation": "附加至外部處理程序"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_CalibrateDisabled",
+    "source": "Calibration is done Automatically for remote platforms",
+    "translation": "遠端平台會自動進行校準"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_DetachAction",
+    "source": "Detach from the Profiled Application",
+    "translation": "中斷與剖析中應用程式的連結"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_GetCmdLineArgumentsAction",
+    "source": "View Command-line Arguments",
+    "translation": "檢視命令列引數"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_InternalStatsAction",
+    "source": "Display Internal Statistics",
+    "translation": "顯示內部統計資料"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_ProfileAction",
+    "source": "Profile...",
+    "translation": "效能剖析..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_ProfileAction_40",
+    "source": "Profile File...",
+    "translation": "剖析檔案..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_ProfileMainProjectAction",
+    "source": "Profile (Main) Project",
+    "translation": "剖析 (主要) 專案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_ResetResultsAction",
+    "source": "Reset collected results",
+    "translation": "重設收集的結果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_RunCalibrationAction",
+    "source": "Manage Calibration Data",
+    "translation": "管理校正資料"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_RunGCAction",
+    "source": "Request garbage collection in the profiled process",
+    "translation": "在剖析中的處理序要求記憶體回收"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_SnapshotsWindowAction",
+    "source": "Show Profiler Snapshots Window",
+    "translation": "顯示效能剖析器快照視窗"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_StopAction",
+    "source": "Stop (Terminate) the Profiled Application",
+    "translation": "停止 (終止) 剖析中的應用程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_TakeSnapshotAction",
+    "source": "Take snapshot of collected results",
+    "translation": "建立收集結果的快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HINT_TakeThreadDumpAction",
+    "source": "Take thread dump from the profiled process",
+    "translation": "從剖析中的處理序取得執行緒傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_ActionName",
+    "source": "Take &Heap Dump...",
+    "translation": "取得堆積傾印(&H)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_BrowseButtonText",
+    "source": "Browse",
+    "translation": "瀏覽"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_CustomLocationRadioText",
+    "source": "Custom directory:",
+    "translation": "自訂目錄："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_DefaultLocationRadioText",
+    "source": "Default location",
+    "translation": "預設位置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_DestinationDialogCaption",
+    "source": "Choose Heap Dump Destination",
+    "translation": "選擇堆積傾印目的位置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_DestinationLabelText",
+    "source": "<html><b><nobr>Choose heap dump destination:</nobr></b></html>",
+    "translation": "<html><b><nobr>選擇堆積傾印目的位置：</nobr></b></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_DirectoryDialogCaption",
+    "source": "Choose Directory",
+    "translation": "選擇目錄"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_DumpingFailedMsg",
+    "source": "Taking heap dump failed. See NetBeans logfile for details.",
+    "translation": "取得堆積傾印失敗。詳情請參閱 NetBeans 記錄檔。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_DumpingHeapText",
+    "source": "Dumping heap...",
+    "translation": "正在傾印堆積..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_LocationGlobalString",
+    "source": "Default storage for external processes",
+    "translation": "外部處理序的預設儲存位置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_LocationProjectString",
+    "source": "Profiled project",
+    "translation": "剖析中的專案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_OkButtonText",
+    "source": "OK",
+    "translation": "確定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_RemoteUnsupportedMsg",
+    "source": "Taking heap dump on a remote machine not supported.",
+    "translation": "不支援在遠端機器上取得堆積傾印。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_RequiredJdkMsg",
+    "source": "The profiled application must be run on JDK 1.6, 1.7 or 1.5.0_12 to take a heap dump",
+    "translation": "剖析中的應用程式必須在 JDK 1.6、1.7 或 1.5.0_12 上執行，才能取得堆積傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_SavedDialogCaption",
+    "source": "Heap Dump Saved",
+    "translation": "已儲存堆積傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_SavedDialogText",
+    "source": "<html><b>The heap has been successfuly saved to a file.</b><br>Do you want to open it in HeapWalker?</html>",
+    "translation": "<html><b>堆積已成功儲存至檔案。</b><br>是否要在 HeapWalker 中開啟？</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_ToolTip",
+    "source": "Take heap dump from the profiled process",
+    "translation": "從剖析中的處理序取得堆積傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_ToolTipNoRemote",
+    "source": "Take heap dump from the profiled application (not supported for remote profiling)",
+    "translation": "從剖析中的應用程式取得堆積傾印 (不支援遠端剖析)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "HeapDumpAction_WrongDestinationMsg",
+    "source": "Dumping heap failed, cannot resolve destination file.",
+    "translation": "傾印堆積失敗，無法解析目的檔案。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "JavaPlatformSelector_CannotUsePlatform",
+    "source": "The Java Platform this project runs on cannot be used for profiling.",
+    "translation": "此專案執行所在的 Java 平台無法用於效能剖析。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "JavaPlatformSelector_ListAccessName",
+    "source": "List of Java Platforms available for profiling",
+    "translation": "可用於效能剖析的 Java 平台清單"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "JavaPlatformSelector_NoSupportedPlatformMsg",
+    "source": "None of the installed Java Platforms can be used for profiling.\nNetBeans Profiler requires JDK 5.0 Update 4 and newer.\n\nPlease install a suitable Java Platform and run calibration again.",
+    "translation": "已安裝的 Java 平台都無法用於效能剖析。\nNetBeans 效能剖析器需要 JDK 5.0 Update 4 及更新版本。\n\n請安裝合適的 Java 平台並重新執行校正。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "JavaPlatformSelector_OkButtonName",
+    "source": "OK",
+    "translation": "確定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "JavaPlatformSelector_SelectPlatformCalibrateDialogCaption",
+    "source": "Select Java Platform to calibrate",
+    "translation": "選擇要校正的 Java 平台"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "JavaPlatformSelector_SelectPlatformCalibrateMsg",
+    "source": "Select Java Platform to calibrate:",
+    "translation": "選擇要校正的 Java 平台："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "JavaPlatformSelector_SelectPlatformProfileDialogCaption",
+    "source": "Select Java Platform for Profiling",
+    "translation": "選擇用於效能剖析的 Java 平台"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "JavaPlatformSelector_SelectPlatformProfileMsg",
+    "source": "Please select Java Platform to use:",
+    "translation": "請選擇要使用的 Java 平台："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "JavaPlatformSelector_UseSelPlatformChckBoxName",
+    "source": "Always use the selected platform for profiling",
+    "translation": "一律使用所選平台進行效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_AttachAction",
+    "source": "Attach to &External Process",
+    "translation": "附加至外部處理序(&E)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_AttachProjectAction",
+    "source": "Attach Profiler Using Project {0,choice,0#|1#\"{1}\"|1<}",
+    "translation": "使用專案附加效能剖析器 {0,choice,0#|1#\"{1}\"|1<}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_Calibrate",
+    "source": "&Calibrate",
+    "translation": "校正(&C)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_DetachAction",
+    "source": "Detach...",
+    "translation": "中斷連結..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_EnableProfilingPopup",
+    "source": "Enable Profiling",
+    "translation": "啟用效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_GetCmdLineArgumentsAction",
+    "source": "&View Command-line Arguments",
+    "translation": "檢視命令列引數(&V)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_InternalStatsAction",
+    "source": "&Display Internal Statistics",
+    "translation": "顯示內部統計資料(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_JavaPlatform",
+    "source": "Java Platform",
+    "translation": "Java 平台"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_JavaPlatforms",
+    "source": "Java &Platforms...",
+    "translation": "Java 平台(&P)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_JavaPlatformsForProfiling",
+    "source": "&Java platforms available for profiling:",
+    "translation": "可用於效能剖析的 Java 平台(&J)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_LastCalibrated",
+    "source": "Last Calibrated",
+    "translation": "上次校正"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_NotCalibrated",
+    "source": "Not calibrated",
+    "translation": "未校正"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileAction",
+    "source": "Profile...",
+    "translation": "效能剖析..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileAction_40",
+    "source": "Profile File...",
+    "translation": "剖析檔案..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileMainProjectAction",
+    "source": "&Profile {0,choice,-1#Main Project|0#Project|1#Project ({1})|1<{0} Projects}",
+    "translation": "剖析 {0,choice,-1#主要專案|0#專案|1#專案 ({1})|1<{0} 個專案}(&P)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileProjectAction40",
+    "source": "Profile &Project {0,choice,0#|1#\"{1}\"|1<}",
+    "translation": "效能剖析專案(&P) {0,choice,0#|1#\"{1}\"|1<}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileProjectAction40_General",
+    "source": "Profile Project",
+    "translation": "效能剖析專案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileProjectActionPopup",
+    "source": "Profile",
+    "translation": "效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileSingleAction40",
+    "source": "Pro&file {0,choice,0#File|1#\"{1}\"|1<File}",
+    "translation": "效能剖析檔案(&F) {0,choice,0#檔案|1#\"{1}\"|1<檔案}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileSingleAction40_General",
+    "source": "Profile File",
+    "translation": "效能剖析檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileSingleActionPopup",
+    "source": "Profile File",
+    "translation": "效能剖析檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileTestAction",
+    "source": "Profile {0,choice,0#&Test for File|1#&Test for \"{1}\"|1<&Test for Files}",
+    "translation": "效能剖析 {0,choice,0#及檔案的測試(&T)|1#及「{1}」的測試(&T)|1<及檔案的測試(&T)}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ProfileTestAction_General",
+    "source": "Profile Test for File",
+    "translation": "效能剖析檔案測試"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_ResetResultsAction",
+    "source": "R&eset Collected Results",
+    "translation": "重設收集的結果(&E)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_RunCalibrationAction",
+    "source": "&Manage Calibration Data",
+    "translation": "管理校正資料(&M)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_RunGCAction",
+    "source": "Run &GC",
+    "translation": "執行 &GC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_SnapshotsWindowAction",
+    "source": "&Snapshots",
+    "translation": "快照(&S)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_StopAction",
+    "source": "&Stop Profiling Session",
+    "translation": "停止效能剖析工作階段(&S)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_TakeSnapshotAction",
+    "source": "&Take Snapshot of Collected Results",
+    "translation": "擷取收集結果的快照(&T)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LBL_TakeThreadDumpAction",
+    "source": "&Take Thread Dump",
+    "translation": "擷取執行緒傾印(&T)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LoadSnapshotAction_ActionDescr",
+    "source": "Load profiling results snapshot from disk",
+    "translation": "從磁碟載入效能剖析結果快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LoadSnapshotAction_ActionName",
+    "source": "&Load Snapshot...",
+    "translation": "載入快照(&L)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LoadSnapshotAction_No_Snapshot_Selected",
+    "source": "Not a .nps snapshot file",
+    "translation": "不是 .nps 快照檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LoadSnapshotAction_OpenSnapshotDialogCaption",
+    "source": "Open Snapshot File",
+    "translation": "開啟快照檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LoadSnapshotAction_OpenSnapshotHeapdumpDialogCaption",
+    "source": "Open Snapshot or Heap Dump",
+    "translation": "開啟快照或堆積傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LoadSnapshotAction_ProfilerSnapshotFileFilter",
+    "source": "Profiler Snapshot Files (*.{0})",
+    "translation": "效能剖析器快照檔案 (*.{0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "LoadSnapshotAction_ProfilerSnapshotHeapdumpFileFilter",
+    "source": "Profiler Snapshot or Heap Dump Files (*.{0} | *.{1})",
+    "translation": "效能剖析器快照或堆積傾印檔案 (*.{0} | *.{1})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_CalibrationFailed",
+    "source": "Calibration failed.\nPlease check your setup and run the calibration again.",
+    "translation": "校正失敗。\n請檢查您的設定並重新執行校正。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_CalibrationOnAttach",
+    "source": "Profiling session is currently in progress\nDo you want to detach from the target application and perform the calibration?",
+    "translation": "效能剖析工作階段目前正在進行中\n是否要中斷與目標應用程式的連接並執行校正？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_CalibrationOnProfile",
+    "source": "Profiling session is currently in progress.\nDo you want to stop the current session and perform the calibration?",
+    "translation": "效能剖析工作階段目前正在進行中。\n是否要停止目前的工作階段並執行校正？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_CannotAddAbstractNativeCodeFragment",
+    "source": "Cannot add code fragment from an abstract or native method.",
+    "translation": "無法從抽象或原生方法加入程式碼片段。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_CannotFindHelp",
+    "source": "Cannot find Profiler help",
+    "translation": "找不到效能剖析器說明"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_CannotFindHelpFile",
+    "source": "Cannot find Profiler help file:\n{0}",
+    "translation": "找不到效能剖析器說明檔案：\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_CannotFindWhatsNew",
+    "source": "Cannot find What's New file:\n{0}",
+    "translation": "找不到「新功能」檔案：\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_CollectingCategories",
+    "source": "Collecting categories. Please wait.",
+    "translation": "正在收集類別。請稍候。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_NoClassToProfile",
+    "source": "No class to profile",
+    "translation": "沒有可進行效能剖析的類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_NoMainMethod",
+    "source": "Cannot start profiling.\nSelected class does not contain the \"main\" method.",
+    "translation": "無法開始效能剖析。\n選取的類別不包含 \"main\" 方法。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_NotAvailableNow",
+    "source": "Not available at this time: {0}",
+    "translation": "目前無法使用：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_ProblemAddingCodeFragment",
+    "source": "Cannot add selected method as a code fragment. This can happen for items placed in directory other than project sources directory (typically /src and /web). If so, please select appropriate item in project sources directory.",
+    "translation": "無法將選取的方法加入為程式碼片段。若項目位於專案來源目錄 (通常是 /src 和 /web) 以外的目錄，就可能發生此情況。若是如此，請在專案來源目錄中選取適當的項目。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_ProblemSelectingRootMethods",
+    "source": "Cannot get list of methods for selected item. This can happen for items placed in directory other than project sources directory (typically /src and /web). If so, please select appropriate item in project sources directory.",
+    "translation": "無法取得選取項目的方法清單。若項目位於專案來源目錄 (通常是 /src 和 /web) 以外的目錄，就可能發生此情況。若是如此，請在專案來源目錄中選取適當的項目。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "MSG_StartingProfiler",
+    "source": "Starting Profiler",
+    "translation": "正在啟動效能剖析器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Menu/Profile",
+    "source": "&Profile",
+    "translation": "效能剖析(&P)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Menu/Profile/Advanced",
+    "source": "A&dvanced Commands",
+    "translation": "進階指令(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Menu/Profile/Help",
+    "source": "&Help",
+    "translation": "說明(&H)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Menu/Profile/Help/nb-log-file.url",
+    "source": "NetBeans Lo&g File",
+    "translation": "NetBeans 記錄檔(&G)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Menu/Profile/Help/profiler-website.url",
+    "source": "Profiler Project &Website...",
+    "translation": "效能剖析器專案網站(&W)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Menu/Profile/View",
+    "source": "&View",
+    "translation": "檢視(&V)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Menu/Window/Profile",
+    "source": "Profilin&g",
+    "translation": "效能剖析(&G)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "ProfilingSupport_FailedLoadSettingsMsg",
+    "source": "Failed to load attach settings: {0}",
+    "translation": "無法載入附加設定：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "ProfilingSupport_StopStartAttachSessionMessage",
+    "source": "Profiling session is currently in progress\nDo you want to detach from the target application and start a new profiling session?",
+    "translation": "效能剖析工作階段目前正在進行中\n是否要中斷與目標應用程式的連接並啟動新的效能剖析工作階段？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "ProfilingSupport_StopStartProfileSessionMessage",
+    "source": "Profiling session is currently in progress.\nDo you want to stop the current session and start a new one?",
+    "translation": "效能剖析工作階段目前正在進行中。\n是否要停止目前的工作階段並啟動新的工作階段？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "SelfSamplerAction_ActionDescription",
+    "source": "Will take a snapshot based on the thread dump",
+    "translation": "將根據執行緒傾印建立快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "SelfSamplerAction_ActionNameStart",
+    "source": "Start sampling IDE",
+    "translation": "開始取樣 IDE"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "SelfSamplerAction_ActionNameStop",
+    "source": "Stop sampling and take snapshot",
+    "translation": "停止取樣並建立快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "SelfSamplerAction_ThreadName",
+    "source": "IDE Self Sampler",
+    "translation": "IDE 自我取樣器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "StopAction_DoYouWantToTerminateCap",
+    "source": "Detach Profiler",
+    "translation": "中斷效能剖析器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "StopAction_DoYouWantToTerminateMsg",
+    "source": "Do you want to terminate the profiled application upon detach?",
+    "translation": "中斷連接時是否要終止受效能剖析的應用程式？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "TTP_CalibrationDate",
+    "source": "Date of last calibration",
+    "translation": "上次校正日期"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "TTP_PlatformName",
+    "source": "Java platform name",
+    "translation": "Java 平台名稱"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/actions/Bundle.properties",
+    "key": "Toolbars/Profile",
+    "source": "Profile",
+    "translation": "效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/impl/Bundle.properties",
+    "key": "ProfilerDialogs_DontShowAgainMsg",
+    "source": "Do not show this message again",
+    "translation": "不要再顯示此訊息"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/impl/Bundle.properties",
+    "key": "ProfilerDialogs_ShowDetailsButtonText",
+    "source": "Show Details",
+    "translation": "顯示詳細資料"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "LBL_Nps_loader_name",
+    "source": "Nps Files",
+    "translation": "Nps 檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "LBL_ProfilerFiles",
+    "source": "Profiler Files",
+    "translation": "效能剖析器檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_ClassNameButtonAccessDescr",
+    "source": "Selects a class from opened projects.",
+    "translation": "從已開啟的專案中選取類別。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_ClassNameComboAccessName",
+    "source": "Selected class.",
+    "translation": "已選取的類別。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_ClassNameLabelText",
+    "source": "Class Name:",
+    "translation": "類別名稱："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_GettingMethodsListItem",
+    "source": "Getting list of class methods...",
+    "translation": "正在取得類別方法清單..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_InvalidClassListItem",
+    "source": "<invalid class>",
+    "translation": "<無效的類別>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_MethodsLabelText",
+    "source": "Methods:",
+    "translation": "方法："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_MethodsListAccessDescr",
+    "source": "Select root methods from this list.",
+    "translation": "從此清單中選取根方法。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_MethodsListAccessName",
+    "source": "List of methods defined in selected class.",
+    "translation": "所選類別中已定義的方法清單。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_OKButtonText",
+    "source": "OK",
+    "translation": "確定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_SelectClassButtonText",
+    "source": "Select...",
+    "translation": "選取..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "MethodSelect_SelectMethodsDialogCaption",
+    "source": "Select Methods",
+    "translation": "選取方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "ProgressDisplayer_CancelButtonText",
+    "source": "Cancel",
+    "translation": "取消"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/ui/Bundle.properties",
+    "key": "ProgressDisplayer_ProgressString",
+    "source": "Progress...",
+    "translation": "進度..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/utils/Bundle.properties",
+    "key": "CTL_AvaialableMainClasses",
+    "source": "&Main classes:",
+    "translation": "主類別(&M)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/utils/Bundle.properties",
+    "key": "CTL_SelectAvaialableMainClasses",
+    "source": "&Select the main class for profiling:",
+    "translation": "選擇要進行效能剖析的主類別(&S)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/utils/Bundle.properties",
+    "key": "LBL_ChooseMainClass_NO_CLASSES_NODE",
+    "source": "<No main classes found>",
+    "translation": "<找不到主類別>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/utils/Bundle.properties",
+    "key": "LBL_ChooseMainClass_WARMUP_MESSAGE",
+    "source": "Initializing view, please wait ...",
+    "translation": "正在初始化檢視，請稍候…"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "HINT_DetachAction",
+    "source": "Finish profiler session (detach from profiled application)",
+    "translation": "結束效能剖析器工作階段 (與受剖析應用程式中斷連結)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "HINT_StopAction",
+    "source": "Finish profiler session (terminate profiled application)",
+    "translation": "結束效能剖析器工作階段 (終止受剖析應用程式)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "LBL_StopAction",
+    "source": "Fini&sh Profiler Session",
+    "translation": "結束效能剖析工作階段(&S)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerPlugins_PluginFailed",
+    "source": "<html><b>Plugin {0} failed:</b><br><br>{1}</html>",
+    "translation": "<html><b>外掛程式 {0} 失敗：</b><br><br>{1}</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerPlugins_PluginNotInitialized",
+    "source": "<html><b>Profiler plugin failed to initialize:</b><br><br>{0}</html>",
+    "translation": "<html><b>效能剖析器外掛程式初始化失敗：</b><br><br>{0}</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_actionNotSupported",
+    "source": "Action not supported by the current profiling session.",
+    "translation": "目前的效能剖析工作階段不支援此動作。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_attachProject",
+    "source": "&Attach to project",
+    "translation": "附加至專案(&A)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_cancel",
+    "source": "Cancel",
+    "translation": "取消"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_finishSessionCaption",
+    "source": "Profile",
+    "translation": "效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_finishingSession",
+    "source": "Finishing previous session...",
+    "translation": "正在結束先前的工作階段..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_loadingFeatures",
+    "source": "Loading profiler modes...",
+    "translation": "正在載入效能剖析器模式..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_noFeature",
+    "source": "<no compatible mode available>",
+    "translation": "<沒有相容的模式可用>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_profileProject",
+    "source": "&Profile project",
+    "translation": "效能剖析專案(&P)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_selectFeature",
+    "source": "Select Profiler Mode",
+    "translation": "選取效能剖析器模式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_selectHandlingFeature",
+    "source": "S&elect profiler mode to handle the action:",
+    "translation": "選取要處理此動作的效能剖析器模式(&E)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_selectProject",
+    "source": "&Select the project to profile:",
+    "translation": "選取要進行效能剖析的專案(&S)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerSessions_selectProjectAndFeature",
+    "source": "Select Project and Profiler Mode",
+    "translation": "選取專案與效能剖析器模式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_accessName",
+    "source": "Profiler Window for {0}",
+    "translation": "{0} 的效能剖析器視窗"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_application",
+    "source": "Process:",
+    "translation": "處理程序："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_attach",
+    "source": "Attach",
+    "translation": "附加"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_captionExternal",
+    "source": "Profile External Process",
+    "translation": "效能剖析外部處理程序"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_configure",
+    "source": "Configure Session",
+    "translation": "設定工作階段"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_configureTooltip",
+    "source": "Configure profiling session",
+    "translation": "設定效能剖析工作階段"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_gc",
+    "source": "GC",
+    "translation": "GC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_heapDump",
+    "source": "Heap Dump",
+    "translation": "堆積傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_loadingSession",
+    "source": "Creating session...",
+    "translation": "正在建立工作階段..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_mode",
+    "source": "editor",
+    "translation": "編輯器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_multipleFeatures",
+    "source": "Enable Multiple Modes",
+    "translation": "啟用多個模式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_noFeature",
+    "source": "<html><b>No profiling feature selected.</b><br><br>Please select at least one profiling feature for the session.</html>",
+    "translation": "<html><b>未選取任何效能剖析功能。</b><br><br>請為此工作階段至少選取一項效能剖析功能。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_pluginsSection",
+    "source": "Plugins:",
+    "translation": "外掛程式："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_profile",
+    "source": "Profile",
+    "translation": "效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_profileRunningTooltip",
+    "source": "Start profiling session (already running)",
+    "translation": "開始效能剖析工作階段 (已在執行中)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_profileSection",
+    "source": "Profile:",
+    "translation": "效能剖析："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_profileTooltip",
+    "source": "Start profiling session",
+    "translation": "開始效能剖析工作階段"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_settings",
+    "source": "Settings",
+    "translation": "設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_settingsSection",
+    "source": "Settings:",
+    "translation": "設定："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_setupAttachProcess",
+    "source": "Setup Attach to Process...",
+    "translation": "設定附加至處理程序..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_setupAttachProject",
+    "source": "Setup Attach to Project...",
+    "translation": "設定附加至專案..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_targetSection",
+    "source": "Target:",
+    "translation": "目標："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_terminateCaption",
+    "source": "Terminate Profiling Session",
+    "translation": "終止效能剖析工作階段"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_terminateMsg",
+    "source": "Terminate profiling session?",
+    "translation": "要終止效能剖析工作階段嗎？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_threadDump",
+    "source": "Thread Dump",
+    "translation": "執行緒傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/Bundle.properties",
+    "key": "ProfilerWindow_usePPoints",
+    "source": "Use Defined Profiling Points",
+    "translation": "使用已定義的效能剖析點"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeatureUI_SqlQueryCaption",
+    "source": "SQL Query Viewer",
+    "translation": "SQL 查詢檢視器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeatureUI_SqlQueryLabel",
+    "source": "SQL Query:",
+    "translation": "SQL 查詢："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeatureUI_aggregationByMonitors",
+    "source": "Monitors",
+    "translation": "監視器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeatureUI_aggregationByThreads",
+    "source": "Threads",
+    "translation": "執行緒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeatureUI_aggregationHint",
+    "source": "Results aggregation",
+    "translation": "結果彙總"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeatureUI_show",
+    "source": "View by:",
+    "translation": "檢視依據："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeature_aggregationByMonitors",
+    "source": "Monitors",
+    "translation": "監視器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeature_aggregationByThreads",
+    "source": "Threads",
+    "translation": "執行緒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeature_application",
+    "source": "Application:",
+    "translation": "應用程式："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeature_description",
+    "source": "Collect lock contention statistics",
+    "translation": "收集鎖定爭用統計資料"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeature_name",
+    "source": "Locks",
+    "translation": "鎖定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeature_show",
+    "source": "View by:",
+    "translation": "檢視依據："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "LocksFeature_threadDump",
+    "source": "Thread Dump",
+    "translation": "執行緒傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_addClass",
+    "source": "Select class",
+    "translation": "選取類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_addMethod",
+    "source": "Select method",
+    "translation": "選取方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_allClasses",
+    "source": "All classes",
+    "translation": "所有類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_classesHint",
+    "source": "org.mypackage.**\norg.mypackage.*\norg.mypackage.MyClass",
+    "translation": "org.mypackage.**\norg.mypackage.*\norg.mypackage.MyClass"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_classesLbl",
+    "source": "Classes:",
+    "translation": "類別："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_classesTooltip",
+    "source": "<html>Profile methods of these classes or packages:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br></html>",
+    "translation": "<html>對這些類別或套件中的方法進行效能剖析：<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>套件及子套件中的所有類別<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>套件中的所有類別<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>單一類別<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_definedClasses",
+    "source": "Defined classes",
+    "translation": "已定義的類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_doNotProfileCoreJavaToolTip",
+    "source": "Do not profile core Java classes (java.*, sun.*, com.sun.*, etc.)",
+    "translation": "不要對核心 Java 類別進行效能剖析 (java.*、sun.*、com.sun.* 等)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_editLink",
+    "source": "<html><a href='#'>{0}, edit</a></html>",
+    "translation": "<html><a href='#'>{0}，編輯</a></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_excludeCalls",
+    "source": "Exclude outgoing calls:",
+    "translation": "排除傳出呼叫："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_excludeTooltip",
+    "source": "Do not profile outgoing calls of the defined classes or packages",
+    "translation": "不要對已定義類別或套件的傳出呼叫進行效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_filterHint",
+    "source": "org.mypackage.**\norg.mypackage.*\norg.mypackage.MyClass",
+    "translation": "org.mypackage.**\norg.mypackage.*\norg.mypackage.MyClass"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_filterOutgoingCalls",
+    "source": "Filter outgoing calls:",
+    "translation": "篩選傳出呼叫："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_filterOutgoingTooltip",
+    "source": "Filter calls from the selected classes or methods",
+    "translation": "篩選所選類別或方法的呼叫"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_filterTooltip",
+    "source": "<html>Include/exclude profiling outgoing calls from these classes or packages:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br><br>Special case:<br><br><code>&nbsp;&lt;empty&gt;</code> or <code>*&nbsp;&nbsp;</code>include all classes<br></html>",
+    "translation": "<html>納入/排除從這些類別或套件傳出的效能剖析呼叫：<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>套件及子套件中的所有類別<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>套件中的所有類別<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>單一類別<br><br>特殊情況：<br><br><code>&nbsp;&lt;empty&gt;</code> 或 <code>*&nbsp;&nbsp;</code>納入所有類別<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_includeCalls",
+    "source": "Include outgoing calls:",
+    "translation": "納入傳出呼叫："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_includeTooltip",
+    "source": "Profile only outgoing calls of the defined classes or packages",
+    "translation": "只對已定義類別或套件的傳出呼叫進行效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_limitCallTreeToolTip",
+    "source": "Limit depth of calls from the selected classes or methods",
+    "translation": "限制從所選類別或方法開始的呼叫深度"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_multipleClassesSelected",
+    "source": "Selected {0} classes",
+    "translation": "已選取 {0} 個類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_multipleMethodsSelected",
+    "source": "Selected {0} methods",
+    "translation": "已選取 {0} 個方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_noClassSelected",
+    "source": "No classes selected, use Profile Class action in editor or results or click the Add button:",
+    "translation": "未選取任何類別，請在編輯器或結果中使用「效能剖析類別」動作，或按一下「新增」按鈕："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_noFilter",
+    "source": "no filter",
+    "translation": "無篩選條件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_noMethodSelected",
+    "source": "No methods selected, use Profile Method action in editor or results or click the Add button:",
+    "translation": "未選取任何方法，請在編輯器或結果中使用「效能剖析方法」動作，或按一下「新增」按鈕："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_oneClassSelected",
+    "source": "Selected 1 class",
+    "translation": "已選取 1 個類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_oneMethodSelected",
+    "source": "Selected 1 method",
+    "translation": "已選取 1 個方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_outgoingCalls",
+    "source": "Limit outgoing calls:",
+    "translation": "限制傳出呼叫："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_projectClasses",
+    "source": "Project classes",
+    "translation": "專案類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_selectedClasses",
+    "source": "Selected classes",
+    "translation": "已選取的類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_selectedMethods",
+    "source": "Selected methods",
+    "translation": "已選取的方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_selectedProject",
+    "source": "Selected {0}",
+    "translation": "已選取 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_selectedProjects",
+    "source": "Selected {0} projects",
+    "translation": "已選取 {0} 個專案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureModes_unlimitedCalls",
+    "source": "unlimited",
+    "translation": "無限制"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_liveResults",
+    "source": "Results:",
+    "translation": "結果："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_pauseResults",
+    "source": "Pause live results",
+    "translation": "暫停即時結果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_profilingData",
+    "source": "Collected data:",
+    "translation": "已收集的資料："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_resultsMode",
+    "source": "Results mode",
+    "translation": "結果模式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_selectedMethods",
+    "source": "Selected methods",
+    "translation": "已選取的方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_showAbsolute",
+    "source": "Show absolute values",
+    "translation": "顯示絕對值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_showDeltas",
+    "source": "Show delta values",
+    "translation": "顯示差異值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_snapshot",
+    "source": "Snapshot",
+    "translation": "快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_updateResults",
+    "source": "Update live results",
+    "translation": "更新即時結果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_view",
+    "source": "View:",
+    "translation": "檢視："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_viewForward",
+    "source": "Forward calls",
+    "translation": "正向呼叫"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_viewHotSpots",
+    "source": "Hot spots",
+    "translation": "熱點"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeatureUI_viewReverse",
+    "source": "Reverse calls",
+    "translation": "反向呼叫"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeature_description",
+    "source": "Profile method execution times and invocation counts, including call trees",
+    "translation": "剖析方法執行時間與呼叫次數，包括呼叫樹"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeature_modeReset",
+    "source": "<html><b>Current mode ''{0}'' is not configured properly.</b><br><br>Default ''{1}'' mode has been selected and applied instead.<br><br></html>",
+    "translation": "<html><b>目前的模式 ''{0}'' 設定不正確。</b><br><br>已改為選取並套用預設的 ''{1}'' 模式。<br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MethodsFeature_name",
+    "source": "Methods",
+    "translation": "方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MonitorFeatureUI_cpuGraph",
+    "source": "CPU and GC",
+    "translation": "CPU 與 GC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MonitorFeatureUI_gcGraph",
+    "source": "Garbage Collection",
+    "translation": "垃圾收集"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MonitorFeatureUI_graphs",
+    "source": "View:",
+    "translation": "檢視："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MonitorFeatureUI_memoryGraph",
+    "source": "Memory",
+    "translation": "記憶體"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MonitorFeatureUI_threadsGraph",
+    "source": "Threads and Classes",
+    "translation": "執行緒與類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MonitorFeature_description",
+    "source": "Monitor CPU and Memory usage, number of threads and loaded classes",
+    "translation": "監控 CPU 與記憶體使用量、執行緒數目及已載入的類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "MonitorFeature_name",
+    "source": "Telemetry",
+    "translation": "遙測"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_addClass",
+    "source": "Select class",
+    "translation": "選取類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_allClasses",
+    "source": "All classes",
+    "translation": "所有類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_classesHint",
+    "source": "org.mypackage.**\norg.mypackage.*\norg.mypackage.MyClass",
+    "translation": "org.mypackage.**\norg.mypackage.*\norg.mypackage.MyClass"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_classesLbl",
+    "source": "Classes:",
+    "translation": "類別："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_classesTooltip",
+    "source": "<html>Define the classes to be profiled:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br><br>Special cases:<br><br><code>&nbsp;char[]&nbsp;&nbsp;</code>primitive array<br><code>&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes<br><code>&nbsp;[]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>(on a separate line) include arrays matching the filter<br></html>",
+    "translation": "<html>定義要剖析的類別：<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>套件及子套件中的所有類別<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>套件中的所有類別<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>單一類別<br><br>特殊情況：<br><br><code>&nbsp;char[]&nbsp;&nbsp;</code>基本型別陣列<br><code>&nbsp;*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>所有類別<br><code>&nbsp;[]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>(獨立一行) 包含符合篩選條件的陣列<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_collectFullStacksToolTip",
+    "source": "Unselect to collect full depth allocations call tree",
+    "translation": "取消選取以收集完整深度的配置呼叫樹"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_definedClasses",
+    "source": "Defined classes",
+    "translation": "已定義的類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_editLink",
+    "source": "<html><a href='#'>{0}, edit</a></html>",
+    "translation": "<html><a href='#'>{0}，編輯</a></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_lblNoAllocations",
+    "source": "(no allocation calls)",
+    "translation": "(無配置呼叫)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_lblUnlimited",
+    "source": "unlimited",
+    "translation": "不限"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_limitAllocations",
+    "source": "Limit allocations depth:",
+    "translation": "限制配置深度："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_limitAllocationsDepthToolTip",
+    "source": "Limit depth of allocations call tree (select 0 for no allocation calls)",
+    "translation": "限制配置呼叫樹的深度 (選取 0 表示不記錄配置呼叫)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_multipleClassesSelected",
+    "source": "Selected {0} classes",
+    "translation": "已選取 {0} 個類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_noClassSelected",
+    "source": "No classes selected, use Profile Class action in editor or results or click the Add button:",
+    "translation": "未選取任何類別，請使用編輯器或結果中的「剖析類別」動作，或按一下「新增」按鈕："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_oneClassSelected",
+    "source": "Selected 1 class",
+    "translation": "已選取 1 個類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_profileAllObjectsToolTip",
+    "source": "Unselect to profile all created objects (including already released)",
+    "translation": "取消選取以剖析所有建立的物件 (包括已釋放的物件)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_projectClasses",
+    "source": "Project classes",
+    "translation": "專案類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_recordAllocations",
+    "source": "Record allocations",
+    "translation": "記錄配置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_recordLifecycle",
+    "source": "Track only live objects",
+    "translation": "僅追蹤存活物件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_selectedClasses",
+    "source": "Selected classes",
+    "translation": "已選取的類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_selectedProject",
+    "source": "Selected {0}",
+    "translation": "已選取 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureModes_selectedProjects",
+    "source": "Selected {0} projects",
+    "translation": "已選取 {0} 個專案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureUI_liveResults",
+    "source": "Results:",
+    "translation": "結果："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureUI_pauseResults",
+    "source": "Pause live results",
+    "translation": "暫停即時結果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureUI_profilingData",
+    "source": "Collected data:",
+    "translation": "已收集的資料："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureUI_showAbsolute",
+    "source": "Show absolute values",
+    "translation": "顯示絕對值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureUI_showDeltas",
+    "source": "Show delta values",
+    "translation": "顯示差異值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureUI_snapshot",
+    "source": "Snapshot",
+    "translation": "快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeatureUI_updateResults",
+    "source": "Update live results",
+    "translation": "更新即時結果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeature_applyButton",
+    "source": "Apply",
+    "translation": "套用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeature_arrayWarningCaption",
+    "source": "Selected Array Warning",
+    "translation": "已選取陣列警告"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeature_arrayWarningMsg",
+    "source": "<html><b>Array object selected for profiling.</b><br><br>Configuring the target application for profiling arrays can<br>take a long time when attaching to a running process or<br>changing the settings during profiling.<br><br></html>",
+    "translation": "<html><b>已選取陣列物件進行效能剖析。</b><br><br>當附加至執行中的處理程序或<br>在效能剖析期間變更設定時，為陣列進行效能剖析設定目標應用程式<br>可能需要很長的時間。<br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeature_description",
+    "source": "Profile size and count of allocated objects, including allocation paths",
+    "translation": "剖析已配置物件的大小與數量，包括配置路徑"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeature_instrModes",
+    "source": "Focused (instrumented)",
+    "translation": "聚焦 (插樁)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeature_modeReset",
+    "source": "<html><b>Current mode ''{0}'' is not configured properly.</b><br><br>Default ''{1}'' mode has been selected and applied instead.<br><br></html>",
+    "translation": "<html><b>目前的模式 ''{0}'' 設定不正確。</b><br><br>已改為選取並套用預設的 ''{1}'' 模式。<br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeature_name",
+    "source": "Objects",
+    "translation": "物件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeature_profileMode",
+    "source": "Profile:",
+    "translation": "剖析："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ObjectsFeature_samplingModes",
+    "source": "General (sampled)",
+    "translation": "一般 (取樣)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "SQLFeatureModes_allQueries",
+    "source": "All queries",
+    "translation": "所有查詢"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "SQLFeatureModes_filterHint",
+    "source": "case-insensitive query substring(s)",
+    "translation": "不區分大小寫的查詢子字串"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "SQLFeatureModes_filteredQueries",
+    "source": "Defined queries",
+    "translation": "已定義的查詢"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "SQLFeatureModes_queryContains",
+    "source": "Query contains:",
+    "translation": "查詢包含："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "SQLFeature_description",
+    "source": "Display executed SQL queries, their duration and invocation paths",
+    "translation": "顯示已執行的 SQL 查詢、其持續時間與呼叫路徑"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "SQLFeature_name",
+    "source": "SQL Queries",
+    "translation": "SQL 查詢"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "SQLFeature_profileClass",
+    "source": "Profile Class",
+    "translation": "剖析類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "SQLFeature_profileMethod",
+    "source": "Profile Method",
+    "translation": "剖析方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeatureUI_filterAll",
+    "source": "All threads",
+    "translation": "所有執行緒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeatureUI_filterFinished",
+    "source": "Finished threads",
+    "translation": "已結束的執行緒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeatureUI_filterLive",
+    "source": "Live threads",
+    "translation": "作用中的執行緒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeatureUI_filterSelected",
+    "source": "Selected threads",
+    "translation": "選取的執行緒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeatureUI_noThreadsMsg",
+    "source": "<html><b>No threads are currently selected.</b><br><br>Use the Selected column or invoke Select thread action to select threads.</html>",
+    "translation": "<html><b>目前未選取任何執行緒。</b><br><br>使用「已選取」欄或叫用「選取執行緒」動作來選取執行緒。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeatureUI_show",
+    "source": "Show:",
+    "translation": "顯示："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeatureUI_threadsFilter",
+    "source": "Threads filter",
+    "translation": "執行緒篩選"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeatureUI_timeline",
+    "source": "Timeline:",
+    "translation": "時間軸："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeature_description",
+    "source": "Monitor thread states and times",
+    "translation": "監控執行緒狀態與時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/features/Bundle.properties",
+    "key": "ThreadsFeature_name",
+    "source": "Threads",
+    "translation": "執行緒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodList_addClass",
+    "source": "Add class",
+    "translation": "新增類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodList_addMethod",
+    "source": "Add method",
+    "translation": "新增方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodList_removeClasses",
+    "source": "Remove selected classes",
+    "translation": "移除選取的類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodList_removeMethods",
+    "source": "Remove selected methods",
+    "translation": "移除選取的方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodList_selectedClasses",
+    "source": "Selected classes:",
+    "translation": "選取的類別："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodList_selectedMethods",
+    "source": "Selected methods:",
+    "translation": "選取的方法："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_addFileOrFolder",
+    "source": "Add file or folder",
+    "translation": "新增檔案或資料夾"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_btnOk",
+    "source": "OK",
+    "translation": "確定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_capClasses",
+    "source": "Classes:",
+    "translation": "類別："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_capFiles",
+    "source": "Files:",
+    "translation": "檔案："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_capFromJarFolder",
+    "source": "From JAR/Folder",
+    "translation": "來自 JAR/資料夾"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_capFromProject",
+    "source": "From Project",
+    "translation": "來自專案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_capMethods",
+    "source": "Methods:",
+    "translation": "方法："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_capPackages",
+    "source": "Packages:",
+    "translation": "套件："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_capProjects",
+    "source": "Projects:",
+    "translation": "專案："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_jarsFoldersFilterDescr",
+    "source": ".jar files/.class folders",
+    "translation": ".jar 檔案/.class 資料夾"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_lblComputing",
+    "source": "Computing...",
+    "translation": "計算中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_lblFilterItems",
+    "source": "Filter items",
+    "translation": "篩選項目"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_lblNoItems",
+    "source": "No items",
+    "translation": "沒有項目"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_lblNoSelection",
+    "source": "No selection",
+    "translation": "未選取"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_removeSelectedItem",
+    "source": "Remove selected item",
+    "translation": "移除選取的項目"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_selectClass",
+    "source": "Select Class",
+    "translation": "選取類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_selectJarOrFolder",
+    "source": "Select JAR File or Class Folder",
+    "translation": "選取 JAR 檔案或類別資料夾"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_selectMethod",
+    "source": "Select Method",
+    "translation": "選取方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_showAnonymousClasses",
+    "source": "Show anonymous classes",
+    "translation": "顯示匿名類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_showDependenciesPackages",
+    "source": "Show dependencies packages",
+    "translation": "顯示相依性套件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_showInheritedMethods",
+    "source": "Show inherited methods",
+    "translation": "顯示繼承的方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_showInnerClasses",
+    "source": "Show inner classes",
+    "translation": "顯示內部類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_showNonPublicMethods",
+    "source": "Show non-public methods",
+    "translation": "顯示非公開方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_showProjectPackages",
+    "source": "Show project packages",
+    "translation": "顯示專案套件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ClassMethodSelector_showStaticMethods",
+    "source": "Show static methods",
+    "translation": "顯示靜態方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FeaturesView_noData",
+    "source": "No data collected yet. Click the {0} button in toolbar to start profiling.",
+    "translation": "尚未收集任何資料。按一下工具列中的 {0} 按鈕開始效能剖析。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_excludeCoreJava",
+    "source": "Exclude core Java classes",
+    "translation": "排除核心 Java 類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_excludeCustom",
+    "source": "Exclude defined classes",
+    "translation": "排除已定義的類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_excludeCustomEx",
+    "source": "Exclude defined classes:",
+    "translation": "排除已定義的類別："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_filterHint",
+    "source": "org.mypackage.**\norg.mypackage.*\norg.mypackage.MyClass",
+    "translation": "org.mypackage.**\norg.mypackage.*\norg.mypackage.MyClass"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_filterTooltip",
+    "source": "<html>Include/exclude profiling outgoing calls from these classes or packages:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br></html>",
+    "translation": "<html>包含/排除從這些類別或套件發出的效能剖析呼叫：<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>套件及子套件中的所有類別<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>套件中的所有類別<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>單一類別<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_includeCustom",
+    "source": "Include defined classes",
+    "translation": "包含已定義的類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_includeCustomEx",
+    "source": "Include defined classes:",
+    "translation": "包含已定義的類別："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_insertFilter",
+    "source": "Insert Defined Filter",
+    "translation": "插入已定義的篩選器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_noFilter",
+    "source": "No filter",
+    "translation": "無篩選器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "FilterSelector_outgoingCalls",
+    "source": "Outgoing calls filter:",
+    "translation": "傳出呼叫篩選器："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProfilerStatus_profilerRunning",
+    "source": "Profiler running",
+    "translation": "效能剖析器執行中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProfilerStatus_profilerRunningClasses",
+    "source": "Profiler running, {0} classes instrumented",
+    "translation": "效能剖析器執行中，已插樁 {0} 個類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProfilerStatus_profilerRunningMethods",
+    "source": "Profiler running, {0} methods instrumented",
+    "translation": "效能剖析器執行中，已插樁 {0} 個方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProfilerStatus_profilerStarting",
+    "source": "Profiler starting",
+    "translation": "效能剖析器啟動中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProfilerStatus_profilerStopped",
+    "source": "Profiler stopped",
+    "translation": "效能剖析器已停止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProjectsSelector_columnProject",
+    "source": "Project",
+    "translation": "專案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProjectsSelector_columnProjectToolTip",
+    "source": "Project name",
+    "translation": "專案名稱"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProjectsSelector_columnSelected",
+    "source": "Selected",
+    "translation": "已選取"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProjectsSelector_columnSelectedToolTip",
+    "source": "Selected for profiling",
+    "translation": "已選取進行效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProjectsSelector_filterProjects",
+    "source": "Filter projects",
+    "translation": "篩選專案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "ProjectsSelector_selectProjects",
+    "source": "Select projects:",
+    "translation": "選取專案："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_accessDescr",
+    "source": "List of saved profiler snapshots",
+    "translation": "已儲存效能剖析器快照的清單"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_actCompareSnapshots",
+    "source": "Compare",
+    "translation": "比較"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_actDeleteSnapshots",
+    "source": "Delete",
+    "translation": "刪除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_actExportSnapshot",
+    "source": "Export...",
+    "translation": "匯出..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_actOpenSnapshots",
+    "source": "Open",
+    "translation": "開啟"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_actRenameSnapshot",
+    "source": "Rename...",
+    "translation": "重新命名..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_capDeleteSnapshots",
+    "source": "Confirm Delete",
+    "translation": "確認刪除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_capRenameSnapshot",
+    "source": "Rename Snapshot",
+    "translation": "重新命名快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_colName",
+    "source": "Name",
+    "translation": "名稱"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_colType",
+    "source": "Type",
+    "translation": "類型"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_descCompareSnapshots",
+    "source": "Compare selected snapshots",
+    "translation": "比較選取的快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_descDeleteSnapshots",
+    "source": "Delete selected snapshots",
+    "translation": "刪除選取的快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_descExportSnapshot",
+    "source": "Export selected snapshots...",
+    "translation": "匯出選取的快照..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_descOpenSnapshots",
+    "source": "Open selected snapshots",
+    "translation": "開啟選取的快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_descRenameSnapshot",
+    "source": "Rename selected snapshot...",
+    "translation": "重新命名選取的快照..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_lblNewFile",
+    "source": "&New file name:",
+    "translation": "新檔案名稱(&N)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_lblProject",
+    "source": "Project:",
+    "translation": "專案："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_lblSnapshots",
+    "source": "Snapshots:",
+    "translation": "快照："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_mode",
+    "source": "properties",
+    "translation": "properties"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_msgCannotCompareSnapshots",
+    "source": "Selected snapshots cannot be compared.",
+    "translation": "無法比較選取的快照。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_msgDeleteFailed",
+    "source": "Failed to delete {0}",
+    "translation": "無法刪除 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_msgDeleteSnapshots",
+    "source": "Delete selected snapshots?",
+    "translation": "要刪除選取的快照嗎？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_msgNameEmpty",
+    "source": "Snapshot name cannot be empty.",
+    "translation": "快照名稱不能為空。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_msgRenameFailed",
+    "source": "Failed to rename {0}",
+    "translation": "無法重新命名 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_name",
+    "source": "Snapshots",
+    "translation": "快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_ttpSnapshotName",
+    "source": "Snapshot name",
+    "translation": "快照名稱"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "SnapshotsWindowUI_ttpSnapshotType",
+    "source": "Snapshot type",
+    "translation": "快照類型"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "WelcomePanel_clickForSetings",
+    "source": "Click the {0} button in toolbar and select the desired profiling mode:",
+    "translation": "按一下工具列中的 {0} 按鈕，然後選取所需的效能剖析模式："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "WelcomePanel_howtoCaption",
+    "source": "Configure and Start Profiling",
+    "translation": "設定並啟動效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "WelcomePanel_modifyProfiling",
+    "source": "Use the {0} <b>dropdown arrow</b> to change profiling settings for the session.",
+    "translation": "使用 {0} <b>下拉箭頭</b>變更工作階段的效能剖析設定。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/impl/Bundle.properties",
+    "key": "WelcomePanel_startProfiling",
+    "source": "Click the {0} button in toolbar once the session is configured to start profiling.",
+    "translation": "工作階段設定完成後，按一下工具列中的 {0} 按鈕以啟動效能剖析。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/v2/ui/Bundle.properties",
+    "key": "ProjectSelector_ExternalProcess",
+    "source": "External process",
+    "translation": "外部處理程序"
+  }
+]

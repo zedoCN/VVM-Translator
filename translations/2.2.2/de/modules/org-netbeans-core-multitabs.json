@@ -1,0 +1,164 @@
+[
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "Hint_DocumentList",
+    "source": "Show opened documents list",
+    "translation": "Liste der geöffneten Dokumente anzeigen"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "Hint_MaximizeRestore",
+    "source": "Maximize/restore window",
+    "translation": "Fenster maximieren/wiederherstellen"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "Hint_ScrollLeft",
+    "source": "Scroll documents left",
+    "translation": "Dokumente nach links scrollen"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "Hint_ScrollRight",
+    "source": "Scroll documents right",
+    "translation": "Dokumente nach rechts scrollen"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Supports alternate document tab placement (left/right/bottom), allows multiple rows of tabs etc.",
+    "translation": "Unterstützt alternative Platzierung der Dokumentregisterkarten (links/rechts/unten), ermöglicht mehrere Registerkartenzeilen usw."
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Multi-tabs",
+    "translation": "Mehrere Tabs"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Document tab enhancements",
+    "translation": "Verbesserungen für Dokumentregisterkarten"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/impl/Bundle.properties",
+    "key": "BtnClose_Tooltip",
+    "source": "<html>Shift + click to close all documents<br>Alt + click to close other documents",
+    "translation": "<html>Umschalt + Klicken schließt alle Dokumente<br>Alt + Klicken schließt andere Dokumente"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "AdvancedOption_DisplayName_MultiTabs",
+    "source": "Document Tabs",
+    "translation": "Dokumentregisterkarten"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "AdvancedOption_Keywords_MultiTabs",
+    "source": "Multitabs, Editor, TabControl",
+    "translation": "Multitabs, Editor, TabControl"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkMultiRow.actionCommand",
+    "source": "Multi-ro&w tabs",
+    "translation": "Mehrzeilige (&w) Tabs"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkMultiRow.text",
+    "source": "&Multi-row tabs",
+    "translation": "&Mehrzeilige Tabs"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkProjectColors.actionCommand",
+    "source": "Same back&ground color for files from the same project",
+    "translation": "Gleiche Hinter&grundfarbe für Dateien aus demselben Projekt"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkProjectColors.text",
+    "source": "Same background color for files from the same project",
+    "translation": "Gleiche Hintergrundfarbe für Dateien aus demselben Projekt"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkShowFolderName.text",
+    "source": "Show parent folder name in tab title",
+    "translation": "Übergeordneten Ordnernamen im Tab-Titel anzeigen"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkShowFullPath.text",
+    "source": "Show full file path",
+    "translation": "Vollständigen Dateipfad anzeigen"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkSortDocumentList.text",
+    "source": "Sort opened documents list by project",
+    "translation": "Liste der geöffneten Dokumente nach Projekt sortieren"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.jLabel1.text",
+    "source": "Tab placement:",
+    "translation": "Tab-Platzierung:"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioPlacementBottom.text",
+    "source": "&Bottom",
+    "translation": "Unten(&B)"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioPlacementLeft.text",
+    "source": "&Left",
+    "translation": "&Links"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioPlacementRight.text",
+    "source": "&Right",
+    "translation": "&Rechts"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioPlacementTop.text",
+    "source": "T&op",
+    "translation": "&Oben"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioRowCount.text",
+    "source": "Maximum row count:",
+    "translation": "Maximale Zeilenanzahl:"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioRowPerProject.actionCommand",
+    "source": "One row per pro&ject",
+    "translation": "Eine Zeile pro Pro&jekt"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioRowPerProject.text",
+    "source": "One row per project",
+    "translation": "Eine Zeile pro Projekt"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "KW_WindowOptions",
+    "source": "Window Options,Appearance, Editor tab placement, Multi-row tabs, Window dragging, Floating Windows, Look and Feel",
+    "translation": "Fensteroptionen,Erscheinungsbild, Editor-Tab-Platzierung, Mehrzeilige Tabs, Fensterziehen, Schwebende Fenster, Look and Feel"
+  }
+]

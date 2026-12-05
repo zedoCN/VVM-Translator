@@ -1,0 +1,74 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/jfr/streaming/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "工具"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/streaming/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Support for the JFR Streaming bundled with JDK 17 and newer (requires running VisualVM on JDK 17+)",
+    "translation": "支援 JDK 17 及更新版本隨附的 JFR Streaming (需在 JDK 17+ 上執行 VisualVM)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/streaming/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-JFR Streaming",
+    "translation": "VisualVM-JFR Streaming"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/streaming/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Support for the JFR streaming for JDK 17 and newer",
+    "translation": "支援 JDK 17 及更新版本的 JFR streaming"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/streaming/network/Bundle.properties",
+    "key": "LBL_Format_Kibps",
+    "source": "{0} Kibit/s",
+    "translation": "{0} Kibit/s"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/streaming/network/Bundle.properties",
+    "key": "LBL_Heap",
+    "source": "Heap",
+    "translation": "堆積"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/streaming/network/Bundle.properties",
+    "key": "LBL_Network",
+    "source": "Network",
+    "translation": "網路"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/streaming/network/Bundle.properties",
+    "key": "LBL_Read_rate",
+    "source": "Read rate",
+    "translation": "讀取速率"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/streaming/network/Bundle.properties",
+    "key": "LBL_Read_rate_leg",
+    "source": "Read rate",
+    "translation": "讀取速率"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/streaming/network/Bundle.properties",
+    "key": "LBL_Unknown",
+    "source": "&lt;unknown&gt;",
+    "translation": "&lt;未知&gt;"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/streaming/network/Bundle.properties",
+    "key": "LBL_Write_rate",
+    "source": "Write rate",
+    "translation": "寫入速率"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/streaming/network/Bundle.properties",
+    "key": "LBL_Write_rate_leg",
+    "source": "Write rate",
+    "translation": "寫入速率"
+  }
+]

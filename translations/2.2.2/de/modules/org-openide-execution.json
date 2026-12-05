@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/openide/execution/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/openide/execution/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Consists of parts of the org.openide.execution.* package from the Open APIs.",
+    "translation": "Besteht aus Teilen des Pakets org.openide.execution.* aus den Open APIs."
+  },
+  {
+    "bundle": "org/openide/execution/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Execution API",
+    "translation": "Execution API"
+  },
+  {
+    "bundle": "org/openide/execution/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Execution API from the Open APIs.",
+    "translation": "Execution API aus den Open APIs."
+  }
+]

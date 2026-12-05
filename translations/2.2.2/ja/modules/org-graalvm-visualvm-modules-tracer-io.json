@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/io/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tracer",
+    "translation": "トレーサー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/io/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Tracer probes to monitor Java I/O calls.\n<BR>\n<BR>\n<B>Technologies:</B>\n<BR>\nJMX, BTrace\n<BR>\n<BR>\n<B>Requirements:</B>\n<BR>\nThis plugin requires the BTrace Deployer plugin to be installed.",
+    "translation": "Java I/O 呼び出しを監視するトレーサープローブです。\n<BR>\n<BR>\n<B>テクノロジー:</B>\n<BR>\nJMX、BTrace\n<BR>\n<BR>\n<B>要件:</B>\n<BR>\nこのプラグインには、BTrace Deployer プラグインがインストールされている必要があります。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/io/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Tracer-IO Probes",
+    "translation": "トレーサー - IO プローブ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/io/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Java I/O Tracer Probes",
+    "translation": "Java I/O トレーサープローブ"
+  }
+]

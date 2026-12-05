@@ -1,0 +1,86 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/charts/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "性能分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/charts/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Java Profiler (Charts)",
+    "translation": "Java 性能分析器（图表）"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/charts/axis/Bundle.properties",
+    "key": "BytesAxisUtils_AbbrBitsPerSec",
+    "source": "bit/s",
+    "translation": "bit/s"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/charts/axis/Bundle.properties",
+    "key": "BytesAxisUtils_AbbrBytes",
+    "source": "B",
+    "translation": "B"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/charts/axis/Bundle.properties",
+    "key": "BytesAxisUtils_AbbrGigaBitsPerSec",
+    "source": "Gibit/s",
+    "translation": "Gibit/s"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/charts/axis/Bundle.properties",
+    "key": "BytesAxisUtils_AbbrGigaBytes",
+    "source": "GB",
+    "translation": "GB"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/charts/axis/Bundle.properties",
+    "key": "BytesAxisUtils_AbbrKiloBitsPerSec",
+    "source": "Kibit/s",
+    "translation": "Kibit/s"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/charts/axis/Bundle.properties",
+    "key": "BytesAxisUtils_AbbrKiloBytes",
+    "source": "KB",
+    "translation": "KB"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/charts/axis/Bundle.properties",
+    "key": "BytesAxisUtils_AbbrMegaBitsPerSec",
+    "source": "Mibit/s",
+    "translation": "Mibit/s"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/charts/axis/Bundle.properties",
+    "key": "BytesAxisUtils_AbbrMegaBytes",
+    "source": "MB",
+    "translation": "MB"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/charts/axis/Bundle.properties",
+    "key": "BytesAxisUtils_AbbrPetaBitsPerSec",
+    "source": "Pibit/s",
+    "translation": "Pibit/s"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/charts/axis/Bundle.properties",
+    "key": "BytesAxisUtils_AbbrPetaBytes",
+    "source": "PB",
+    "translation": "PB"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/charts/axis/Bundle.properties",
+    "key": "BytesAxisUtils_AbbrTeraBitsPerSec",
+    "source": "Tibit/s",
+    "translation": "Tibit/s"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/charts/axis/Bundle.properties",
+    "key": "BytesAxisUtils_AbbrTeraBytes",
+    "source": "TB",
+    "translation": "TB"
+  }
+]

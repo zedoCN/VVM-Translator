@@ -1,0 +1,44 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/uisupport/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Libraries",
+    "translation": "ライブラリ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/uisupport/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-UISupport",
+    "translation": "VisualVM-UISupport"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/uisupport/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "This module provides UI components and services to be used in VisualVM tool and plugins",
+    "translation": "このモジュールは VisualVM ツールおよびプラグインで使用する UI コンポーネントとサービスを提供します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/uisupport/Bundle.properties",
+    "key": "ProfilerTabbedPane_Close",
+    "source": "Close",
+    "translation": "閉じる"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/uisupport/Bundle.properties",
+    "key": "ProfilerTabbedPane_CloseAll",
+    "source": "Close All",
+    "translation": "すべて閉じる"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/uisupport/Bundle.properties",
+    "key": "ProfilerTabbedPane_CloseOther",
+    "source": "Close Other",
+    "translation": "他を閉じる"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/uisupport/Bundle.properties",
+    "key": "ProfilerTabbedPane_CloseOtherRight",
+    "source": "Close Other to the Right",
+    "translation": "右側のタブを閉じる"
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "ConfigurePlugins",
+    "source": "Configure Plugins",
+    "translation": "設定外掛程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "InstallPluginHint",
+    "source": "To install a JConsole plugin, click the Configure Plugins button and provide full path to the plugin file/directory.",
+    "translation": "若要安裝 JConsole 外掛程式，請按一下 [設定外掛程式] 按鈕，並提供外掛程式檔案/目錄的完整路徑。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "JConsole_Plugins",
+    "source": "JConsole Plugins",
+    "translation": "JConsole 外掛程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "JMX_Not_Available",
+    "source": "Data not available because JMX connection to the JMX agent could not be established.",
+    "translation": "無法取得資料，因為無法建立與 JMX 代理程式的 JMX 連線。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "NoPluginInstalled",
+    "source": "No JConsole plugin installed.",
+    "translation": "未安裝 JConsole 外掛程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "工具"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "A plugin to enable using custom JConsole plugins in VisualVM. Use \"Tools | Options | JConsole Plugins\" to manage the JConsole plugins.",
+    "translation": "可在 VisualVM 中使用自訂 JConsole 外掛程式的外掛程式。使用「工具 | 選項 | JConsole 外掛程式」管理 JConsole 外掛程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-JConsole",
+    "translation": "VisualVM-JConsole"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "JConsole Plugins Container",
+    "translation": "JConsole 外掛程式容器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "BTN_Add",
+    "source": "&Add JAR/Folder",
+    "translation": "新增 JAR/資料夾(&A)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "BTN_MoveDown",
+    "source": "Move &Down",
+    "translation": "下移(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "BTN_MoveUp",
+    "source": "Move &Up",
+    "translation": "上移(&U)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "BTN_Remove",
+    "source": "&Remove",
+    "translation": "移除(&R)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "CAP_PluginsContainer",
+    "source": "JConsole Plugins Container",
+    "translation": "JConsole 外掛程式容器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "FIL_PluginFileFilterDescr",
+    "source": "JConsole plugin (*.jar or directory)",
+    "translation": "JConsole 外掛程式 (*.jar 或目錄)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "LAB_PluginsPath",
+    "source": "P&lugins path:",
+    "translation": "外掛程式路徑(&L)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "LAB_PollingPeriod",
+    "source": "&Polling period:",
+    "translation": "輪詢週期(&P)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "LAB_PollingUnits",
+    "source": "sec.",
+    "translation": "秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "MSG_ReopenTab",
+    "source": "The application needs to be (re)opened for the changes to take effect.",
+    "translation": "需要重新開啟應用程式，變更才能生效。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "OptionsCategory_Name_JConsole",
+    "source": "JConsole Plugins",
+    "translation": "JConsole 外掛程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jconsole/options/Bundle.properties",
+    "key": "OptionsCategory_Title_JConsole",
+    "source": "JConsole Plugins Settings",
+    "translation": "JConsole 外掛程式設定"
+  }
+]

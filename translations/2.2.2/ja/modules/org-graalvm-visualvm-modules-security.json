@@ -1,0 +1,260 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "ACT_DeselectAll",
+    "source": "&Deselect All",
+    "translation": "すべて選択解除(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "ACT_SelectAll",
+    "source": "&Select All",
+    "translation": "すべて選択(&S)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "BTN_Browse1",
+    "source": "&Browse...",
+    "translation": "参照(&B)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "BTN_Browse2",
+    "source": "B&rowse...",
+    "translation": "参照(&R)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "BTN_Customize1",
+    "source": "C&ustomize...",
+    "translation": "カスタマイズ(&U)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "BTN_Customize2",
+    "source": "Cust&omize...",
+    "translation": "カスタマイズ(&O)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "BTN_LoadFromFile",
+    "source": "&Load From File...",
+    "translation": "ファイルから読み込み(&L)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "BTN_SaveToFile",
+    "source": "&Save To File...",
+    "translation": "ファイルに保存(&S)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "CAP_SelectCipherSuites",
+    "source": "Select Cipher Suites To Enable",
+    "translation": "有効にする暗号化スイートの選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "CAP_SelectKeyStore",
+    "source": "Select Key Store File",
+    "translation": "キーストアファイルの選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "CAP_SelectProtocols",
+    "source": "Select Protocols To Enable",
+    "translation": "有効にするプロトコルの選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "CAP_SelectTrustStore",
+    "source": "Select Trust Store File",
+    "translation": "トラストストアファイルの選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "CHK_CipherSuites",
+    "source": "&Cipher suites:",
+    "translation": "暗号化スイート(&C):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "CHK_KeyStore",
+    "source": "&Key store:",
+    "translation": "キーストア(&K):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "CHK_Protocols",
+    "source": "&Protocols:",
+    "translation": "プロトコル(&P):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "CHK_RestartVisualVM",
+    "source": "Restart &VisualVM after clicking the OK button",
+    "translation": "OK ボタンをクリックした後に &VisualVM を再起動する"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "CHK_TrustStore",
+    "source": "&Trust store:",
+    "translation": "トラストストア(&T):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "COL_CipherSuites",
+    "source": "Cipher Suites",
+    "translation": "暗号化スイート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "COL_Enabled",
+    "source": "Enabled",
+    "translation": "有効"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "COL_Protocols",
+    "source": "Protocols",
+    "translation": "プロトコル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "HINT_SelectCipherSuites",
+    "source": "Select the &cipher suites to enable:",
+    "translation": "有効にする暗号化スイートを選択(&C):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "HINT_SelectProtocols",
+    "source": "Select the &protocols to enable:",
+    "translation": "有効にするプロトコルを選択(&P):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "LBL_Password1",
+    "source": "P&assword:",
+    "translation": "パスワード(&A):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "LBL_Password2",
+    "source": "Pass&word:",
+    "translation": "パスワード(&W):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "LBL_Type1",
+    "source": "T&ype:",
+    "translation": "種類(&Y):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "LBL_Type2",
+    "source": "Typ&e:",
+    "translation": "種類(&E):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "MSG_AlreadyDefined",
+    "source": "Properties already defined using the command line options on VisualVM startup. Remove the command line options to enable the GUI settings.",
+    "translation": "プロパティは VisualVM 起動時のコマンドラインオプションで既に定義されています。GUI 設定を有効にするには、コマンドラインオプションを削除してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "MSG_FailedLoadFromFile",
+    "source": "Failed to load security settings",
+    "translation": "セキュリティ設定の読み込みに失敗しました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "MSG_FailedSaveToFile",
+    "source": "Failed to save security settings",
+    "translation": "セキュリティ設定の保存に失敗しました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "MSG_LoadFromFile",
+    "source": "Load Security Settings From File",
+    "translation": "ファイルからセキュリティ設定を読み込み"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "MSG_RestartVisualVM",
+    "source": "VisualVM needs to be restarted for the changes to take effect.",
+    "translation": "変更を反映するには VisualVM を再起動する必要があります。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "MSG_SaveToFile",
+    "source": "Save Security Settings To File",
+    "translation": "セキュリティ設定をファイルに保存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "MSG_ValueOf",
+    "source": "Value of {0}",
+    "translation": "{0} の値"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "OPT_Default",
+    "source": "Default",
+    "translation": "デフォルト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Security",
+    "translation": "セキュリティ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This plugin provides a GUI for setting the standard system properties controlling SSL/TLS connections in VisualVM. Setting the properties using the plugin is equivalent to providing the properties on the command line. However, the properties provided on the command line take precedence and if set the GUI editing is disabled.\n<BR>\n<BR>\nCurrently the plugin supports editing these system properties:\n<BR>\n<UL>\n<LI><CODE>javax.net.ssl.keyStore</CODE></LI>\n<LI><CODE>javax.net.ssl.keyStoreType</CODE></LI>\n<LI><CODE>javax.net.ssl.keyStorePassword</CODE></LI>\n<LI><CODE>javax.net.ssl.trustStore</CODE></LI>\n<LI><CODE>javax.net.ssl.trustStoreType</CODE></LI>\n<LI><CODE>javax.net.ssl.trustStorePassword</CODE></LI>\n<LI><CODE>javax.rmi.ssl.client.enabledCipherSuites</CODE></LI>\n<LI><CODE>javax.rmi.ssl.client.enabledProtocols</CODE></LI>\n</UL>",
+    "translation": "このプラグインは、VisualVM の SSL/TLS 接続を制御する標準のシステムプロパティを設定するための GUI を提供します。プラグインによるプロパティの設定は、コマンドラインでのプロパティ指定と同等です。ただし、コマンドラインで指定されたプロパティが優先され、設定されている場合は GUI での編集が無効になります。\n<BR>\n<BR>\n現在、プラグインは以下のシステムプロパティの編集をサポートしています:\n<BR>\n<UL>\n<LI><CODE>javax.net.ssl.keyStore</CODE></LI>\n<LI><CODE>javax.net.ssl.keyStoreType</CODE></LI>\n<LI><CODE>javax.net.ssl.keyStorePassword</CODE></LI>\n<LI><CODE>javax.net.ssl.trustStore</CODE></LI>\n<LI><CODE>javax.net.ssl.trustStoreType</CODE></LI>\n<LI><CODE>javax.net.ssl.trustStorePassword</CODE></LI>\n<LI><CODE>javax.rmi.ssl.client.enabledCipherSuites</CODE></LI>\n<LI><CODE>javax.rmi.ssl.client.enabledProtocols</CODE></LI>\n</UL>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Security",
+    "translation": "VisualVM-Security"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Options category for customizing SSL certificates, protocols and cipher suites",
+    "translation": "SSL 証明書、プロトコル、暗号化スイートをカスタマイズするためのオプションカテゴリ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "OptionsCategory_Name_Security",
+    "source": "Security",
+    "translation": "セキュリティ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "OptionsCategory_Title_Security",
+    "source": "Security",
+    "translation": "セキュリティ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "SEP_Certificates",
+    "source": "Certificates",
+    "translation": "証明書"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "SEP_ExportImport",
+    "source": "Export / Import",
+    "translation": "エクスポート / インポート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "SEP_Protocols",
+    "source": "Protocols",
+    "translation": "プロトコル"
+  }
+]

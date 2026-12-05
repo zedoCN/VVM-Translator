@@ -1,0 +1,44 @@
+[
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "MSG_FMT_ObjectForKey",
+    "source": "object for key {0} was not found",
+    "translation": "キー {0} のオブジェクトが見つかりませんでした"
+  },
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "MSG_TooManyArguments",
+    "source": "too many arguments",
+    "translation": "引数が多すぎます"
+  },
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "MSG_UnmatchedBraces",
+    "source": "unmatched braces in the pattern at position",
+    "translation": "パターン内の位置に一致しない中括弧があります"
+  },
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Various helper methods and basic concept definitions including lookup, parallel execution and branding support.",
+    "translation": "ルックアップ、並列実行、ブランディングサポートなど、さまざまなヘルパーメソッドと基本概念の定義。"
+  },
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Base Utilities API",
+    "translation": "基本ユーティリティ API"
+  },
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Base Utilities API.",
+    "translation": "基本ユーティリティ API。"
+  }
+]

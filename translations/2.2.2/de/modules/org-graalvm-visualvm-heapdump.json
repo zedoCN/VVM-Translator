@@ -1,0 +1,140 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/Bundle.properties",
+    "key": "DESCR_HeapDump",
+    "source": "Heap dump.",
+    "translation": "Heap-Dump."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/Bundle.properties",
+    "key": "LBL_Save_Heap_Dump_As",
+    "source": "Save Heap Dump As",
+    "translation": "Heap-Dump speichern unter"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-HeapDump",
+    "translation": "VisualVM-HeapDump"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "Argument_ShortDescr",
+    "source": "take heap dump of the provided process",
+    "translation": "Heap-Dump des angegebenen Prozesses erstellen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "CAPTION_Remote_heap_dump",
+    "source": "Remote Heap Dump",
+    "translation": "Remote-Heap-Dump"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "DESCR_Heap_Dump_on_OOME",
+    "source": "Control whether to dump heap when an OOME occurs",
+    "translation": "Festlegen, ob bei einem OOME ein Heap-Dump erstellt wird"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "LBL_Creating_Heap_Dump",
+    "source": "Creating Heap Dump...",
+    "translation": "Heap-Dump wird erstellt..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "LBL_Heap_Dump",
+    "source": "Heap Dump",
+    "translation": "Heap-Dump"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "LBL_Heap_Dump_on_OOME",
+    "source": "Heap Dump on &OOME",
+    "translation": "Heap-Dump bei &OOME"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "LBL_Heap_Dumps",
+    "source": "Heap Dumps",
+    "translation": "Heap-Dumps"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "LBL_Loading_Heap_Dump",
+    "source": "Loading heap dump...",
+    "translation": "Heap-Dump wird geladen..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "LBL_Loading_Heap_Dump_failed",
+    "source": "Loading Heap Dump failed.",
+    "translation": "Laden des Heap-Dumps fehlgeschlagen."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "LBL_Loading_Heap_Dump_failed2",
+    "source": "Loading failed: {0}",
+    "translation": "Laden fehlgeschlagen: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "MSG_Cannot_take_heap_dump",
+    "source": "Cannot take heap dump for ",
+    "translation": "Heap-Dump kann nicht erstellt werden für "
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "MSG_Dump_failed",
+    "source": "Failed to take remote heap dump for this application.",
+    "translation": "Remote-Heap-Dump für diese Anwendung konnte nicht erstellt werden."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "MSG_Dump_ok",
+    "source": "Heap dump has been created and saved on the remote system:\n{0}\n\nMove the file to the local system and use File | Load... action to open it.",
+    "translation": "Heap-Dump wurde erstellt und auf dem Remote-System gespeichert:\n{0}\n\nVerschieben Sie die Datei auf das lokale System und verwenden Sie Datei | Laden..., um sie zu öffnen."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "MSG_Dump_save_failed",
+    "source": "Failed to create remote heap dump and save it:\n{0}",
+    "translation": "Remote-Heap-Dump konnte nicht erstellt und gespeichert werden:\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "MSG_Heap_Dump",
+    "source": "&Heap Dump",
+    "translation": "&Heap-Dump"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "MSG_NO_APP_PID",
+    "source": "Cannot find application with pid {0}.",
+    "translation": "Anwendung mit PID {0} wurde nicht gefunden."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "MSG_Opening_Heap_Dump",
+    "source": "Opening Heap Dump...",
+    "translation": "Heap-Dump wird geöffnet..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "MSG_Opening_Heap_Dump_failed",
+    "source": "Opening heap dump failed.",
+    "translation": "Öffnen des Heap-Dumps fehlgeschlagen."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "MSG_Remote_heap_dump",
+    "source": "&Heap dump file to be created on the remote system:",
+    "translation": "&Heap-Dump-Datei, die auf dem Remote-System erstellt werden soll:"
+  }
+]

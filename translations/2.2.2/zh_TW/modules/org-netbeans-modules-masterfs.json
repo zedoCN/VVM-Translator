@@ -1,0 +1,152 @@
+[
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotCreateData",
+    "source": "Cannot create file {0} in folder {1}.",
+    "translation": "無法在資料夾 {1} 中建立檔案 {0}。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotCreateExistingData",
+    "source": "Cannot create file {0} in folder {1}. This file already exists.",
+    "translation": "無法在資料夾 {1} 中建立檔案 {0}。此檔案已存在。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotCreateExistingFolder",
+    "source": "Cannot create folder {0} in folder {1}. This folder already exists.",
+    "translation": "無法在資料夾 {1} 中建立資料夾 {0}。此資料夾已存在。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotCreateFolder",
+    "source": "Cannot create folder {0} in folder {1}.",
+    "translation": "無法在資料夾 {1} 中建立資料夾 {0}。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotDelete",
+    "source": "Cannot delete file {0} in {1}.",
+    "translation": "無法刪除 {1} 中的檔案 {0}。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotDeleteRoot",
+    "source": "Cannot delete root of filesystem {0}.",
+    "translation": "無法刪除檔案系統 {0} 的根目錄。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotGetExclusiveAccess",
+    "source": "Cannot get exclusive access to {0} (probably opened for reading).",
+    "translation": "無法取得 {0} 的獨佔存取權 (可能已開啟以供讀取)。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotGetSharedAccess",
+    "source": "Cannot get shared access to {0} (probably opened for writing).",
+    "translation": "無法取得 {0} 的共用存取權 (可能已開啟以供寫入)。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotLock",
+    "source": "Cannot lock read-only file {0}.",
+    "translation": "無法鎖定唯讀檔案 {0}。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotLockRoot",
+    "source": "Root cannot be locked.",
+    "translation": "無法鎖定根目錄。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotRead",
+    "source": "Cannot read file {0} in {1}.",
+    "translation": "無法在 {1} 中讀取檔案 {0}。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotRename",
+    "source": "Cannot rename file {0} in {1} to {2}.",
+    "translation": "無法將 {1} 中的檔案 {0} 重新命名為 {2}。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotRenameRoot",
+    "source": "Cannot rename root of filesystem {0}.",
+    "translation": "無法重新命名檔案系統 {0} 的根目錄。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_InvalidLock",
+    "source": "Invalid lock [{0}] for file {1}.",
+    "translation": "檔案 {1} 的鎖定 [{0}] 無效。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/fileobjects/Bundle.properties",
+    "key": "EXC_FileAlreadyLocked",
+    "source": "File {0} is already locked.",
+    "translation": "檔案 {0} 已鎖定。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/fileobjects/Bundle.properties",
+    "key": "EXC_FileLockAlreadyExists",
+    "source": "File {0} is already locked (lock {1} exists).",
+    "translation": "檔案 {0} 已鎖定 (鎖定 {1} 已存在)。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/fileobjects/Bundle.properties",
+    "key": "EXC_INVALID_FILE",
+    "source": "File {0} is not valid",
+    "translation": "檔案 {0} 無效"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/fileobjects/Bundle.properties",
+    "key": "FileObj.readOnlyFile",
+    "source": "File {0} cannot be written to because it is read-only.",
+    "translation": "無法寫入檔案 {0}，因為它是唯讀的。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/resources/Bundle.properties",
+    "key": "EXC_CannotDeleteRoot",
+    "source": "Cannot delete root of filesystem {0}.",
+    "translation": "無法刪除檔案系統 {0} 的根目錄。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/resources/Bundle.properties",
+    "key": "EXC_CannotRename",
+    "source": "Cannot rename file {0} in {1} to {2}.",
+    "translation": "無法將 {1} 中的檔案 {0} 重新命名為 {2}。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/resources/Bundle.properties",
+    "key": "EXC_CannotRenameRoot",
+    "source": "Cannot rename root of filesystem {0}.",
+    "translation": "無法重新命名檔案系統 {0} 的根目錄。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎結構"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Creates mounts for disk roots and then splices in other filesystems such as VCS mounts, providing a single wrapper FileSystem for them all.",
+    "translation": "建立磁碟根目錄的掛載，然後再拼合其他檔案系統 (例如 VCS 掛載)，為它們全部提供單一的包裝 FileSystem。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Master Filesystem",
+    "translation": "主檔案系統"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Merges multiple filesystem providers into a single logical tree.",
+    "translation": "將多個檔案系統提供者合併為單一的邏輯樹狀結構。"
+  }
+]

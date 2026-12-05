@@ -1,0 +1,32 @@
+[
+  {
+    "bundle": "org/openide/io/Bundle.properties",
+    "key": "LBL_STDOUT",
+    "source": "Standard output",
+    "translation": "標準出力"
+  },
+  {
+    "bundle": "org/openide/io/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/openide/io/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Contains classes from org.openide.windows.* relating to creating output tabs, displaying output, and hyperlinking it.",
+    "translation": "出力タブの作成、出力の表示、および出力へのハイパーリンクに関連する org.openide.windows.* のクラスが含まれます。"
+  },
+  {
+    "bundle": "org/openide/io/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "I/O APIs - Swing",
+    "translation": "I/O API - Swing"
+  },
+  {
+    "bundle": "org/openide/io/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Open APIs relating to displaying output.",
+    "translation": "出力の表示に関する公開 API。"
+  }
+]

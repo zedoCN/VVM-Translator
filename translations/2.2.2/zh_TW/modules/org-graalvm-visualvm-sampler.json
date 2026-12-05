@@ -1,0 +1,884 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "Argument_Snapshot_ShortDescr",
+    "source": "take sampler snapshot for the provided process",
+    "translation": "為提供的處理序建立取樣器快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "Argument_StartCpu_ShortDescr",
+    "source": "start CPU sampler for the provided process",
+    "translation": "為提供的處理序啟動 CPU 取樣器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "Argument_StartMemory_ShortDescr",
+    "source": "start Memory sampler for the provided process",
+    "translation": "為提供的處理序啟動記憶體取樣器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "Argument_Stop_ShortDescr",
+    "source": "stop sampling the provided process",
+    "translation": "停止對提供的處理序進行取樣"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "BTN_InitializeAutomatically",
+    "source": "&Initialize Sampler automatically when displayed",
+    "translation": "顯示時自動初始化取樣器(&I)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "CAP_High_Sampling_Frequency",
+    "source": "High Sampling Frequency",
+    "translation": "高取樣頻率"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "CAP_SectionName",
+    "source": "Sampler Initialization",
+    "translation": "取樣器初始化"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "DESCR_Sample",
+    "source": "Analysis by sampling profiler",
+    "translation": "透過取樣效能剖析器進行分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Cpu",
+    "source": "CPU",
+    "translation": "CPU"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Cpu_samples",
+    "source": "CPU samples",
+    "translation": "CPU 樣本"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Cpu_sampling",
+    "source": "<b>CPU sampling:</b><br>",
+    "translation": "<b>CPU 取樣：</b><br>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Cpu_settings",
+    "source": "CPU settings",
+    "translation": "CPU 設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Information",
+    "source": "Information",
+    "translation": "資訊"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Initialization_Automatically",
+    "source": "automatically",
+    "translation": "自動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Initialization_Configuration",
+    "source": "<br><br><br>Sampler configured to initialize {0}. <a href='#'>Click to change.</a>",
+    "translation": "<br><br><br>取樣器已設定為 {0} 初始化。<a href='#'>按一下以變更。</a>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Initialization_Manually",
+    "source": "manually",
+    "translation": "手動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Memory",
+    "source": "Memory",
+    "translation": "記憶體"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Memory_samples",
+    "source": "Memory samples",
+    "translation": "記憶體樣本"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Memory_sampling",
+    "source": "<br><br><b>Memory sampling:</b><br>",
+    "translation": "<br><br><b>記憶體取樣：</b><br>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Memory_settings",
+    "source": "Memory settings",
+    "translation": "記憶體設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Profile",
+    "source": "Profile:",
+    "translation": "剖析："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Refreshing",
+    "source": "refreshing...",
+    "translation": "重新整理中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Sample",
+    "source": "Sample:",
+    "translation": "樣本："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Sampler",
+    "source": "Sampler",
+    "translation": "取樣器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Settings",
+    "source": "Settings",
+    "translation": "設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Status",
+    "source": "Status:",
+    "translation": "狀態："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Stop",
+    "source": "Stop",
+    "translation": "停止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Summary",
+    "source": "Summary",
+    "translation": "摘要"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Undefined",
+    "source": "<undefined>",
+    "translation": "<未定義>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Application_terminated",
+    "source": "application terminated",
+    "translation": "應用程式已終止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Available",
+    "source": "Available.",
+    "translation": "可用。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Available_details",
+    "source": "Available ({0}).",
+    "translation": "可用 ({0})。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Available_details2",
+    "source": "Available ({0}, {1}).",
+    "translation": "可用 ({0}, {1})。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Available_details3",
+    "source": "Available ({0}, {1}, {2}).",
+    "translation": "可用 ({0}, {1}, {2})。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Checking_Availability",
+    "source": "Checking availability...",
+    "translation": "檢查可用性..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Cpu_progress",
+    "source": "CPU sampling in progress",
+    "translation": "CPU 取樣進行中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Gc_unsupported",
+    "source": "perform GC not supported",
+    "translation": "不支援執行 GC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_HeapDump_unsupported",
+    "source": "heap dump not supported",
+    "translation": "不支援堆積傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_High_Sampling_Frequency",
+    "source": "<html><br><b>Configured sampling frequency is high.</b><br><br>This may affect performance of the target application<br>and bias the collected results.<br><br></html>",
+    "translation": "<html><br><b>設定的取樣頻率過高。</b><br><br>這可能會影響目標應用程式的效能<br>並使收集的結果產生偏差。<br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Incorrect_CPU_settings",
+    "source": "Provided CPU settings are invalid.",
+    "translation": "提供的 CPU 設定無效。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Incorrect_Memory_settings",
+    "source": "Provided Memory settings are invalid.",
+    "translation": "提供的記憶體設定無效。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Memory_progress",
+    "source": "memory sampling in progress",
+    "translation": "記憶體取樣進行中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_NO_APP_PID",
+    "source": "Cannot find application with pid {0}.",
+    "translation": "找不到 PID 為 {0} 的應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_No_save_data_cpu",
+    "source": "<html><b>No data to save</b><br><br>Make sure the application performs some code<br>and the selected filter is not filtering out the calls.</html>",
+    "translation": "<html><b>沒有可儲存的資料</b><br><br>請確認應用程式有執行一些程式碼<br>且選取的篩選條件沒有濾除呼叫。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_No_save_data_memory",
+    "source": "<html><b>No data to save</b><br><br>Make sure the application performs some code.</html>",
+    "translation": "<html><b>沒有可儲存的資料</b><br><br>請確認應用程式有執行一些程式碼。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Not_Initialized_Cpu",
+    "source": "Not initialized. Press the 'CPU' button to initialize.",
+    "translation": "尚未初始化。按下「CPU」按鈕以初始化。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Not_Initialized_Memory",
+    "source": "Not initialized. Press the 'Memory' button to initialize.",
+    "translation": "尚未初始化。按下「Memory」按鈕以初始化。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Press_cpu",
+    "source": "Press the 'CPU' button to start collecting performance data.",
+    "translation": "按下「CPU」按鈕開始收集效能資料。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Press_mem",
+    "source": "Press the 'Memory' button to start collecting memory data.",
+    "translation": "按下「Memory」按鈕開始收集記憶體資料。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Sample",
+    "source": "&Sample",
+    "translation": "取樣(&S)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Sampling_inactive",
+    "source": "sampling inactive",
+    "translation": "取樣未啟用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_ThreadCPU_unsupported",
+    "source": "thread CPU time not supported",
+    "translation": "不支援執行緒 CPU 時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_ThreadMemory_unsupported",
+    "source": "thread memory allocation not supported",
+    "translation": "不支援執行緒記憶體配置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Thread_dump_unsupported",
+    "source": "thread dump not supported",
+    "translation": "不支援執行緒傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Unavailable",
+    "source": "Not available.",
+    "translation": "無法使用。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Unavailable_connect_jdk",
+    "source": "Not available. Cannot connect to target application. Make sure the application is running on a supported Java 6+.",
+    "translation": "無法使用。無法連線至目標應用程式。請確認應用程式執行於支援的 Java 6+ 上。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Unavailable_connect_log",
+    "source": "Not available. Cannot connect to target application. Check the VisualVM logfile ({0}).",
+    "translation": "無法使用。無法連線至目標應用程式。請檢查 VisualVM 記錄檔 ({0})。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Unavailable_read_log",
+    "source": "Not available. Failed to read objects in target application. Check the VisualVM logfile ({0}).",
+    "translation": "無法使用。無法讀取目標應用程式中的物件。請檢查 VisualVM 記錄檔 ({0})。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Unavailable_remote",
+    "source": "Not available. Remote sampling is only supported for Java 8+ applications.",
+    "translation": "無法使用。遠端取樣僅支援 Java 8+ 應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This module implements a sampling CPU and memory profiler (in contrast to the Profiler which uses instrumentation).<BR><BR>\nCPU profiling requires a JMX connection to the monitored application, once correctly set up you can profile both local and remote applications.<BR><BR>\nMemory profiling requires Attach API, so only local applications running on JDK 6+ are supported.",
+    "translation": "此模組實作取樣式 CPU 與記憶體效能剖析器（相對於使用插樁的效能剖析器）。<BR><BR>\nCPU 效能剖析需要與受監控應用程式的 JMX 連線，正確設定後即可剖析本機與遠端應用程式。<BR><BR>\n記憶體效能剖析需要 Attach API，因此僅支援執行於 JDK 6+ 的本機應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Sampler",
+    "translation": "VisualVM-Sampler"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Sampling CPU and memory profiler",
+    "translation": "取樣式 CPU 與記憶體效能剖析器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "COL_ABytes",
+    "source": "Thread Time (CPU)",
+    "translation": "執行緒時間 (CPU)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "COL_ABytes_Sec",
+    "source": "Thread Time (CPU) / sec",
+    "translation": "執行緒時間 (CPU) / 秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "COL_Thread_name",
+    "source": "Name",
+    "translation": "名稱"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_CPUTime",
+    "source": "<b>Total CPU Time [ms]: </b>{0}",
+    "translation": "<b>總 CPU 時間 [ms]：</b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_Cpu_samples",
+    "source": "CPU samples",
+    "translation": "CPU 樣本"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_Cpu_settings",
+    "source": "CPU settings",
+    "translation": "CPU 設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_Deltas",
+    "source": "Deltas",
+    "translation": "差異"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_No_data",
+    "source": "<No Data>",
+    "translation": "<沒有資料>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_Snapshot",
+    "source": "Snapshot",
+    "translation": "快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_ThreadAlloc",
+    "source": "Thread CPU time",
+    "translation": "執行緒 CPU 時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_Thread_dump",
+    "source": "Thread Dump",
+    "translation": "執行緒傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_Thread_filter",
+    "source": "Thread Name Filter",
+    "translation": "執行緒名稱篩選"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_Threads",
+    "source": "<b>Threads: </b>{0}",
+    "translation": "<b>執行緒：</b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MSG_unavailable",
+    "source": "Not available.",
+    "translation": "無法使用。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MSG_unavailable_create_jmx",
+    "source": "Not available. Failed to create JMX connection to target application. Use 'Add JMX Connection' action to attach to the application.",
+    "translation": "無法使用。無法建立與目標應用程式的 JMX 連線。請使用「新增 JMX 連線」動作來附加至應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MSG_unavailable_init_jmx",
+    "source": "Not available. Cannot initialize JMX connection to target application. Use 'Add JMX Connection' action to attach to the application.",
+    "translation": "無法使用。無法初始化與目標應用程式的 JMX 連線。請使用「新增 JMX 連線」動作來附加至應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MSG_unavailable_threads",
+    "source": "Not available. Cannot access threads in target application. Check the VisualVM logfile ({0}).",
+    "translation": "無法使用。無法存取目標應用程式中的執行緒。請檢查 VisualVM 記錄檔 ({0})。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_liveResults",
+    "source": "Results:",
+    "translation": "結果："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_pauseResults",
+    "source": "Pause live results",
+    "translation": "暫停即時結果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_profilingData",
+    "source": "Collected data:",
+    "translation": "已收集的資料："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_resultsMode",
+    "source": "Results mode",
+    "translation": "結果模式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_selectedMethods",
+    "source": "Selected methods",
+    "translation": "選取的方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_showAbsolute",
+    "source": "Show absolute values",
+    "translation": "顯示絕對值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_showDeltas",
+    "source": "Show delta values",
+    "translation": "顯示差值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_snapshot",
+    "source": "Snapshot",
+    "translation": "快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_updateResults",
+    "source": "Update live results",
+    "translation": "更新即時結果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_view",
+    "source": "View:",
+    "translation": "檢視："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_viewForward",
+    "source": "Forward calls",
+    "translation": "正向呼叫"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_viewHotSpots",
+    "source": "Hot spots",
+    "translation": "熱點"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_viewReverse",
+    "source": "Reverse calls",
+    "translation": "反向呼叫"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "TOOLTIP_Deltas",
+    "source": "Show delta values",
+    "translation": "顯示差值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "TOOLTIP_Pause_results",
+    "source": "Pause live results",
+    "translation": "暫停即時結果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "TOOLTIP_Snapshot",
+    "source": "Take snapshot of collected results",
+    "translation": "擷取已收集結果的快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "TOOLTIP_Thread_dump",
+    "source": "Take thread dump",
+    "translation": "擷取執行緒傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "TOOLTIP_Update_results",
+    "source": "Update live results now",
+    "translation": "立即更新即時結果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "ThreadsCPUView_LBL_Statistics",
+    "source": "Statistics:",
+    "translation": "統計資料："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "ThreadsCPUView_LBL_TCount",
+    "source": "Threads Count:",
+    "translation": "執行緒數："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "ThreadsCPUView_LBL_Total_time",
+    "source": "Total Time (CPU):",
+    "translation": "總時間 (CPU)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "ThreadsCPUView_TOOLTIP_Col_name",
+    "source": "Thread name",
+    "translation": "執行緒名稱"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "ThreadsCPUView_TOOLTIP_Col_time",
+    "source": "Total thread CPU time",
+    "translation": "執行緒 CPU 總時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "ThreadsCPUView_TOOLTIP_Col_timesec",
+    "source": "Thread CPU time in last 1 second",
+    "translation": "最近 1 秒的執行緒 CPU 時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "COL_ABytes",
+    "source": "Allocated Bytes",
+    "translation": "配置的位元組"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "COL_ABytes_Sec",
+    "source": "Allocated Bytes / sec",
+    "translation": "配置的位元組 / 秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "COL_ABytes_rel",
+    "source": "Allocated Bytes [%]",
+    "translation": "配置的位元組 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "COL_Bytes",
+    "source": "Live Bytes",
+    "translation": "存留位元組"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "COL_Bytes_rel",
+    "source": "Bytes [%]",
+    "translation": "位元組 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "COL_Class_name",
+    "source": "Name",
+    "translation": "名稱"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "COL_Instances",
+    "source": "Live Objects",
+    "translation": "存留物件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "COL_Thread_name",
+    "source": "Name",
+    "translation": "名稱"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_ABytes",
+    "source": "<b>Total Allocated Bytes: </b>{0}",
+    "translation": "<b>配置的位元組總計：</b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Bytes",
+    "source": "<b>Bytes: </b>{0}",
+    "translation": "<b>位元組：</b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Class_filter",
+    "source": "Class Name Filter",
+    "translation": "類別名稱篩選"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Classes",
+    "source": "<b>Classes: </b>{0}",
+    "translation": "<b>類別：</b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Deltas",
+    "source": "Deltas",
+    "translation": "差值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Gc",
+    "source": "Perform GC",
+    "translation": "執行 GC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_HeapDump",
+    "source": "Heap Dump",
+    "translation": "堆積傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Heap_histogram",
+    "source": "Heap histogram",
+    "translation": "堆積直方圖"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Instances",
+    "source": "<b>Instances: </b>{0}",
+    "translation": "<b>執行個體：</b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Memory_settings",
+    "source": "Memory settings",
+    "translation": "記憶體設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_PermGen_histogram",
+    "source": "PermGen histogram",
+    "translation": "PermGen 直方圖"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Snapshot",
+    "source": "Snapshot",
+    "translation": "快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_ThreadAlloc",
+    "source": "Per thread allocations",
+    "translation": "各執行緒配置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Thread_filter",
+    "source": "Thread Name Filter",
+    "translation": "執行緒名稱篩選"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Threads",
+    "source": "<b>Threads: </b>{0}",
+    "translation": "<b>執行緒：</b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "MemoryView_Context_GoToSource",
+    "source": "Go to Source",
+    "translation": "移至原始碼"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "MemoryView_LBL_Data",
+    "source": "Collected data:",
+    "translation": "已收集資料："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "MemoryView_LBL_Results",
+    "source": "Results:",
+    "translation": "結果："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "MemoryView_LBL_Snapshot",
+    "source": "Snapshot",
+    "translation": "快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "MemoryView_TOOLTIP_Col_count",
+    "source": "Number of live instances",
+    "translation": "存活執行個體數量"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "MemoryView_TOOLTIP_Col_name",
+    "source": "Class name",
+    "translation": "類別名稱"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "MemoryView_TOOLTIP_Col_size",
+    "source": "Size of live instances",
+    "translation": "存活執行個體大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "TOOLTIP_Deltas",
+    "source": "Show delta values",
+    "translation": "顯示差值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "TOOLTIP_Gc",
+    "source": "Perform garbage collection in target application",
+    "translation": "在目標應用程式中執行垃圾收集"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "TOOLTIP_HeapDump",
+    "source": "Take heap dump",
+    "translation": "取得堆積傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "TOOLTIP_Pause_results",
+    "source": "Pause live results",
+    "translation": "暫停即時結果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "TOOLTIP_Snapshot",
+    "source": "Take snapshot of collected results",
+    "translation": "對已收集結果建立快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "TOOLTIP_Update_results",
+    "source": "Update live results now",
+    "translation": "立即更新即時結果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "ThreadsMemoryView_LBL_Results",
+    "source": "Results:",
+    "translation": "結果："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "ThreadsMemoryView_LBL_Statistics",
+    "source": "Statistics:",
+    "translation": "統計資料："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "ThreadsMemoryView_LBL_TCount",
+    "source": "Threads Count:",
+    "translation": "執行緒數："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "ThreadsMemoryView_LBL_Total_bytes",
+    "source": "Total Allocated Bytes:",
+    "translation": "配置位元組總計："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "ThreadsMemoryView_TOOLTIP_Col_bytes",
+    "source": "Total bytes allocated by thread",
+    "translation": "執行緒配置的位元組總計"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "ThreadsMemoryView_TOOLTIP_Col_bytessec",
+    "source": "Bytes allocated by thread in last 1 second",
+    "translation": "執行緒在過去 1 秒內配置的位元組"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "ThreadsMemoryView_TOOLTIP_Col_name",
+    "source": "Thread name",
+    "translation": "執行緒名稱"
+  }
+]

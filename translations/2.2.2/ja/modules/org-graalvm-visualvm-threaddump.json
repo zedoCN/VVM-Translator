@@ -1,0 +1,74 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/Bundle.properties",
+    "key": "DESCR_ThreadDump",
+    "source": "Thread dump.",
+    "translation": "スレッドダンプ。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/Bundle.properties",
+    "key": "MSG_Save_Thread_Dump_As",
+    "source": "Save Thread Dump As",
+    "translation": "スレッドダンプを別名で保存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-ThreadDump",
+    "translation": "VisualVM-ThreadDump"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "Argument_ShortDescr",
+    "source": "take thread dump of the provided process",
+    "translation": "指定したプロセスのスレッドダンプを取得"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "LBL_Thread_Dump",
+    "source": "Thread Dump",
+    "translation": "スレッドダンプ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "MSG_Cannot_take_thread_dump_for_",
+    "source": "Cannot take thread dump for ",
+    "translation": "スレッドダンプを取得できません: "
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "MSG_Creating_Thread_Dump",
+    "source": "Creating Thread Dump...",
+    "translation": "スレッドダンプを作成しています..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "MSG_Loading_Thread_Dump",
+    "source": "Loading Thread Dump...",
+    "translation": "スレッドダンプを読み込んでいます..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "MSG_NO_APP_PID",
+    "source": "Cannot find application with pid {0}.",
+    "translation": "pid {0} のアプリケーションが見つかりません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "MSG_Thread_Dump",
+    "source": "&Thread Dump",
+    "translation": "スレッドダンプ(&T)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/threaddump/impl/Bundle.properties",
+    "key": "MSG_Thread_Dumps",
+    "source": "Thread Dumps",
+    "translation": "スレッドダンプ"
+  }
+]

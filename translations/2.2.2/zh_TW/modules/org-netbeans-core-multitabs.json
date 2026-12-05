@@ -1,0 +1,164 @@
+[
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "Hint_DocumentList",
+    "source": "Show opened documents list",
+    "translation": "顯示已開啟的文件清單"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "Hint_MaximizeRestore",
+    "source": "Maximize/restore window",
+    "translation": "最大化/還原視窗"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "Hint_ScrollLeft",
+    "source": "Scroll documents left",
+    "translation": "將文件向左捲動"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "Hint_ScrollRight",
+    "source": "Scroll documents right",
+    "translation": "將文件向右捲動"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Supports alternate document tab placement (left/right/bottom), allows multiple rows of tabs etc.",
+    "translation": "支援替代的文件標籤位置（左/右/下），允許多列標籤等。"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Multi-tabs",
+    "translation": "多重標籤"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Document tab enhancements",
+    "translation": "文件標籤增強功能"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/impl/Bundle.properties",
+    "key": "BtnClose_Tooltip",
+    "source": "<html>Shift + click to close all documents<br>Alt + click to close other documents",
+    "translation": "<html>Shift + 按一下以關閉所有文件<br>Alt + 按一下以關閉其他文件"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "AdvancedOption_DisplayName_MultiTabs",
+    "source": "Document Tabs",
+    "translation": "文件標籤"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "AdvancedOption_Keywords_MultiTabs",
+    "source": "Multitabs, Editor, TabControl",
+    "translation": "Multitabs, Editor, TabControl"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkMultiRow.actionCommand",
+    "source": "Multi-ro&w tabs",
+    "translation": "多列標籤(&W)"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkMultiRow.text",
+    "source": "&Multi-row tabs",
+    "translation": "多列標籤(&M)"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkProjectColors.actionCommand",
+    "source": "Same back&ground color for files from the same project",
+    "translation": "相同專案檔案使用相同背景顏色(&G)"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkProjectColors.text",
+    "source": "Same background color for files from the same project",
+    "translation": "相同專案檔案使用相同背景顏色"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkShowFolderName.text",
+    "source": "Show parent folder name in tab title",
+    "translation": "在標籤標題中顯示父資料夾名稱"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkShowFullPath.text",
+    "source": "Show full file path",
+    "translation": "顯示完整檔案路徑"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkSortDocumentList.text",
+    "source": "Sort opened documents list by project",
+    "translation": "依專案排序已開啟的文件清單"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.jLabel1.text",
+    "source": "Tab placement:",
+    "translation": "標籤位置："
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioPlacementBottom.text",
+    "source": "&Bottom",
+    "translation": "底部(&B)"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioPlacementLeft.text",
+    "source": "&Left",
+    "translation": "左側(&L)"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioPlacementRight.text",
+    "source": "&Right",
+    "translation": "右側(&R)"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioPlacementTop.text",
+    "source": "T&op",
+    "translation": "頂部(&O)"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioRowCount.text",
+    "source": "Maximum row count:",
+    "translation": "最大列數："
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioRowPerProject.actionCommand",
+    "source": "One row per pro&ject",
+    "translation": "每個專案一列(&J)"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioRowPerProject.text",
+    "source": "One row per project",
+    "translation": "每個專案一列"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "KW_WindowOptions",
+    "source": "Window Options,Appearance, Editor tab placement, Multi-row tabs, Window dragging, Floating Windows, Look and Feel",
+    "translation": "Window Options,Appearance, Editor tab placement, Multi-row tabs, Window dragging, Floating Windows, Look and Feel"
+  }
+]

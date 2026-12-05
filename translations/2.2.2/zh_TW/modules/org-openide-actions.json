@@ -1,0 +1,374 @@
+[
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_EmptySubMenu",
+    "source": "Empty",
+    "translation": "空白"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_GC",
+    "source": "Click to force garbage collection",
+    "translation": "按一下強制垃圾回收"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_GarbageCollect",
+    "source": "Garbage Collect",
+    "translation": "垃圾回收"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_NewName",
+    "source": "New Name",
+    "translation": "新名稱"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_NewNameTitle",
+    "source": "&New",
+    "translation": "新增(&N)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_RenameLabel",
+    "source": "&New Name:",
+    "translation": "新名稱(&N)："
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_RenameTitle",
+    "source": "Rename",
+    "translation": "重新命名"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_TemplateWizard",
+    "source": "New From Template",
+    "translation": "從範本新增"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_Template_Dialog_RootTitle",
+    "source": "Save &In:",
+    "translation": "儲存於(&I)："
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_Template_Dialog_Title",
+    "source": "Instantiate Template",
+    "translation": "具現化範本"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_Template_Name",
+    "source": "Object &Name:",
+    "translation": "物件名稱(&N)："
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_Tools",
+    "source": "Tools",
+    "translation": "工具"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CloneView",
+    "source": "&Clone View",
+    "translation": "複製檢視(&C)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CloseView",
+    "source": "Close",
+    "translation": "關閉"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Copy",
+    "source": "Cop&y",
+    "translation": "複製(&Y)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Customize",
+    "source": "Customize",
+    "translation": "自訂"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Cut",
+    "source": "Cu&t",
+    "translation": "剪下(&T)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Delete",
+    "source": "&Delete",
+    "translation": "刪除(&D)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "DockWindow",
+    "source": "&Dock View",
+    "translation": "固定檢視(&D)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "EXC_notsaved",
+    "source": "There were some problems while saving {0}\nCause: {1}",
+    "translation": "儲存 {0} 時發生一些問題\n原因：{1}"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Edit",
+    "source": "Edit",
+    "translation": "編輯"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Execute",
+    "source": "&Execute",
+    "translation": "執行(&E)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Find",
+    "source": "&Find...",
+    "translation": "尋找(&F)..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Goto",
+    "source": "Go to &Line...",
+    "translation": "移至行(&L)..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "LAB_ToolsActionInitializing",
+    "source": "Initializing...",
+    "translation": "正在初始化..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "LBL_CannotRedo",
+    "source": "Cannot Redo",
+    "translation": "無法重做"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "LBL_CannotUndo",
+    "source": "Cannot Undo",
+    "translation": "無法復原"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "LBL_DropShadow",
+    "source": "Drop Shadow",
+    "translation": "下拉陰影"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "LBL_OverlayGrid",
+    "source": "Overlay Grid",
+    "translation": "重疊格線"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "LBL_ShowText",
+    "source": "Show Text",
+    "translation": "顯示文字"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "MSG_BadFormat",
+    "source": "This object cannot be renamed from {0} to {1}.",
+    "translation": "無法將此物件從 {0} 重新命名為 {1}。"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "MSG_GC",
+    "source": "GC...",
+    "translation": "GC..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "MSG_saved",
+    "source": "{0} saved.",
+    "translation": "已儲存 {0}。"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "MoveDown",
+    "source": "Move Down",
+    "translation": "下移"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "MoveUp",
+    "source": "Move Up",
+    "translation": "上移"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "New",
+    "source": "&Add",
+    "translation": "新增(&A)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "NewArg",
+    "source": "&Add {0}",
+    "translation": "新增 {0}(&A)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "NewFromTemplate",
+    "source": "&New",
+    "translation": "新增(&N)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "NextTab",
+    "source": "&Next View",
+    "translation": "下一個檢視(&N)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Open",
+    "source": "Open",
+    "translation": "開啟"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎結構"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provides list of common actions used by any NetBeans application.",
+    "translation": "提供任何 NetBeans 應用程式所使用的常用動作清單。"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Actions APIs",
+    "translation": "動作 API"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Definition of common actions for NetBeans",
+    "translation": "NetBeans 常用動作的定義"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "OpenLocalExplorer",
+    "source": "Explore From &Here",
+    "translation": "從此處瀏覽(&H)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "PageSetup",
+    "source": "Pa&ge Setup...",
+    "translation": "頁面設定(&G)..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Paste",
+    "source": "&Paste",
+    "translation": "貼上(&P)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Popup",
+    "source": "Popup",
+    "translation": "快顯功能表"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "PreviousTab",
+    "source": "&Previous View",
+    "translation": "上一個檢視(&P)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Print",
+    "source": "&Print...",
+    "translation": "列印(&P)..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Properties",
+    "source": "&Properties",
+    "translation": "屬性(&P)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "RedoSimple",
+    "source": "&Redo",
+    "translation": "重做(&R)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "RedoWithParameter",
+    "source": "&Redo {0}",
+    "translation": "重做 {0}(&R)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Rename",
+    "source": "Rename...",
+    "translation": "重新命名..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Reorder",
+    "source": "Change Order...",
+    "translation": "變更順序..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Replace",
+    "source": "R&eplace...",
+    "translation": "取代(&E)..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Save",
+    "source": "&Save",
+    "translation": "儲存(&S)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "UndoSimple",
+    "source": "&Undo",
+    "translation": "復原(&U)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "UndoWithParameter",
+    "source": "&Undo {0}",
+    "translation": "復原(&U) {0}"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "UndockWindow",
+    "source": "&Undock View",
+    "translation": "取消固定檢視(&U)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "View",
+    "source": "View",
+    "translation": "檢視"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "WorkspacesItems",
+    "source": "&Workspaces",
+    "translation": "工作區(&W)"
+  }
+]

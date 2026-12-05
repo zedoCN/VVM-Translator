@@ -1,0 +1,716 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "CAP_High_Sampling_Frequency",
+    "source": "High Sampling Frequency",
+    "translation": "高采样频率"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "CAP_Memory_error",
+    "source": "Memory Sampler Error",
+    "translation": "内存采样器错误"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "CAP_Memory_warning",
+    "source": "Memory Sampler Warning",
+    "translation": "内存采样器警告"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "DESCR_Sample",
+    "source": "Analysis by sampling profiler",
+    "translation": "通过采样性能分析器进行分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "LBL_Cpu",
+    "source": "CPU",
+    "translation": "CPU"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "LBL_Cpu_samples",
+    "source": "CPU samples",
+    "translation": "CPU 样本"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "LBL_Cpu_sampling",
+    "source": "<b>CPU sampling:</b><br>",
+    "translation": "<b>CPU 采样：</b><br>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "LBL_Cpu_settings",
+    "source": "CPU settings",
+    "translation": "CPU 设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "LBL_Information",
+    "source": "Information",
+    "translation": "信息"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "LBL_Memory",
+    "source": "Memory",
+    "translation": "内存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "LBL_Memory_samples",
+    "source": "Memory samples",
+    "translation": "内存样本"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "LBL_Memory_sampling",
+    "source": "<br><br><b>Memory sampling:</b><br>",
+    "translation": "<br><br><b>内存采样：</b><br>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "LBL_Memory_settings",
+    "source": "Memory settings",
+    "translation": "内存设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "LBL_Profile",
+    "source": "Profile:",
+    "translation": "性能分析："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "LBL_Refreshing",
+    "source": "refreshing...",
+    "translation": "正在刷新..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "LBL_Sample",
+    "source": "Sample:",
+    "translation": "采样："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "LBL_Sampler",
+    "source": "Polyglot Sampler",
+    "translation": "多语言采样器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "LBL_Settings",
+    "source": "Settings",
+    "translation": "设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "LBL_Status",
+    "source": "Status:",
+    "translation": "状态："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "LBL_Stop",
+    "source": "Stop",
+    "translation": "停止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "LBL_Summary",
+    "source": "Summary",
+    "translation": "摘要"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "LBL_Undefined",
+    "source": "<undefined>",
+    "translation": "<未定义>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Application_terminated",
+    "source": "application terminated",
+    "translation": "应用程序已终止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Available",
+    "source": "Available.",
+    "translation": "可用。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Available_details",
+    "source": "Available ({0}).",
+    "translation": "可用（{0}）。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Available_details2",
+    "source": "Available ({0}, {1}).",
+    "translation": "可用（{0}，{1}）。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Available_details3",
+    "source": "Available ({0}, {1}, {2}).",
+    "translation": "可用（{0}，{1}，{2}）。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Checking_Availability",
+    "source": "Checking availability...",
+    "translation": "正在检查可用性..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Cpu_progress",
+    "source": "CPU sampling in progress",
+    "translation": "正在进行 CPU 采样"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Gc_unsupported",
+    "source": "perform GC not supported",
+    "translation": "不支持执行 GC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_HeapDump_unsupported",
+    "source": "heap dump not supported",
+    "translation": "不支持堆转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_High_Sampling_Frequency",
+    "source": "<html><br><b>Configured sampling frequency is high.</b><br><br>This may affect performance of the target application<br>and bias the collected results.<br><br></html>",
+    "translation": "<html><br><b>配置的采样频率较高。</b><br><br>这可能影响目标应用程序的性能<br>并使收集的结果产生偏差。<br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Incorrect_CPU_settings",
+    "source": "Provided CPU settings are invalid.",
+    "translation": "提供的 CPU 设置无效。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Incorrect_Memory_settings",
+    "source": "Provided Memory settings are invalid.",
+    "translation": "提供的内存设置无效。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Memory_experimental1",
+    "source": "Note: Memory sampling is an experimental feature and should not be used in production environments. <a href='#'>Enable Memory</a>",
+    "translation": "注意：内存采样是一项实验性功能，不应在生产环境中使用。<a href='#'>启用内存</a>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Memory_experimental2",
+    "source": "Note: Memory sampling is an experimental feature and should not be used in production environments.",
+    "translation": "注意：内存采样是一项实验性功能，不应在生产环境中使用。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Memory_progress",
+    "source": "memory sampling in progress",
+    "translation": "正在进行内存采样"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_No_save_data_cpu",
+    "source": "<html><b>No data to save</b><br><br>Make sure the application performs some code<br>and the selected filter is not filtering out the calls.</html>",
+    "translation": "<html><b>没有可保存的数据</b><br><br>请确保应用程序执行了一些代码<br>并且所选过滤器没有滤除这些调用。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_No_save_data_memory",
+    "source": "<html><b>No data to save</b><br><br>Make sure the application performs some code.</html>",
+    "translation": "<html><b>没有可保存的数据</b><br><br>请确保应用程序执行了一些代码。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Press_cpu",
+    "source": "Press the 'CPU' button to start collecting performance data.",
+    "translation": "按“CPU”按钮开始收集性能数据。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Press_mem",
+    "source": "Press the 'Memory' button to start collecting memory data.",
+    "translation": "按“内存”按钮开始收集内存数据。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Sample",
+    "source": "&Sample",
+    "translation": "采样(&S)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Sampling_inactive",
+    "source": "sampling inactive",
+    "translation": "采样未激活"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_ThreadCPU_unsupported",
+    "source": "thread CPU time not supported",
+    "translation": "不支持线程 CPU 时间"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_ThreadMemory_unsupported",
+    "source": "thread memory allocation not supported",
+    "translation": "不支持线程内存分配"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Thread_dump_unsupported",
+    "source": "thread dump not supported",
+    "translation": "不支持线程转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Unavailable",
+    "source": "Not available.",
+    "translation": "不可用。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Unavailable_connect_jdk",
+    "source": "Not available. Cannot connect to target application. Make sure the application is running on a supported Java 6+.",
+    "translation": "不可用。无法连接到目标应用程序。请确保应用程序运行在支持的 Java 6+ 上。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Unavailable_connect_log",
+    "source": "Not available. Cannot connect to target application. Check the VisualVM logfile ({0}).",
+    "translation": "不可用。无法连接到目标应用程序。请检查 VisualVM 日志文件（{0}）。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Unavailable_create_jmx",
+    "source": "Not available. Failed to create JMX connection to target application. Use 'Add JMX Connection' action to attach to the application.",
+    "translation": "不可用。无法创建到目标应用程序的 JMX 连接。请使用“添加 JMX 连接”操作附加到该应用程序。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Unavailable_init_jmx",
+    "source": "Not available. Cannot initialize JMX connection to target application. Use 'Add JMX Connection' action to attach to the application.",
+    "translation": "不可用。无法初始化到目标应用程序的 JMX 连接。请使用“添加 JMX 连接”操作附加到该应用程序。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Unavailable_read_log",
+    "source": "Not available. Failed to read objects in target application. Check the VisualVM logfile ({0}).",
+    "translation": "不可用。无法读取目标应用程序中的对象。请检查 VisualVM 日志文件（{0}）。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "MSG_Unavailable_remote",
+    "source": "Not available. Remote sampling is only supported for Java 8+ applications.",
+    "translation": "不可用。远程采样仅支持 Java 8+ 应用程序。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "性能分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This module implements a sampling profiler for the GraalVM.",
+    "translation": "此模块为 GraalVM 实现了一个采样性能分析器。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Sampler-Truffle",
+    "translation": "VisualVM-Sampler-Truffle"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Sampling profiler for the GraalVM",
+    "translation": "适用于 GraalVM 的采样性能分析器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "LBL_Cpu_samples",
+    "source": "CPU samples",
+    "translation": "CPU 样本"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "LBL_Cpu_settings",
+    "source": "CPU settings",
+    "translation": "CPU 设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "LBL_Deltas",
+    "source": "Deltas",
+    "translation": "差值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "LBL_Mode",
+    "source": "Mode:",
+    "translation": "模式："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "LBL_No_data",
+    "source": "<No Data>",
+    "translation": "<无数据>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "LBL_Snapshot",
+    "source": "Snapshot",
+    "translation": "快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "LBL_Split",
+    "source": "Split compiled and inlined",
+    "translation": "拆分已编译和内联"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "LBL_Thread_dump",
+    "source": "Thread Dump",
+    "translation": "线程转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "MODE_EXCLUDE_INLINED_ROOTS",
+    "source": "Exclude Inlined Functions",
+    "translation": "排除内联函数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "MODE_ROOTS",
+    "source": "All Functions",
+    "translation": "所有函数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "MODE_STATEMENTS",
+    "source": "Statements",
+    "translation": "语句"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "MSG_unavailable_stacktraces",
+    "source": "Not available. StackTraces instrument is not available. Please start your application with --stacktraces commandline option.",
+    "translation": "不可用。StackTraces 插桩不可用。请使用 --stacktraces 命令行选项启动应用程序。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "MSG_unavailable_threads",
+    "source": "Not available. Cannot access truffle JMX in target application. Check the VisualVM logfile ({0}).",
+    "translation": "不可用。无法访问目标应用程序中的 truffle JMX。请检查 VisualVM 日志文件（{0}）。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_liveResults",
+    "source": "Results:",
+    "translation": "结果："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_pauseResults",
+    "source": "Pause live results",
+    "translation": "暂停实时结果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_profilingData",
+    "source": "Collected data:",
+    "translation": "已收集数据："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_resultsMode",
+    "source": "Results mode",
+    "translation": "结果模式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_selectedMethods",
+    "source": "Selected methods",
+    "translation": "选定的方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_showAbsolute",
+    "source": "Show absolute values",
+    "translation": "显示绝对值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_showDeltas",
+    "source": "Show delta values",
+    "translation": "显示差值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_snapshot",
+    "source": "Snapshot",
+    "translation": "快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_updateResults",
+    "source": "Update live results",
+    "translation": "更新实时结果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_view",
+    "source": "View:",
+    "translation": "视图："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_viewForward",
+    "source": "Forward calls",
+    "translation": "正向调用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_viewHotSpots",
+    "source": "Hot spots",
+    "translation": "热点"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_viewReverse",
+    "source": "Reverse calls",
+    "translation": "反向调用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "SEP_EngineSettings",
+    "source": "Engine settings",
+    "translation": "引擎设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "TOOLTIP_Deltas",
+    "source": "Show delta values",
+    "translation": "显示差值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "TOOLTIP_Mode",
+    "source": "Mode",
+    "translation": "模式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "TOOLTIP_Pause_results",
+    "source": "Pause live results",
+    "translation": "暂停实时结果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "TOOLTIP_Snapshot",
+    "source": "Take snapshot of collected results",
+    "translation": "对收集的结果生成快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "TOOLTIP_Split",
+    "source": "Split compiled and inlined",
+    "translation": "拆分已编译和内联"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "TOOLTIP_Thread_dump",
+    "source": "Take thread dump",
+    "translation": "生成线程转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/cpu/Bundle.properties",
+    "key": "TOOLTIP_Update_results",
+    "source": "Update live results now",
+    "translation": "立即更新实时结果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "COL_ALLOC_Bytes",
+    "source": "Allocated Bytes",
+    "translation": "分配的字节数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "COL_ALLOC_Instances",
+    "source": "Allocated Objects",
+    "translation": "已分配对象"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "COL_Bytes",
+    "source": "Live Bytes",
+    "translation": "活动字节数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "COL_Bytes_rel",
+    "source": "Bytes [%]",
+    "translation": "字节数 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "COL_Class_name",
+    "source": "Name",
+    "translation": "名称"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "COL_Instances",
+    "source": "Live Objects",
+    "translation": "活动对象数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "LBL_Deltas",
+    "source": "Deltas",
+    "translation": "增量"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "LBL_Gc",
+    "source": "Perform GC",
+    "translation": "执行 GC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "LBL_HeapDump",
+    "source": "Heap Dump",
+    "translation": "堆转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "LBL_Heap_histogram",
+    "source": "Heap histogram",
+    "translation": "堆直方图"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "LBL_Memory_settings",
+    "source": "Memory settings",
+    "translation": "内存设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "LBL_PermGen_histogram",
+    "source": "PermGen histogram",
+    "translation": "PermGen 直方图"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "LBL_Snapshot",
+    "source": "Snapshot",
+    "translation": "快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "MSG_unavailable_heaphisto",
+    "source": "Not available. Heap histogram instrument is not available. Please start your application with --heaphisto commandline option.",
+    "translation": "不可用。堆直方图检测工具不可用。请使用 --heaphisto 命令行选项启动应用程序。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "MSG_unavailable_threads",
+    "source": "Not available. Cannot access truffle JMX in target application. Check the VisualVM logfile ({0}).",
+    "translation": "不可用。无法访问目标应用程序中的 truffle JMX。请检查 VisualVM 日志文件（{0}）。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "MemoryView_Context_GoToSource",
+    "source": "Go to Source",
+    "translation": "转到源代码"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "MemoryView_LBL_Data",
+    "source": "Collected data:",
+    "translation": "已收集的数据："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "MemoryView_LBL_Results",
+    "source": "Results:",
+    "translation": "结果："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "MemoryView_LBL_Snapshot",
+    "source": "Snapshot",
+    "translation": "快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "MemoryView_TOOLTIP_Col_count",
+    "source": "Number of live instances",
+    "translation": "活动实例数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "MemoryView_TOOLTIP_Col_name",
+    "source": "Class name",
+    "translation": "类名"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "MemoryView_TOOLTIP_Col_size",
+    "source": "Size of live instances",
+    "translation": "活动实例的大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "TOOLTIP_Deltas",
+    "source": "Show delta values",
+    "translation": "显示增量值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "TOOLTIP_Gc",
+    "source": "Perform garbage collection in target application",
+    "translation": "在目标应用程序中执行垃圾回收"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "TOOLTIP_HeapDump",
+    "source": "Take heap dump",
+    "translation": "获取堆转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "TOOLTIP_Pause_results",
+    "source": "Pause live results",
+    "translation": "暂停实时结果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "TOOLTIP_Snapshot",
+    "source": "Take snapshot of collected results",
+    "translation": "为收集到的结果拍摄快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/truffle/memory/Bundle.properties",
+    "key": "TOOLTIP_Update_results",
+    "source": "Update live results now",
+    "translation": "立即更新实时结果"
+  }
+]

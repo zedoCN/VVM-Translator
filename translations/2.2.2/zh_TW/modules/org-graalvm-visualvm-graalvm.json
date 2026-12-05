@@ -1,0 +1,122 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-GraalVM Extensions",
+    "translation": "VisualVM-GraalVM 擴充功能"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/application/type/Bundle.properties",
+    "key": "DESCR_GraalVM",
+    "source": "GraalVM application.",
+    "translation": "GraalVM 應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/application/type/Bundle.properties",
+    "key": "DESCR_GraalVMBasedApplicationType",
+    "source": "Graal is a just-in-time compiler for the JVM focused on peak performance and multi-language support. Graal offers performance advantages not only to Java code, but also to scripting languages such as JavaScript, Python, Ruby, and R.",
+    "translation": "Graal 是 JVM 的即時編譯器，著重於尖峰效能與多語言支援。Graal 不僅為 Java 程式碼帶來效能優勢，也適用於 JavaScript、Python、Ruby 和 R 等腳本語言。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/application/type/Bundle.properties",
+    "key": "LBL_GraalVM",
+    "source": "GraalVM",
+    "translation": "GraalVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/application/type/Bundle.properties",
+    "key": "LBL_Graalvm_Javascript",
+    "source": "JavaScript",
+    "translation": "JavaScript"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/application/type/Bundle.properties",
+    "key": "LBL_Graalvm_LLVM",
+    "source": "Sulong",
+    "translation": "Sulong"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/application/type/Bundle.properties",
+    "key": "LBL_Graalvm_Nodejs",
+    "source": "Node.js",
+    "translation": "Node.js"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/application/type/Bundle.properties",
+    "key": "LBL_Graalvm_Python",
+    "source": "Python",
+    "translation": "Python"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/application/type/Bundle.properties",
+    "key": "LBL_Graalvm_R",
+    "source": "R",
+    "translation": "R"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/application/type/Bundle.properties",
+    "key": "LBL_Graalvm_Rscript",
+    "source": "Rscript",
+    "translation": "Rscript"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/application/type/Bundle.properties",
+    "key": "LBL_Graalvm_Ruby",
+    "source": "Ruby",
+    "translation": "Ruby"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/libgraal/Bundle.properties",
+    "key": "LBL_Heap",
+    "source": "Heap",
+    "translation": "堆積"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/libgraal/Bundle.properties",
+    "key": "LBL_Heap_size",
+    "source": "Size",
+    "translation": "大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/libgraal/Bundle.properties",
+    "key": "LBL_Heap_size_leg",
+    "source": "{0} size",
+    "translation": "{0} 大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/libgraal/Bundle.properties",
+    "key": "LBL_Max_Heap",
+    "source": "Max",
+    "translation": "上限"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/libgraal/Bundle.properties",
+    "key": "LBL_Memory",
+    "source": "Memory",
+    "translation": "記憶體"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/libgraal/Bundle.properties",
+    "key": "LBL_Unknown",
+    "source": "&lt;unknown&gt;",
+    "translation": "&lt;未知&gt;"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/libgraal/Bundle.properties",
+    "key": "LBL_Used_heap",
+    "source": "Used",
+    "translation": "已使用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/graalvm/libgraal/Bundle.properties",
+    "key": "LBL_Used_heap_leg",
+    "source": "Used {0}",
+    "translation": "已使用的 {0}"
+  }
+]

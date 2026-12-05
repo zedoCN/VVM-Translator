@@ -1,0 +1,1148 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "Profilierung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-HeapViewer-Truffle",
+    "translation": "VisualVM-HeapViewer-Truffle"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleInstancePropertyProvider_ComputingNodes",
+    "source": "<computing {0}...>",
+    "translation": "<{0} werden berechnet...>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleInstancePropertyProvider_MoreNodes",
+    "source": "<another {0} {1} left>",
+    "translation": "<noch {0} {1} übrig>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleInstancePropertyProvider_SamplesContainer",
+    "source": "<sample {0} {1}>",
+    "translation": "<Stichprobe {0} {1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleLanguageHeapFragment_InitializingLanguageModel",
+    "source": "Initializing {0} Model...",
+    "translation": "{0}-Modell wird initialisiert..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleLanguageHeapFragment_Language",
+    "source": "Language",
+    "translation": "Sprache"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectMergedReferences_NoReferences",
+    "source": "<no references>",
+    "translation": "<keine Referenzen>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPreviewPlugin_Description",
+    "source": "Preview",
+    "translation": "Vorschau"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPreviewPlugin_Name",
+    "source": "Preview",
+    "translation": "Vorschau"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPreviewPlugin_NoDetails",
+    "source": "<no details>",
+    "translation": "<keine Details>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyPlugin_AutoComputeMergedReferencesLbl",
+    "source": "Compute Merged {0} Automatically",
+    "translation": "Zusammengeführte {0} automatisch berechnen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyPlugin_AutoComputeMergedReferencesTtp",
+    "source": "Compute merged {0} automatically for each selected type",
+    "translation": "Zusammengeführte {0} für jeden ausgewählten Typ automatisch berechnen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyPlugin_AutoShowMergedSwitch",
+    "source": "Compute merged {0} automatically",
+    "translation": "Zusammengeführte {0} automatisch berechnen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyPlugin_ComputeMergedReferencesLbl",
+    "source": "Compute Merged {0}",
+    "translation": "Zusammengeführte {0} berechnen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyPlugin_ComputeMergedReferencesTtp",
+    "source": "Compute merged {0} for the selected type",
+    "translation": "Zusammengeführte {0} für den ausgewählten Typ berechnen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyPlugin_NoItems",
+    "source": "<no {0}>",
+    "translation": "<keine {0}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyPlugin_NoSelection",
+    "source": "<no object selected>",
+    "translation": "<kein Objekt ausgewählt>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyPlugin_NoSelectionEx",
+    "source": "<no object or type selected>",
+    "translation": "<kein Objekt oder Typ ausgewählt>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_ComputingNodes",
+    "source": "<computing {0}...>",
+    "translation": "<{0} werden berechnet...>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_FieldHistogramMoreNodes",
+    "source": "<another {0} values left>",
+    "translation": "<noch {0} Werte übrig>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_FieldHistogramNodesContainer",
+    "source": "<values {0}-{1}>",
+    "translation": "<Werte {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_FieldHistogramSamplesContainer",
+    "source": "<sample {0} values>",
+    "translation": "<Stichprobe {0} Werte>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_IMoreNodes",
+    "source": "<another {0} objects left>",
+    "translation": "<noch {0} Objekte übrig>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_INodesContainer",
+    "source": "<objects {0}-{1}>",
+    "translation": "<Objekte {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_ISamplesContainer",
+    "source": "<sample {0} objects>",
+    "translation": "<Stichprobe {0} Objekte>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_MoreNodes",
+    "source": "<another {0} {1} left>",
+    "translation": "<noch {0} {1} übrig>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_SamplesContainer",
+    "source": "<sample {0} {1}>",
+    "translation": "<Stichprobe {0} {1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectPropertyProvider_ValuesCountHint",
+    "source": "({0} values)",
+    "translation": "({0} Werte)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_MoreNodesDominators",
+    "source": "<another {0} dominators left>",
+    "translation": "<noch {0} Dominatoren übrig>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_MoreNodesGcRoots",
+    "source": "<another {0} GC roots left>",
+    "translation": "<noch {0} GC-Roots übrig>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_MoreNodesObjects",
+    "source": "<another {0} objects left>",
+    "translation": "<noch {0} Objekte übrig>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_MoreNodesTypes",
+    "source": "<another {0} types left>",
+    "translation": "<noch {0} Typen übrig>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_NoDominators",
+    "source": "<no dominators found>",
+    "translation": "<keine Dominatoren gefunden>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_NoGcRoots",
+    "source": "<no GC roots found>",
+    "translation": "<keine GC-Roots gefunden>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_NoObjects",
+    "source": "<no objects found>",
+    "translation": "<keine Objekte gefunden>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_NoRetainedSizes",
+    "source": "<retained sizes not computed yet>",
+    "translation": "<gehaltene Speichergrößen noch nicht berechnet>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_NodesContainerDominators",
+    "source": "<dominators {0}-{1}>",
+    "translation": "<Dominatoren {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_NodesContainerGcRoots",
+    "source": "<GC roots {0}-{1}>",
+    "translation": "<GC-Roots {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_NodesContainerObjects",
+    "source": "<objects {0}-{1}>",
+    "translation": "<Objekte {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_NodesContainerTypes",
+    "source": "<types {0}-{1}>",
+    "translation": "<Typen {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_SamplesContainerDominators",
+    "source": "<sample {0} dominators>",
+    "translation": "<Stichprobe {0} Dominatoren>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_SamplesContainerGcRoots",
+    "source": "<sample {0} GC roots>",
+    "translation": "<Stichprobe {0} GC-Roots>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_SamplesContainerObjects",
+    "source": "<sample {0} objects>",
+    "translation": "<Stichprobe {0} Objekte>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleObjectsProvider_SamplesContainerTypes",
+    "source": "<sample {0} types>",
+    "translation": "<Stichprobe {0} Typen>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleThreadsProvider_CannotResolveClassMsg",
+    "source": "Cannot resolve class",
+    "translation": "Klasse kann nicht aufgelöst werden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleThreadsProvider_CannotResolveInstanceMsg",
+    "source": "Cannot resolve instance",
+    "translation": "Instanz kann nicht aufgelöst werden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleThreadsProvider_LocalObjectPrefix",
+    "source": "local object:",
+    "translation": "lokales Objekt:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleThreadsProvider_StackFramePrefix",
+    "source": "at",
+    "translation": "bei"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleThreadsProvider_ThreadNamePrefix",
+    "source": "Thread \"{0}\"",
+    "translation": "Thread \"{0}\""
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleThreadsProvider_ThreadNotAvailable",
+    "source": "Thread not available",
+    "translation": "Thread nicht verfügbar"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/Bundle.properties",
+    "key": "TruffleThreadsProvider_Unknown",
+    "source": "<unknown>",
+    "translation": "<unbekannt>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/details/Bundle.properties",
+    "key": "SourceSectionView_All",
+    "source": "Show All",
+    "translation": "Alle anzeigen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/details/Bundle.properties",
+    "key": "SourceSectionView_OutOfMemory",
+    "source": "Out of memory - value too long.",
+    "translation": "Nicht genügend Speicher – Wert zu lang."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/details/Bundle.properties",
+    "key": "SourceSectionView_Save",
+    "source": "Save to File",
+    "translation": "In Datei speichern"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/details/Bundle.properties",
+    "key": "SourceSectionView_Truncated",
+    "source": "... <truncated>",
+    "translation": "... <abgeschnitten>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/details/Bundle.properties",
+    "key": "SourceSectionView_Value",
+    "source": "Value:",
+    "translation": "Wert:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TTruffleReferencesProvider_NodesContainer",
+    "source": "<truffle references {0}-{1}>",
+    "translation": "<Truffle-Referenzen {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleFieldsProvider_MoreNodes",
+    "source": "<another {0} truffle fields left>",
+    "translation": "<noch {0} Truffle-Felder übrig>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleFieldsProvider_Name",
+    "source": "truffle fields",
+    "translation": "Truffle-Felder"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleFieldsProvider_NodesContainer",
+    "source": "<truffle fields {0}-{1}>",
+    "translation": "<Truffle-Felder {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleFieldsProvider_SamplesContainer",
+    "source": "<sample {0} truffle fields>",
+    "translation": "<Stichprobe {0} Truffle-Felder>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleJavaViewPlugin_Description",
+    "source": "Java Object",
+    "translation": "Java-Objekt"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleJavaViewPlugin_Name",
+    "source": "Java Object",
+    "translation": "Java-Objekt"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleJavaViewPlugin_NoSelection",
+    "source": "<no object selected>",
+    "translation": "<kein Objekt ausgewählt>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TrufflePrimitiveArrayItemsProvider_MoreNodes",
+    "source": "<another {0} items left>",
+    "translation": "<noch {0} Einträge übrig>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TrufflePrimitiveArrayItemsProvider_Name",
+    "source": "items",
+    "translation": "Einträge"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TrufflePrimitiveArrayItemsProvider_NodesContainer",
+    "source": "<items {0}-{1}>",
+    "translation": "<Einträge {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TrufflePrimitiveArrayItemsProvider_SamplesContainer",
+    "source": "<sample {0} items>",
+    "translation": "<Stichprobe {0} Einträge>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleReferencesProvider_MoreNodes",
+    "source": "<another {0} truffle references left>",
+    "translation": "<noch {0} Truffle-Referenzen übrig>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleReferencesProvider_Name",
+    "source": "truffle references",
+    "translation": "Truffle-Referenzen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleReferencesProvider_SamplesContainer",
+    "source": "<sample {0} truffle references>",
+    "translation": "<Stichprobe {0} Truffle-Referenzen>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleViewPlugin_Description",
+    "source": "Truffle Object",
+    "translation": "Truffle-Objekt"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleViewPlugin_Name",
+    "source": "Truffle Object",
+    "translation": "Truffle-Objekt"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/javaext/Bundle.properties",
+    "key": "TruffleViewPlugin_NoSelection",
+    "source": "<no DynamicObject or TruffleFrame selected>",
+    "translation": "<kein DynamicObject oder TruffleFrame ausgewählt>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptHeapFragment_AnonymousPrototype",
+    "source": "<anonymous prototype>",
+    "translation": "<anonymes Prototyp>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptHeapFragment_Name",
+    "source": "JavaScript Heap",
+    "translation": "JavaScript-Heap"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptHeapFragment_NoPrototype",
+    "source": "<no prototype>",
+    "translation": "<kein Prototyp>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptHeapFragment_UnknownPrototype",
+    "source": "<unknown prototype>",
+    "translation": "<unbekannter Prototyp>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptHeapFragment_UnknownType",
+    "source": "<unknown type>",
+    "translation": "<unbekannter Typ>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptObjectProperties_Items",
+    "source": "items",
+    "translation": "Einträge"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptObjectProperties_Properties",
+    "source": "properties",
+    "translation": "Eigenschaften"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptObjectProperties_References",
+    "source": "references",
+    "translation": "Referenzen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptViewPlugins_PropertiesDescription",
+    "source": "Properties",
+    "translation": "Eigenschaften"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptViewPlugins_PropertiesName",
+    "source": "Properties",
+    "translation": "Eigenschaften"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptViewPlugins_ReferencesDescription",
+    "source": "References",
+    "translation": "Referenzen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptViewPlugins_ReferencesName",
+    "source": "References",
+    "translation": "Referenzen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptViews_NotPresent",
+    "source": "<not present>",
+    "translation": "<nicht vorhanden>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptViews_Platform",
+    "source": "Platform:",
+    "translation": "Plattform:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/javascript/Bundle.properties",
+    "key": "JavaScriptViews_Unknown",
+    "source": "<unknown>",
+    "translation": "<unbekannt>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonHeapFragment_Name",
+    "source": "Python Heap",
+    "translation": "Python-Heap"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonObjectProperties_Items",
+    "source": "items",
+    "translation": "Einträge"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonObjectProperties_Properties",
+    "source": "attributes",
+    "translation": "Attribute"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonObjectProperties_References",
+    "source": "references",
+    "translation": "Referenzen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonViewPlugins_ItemsDescription",
+    "source": "Items",
+    "translation": "Einträge"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonViewPlugins_ItemsName",
+    "source": "Items",
+    "translation": "Einträge"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonViewPlugins_PropertiesDescription",
+    "source": "Attributes",
+    "translation": "Attribute"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonViewPlugins_PropertiesName",
+    "source": "Attributes",
+    "translation": "Attribute"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonViewPlugins_ReferencesDescription",
+    "source": "References",
+    "translation": "Referenzen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonViewPlugins_ReferencesName",
+    "source": "References",
+    "translation": "Referenzen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonViews_Platform",
+    "source": "Platform:",
+    "translation": "Plattform:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonViews_Unknown",
+    "source": "<unknown>",
+    "translation": "<unbekannt>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/python/Bundle.properties",
+    "key": "PythonViews_Version",
+    "source": "Version:",
+    "translation": "Version:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RHeapFragment_Name",
+    "source": "R Heap",
+    "translation": "R-Heap"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RObjectProperties_Items",
+    "source": "items",
+    "translation": "Einträge"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RObjectProperties_Properties",
+    "source": "attributes",
+    "translation": "Attribute"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RObjectProperties_References",
+    "source": "references",
+    "translation": "Referenzen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RViewPlugins_ItemsDescription",
+    "source": "Items",
+    "translation": "Einträge"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RViewPlugins_ItemsName",
+    "source": "Items",
+    "translation": "Einträge"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RViewPlugins_PropertiesDescription",
+    "source": "Attributes",
+    "translation": "Attribute"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RViewPlugins_PropertiesName",
+    "source": "Attributes",
+    "translation": "Attribute"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RViewPlugins_ReferencesDescription",
+    "source": "References",
+    "translation": "Referenzen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RViewPlugins_ReferencesName",
+    "source": "References",
+    "translation": "Referenzen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RViews_Platform",
+    "source": "Platform:",
+    "translation": "Plattform:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RViews_Unknown",
+    "source": "<unknown>",
+    "translation": "<unbekannt>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/r/Bundle.properties",
+    "key": "RViews_Version",
+    "source": "Version:",
+    "translation": "Version:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyHeapFragment_Name",
+    "source": "Ruby Heap",
+    "translation": "Ruby-Heap"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyObjectProperties_Items",
+    "source": "items",
+    "translation": "Einträge"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyObjectProperties_Properties",
+    "source": "variables",
+    "translation": "Variablen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyObjectProperties_References",
+    "source": "references",
+    "translation": "Referenzen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyViewPlugins_PropertiesDescription",
+    "source": "Variables",
+    "translation": "Variablen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyViewPlugins_PropertiesName",
+    "source": "Variables",
+    "translation": "Variablen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyViewPlugins_ReferencesDescription",
+    "source": "References",
+    "translation": "Referenzen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyViewPlugins_ReferencesName",
+    "source": "References",
+    "translation": "Referenzen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyViews_Platform",
+    "source": "Platform:",
+    "translation": "Plattform:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/lang/ruby/Bundle.properties",
+    "key": "RubyViews_Unknown",
+    "source": "<unknown>",
+    "translation": "<unbekannt>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/nodes/Bundle.properties",
+    "key": "TruffleObjectFieldNodeRenderer_LoopTo",
+    "source": "loop to",
+    "translation": "Schleife zu"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/nodes/Bundle.properties",
+    "key": "TruffleObjectReferenceNodeRenderer_LoopTo",
+    "source": "loop to",
+    "translation": "Schleife zu"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/nodes/Bundle.properties",
+    "key": "TruffleOpenNodeActionProvider_OpenTypeTab",
+    "source": "Open Type in New Tab",
+    "translation": "Typ in neuem Tab öffnen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/nodes/Bundle.properties",
+    "key": "TruffleStackFrameNode_Unknown",
+    "source": "<unknown>",
+    "translation": "<unbekannt>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/nodes/Bundle.properties",
+    "key": "TruffleTypeNode_MoreNodes",
+    "source": "<another {0} objects left>",
+    "translation": "<noch {0} Objekte übrig>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/nodes/Bundle.properties",
+    "key": "TruffleTypeNode_NodesContainer",
+    "source": "<objects {0}-{1}>",
+    "translation": "<Objekte {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/nodes/Bundle.properties",
+    "key": "TruffleTypeNode_SamplesContainer",
+    "source": "<sample {0} objects>",
+    "translation": "<Stichprobe von {0} Objekten>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_ActionFilter",
+    "source": "Filter",
+    "translation": "Filtern"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_Close",
+    "source": "Close Filter sidebar ({0})",
+    "translation": "Filter-Seitenleiste schließen ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_FilterContains",
+    "source": "Contains",
+    "translation": "Enthält"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_FilterNotContains",
+    "source": "Does Not Contain",
+    "translation": "Enthält nicht"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_FilterRegExp",
+    "source": "Regular Expression",
+    "translation": "Regulärer Ausdruck"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_FilterResults",
+    "source": "Filter results ({0})",
+    "translation": "Ergebnisse filtern ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_FilterType",
+    "source": "Filter type: {0}",
+    "translation": "Filtertyp: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_InsertFilter",
+    "source": "Insert Defined Filter",
+    "translation": "Definierten Filter einfügen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_InvalidRegexp",
+    "source": "Entered regular expression is invalid:\n{0}",
+    "translation": "Der eingegebene reguläre Ausdruck ist ungültig:\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_MatchCase",
+    "source": "Match case",
+    "translation": "Groß-/Kleinschreibung beachten"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleFilterUtils_TypeFilter",
+    "source": "Type Filter:",
+    "translation": "Typfilter:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_ClassesInstancesCount",
+    "source": "Types by Number of Objects",
+    "translation": "Typen nach Anzahl der Objekte"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_ClassesInstancesSize",
+    "source": "Types by Size of Objects",
+    "translation": "Typen nach Größe der Objekte"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_ComputeRetainedSizesBtn",
+    "source": "Compute Retained Sizes",
+    "translation": "Gehaltene Speichergrößen berechnen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_ComputeRetainedSizesLbl",
+    "source": "Retained sizes must be computed first:",
+    "translation": "Gehaltene Speichergrößen müssen zuerst berechnet werden:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_ComputingProgress",
+    "source": "computing...",
+    "translation": "Wird berechnet..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_ComputingRetainedSizes",
+    "source": "computing retained sizes...",
+    "translation": "Gehaltene Speichergrößen werden berechnet..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_Description",
+    "source": "Statistics",
+    "translation": "Statistik"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_DominatorsRetainedSize",
+    "source": "Dominators by Retained Size",
+    "translation": "Dominatoren nach gehaltener Speichergröße"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_HeapSection",
+    "source": "Heap",
+    "translation": "Heap"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_InstancesSize",
+    "source": "Objects by Size",
+    "translation": "Objekte nach Größe"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_Name",
+    "source": "Statistics",
+    "translation": "Statistik"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_NameColumn",
+    "source": "Name",
+    "translation": "Name"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_NoDominators",
+    "source": "<no dominators found>",
+    "translation": "<keine Dominatoren gefunden>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_ValueColumn",
+    "source": "Value",
+    "translation": "Wert"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsSection_ViewAll",
+    "source": "view all",
+    "translation": "Alle anzeigen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_Aggregation",
+    "source": "Aggregation:",
+    "translation": "Aggregation:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_AllObjects",
+    "source": "All Objects",
+    "translation": "Alle Objekte"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_Compare",
+    "source": "Compare with another heap dump...",
+    "translation": "Mit einem anderen Heap-Dump vergleichen..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_Description",
+    "source": "Objects",
+    "translation": "Objekte"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_Details",
+    "source": "Details:",
+    "translation": "Details:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_Dominators",
+    "source": "Dominators",
+    "translation": "Dominatoren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_FilterSubclasses",
+    "source": "Filter Subclasses",
+    "translation": "Unterklassen filtern"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_GcRoots",
+    "source": "GC Roots",
+    "translation": "GC-Roots"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_Name",
+    "source": "Objects",
+    "translation": "Objekte"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_Objects",
+    "source": "Objects",
+    "translation": "Objekte"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_Preset",
+    "source": "Preset:",
+    "translation": "Voreinstellung:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleObjectsView_Types",
+    "source": "Types",
+    "translation": "Typen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleOverviewSection_Description",
+    "source": "Overview",
+    "translation": "Übersicht"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleOverviewSection_EnvironmentSection",
+    "source": "Environment",
+    "translation": "Umgebung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleOverviewSection_HeapSection",
+    "source": "Heap",
+    "translation": "Heap"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleOverviewSection_LanguageItem",
+    "source": "Language:",
+    "translation": "Sprache:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleOverviewSection_Name",
+    "source": "Overview",
+    "translation": "Übersicht"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleOverviewSection_ObjectsItem",
+    "source": "Objects:",
+    "translation": "Objekte:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleOverviewSection_SizeItem",
+    "source": "Size:",
+    "translation": "Größe:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleOverviewSection_TypesItem",
+    "source": "Types:",
+    "translation": "Typen:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleSummaryView_ComputingProgress",
+    "source": "computing...",
+    "translation": "Wird berechnet..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleSummaryView_Description",
+    "source": "Summary",
+    "translation": "Zusammenfassung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleSummaryView_Name",
+    "source": "Summary",
+    "translation": "Zusammenfassung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleSummaryView_NameColumn",
+    "source": "Name",
+    "translation": "Name"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleSummaryView_ValueColumn",
+    "source": "Value",
+    "translation": "Wert"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleThreadsView_ComputingThreads",
+    "source": "computing threads...",
+    "translation": "Threads werden berechnet..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleThreadsView_Description",
+    "source": "Threads",
+    "translation": "Threads"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleThreadsView_Details",
+    "source": "Details:",
+    "translation": "Details:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleThreadsView_Name",
+    "source": "Threads",
+    "translation": "Threads"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleThreadsView_Results",
+    "source": "Results:",
+    "translation": "Ergebnisse:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleThreadsView_ViewHtml",
+    "source": "HTML",
+    "translation": "HTML"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/truffle/ui/Bundle.properties",
+    "key": "TruffleThreadsView_ViewObjects",
+    "source": "Objects",
+    "translation": "Objekte"
+  }
+]

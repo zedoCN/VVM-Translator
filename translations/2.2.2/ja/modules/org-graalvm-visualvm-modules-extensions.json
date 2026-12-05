@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/extensions/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Platform",
+    "translation": "プラットフォーム"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/extensions/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "The intent of this module is to add support for additional functionality (such as new JDKs, JVMs, HotSpot versions, ...) not supported by the VisualVM core modules at the time this VisualVM was released.",
+    "translation": "このモジュールの目的は、この VisualVM のリリース時点で VisualVM のコアモジュールがサポートしていない追加機能 (新しい JDK、JVM、HotSpot のバージョンなど) のサポートを追加することです。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/extensions/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Extensions",
+    "translation": "VisualVM-Extensions"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/extensions/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Extends VisualVM core functionality.",
+    "translation": "VisualVM のコア機能を拡張します。"
+  }
+]

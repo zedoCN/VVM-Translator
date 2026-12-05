@@ -1,0 +1,1334 @@
+[
+  {
+    "bundle": "org/netbeans/api/search/Bundle.properties",
+    "key": "LBL_MatchType_Basic_Wildcards",
+    "source": "Basic Wildcards",
+    "translation": "基本萬用字元"
+  },
+  {
+    "bundle": "org/netbeans/api/search/Bundle.properties",
+    "key": "LBL_MatchType_Literal",
+    "source": "Literal",
+    "translation": "常值"
+  },
+  {
+    "bundle": "org/netbeans/api/search/Bundle.properties",
+    "key": "LBL_MatchType_Regular_Expression",
+    "source": "Regular Expression",
+    "translation": "正規表示式"
+  },
+  {
+    "bundle": "org/netbeans/api/search/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎結構"
+  },
+  {
+    "bundle": "org/netbeans/api/search/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Search API",
+    "translation": "搜尋 API"
+  },
+  {
+    "bundle": "org/netbeans/api/search/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "API for controlling search in projects and for implementing custom search providers",
+    "translation": "用於控制專案中搜尋及實作自訂搜尋提供者的 API"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSD_ResultTree",
+    "source": "List of found files, optionally with occurences of a given string",
+    "translation": "已找到檔案的清單，可選擇性地包含指定字串的出現位置"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSD_ResultViewTopComponent",
+    "source": "Window displaying search results",
+    "translation": "顯示搜尋結果的視窗"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSD_ShowContext",
+    "source": "Toggles display of the matching string's context",
+    "translation": "切換符合字串前後關聯內容的顯示"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSN_HorizontalScrollbar",
+    "source": "Horizontal scrollbar",
+    "translation": "水平捲軸"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSN_ResultTree",
+    "source": "List of found files",
+    "translation": "已找到檔案的清單"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSN_ResultViewTopComponent",
+    "source": "Search Results",
+    "translation": "搜尋結果"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSN_Tabs",
+    "source": "Each tab contains different search criterion",
+    "translation": "每個索引標籤包含不同的搜尋條件"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSN_VerticalScrollbar",
+    "source": "Vertical scrollbar",
+    "translation": "垂直捲軸"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_DIALOG_DESC",
+    "source": "Dialog for searching by criteria",
+    "translation": "依條件搜尋的對話方塊"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_SearchPanel",
+    "source": "Panel which shows all enabled search types for user allowing to select appropriate criteria for new search.",
+    "translation": "顯示所有已啟用搜尋類型的面板，讓使用者可為新搜尋選取適當的條件。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_TEXT_BUTTON_CUSTOMIZE",
+    "source": "Displays a Find dialog which allows to modify the search criteria",
+    "translation": "顯示 [尋找] 對話方塊，可讓您修改搜尋條件"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_TEXT_BUTTON_FILL",
+    "source": "Displays links to all found occurences of the pattern to the Output Window",
+    "translation": "在輸出視窗中顯示所有已找到樣式出現位置的連結"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_TEXT_BUTTON_NEW_TAB",
+    "source": "Open search results in new tab rather than reuse previous tab",
+    "translation": "在新索引標籤中開啟搜尋結果，而不重複使用上一個索引標籤"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_TEXT_BUTTON_REPLACE",
+    "source": "Performs replace of all matches selected with a checked check-box",
+    "translation": "對已勾選核取方塊所選取的所有相符項目執行取代"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_TEXT_BUTTON_SEARCH_CONTINUE",
+    "source": "Find occurances and select what to replace",
+    "translation": "尋找出現位置並選取要取代的內容"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_TEXT_BUTTON_STOP",
+    "source": "Stops searching and displays files found so far",
+    "translation": "停止搜尋並顯示目前為止找到的檔案"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.btnBrowse.text",
+    "source": "&Browse...",
+    "translation": "瀏覽(&B)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.btnEditIgnoreList.text",
+    "source": "edit",
+    "translation": "編輯"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.btnTestFileNamePattern.text",
+    "source": "test",
+    "translation": "測試"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.btnTestTextToFind.text",
+    "source": "test",
+    "translation": "測試"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.btnTestTextToFind.tooltip",
+    "source": "Open window for testing of regular expressions",
+    "translation": "開啟用於測試正規表示式的視窗"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cbox.Replacement.AccessibleDescription",
+    "source": "Text to replace found matches with.",
+    "translation": "要用來取代找到之相符項目的文字。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cboxFileNamePattern.allFiles",
+    "source": "(all files)",
+    "translation": "(所有檔案)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cboxFileNamePattern.example",
+    "source": "(Example: *.java, FZP??.jsp)",
+    "translation": "(範例：*.java, FZP??.jsp)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cboxFileNamePattern.example.re",
+    "source": "(Example: {0}test{0}.*{0}TestBug\\d+\\.java$)",
+    "translation": "(範例：{0}test{0}.*{0}TestBug\\d+\\.java$)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cboxTextToFind.info",
+    "source": "(* = any string, ? = any character, \\ = escape for * ?)",
+    "translation": "(* = 任何字串，? = 任何字元，\\ = * ? 的跳出字元)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cboxTextToFind.info.literal",
+    "source": "(The text will be used literally)",
+    "translation": "(文字將以常值方式使用)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cboxTextToFind.info.re",
+    "source": "(Use java.util.regex.Pattern syntax)",
+    "translation": "(使用 java.util.regex.Pattern 語法)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkArchives.text",
+    "source": "Search i&n Archives",
+    "translation": "在保存檔中搜尋(&N)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkCaseSensitive.AccessibleDescription",
+    "source": "Whether the fulltext search should be case-sensitive.",
+    "translation": "全文搜尋是否應區分大小寫。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkCaseSensitive.text",
+    "source": "&Match Case",
+    "translation": "符合大小寫(&M)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkFileNameRegex.text",
+    "source": "File Path Regular E&xpression",
+    "translation": "檔案路徑正規表示式(&X)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkFileNameRegex.tooltip",
+    "source": "Use regular expression for the file path",
+    "translation": "對檔案路徑使用正規表示式"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkGenerated.text",
+    "source": "Search in &Generated Sources",
+    "translation": "在產生的來源中搜尋(&G)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkPreserveCase.AccessibleDescription",
+    "source": "Preserve case according to found instance of word.",
+    "translation": "依找到的字詞執行個體保留大小寫。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkPreserveCase.text",
+    "source": "Preser&ve Case when Replacing",
+    "translation": "取代時保留大小寫(&V)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkUseIgnoreList.text",
+    "source": "Use &Ignore List",
+    "translation": "使用忽略清單(&I)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkWholeWords.AccessibleDescription",
+    "source": "If checked, matches not having word boundaries on both ends will be ignored.",
+    "translation": "若勾選，兩端沒有字詞邊界的相符項目將被忽略。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkWholeWords.text",
+    "source": "&Whole Words",
+    "translation": "完整字詞(&W)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.lblFileNamePattern.text",
+    "source": "File Name &Patterns:",
+    "translation": "檔案名稱模式(&P)："
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.lblReplacement.text",
+    "source": "&Replace With:",
+    "translation": "取代為(&R)："
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.lblScope.text",
+    "source": "&Scope:",
+    "translation": "範圍(&S)："
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.lblTextToFind.text",
+    "source": "Containing &Text:",
+    "translation": "包含文字(&T)："
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.tabText",
+    "source": "Default Search",
+    "translation": "預設搜尋"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.textToFindType.AccessibleDescription",
+    "source": "Choose whether you want to use the Text to Find value as literal text, text with basic wildcards, or regular expression.",
+    "translation": "選擇要將「尋找目標」值用作常值文字、含基本萬用字元的文字，或規則運算式。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.textToFindType.label.text",
+    "source": "M&atch:",
+    "translation": "符合(&A)："
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.txtErrorFileName",
+    "source": "File Name Patterns field contains invalid regular expression",
+    "translation": "檔案名稱模式欄位包含無效的規則運算式"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.txtErrorMissingCriteria",
+    "source": "Please specify text to find or file name pattern.",
+    "translation": "請指定要尋找的文字或檔案名稱模式。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.txtErrorReplacePattern",
+    "source": "Replace With field contains invalid expression",
+    "translation": "取代為欄位包含無效的運算式"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.txtErrorTextPattern",
+    "source": "Containing Text field contains invalid regular expression",
+    "translation": "包含文字欄位包含無效的規則運算式"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.txtInfoMultiline",
+    "source": "Resize Window for multi-line search (SHIFT+ENTER for line breaks).",
+    "translation": "調整視窗大小以進行多行搜尋 (按 SHIFT+ENTER 換行)。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.txtInfoNoWildcards",
+    "source": "File Name Pattern contains no wildcards. It may be a mistake.",
+    "translation": "檔案名稱模式不含萬用字元。這可能是個錯誤。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.detailsCount",
+    "source": "Matches",
+    "translation": "相符項目"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.detailsCount.desc",
+    "source": "Number of matches in the file",
+    "translation": "檔案中的相符項目數"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.lastModified",
+    "source": "Modified",
+    "translation": "修改時間"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.lastModified.desc",
+    "source": "Time of the last file modification",
+    "translation": "檔案上次修改的時間"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.nodes",
+    "source": "File",
+    "translation": "檔案"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.path",
+    "source": "Path",
+    "translation": "路徑"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.path.desc",
+    "source": "Full file path",
+    "translation": "檔案的完整路徑"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.size",
+    "source": "Size",
+    "translation": "大小"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.size.desc",
+    "source": "Size of the file",
+    "translation": "檔案大小"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "HINT_SHOW_EXPLORER",
+    "source": "Show node in Explorer",
+    "translation": "在檔案總管中顯示節點"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.btnBrowse.text",
+    "source": "Add &Folder...",
+    "translation": "新增資料夾(&F)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.btnClose.text",
+    "source": "&Close",
+    "translation": "關閉(&C)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.btnDelete.text",
+    "source": "&Delete",
+    "translation": "刪除(&D)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.btnEdit.text",
+    "source": "&Edit",
+    "translation": "編輯(&E)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.btnPattern.text",
+    "source": "Add Path &Pattern...",
+    "translation": "新增路徑模式(&P)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.item.type",
+    "source": "Type",
+    "translation": "類型"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.item.value",
+    "source": "Value",
+    "translation": "值"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.title",
+    "source": "List of Ignored Folders and Path Patterns",
+    "translation": "忽略的資料夾與路徑模式清單"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.type.file",
+    "source": "File",
+    "translation": "檔案"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.type.folder",
+    "source": "Folder",
+    "translation": "資料夾"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.type.invalid",
+    "source": "Invalid",
+    "translation": "無效"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.type.pattern",
+    "source": "Simple Pattern",
+    "translation": "簡單模式"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.type.regexp",
+    "source": "Regular Expression",
+    "translation": "規則運算式"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "Inv_status_Err_became_dir",
+    "source": "File {0} is a directory now",
+    "translation": "檔案 {0} 現在是資料夾"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "Inv_status_Err_cannot_read",
+    "source": "File {0} cannot be read",
+    "translation": "無法讀取檔案 {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "Inv_status_Err_changed",
+    "source": "File {0} has changed since the start of the search",
+    "translation": "檔案 {0} 自搜尋開始後已變更"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "Inv_status_Err_deleted",
+    "source": "File {0} has been deleted",
+    "translation": "檔案 {0} 已被刪除"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "Inv_status_Err_too_big",
+    "source": "File {0} is too big",
+    "translation": "檔案 {0} 太大"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_Action_FindInProjects",
+    "source": "Find in Pro&jects...",
+    "translation": "在專案中尋找(&J)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_Action_ReplaceInProjects",
+    "source": "Repla&ce in Projects...",
+    "translation": "在專案中取代(&C)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_CloseAll",
+    "source": "Close All Tabs",
+    "translation": "關閉所有標籤"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_CloseAllButCurrent",
+    "source": "Close Other Tabs",
+    "translation": "關閉其他標籤"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_CloseWindow",
+    "source": "Close Tab",
+    "translation": "關閉標籤"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ContextView_ApplyAll",
+    "source": "Apply to all big files",
+    "translation": "套用至所有大型檔案"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ContextView_Show",
+    "source": "Show",
+    "translation": "顯示"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ContextView_Skip",
+    "source": "Do Not Show",
+    "translation": "不顯示"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_CopyFilePathAction",
+    "source": "Copy File Path",
+    "translation": "複製檔案路徑"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_EditAction",
+    "source": "Edit",
+    "translation": "編輯"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_FindInProjects",
+    "source": "Find in Projects",
+    "translation": "在專案中尋找"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_GotoDetailAction",
+    "source": "Go to Detail",
+    "translation": "移至詳細資料"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_InvalidFile",
+    "source": "removed",
+    "translation": "已移除"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_LineEnding",
+    "source": "Line endin&g: ",
+    "translation": "行尾符號(&G)："
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_LineEnding.accName",
+    "source": "Line ending sequence",
+    "translation": "行尾序列"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_LineEnding.tooltip",
+    "source": "Line ending sequence that is used in the text pane",
+    "translation": "文字窗格中使用的行尾序列"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_MacOld",
+    "source": "\\r: Old Mac",
+    "translation": "\\r：舊版 Mac"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_OpenFileScope",
+    "source": "Open {0,choice,0#Documents|1#Document|1<Documents} ({0,choice,0#0 files|1#1 file|1<{0,number,integer} files})",
+    "translation": "開啟 {0,choice,0#文件|1#文件|1<文件} ({0,choice,0#0 個檔案|1#1 個檔案|1<{0,number,integer} 個檔案})"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_OptionsPanelTitle",
+    "source": "Options",
+    "translation": "選項"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ReplaceInProjects",
+    "source": "Replace in Projects",
+    "translation": "在專案中取代"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_Replacing",
+    "source": "Replacing...",
+    "translation": "正在取代..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_Rerun",
+    "source": "Rescan",
+    "translation": "重新掃描"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ScopeBrowseFileChooserApprove",
+    "source": "Select",
+    "translation": "選取"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ScopeBrowseFileChooserTitle",
+    "source": "Select files and folders for search",
+    "translation": "選取要搜尋的檔案與資料夾"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ScopeBrowseName",
+    "source": "Browse...",
+    "translation": "瀏覽..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ScopeLastName",
+    "source": "Last",
+    "translation": "最近"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ScopePanelTitle",
+    "source": "Scope",
+    "translation": "範圍"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_Unix",
+    "source": "\\n: Unix (Linux, Mac)",
+    "translation": "\\n：Unix (Linux、Mac)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_Windows",
+    "source": "\\r\\n: Windows",
+    "translation": "\\r\\n：Windows"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_CannotShowTextDetai",
+    "source": "The text match cannot be shown.",
+    "translation": "無法顯示文字比對結果。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_Cannot_display_the_node",
+    "source": "Cannot display the corresponding node.",
+    "translation": "無法顯示對應的節點。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_Cannot_start_search__replacing",
+    "source": "Cannot start a new search because the previous replace task has not finished yet.",
+    "translation": "無法開始新的搜尋，因為先前的取代工作尚未完成。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_ContextView_fileTooBig",
+    "source": "File is too big",
+    "translation": "檔案太大"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_ContextView_showBigFile",
+    "source": "File {0} is quite big ({1} kB).\nShowing it can cause memory and performance problems.\nDo you want to show content of this file?",
+    "translation": "檔案 {0} 相當大 ({1} kB)。\n顯示它可能造成記憶體與效能問題。\n要顯示此檔案的內容嗎？"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_FileDoesNotExist",
+    "source": "File {0} does not exist.",
+    "translation": "檔案 {0} 不存在。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_IssuesFound_Rescan_",
+    "source": "Some issues were found before the replace operation was started. Rescan files?",
+    "translation": "在開始取代作業前發現了一些問題。要重新掃描檔案嗎？"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_Issues_found_during_precheck",
+    "source": "The following issues were found before replacing started:",
+    "translation": "在取代開始前發現下列問題："
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_Issues_found_during_replace",
+    "source": "The following issues were encountered while replacing:",
+    "translation": "取代期間發生下列問題："
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_PatternSansboxTimout",
+    "source": "Pattern Matching took too long and was cancelled.",
+    "translation": "模式比對耗時過久，已取消。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_Success",
+    "source": "Replace over files completed",
+    "translation": "已完成檔案取代"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_TextTooLong",
+    "source": "The text cannot be pasted into search field. Limit is {0} characters.",
+    "translation": "無法將文字貼上搜尋欄位。上限為 {0} 個字元。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_cannot_access_file_already_locked",
+    "source": "Cannot access file {0} - it is currently being accessed by another action.",
+    "translation": "無法存取檔案 {0} - 目前有其他動作正在存取它。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MsgMultipleFilesSelected",
+    "source": "Multiple items selected",
+    "translation": "已選取多個項目"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MsgNoFileSelected",
+    "source": "No file selected",
+    "translation": "未選取檔案"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "PathPatternSandbox.browseButton.text",
+    "source": "&Browse",
+    "translation": "瀏覽(&B)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "PathPatternSandbox.textPane.text.default",
+    "source": "You can put any paths and file names to check the pattern above. Matches will be highlighted.",
+    "translation": "您可以在上方放置任何路徑與檔案名稱來檢查模式。符合項目將會醒目提示。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "PathPatternSandbox.title",
+    "source": "File Path Pattern",
+    "translation": "檔案路徑模式"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "PatternSandbox.btnApply.text",
+    "source": "&Apply",
+    "translation": "套用(&A)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "PatternSandbox.btnCancel.text",
+    "source": "&Cancel",
+    "translation": "取消(&C)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jButton1.text",
+    "source": "Browse...",
+    "translation": "瀏覽..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jLabel1.text",
+    "source": "Root file/dir:",
+    "translation": "根檔案/目錄："
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jLabel2.text",
+    "source": "Regexp:",
+    "translation": "正規表示式："
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jLabel3.text",
+    "source": "Matcher:",
+    "translation": "比對器："
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jLabel4.text",
+    "source": "Time:",
+    "translation": "時間："
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jLabel5.text",
+    "source": "Matches:",
+    "translation": "符合項目："
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jLabel6.text",
+    "source": "Current:",
+    "translation": "目前："
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.regexpTextField.text",
+    "source": "private",
+    "translation": "private"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.runButton.text",
+    "source": "Run",
+    "translation": "執行"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_ACTION_SEARCH_RESULTS",
+    "source": "&Search Results",
+    "translation": "搜尋結果(&S)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_APPLY",
+    "source": " &Use This Criterion for Search",
+    "translation": "套用(&U)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_CANCEL",
+    "source": "&Close",
+    "translation": "關閉(&C)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_CUSTOMIZE",
+    "source": "Modify Criteria",
+    "translation": "修改條件"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_EXPAND",
+    "source": "Expand/Collapse all nodes in the tree",
+    "translation": "展開/收合樹狀結構中的所有節點"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_FILL",
+    "source": "Show All Details",
+    "translation": "顯示所有詳細資料"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_FLAT_VIEW",
+    "source": "Show results as list of files",
+    "translation": "以檔案清單顯示結果"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_HELP",
+    "source": "&Help",
+    "translation": "說明(&H)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_NEW_TAB",
+    "source": "Open In New Tab",
+    "translation": "在新索引標籤中開啟"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_NEXT_MATCH",
+    "source": "Go to the next matching string - Ctrl+Period",
+    "translation": "移至下一個符合的字串 - Ctrl+句點"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_PREV_MATCH",
+    "source": "Go to the previous matching string - Ctrl+Comma",
+    "translation": "移至上一個符合的字串 - Ctrl+逗號"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_REPLACE",
+    "source": "{0,choice,0#No matches selected|1#&Replace one match|1<&Replace {0} matches}",
+    "translation": "{0,choice,0#未選取相符項目|1#取代一個相符項目(&R)|1<取代 {0} 個相符項目(&R)}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_REPLACE_INVALID",
+    "source": "Some of selected matches are outdated",
+    "translation": "部分選取的相符項已過時"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_SEARCH",
+    "source": "&Find",
+    "translation": "尋找(&F)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_SEARCH_CONTINUE",
+    "source": "C&ontinue",
+    "translation": "繼續(&O)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_SHOW",
+    "source": "&Show in Filesystems",
+    "translation": "在檔案系統中顯示(&S)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_SHOW_TOOLTIP",
+    "source": "Locates and highlights the file in Explorer.",
+    "translation": "在檔案總管中定位並醒目顯示檔案。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_STOP",
+    "source": "Stop Search",
+    "translation": "停止搜尋"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_TREE_VIEW",
+    "source": "Show results as directory tree",
+    "translation": "以目錄樹顯示結果"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_CLEANING_RESULT",
+    "source": "Cleaning the previous results...",
+    "translation": "正在清除先前的結果..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_FULL1",
+    "source": "[{1} at line {2}, column {3}]  {0}",
+    "translation": "[{1} 位於第 {2} 行，第 {3} 欄]  {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_FULL2",
+    "source": "[{1} line {2}]  {0}",
+    "translation": "[{1} 第 {2} 行]  {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_NAME1",
+    "source": "position {0}:{1}",
+    "translation": "位置 {0}:{1}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_NAME2",
+    "source": "line {0}",
+    "translation": "第 {0} 行"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_NAME3",
+    "source": "column {0}",
+    "translation": "第 {0} 欄"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_SHORT1",
+    "source": "line {0}, column {1}",
+    "translation": "第 {0} 行，第 {1} 欄"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_SHORT2",
+    "source": "line {0}",
+    "translation": "第 {0} 行"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_FINISHING_PREV_SEARCH",
+    "source": "Finishing the previous search...",
+    "translation": "正在完成先前的搜尋..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_FINISHING_REPLACE",
+    "source": "Finishing the replace operation...",
+    "translation": "正在完成取代作業..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_INFO_ERROR_ENCODING",
+    "source": "Failed to decode using charset {0}.",
+    "translation": "無法使用字元集 {0} 解碼。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_INFO_ERROR_MATCHING",
+    "source": "{0} could not be read: {1}",
+    "translation": "無法讀取 {0}：{1}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_INFO_LIMIT_REACHED",
+    "source": "Too many warnings. Displaying first 100.",
+    "translation": "警告過多。僅顯示前 100 個。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_INFO_REPLACE_FINISHED",
+    "source": "{0} {0,choice,0#matches|1#match|1<matches} replaced",
+    "translation": "已取代 {0} {0,choice,0#個相符項|1#個相符項|1<個相符項}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_INFO_TITLE",
+    "source": "Warnings and Errors",
+    "translation": "警告與錯誤"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_INFO_WARNING_UNSAVED",
+    "source": "Unsaved changes detected",
+    "translation": "偵測到未儲存的變更"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_LABEL_PATH",
+    "source": "P&ath:",
+    "translation": "路徑(&A)："
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_LABEL_POSITION",
+    "source": "P&osition within the file:",
+    "translation": "檔案內位置(&O)："
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_LABEL_RE",
+    "source": "Regular Expression",
+    "translation": "正規表示式"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_LABEL_RemoveFromSearchActionName",
+    "source": "Remove From Search",
+    "translation": "從搜尋中移除"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_FOUND_X_NODES",
+    "source": "Found {0} {0,choice,1#matching file|1<matching files}.",
+    "translation": "找到 {0} {0,choice,1#個相符檔案|1<個相符檔案}。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_FOUND_X_NODES_FULLTEXT",
+    "source": "Found {1} {1,choice,1#match|1<matches} of <b>{2}</b> in {0} {0,choice,1#file|1<files}.",
+    "translation": "找到 {1} {1,choice,1#筆|1<筆}符合 <b>{2}</b> 的結果，分布在 {0} {0,choice,1#個檔案|1<個檔案}中。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_FOUND_X_NODES_LIMIT",
+    "source": "Found {1} {1,choice,1#match|1<matches} in {0} {0,choice,1#file|1<files} so far.",
+    "translation": "目前找到 {1} {1,choice,1#筆|1<筆}相符結果，分布在 {0} {0,choice,1#個檔案|1<個檔案}中。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_FOUND_X_NODES_REPLACE",
+    "source": "Found {1} {1,choice,1#match|1<matches} of <b>{2}</b> in {0} {0,choice,1#file|1<files}. To be replaced with <b>{3}</b>.",
+    "translation": "找到 {1} {1,choice,1#筆|1<筆}符合 <b>{2}</b> 的結果，分布在 {0} {0,choice,1#個檔案|1<個檔案}中。將取代為 <b>{3}</b>。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_LIMIT_REACHED_FILES_COUNT",
+    "source": "The search was stopped because the limit for number of matching files ({0,number}) was reached.",
+    "translation": "搜尋已停止，因為已達到相符檔案數上限 ({0,number})。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_LIMIT_REACHED_MATCHES_COUNT",
+    "source": "The search was stopped because the limit for number of matching occurences ({0,number}) was reached or exceeded.",
+    "translation": "搜尋已停止，因為已達到或超過相符項目數上限 ({0,number})。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_NOT_ENOUGH_MEMORY",
+    "source": "The search was stopped. Not enough memory for checking file {0} ({1} kB)",
+    "translation": "搜尋已停止。記憶體不足，無法檢查檔案 {0} ({1} kB)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_NO_NODE_FOUND",
+    "source": "No matching files were found.",
+    "translation": "找不到相符的檔案。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_NUM_MATCHES_IN_NODE",
+    "source": "({0} {0,choice,1#match|1<matches})",
+    "translation": "({0} {0,choice,1#個符合項目|1<個符合項目})"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_PREPARE_SEARCH___",
+    "source": "Preparing data for searching...",
+    "translation": "正在準備搜尋資料..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_PRINTING_DETAILS",
+    "source": "Printing details of the previous results...",
+    "translation": "正在列印先前的結果詳細資料..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_SEARCHING___",
+    "source": "Searching...",
+    "translation": "正在搜尋..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_Search_in_filesystems",
+    "source": "Find in Projects",
+    "translation": "在專案中尋找"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_TASK_CANCELLED",
+    "source": "Search cancelled",
+    "translation": "搜尋已取消"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_TITLE_CUSTOMIZE",
+    "source": "Find",
+    "translation": "尋找"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_WAITING_FOR_PREVIOUS",
+    "source": "Waiting for previous searches...",
+    "translation": "正在等待先前的搜尋..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TITLE_SEARCH_RESULTS",
+    "source": "Search Results",
+    "translation": "搜尋結果"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TOOLTIP_SEARCH_RESULTS",
+    "source": "Search Results",
+    "translation": "搜尋結果"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TOOLTIP_ShowContext",
+    "source": "Show/hide context area",
+    "translation": "顯示/隱藏內容區域"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TTL_ContextView_showBigFile",
+    "source": "Show Big File?",
+    "translation": "要顯示大型檔案嗎？"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TTL_FileDoesNotExist",
+    "source": "File Error",
+    "translation": "檔案錯誤"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_FILE_SIZE_B",
+    "source": "{0} B",
+    "translation": "{0} B"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_FILE_SIZE_GB",
+    "source": "{0} GB",
+    "translation": "{0} GB"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_FILE_SIZE_KB",
+    "source": "{0} KB",
+    "translation": "{0} KB"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_FILE_SIZE_MB",
+    "source": "{0} MB",
+    "translation": "{0} MB"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_LAST_MODIFIED_OLD",
+    "source": "{0,date,medium} {0,time,short}",
+    "translation": "{0,date,medium} {0,time,short}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_LAST_MODIFIED_RECENT",
+    "source": "{0} min ago",
+    "translation": "{0} 分鐘前"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_LAST_MODIFIED_TODAY",
+    "source": "Today {0,time,short}",
+    "translation": "今天 {0,time,short}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_RootSearchedNodes",
+    "source": "Found {0} {0,choice,1#matching file|1<matching files} [searching...]",
+    "translation": "找到 {0} {0,choice,1#個符合檔案|1<個符合檔案} [搜尋中...]"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_RootSearchedNodesFulltext",
+    "source": "Found {1} {1,choice,0#matches|1#match|1<matches} in {0} {0,choice,1#file|1<files} [searching...]",
+    "translation": "找到 {1} {1,choice,0#筆|1#筆|1<筆}相符結果，分布在 {0} {0,choice,1#個檔案|1<個檔案}中［搜尋中…］"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TextPatternSandbox.textPane.text.default",
+    "source": "You can put any text here to check the pattern above. Matches will be highlighted.",
+    "translation": "您可以在這裡輸入任何文字來測試上方的模式。符合項目將會醒目提示。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TextPatternSandbox.title",
+    "source": "Text Pattern",
+    "translation": "文字模式"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "HideResultAction.displayName",
+    "source": "Hide",
+    "translation": "隱藏"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "MoreAction.name",
+    "source": "More",
+    "translation": "更多"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "RefreshAction.name",
+    "source": "Refresh",
+    "translation": "重新整理"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "SelectIn.Favorites",
+    "source": "Favorites",
+    "translation": "我的最愛"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "SelectIn.Files",
+    "source": "Files",
+    "translation": "檔案"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "SelectIn.Projects",
+    "source": "Projects",
+    "translation": "專案"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "SelectInAction.name",
+    "source": "Select In",
+    "translation": "選取於"
+  }
+]

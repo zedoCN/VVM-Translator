@@ -1,0 +1,572 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/Bundle.properties",
+    "key": "GlobalProfilingSettings_InvalidTargetJVMExeFileError",
+    "source": "Invalid target JVM executable file specified: {0}\n{1}",
+    "translation": "Ungültige ausführbare JVM-Zieldatei angegeben: {0}\n{1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/Bundle.properties",
+    "key": "GlobalProfilingSettings_InvalidWorkingDirectoryWarning",
+    "source": "Invalid working directory specified: {0}",
+    "translation": "Ungültiges Arbeitsverzeichnis angegeben: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "Profilierung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Java Profiler (Common)",
+    "translation": "Java Profiler (Allgemein)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/Bundle.properties",
+    "key": "ProfilingSettingsPresets_CpuPresetName",
+    "source": "Analyze Performance",
+    "translation": "Leistung analysieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/Bundle.properties",
+    "key": "ProfilingSettingsPresets_MemoryPresetName",
+    "source": "Analyze Memory",
+    "translation": "Speicher analysieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/Bundle.properties",
+    "key": "ProfilingSettingsPresets_MonitorPresetName",
+    "source": "Monitor Application",
+    "translation": "Anwendung überwachen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/Bundle.properties",
+    "key": "ProfilingSettings_DefaultProfilingSettingsName",
+    "source": "Unnamed",
+    "translation": "Unbenannt"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/Bundle.properties",
+    "key": "ProfilingSettings_UnknownProfilingSettingsName",
+    "source": "Unknown",
+    "translation": "Unbekannt"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/Bundle.properties",
+    "key": "SessionSettings_IncorrectArchMsg",
+    "source": "Wrong architecture number loaded, 32bit will be used",
+    "translation": "Falsche Architekturnummer geladen, 32 Bit wird verwendet"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/Bundle.properties",
+    "key": "SessionSettings_IncorrectPortMsg",
+    "source": "Wrong port number loaded, default port will be used",
+    "translation": "Falsche Portnummer geladen, Standardport wird verwendet"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_AppletString",
+    "source": "Applet",
+    "translation": "Applet"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_ApplicationString",
+    "source": "Application",
+    "translation": "Anwendung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_BackupCannotDeleteFileMessage",
+    "source": "IntegrationUtils: cannot delete backup target {0}",
+    "translation": "IntegrationUtils: Sicherungsziel {0} kann nicht gelöscht werden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_BackupErrorCopyFileMessage",
+    "source": "IntegrationUtils: error during copying {0} to {1}\n{2}",
+    "translation": "IntegrationUtils: Fehler beim Kopieren von {0} nach {1}\n{2}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_BackupErrorMessage",
+    "source": "IntegrationUtils: cannot backup {0} to {1}",
+    "translation": "IntegrationUtils: {0} kann nicht nach {1} gesichert werden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_BackupFileNotFoundMessage",
+    "source": "IntegrationUtils: {0} to be backed up not found",
+    "translation": "IntegrationUtils: zu sichernde Datei {0} nicht gefunden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_CopyCannotDeleteFileMessage",
+    "source": "IntegrationUtils: cannot delete {0}",
+    "translation": "IntegrationUtils: {0} kann nicht gelöscht werden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_CopyErrorMessage",
+    "source": "IntegrationUtils: error copying {0} to {1}",
+    "translation": "IntegrationUtils: Fehler beim Kopieren von {0} nach {1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_CopyFileNotFoundMessage",
+    "source": "IntegrationUtils: {0} to be copied not found",
+    "translation": "IntegrationUtils: zu kopierende Datei {0} nicht gefunden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_DatabaseString",
+    "source": "Database",
+    "translation": "Datenbank"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_ExportSetenvMessage",
+    "source": "<p><b>Note:</b> Depending on the version shell used, you may need to use \"<code>setenv</code>\" command instead of \"<code>export</code>\".</p>",
+    "translation": "<p><b>Hinweis:</b> Je nach verwendeter Shell-Version müssen Sie möglicherweise den Befehl \"<code>setenv</code>\" anstelle von \"<code>export</code>\" verwenden.</p>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk100Name",
+    "source": "Java SE 10 (JRE or JDK)",
+    "translation": "Java SE 10 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk110Name",
+    "source": "Java SE 11 (JRE or JDK)",
+    "translation": "Java SE 11 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk120Name",
+    "source": "Java SE 12 (JRE or JDK)",
+    "translation": "Java SE 12 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk130Name",
+    "source": "Java SE 13 (JRE or JDK)",
+    "translation": "Java SE 13 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk140Name",
+    "source": "Java SE 14 (JRE or JDK)",
+    "translation": "Java SE 14 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk150Name",
+    "source": "Java SE 15 (JRE or JDK)",
+    "translation": "Java SE 15 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk160Name",
+    "source": "Java SE 16 (JRE or JDK)",
+    "translation": "Java SE 16 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk170Name",
+    "source": "Java SE 17 (JRE or JDK)",
+    "translation": "Java SE 17 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk180Name",
+    "source": "Java SE 18 (JRE or JDK)",
+    "translation": "Java SE 18 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk190Name",
+    "source": "Java SE 19 (JRE or JDK)",
+    "translation": "Java SE 19 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk200Name",
+    "source": "Java SE 20 (JRE or JDK)",
+    "translation": "Java SE 20 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk210Name",
+    "source": "Java SE 21 (JRE or JDK)",
+    "translation": "Java SE 21 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk220Name",
+    "source": "Java SE 22 (JRE or JDK)",
+    "translation": "Java SE 22 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk230Name",
+    "source": "Java SE 23 (JRE or JDK)",
+    "translation": "Java SE 23 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk240Name",
+    "source": "Java SE 24 (JRE or JDK)",
+    "translation": "Java SE 24 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk250Name",
+    "source": "Java SE 25 (JRE or JDK)",
+    "translation": "Java SE 25 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk260Name",
+    "source": "Java SE 26 (JRE or JDK)",
+    "translation": "Java SE 26 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk50Name",
+    "source": "Java SE 5 (JRE or JDK)",
+    "translation": "Java SE 5 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk60Name",
+    "source": "Java SE 6 (JRE or JDK)",
+    "translation": "Java SE 6 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk70Name",
+    "source": "Java SE 7 (JRE or JDK)",
+    "translation": "Java SE 7 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk80Name",
+    "source": "Java SE 8 (JRE or JDK)",
+    "translation": "Java SE 8 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_Jdk90Name",
+    "source": "Java SE 9 (JRE or JDK)",
+    "translation": "Java SE 9 (JRE oder JDK)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_JdkCvmName",
+    "source": "CVM",
+    "translation": "CVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_ManualRemoteStep1Message",
+    "source": "<p><b>Step 1.</b> Download Profiler Remote pack for {0} - {1} from http://profiler.netbeans.org and install it on the remote machine. The Remote pack root directory will be referred as \"<code>{2}</code>\".</p>",
+    "translation": "<p><b>Schritt 1.</b> Laden Sie das Profiler-Remote-Paket für {0} - {1} von http://profiler.netbeans.org herunter und installieren Sie es auf dem Remote-Rechner. Das Stammverzeichnis des Remote-Pakets wird als \"<code>{2}</code>\" bezeichnet.</p>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_ManualRemoteStep2Message",
+    "source": "<p><b>Step 2.</b> If you have not run profiling on this remote machine, run the <code>{0}</code> script first.</p>",
+    "translation": "<p><b>Schritt 2.</b> Wenn Sie auf diesem Remote-Rechner noch keine Profilierung ausgeführt haben, führen Sie zuerst das Skript <code>{0}</code> aus.</p>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_ModifiedForProfilerString",
+    "source": "This file was modified to allow integration with NetBeans Profiler",
+    "translation": "Diese Datei wurde geändert, um die Integration mit dem NetBeans Profiler zu ermöglichen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_OriginalBackupLocationString",
+    "source": "Backup of original version of this file should be located in the same directory with .backup extension",
+    "translation": "Die Sicherung der Originalversion dieser Datei sollte im selben Verzeichnis mit der Erweiterung .backup liegen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava100",
+    "source": "Java SE 10.0",
+    "translation": "Java SE 10.0"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava110",
+    "source": "Java SE 11",
+    "translation": "Java SE 11"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava120",
+    "source": "Java SE 12",
+    "translation": "Java SE 12"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava130",
+    "source": "Java SE 13",
+    "translation": "Java SE 13"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava140",
+    "source": "Java SE 14",
+    "translation": "Java SE 14"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava150",
+    "source": "Java SE 15",
+    "translation": "Java SE 15"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava160",
+    "source": "Java SE 16",
+    "translation": "Java SE 16"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava170",
+    "source": "Java SE 17",
+    "translation": "Java SE 17"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava180",
+    "source": "Java SE 18",
+    "translation": "Java SE 18"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava190",
+    "source": "Java SE 19",
+    "translation": "Java SE 19"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava200",
+    "source": "Java SE 20",
+    "translation": "Java SE 20"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava210",
+    "source": "Java SE 21",
+    "translation": "Java SE 21"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava220",
+    "source": "Java SE 22",
+    "translation": "Java SE 22"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava230",
+    "source": "Java SE 23",
+    "translation": "Java SE 23"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava240",
+    "source": "Java SE 24",
+    "translation": "Java SE 24"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava250",
+    "source": "Java SE 25",
+    "translation": "Java SE 25"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava260",
+    "source": "Java SE 26",
+    "translation": "Java SE 26"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava50",
+    "source": "Java SE 5.0 (Update 4 and higher)",
+    "translation": "Java SE 5.0 (Update 4 und höher)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava60",
+    "source": "Java SE 6.0",
+    "translation": "Java SE 6.0"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava70",
+    "source": "Java SE 7.0",
+    "translation": "Java SE 7.0"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava80",
+    "source": "Java SE 8.0",
+    "translation": "Java SE 8.0"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJava90",
+    "source": "Java SE 9.0",
+    "translation": "Java SE 9.0"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformJavaCvm",
+    "source": "CVM",
+    "translation": "CVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformLinuxAarch64Os",
+    "source": "Linux (ARM Aarch64), 64bit JVM",
+    "translation": "Linux (ARM Aarch64), 64-Bit-JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformLinuxAmd64Os",
+    "source": "Linux (Intel/AMD), 64bit JVM",
+    "translation": "Linux (Intel/AMD), 64-Bit-JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformLinuxArmOs",
+    "source": "Linux (ARM), 32bit JVM",
+    "translation": "Linux (ARM), 32-Bit-JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformLinuxArmVfpHfltOs",
+    "source": "Linux (ARM VFP HFLT), 32bit JVM",
+    "translation": "Linux (ARM VFP HFLT), 32-Bit-JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformLinuxCvm",
+    "source": "Linux, CVM",
+    "translation": "Linux, CVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformLinuxOs",
+    "source": "Linux (Intel), 32bit JVM",
+    "translation": "Linux (Intel), 32-Bit-JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformMacOs",
+    "source": "macOS",
+    "translation": "macOS"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformSolarisAmd64Os",
+    "source": "Solaris (x86), 64bit JVM",
+    "translation": "Solaris (x86), 64-Bit-JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformSolarisIntelOs",
+    "source": "Solaris (x86), 32bit JVM",
+    "translation": "Solaris (x86), 32-Bit-JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformSolarisSparc64Os",
+    "source": "Solaris (Sparc), 64bit JVM",
+    "translation": "Solaris (Sparc), 64-Bit-JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformSolarisSparcOs",
+    "source": "Solaris (Sparc), 32bit JVM",
+    "translation": "Solaris (Sparc), 32-Bit-JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformWindowsAmd64Os",
+    "source": "Windows, 64bit JVM",
+    "translation": "Windows, 64-Bit-JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformWindowsCvm",
+    "source": "Windows, CVM",
+    "translation": "Windows, CVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_PlatformWindowsOs",
+    "source": "Windows, 32bit JVM",
+    "translation": "Windows, 32-Bit-JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_ReduceOverheadMessage",
+    "source": "<p><b>Hint:</b> When profiling CPU, you should set a meaningful instrumentation filter and/or profile only Part of Application to reduce profiling overhead.</p>",
+    "translation": "<p><b>Tipp:</b> Bei der CPU-Profilierung sollten Sie einen aussagekräftigen Instrumentierungsfilter festlegen und/oder nur einen Teil der Anwendung profilieren, um den Profilierungsaufwand zu reduzieren.</p>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_RemoteAbsolutePathHint",
+    "source": "<code>{0}</code> must be an absolute path",
+    "translation": "<code>{0}</code> muss ein absoluter Pfad sein"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_RemoteString",
+    "source": "remote",
+    "translation": "remote"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_RestoreCannotDeleteFileMessage",
+    "source": "IntegrationUtils: cannot delete modified {0}",
+    "translation": "IntegrationUtils: geänderte Datei {0} kann nicht gelöscht werden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_RestoreErrorMessage",
+    "source": "IntegrationUtils: cannot restore {0} to {1}",
+    "translation": "IntegrationUtils: {0} kann nicht nach {1} wiederhergestellt werden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_RestoreFileNotFoundMessage",
+    "source": "IntegrationUtils: cannot find {0} to restore {1}",
+    "translation": "IntegrationUtils: {0} zum Wiederherstellen von {1} wurde nicht gefunden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_ServerString",
+    "source": "Server",
+    "translation": "Server"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_SpacesInPathWarningMsg",
+    "source": "<p><b>Warning:</b> On some systems/configurations problems may occur when starting the Profiler agent using parameters with spaces in path. To fix these problems, please remove the quotes from agent parameters and modify these parameters to use 8.3 (DOS) path format.</p>",
+    "translation": "<p><b>Warnung:</b> Bei einigen Systemen/Konfigurationen können Probleme auftreten, wenn der Profiler-Agent mit Parametern gestartet wird, deren Pfad Leerzeichen enthält. Um diese Probleme zu beheben, entfernen Sie bitte die Anführungszeichen aus den Agent-Parametern und ändern Sie diese Parameter so, dass das 8.3-(DOS-)Pfadformat verwendet wird.</p>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/common/integration/Bundle.properties",
+    "key": "IntegrationUtils_TargetString",
+    "source": "Target",
+    "translation": "Ziel"
+  }
+]

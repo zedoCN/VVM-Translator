@@ -1,0 +1,50 @@
+[
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "EXC_CannotAssign",
+    "source": "Cannot assign component to EMPTY",
+    "translation": "无法将组件分配给 EMPTY"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "EXC_UnknownOperation",
+    "source": "Unknown close operation",
+    "translation": "未知的关闭操作"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "None",
+    "source": "None",
+    "translation": "无"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础结构"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provides OS and MDI/SDI neutral abstraction API over concept of components that are displayed to the user.",
+    "translation": "提供基于向用户显示的组件概念的、与操作系统和 MDI/SDI 无关的抽象 API。"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Window System API",
+    "translation": "窗口系统 API"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "API for managing components on a screen.",
+    "translation": "用于管理屏幕上的组件的 API。"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "UI_ACTION_KEY_PRESS",
+    "source": "Invoking {2} implemented as {3} with {0}",
+    "translation": "调用 {2}，以 {3} 实现，使用 {0}"
+  }
+]

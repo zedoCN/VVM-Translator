@@ -1,0 +1,170 @@
+[
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "Editors/FontsColors/FlatLafDark",
+    "source": "FlatLaf Dark",
+    "translation": "FlatLaf ダーク"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "Editors/FontsColors/FlatLafLight",
+    "source": "FlatLaf Light",
+    "translation": "FlatLaf ライト"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.Advanced.title",
+    "source": "Advanced",
+    "translation": "詳細"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.accentColorLabel.text",
+    "source": "Accent color:",
+    "translation": "アクセントカラー:"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.alwaysShowMnemonicsCheckBox.text",
+    "source": "Always show &mnemonics",
+    "translation": "常にニーモニックを表示(&M)"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.customPropertiesButton.text",
+    "source": "Edit custom properties",
+    "translation": "カスタムプロパティを編集"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.customPropertiesLabel.text",
+    "source": "Override FlatLaf properties by editing the custom properties file.",
+    "translation": "カスタムプロパティファイルを編集してFlatLafのプロパティを上書きします。"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.menuBarEmbeddedCheckBox.text",
+    "source": "&Embedded menu bar",
+    "translation": "埋め込みメニューバー(&E)"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.needsRestartLabel.text",
+    "source": "(needs restart)",
+    "translation": "(再起動が必要)"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.restartDetails",
+    "source": "Click here to restart IDE and apply your selected accent color.",
+    "translation": "ここをクリックしてIDEを再起動し、選択したアクセントカラーを適用します。"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.restartTitle",
+    "source": "Restart IDE",
+    "translation": "IDEの再起動"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.showFileChooserFavoritesCheckBox.text",
+    "source": "Show favorites in file chooser (experimental)",
+    "translation": "ファイルチューザーにお気に入りを表示(試験的)"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.underlineMenuSelectionCheckBox.text",
+    "source": "Use underline menu &selection",
+    "translation": "下線付きのメニュー選択を使用(&S)"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.unifiedTitleBarCheckBox.text",
+    "source": "&Unified window title bar",
+    "translation": "統合ウィンドウタイトルバー(&U)"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLafOptionsPanel.useWindowDecorationsCheckBox.text",
+    "source": "&Window decorations",
+    "translation": "ウィンドウ装飾(&W)"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "FlatLaf_DisplayName",
+    "source": "FlatLaf",
+    "translation": "FlatLaf"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "KW_FlatLafOptions",
+    "source": "FlatLaf, Look and Feel, Accent color, Window decorations, Unified title bar, Embedded menu bar, underline menu, mnemonics",
+    "translation": "FlatLaf, ルックアンドフィール, アクセントカラー, ウィンドウ装飾, 統合タイトルバー, 埋め込みメニューバー, 下線付きメニュー, ニーモニック"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "LBL_FLATLAF_CUPERTINO_DARK",
+    "source": "FlatLaf Cupertino Dark",
+    "translation": "FlatLaf Cupertino ダーク"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "LBL_FLATLAF_CUPERTINO_LIGHT",
+    "source": "FlatLaf Cupertino Light",
+    "translation": "FlatLaf Cupertino ライト"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "LBL_FLATLAF_DARK",
+    "source": "FlatLaf Dark",
+    "translation": "FlatLaf ダーク"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "LBL_FLATLAF_LIGHT",
+    "source": "FlatLaf Light",
+    "translation": "FlatLaf ライト"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "LookAndFeel.Config.displayName",
+    "source": "Look and Feel",
+    "translation": "ルックアンドフィール"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Swing",
+    "translation": "Swing"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "FlatLaf Look and Feels",
+    "translation": "FlatLafルックアンドフィール"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "FlatLaf Look and Feel",
+    "translation": "FlatLafルックアンドフィール"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "FlatLaf Look and Feels",
+    "translation": "FlatLafルックアンドフィール"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle_visualvm.properties",
+    "key": "FlatLafOptionsPanel.restartDetails",
+    "source": "Click here to restart VisualVM and apply your selected accent color.",
+    "translation": "ここをクリックしてVisualVMを再起動し、選択したアクセントカラーを適用します。"
+  },
+  {
+    "bundle": "org/netbeans/swing/laf/flatlaf/Bundle_visualvm.properties",
+    "key": "FlatLafOptionsPanel.restartTitle",
+    "source": "Restart VisualVM",
+    "translation": "VisualVMの再起動"
+  }
+]

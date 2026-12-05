@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/api/intent/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎結構"
+  },
+  {
+    "bundle": "org/netbeans/api/intent/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "API for invoking intended operations (described by suitable type of object, e.g. URI) by some of registered handlers.\nSPI for handlers of possible intended operations.",
+    "translation": "用於透過部分已註冊處理常式叫用預期作業 (由合適的物件類型描述，例如 URI) 的 API。\n用於可能預期作業之處理常式的 SPI。"
+  },
+  {
+    "bundle": "org/netbeans/api/intent/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Intent API",
+    "translation": "Intent API"
+  },
+  {
+    "bundle": "org/netbeans/api/intent/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Performing intended operations by suitable handlers",
+    "translation": "透過合適的處理常式執行預期作業"
+  }
+]

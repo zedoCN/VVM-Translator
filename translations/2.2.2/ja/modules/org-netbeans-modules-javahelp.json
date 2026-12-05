@@ -1,0 +1,128 @@
+[
+  {
+    "bundle": "org/netbeans/modules/javahelp/Bundle.properties",
+    "key": "ACSD_JavaHelp_viewer",
+    "source": "Displays one or more online help references in JavaHelp format",
+    "translation": "JavaHelp 形式のオンラインヘルプ参照を 1 つ以上表示します"
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/Bundle.properties",
+    "key": "ACSD_Label",
+    "source": "Click here to open this link in a web browser.",
+    "translation": "このリンクを Web ブラウザーで開くには、ここをクリックします。"
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/Bundle.properties",
+    "key": "ACSD_Loading_Dialog",
+    "source": "Loading help sets",
+    "translation": "ヘルプセットを読み込んでいます"
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/Bundle.properties",
+    "key": "CTL_OpeningHelp",
+    "source": "Opening Help...",
+    "translation": "ヘルプを開いています..."
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/Bundle.properties",
+    "key": "EXC_nbdocs_cannot_connect",
+    "source": "Could not connect to URL {0}; no such resource was found.",
+    "translation": "URL {0} に接続できませんでした。そのリソースは見つかりませんでした。"
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/Bundle.properties",
+    "key": "Err_CreateJavaHelpSearchEngine",
+    "source": "Failed to create JavaHelp search engine.",
+    "translation": "JavaHelp 検索エンジンの作成に失敗しました。"
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/Bundle.properties",
+    "key": "LBL_CopyLinkLocationAction",
+    "source": "Copy Link Location",
+    "translation": "リンクの場所をコピー"
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/Bundle.properties",
+    "key": "LBL_HelpAction",
+    "source": "Help",
+    "translation": "ヘルプ"
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/Bundle.properties",
+    "key": "LOG_SHOWING_HELP",
+    "source": "Showing help ID: {0}",
+    "translation": "ヘルプ ID を表示しています: {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/Bundle.properties",
+    "key": "MSG_jh_id_not_found",
+    "source": "Warning: the JavaHelp topic ID {0} was not found.",
+    "translation": "警告: JavaHelp トピック ID {0} が見つかりませんでした。"
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/Bundle.properties",
+    "key": "QuickSearch/Help",
+    "source": "Help",
+    "translation": "ヘルプ"
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/Bundle.properties",
+    "key": "TITLE_loading_help_sets",
+    "source": "Loading help sets...",
+    "translation": "ヘルプセットを読み込んでいます..."
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/Bundle.properties",
+    "key": "USG_HELP_SHOW",
+    "source": "Showing help ID: {0}",
+    "translation": "ヘルプ ID を表示しています: {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/Bundle.properties",
+    "key": "org.netbeans.modules.web.monitor",
+    "source": "HTTP Monitor",
+    "translation": "HTTP モニター"
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/resources/Bundle.properties",
+    "key": "Actions/Help/master-help.xml",
+    "source": "Help &Contents",
+    "translation": "ヘルプ(&C)"
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/resources/Bundle.properties",
+    "key": "Menu/Help/HelpShortcuts",
+    "source": "Help &Sets",
+    "translation": "ヘルプセット(&S)"
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/resources/Bundle.properties",
+    "key": "Menu/Help/master-help.xml",
+    "source": "Help &Contents",
+    "translation": "ヘルプ(&C)"
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Contains the actual JavaHelp runtime library, and the implementation of the part of the Modules API which permits other modules to install help sets using JavaHelp technology.",
+    "translation": "JavaHelp ランタイムライブラリ本体と、他のモジュールが JavaHelp テクノロジを使用してヘルプセットをインストールできるようにする Modules API の一部の実装が含まれています。"
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "JavaHelp Integration",
+    "translation": "JavaHelp 統合"
+  },
+  {
+    "bundle": "org/netbeans/modules/javahelp/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Permits JavaHelp help sets to be added to the IDE.",
+    "translation": "JavaHelp ヘルプセットを IDE に追加できるようにします。"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/charts/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/charts/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Charts",
+    "translation": "VisualVM-Charts"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/charts/xy/Bundle.properties",
+    "key": "SimpleXYChartUtils_BitsPerSecFormat",
+    "source": "{0} bit/s",
+    "translation": "{0} bit/s"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/charts/xy/Bundle.properties",
+    "key": "SimpleXYChartUtils_BytesFormat",
+    "source": "{0} B",
+    "translation": "{0} B"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/charts/xy/Bundle.properties",
+    "key": "SimpleXYChartUtils_DetailsItemFormat",
+    "source": "<b>{0}: </b>{1}",
+    "translation": "<b>{0}: </b>{1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/charts/xy/Bundle.properties",
+    "key": "SimpleXYChart_FixedScaleString",
+    "source": "Fixed Scale (Mouse Wheel Click)",
+    "translation": "Fester Maßstab (Mausradklick)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/charts/xy/Bundle.properties",
+    "key": "SimpleXYChart_ScaleToFitString",
+    "source": "Scale To Fit (Mouse Wheel Click)",
+    "translation": "Anpassen (Mausradklick)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/charts/xy/Bundle.properties",
+    "key": "SimpleXYChart_ZoomInString",
+    "source": "Zoom In (Mouse Wheel)",
+    "translation": "Vergrößern (Mausrad)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/charts/xy/Bundle.properties",
+    "key": "SimpleXYChart_ZoomOutString",
+    "source": "Zoom Out (Mouse Wheel)",
+    "translation": "Verkleinern (Mausrad)"
+  }
+]

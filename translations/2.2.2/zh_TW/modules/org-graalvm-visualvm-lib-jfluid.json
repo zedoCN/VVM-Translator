@@ -1,0 +1,548 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Java Profiler (JFluid)",
+    "translation": "Java 效能剖析器 (JFluid)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "ProfilerClient_CannotOpenServerTempFileMsg",
+    "source": "Cannot open temporary communication file created at the server side.\nName: {0}",
+    "translation": "無法開啟伺服器端建立的暫時通訊檔案。\n名稱：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "ProfilerClient_ClassNotFoundMsg",
+    "source": "Could not find class {0} on the class path.\nInstrumentation cannot be performed.",
+    "translation": "在類別路徑上找不到類別 {0}。\n無法執行插樁。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "ProfilerClient_ConnectVmMsg",
+    "source": "Connecting to the target VM...",
+    "translation": "正在連線至目標 VM..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "ProfilerClient_CorruptedTargetCalibrationDataMsg",
+    "source": "Problem with saved calibration data on target machine:\n{0}",
+    "translation": "目標機器上已儲存的校正資料有問題：\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "ProfilerClient_ErrorGettingCalibrationDataMsg",
+    "source": "Error when retrieving saved calibration data for target JVM:\n{0}",
+    "translation": "擷取目標 JVM 已儲存的校正資料時發生錯誤：\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "ProfilerClient_IncorrectAgentVersionMsg",
+    "source": "Warning: The profiler agent you are connecting to is a different version than this profiler.\nYou may encounter errors and unexpected behavior.",
+    "translation": "警告：您所連線的效能剖析器代理程式版本與此效能剖析器不同。\n您可能會遇到錯誤和非預期的行為。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "ProfilerClient_InstrumentationLimitReachedMsg",
+    "source": "<html><b>The limit of 64K instrumented methods has been reached.</b><br><br>The profiler cannot instrument more methods, some of your code<br>will not be profiled.<br><br>To avoid this problem, limit the number of profiled classes by<br>changing the profiling roots and/or instrumentation filter.</html>",
+    "translation": "<html><b>已達到 64K 個插樁方法的限制。</b><br><br>效能剖析器無法再插樁更多方法，您的部分程式碼<br>將不會進行效能剖析。<br><br>若要避免此問題，請變更效能剖析根和/或插樁篩選條件，<br>以限制要進行效能剖析的類別數量。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "ProfilerClient_InvalidCodeRegionMsg",
+    "source": "Invalid location was specified for code region instrumentation.\nInstrumentation cannot be performed.",
+    "translation": "為程式碼區域插樁指定的位置無效。\n無法執行插樁。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "ProfilerClient_MustCalibrateFirstMsg",
+    "source": "Since you did not run the Profiler on this machine or target JVM before,\ndeleted the saved calibration data, or this data is corrupt, profiling will STOP now.\n\nYou have to run the calibration command for your target JVM\nbefore running the Profiler with it again.\nThe obtained calibration data will be saved and re-used\non subsequent runs, so you will not see this message anymore.\n\nTo perform the calibration, use\n\"Tools | Options | Profiling | Manage calibration data\".\n\n",
+    "translation": "由於您先前未曾在此機器或目標 JVM 上執行效能剖析器、\n刪除了已儲存的校正資料，或此資料已損毀，效能剖析現在將停止。\n\n您必須先為目標 JVM 執行校正指令，\n才能再次搭配它執行效能剖析器。\n取得的校正資料將會儲存並在後續執行時重複使用，\n因此您將不會再看到此訊息。\n\n若要執行校正，請使用\n「工具 | 選項 | 效能剖析 | 管理校正資料」。\n\n"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "ProfilerClient_MustCalibrateFirstShortMsg",
+    "source": "<html><b>Calibration data missing.</b><br><br>Profiling cannot be started on this JDK. Please perform<br>profiler calibration first and start profiling again.</html>",
+    "translation": "<html><b>缺少校正資料。</b><br><br>無法在此 JDK 上啟動效能剖析。請先執行<br>效能剖析器校正，然後再次啟動效能剖析。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "ProfilerClient_OutOfMemoryMsg",
+    "source": "Too much data collected - the profiler ran out of memory.\nCollected profiling data has been deleted and profiling resumed.\nTo avoid this error please increase the -Xmx value\nin the etc/visualvm.conf file in VisualVM directory\nor lower the amount of details in profiling settings.",
+    "translation": "收集的資料過多 - 效能剖析器記憶體不足。\n已刪除收集到的效能剖析資料並繼續效能剖析。\n若要避免此錯誤，請提高 VisualVM 目錄中\netc/visualvm.conf 檔案的 -Xmx 值，\n或降低效能剖析設定中的詳細程度。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "ProfilerClient_PerformingInstrumentationString",
+    "source": "Performing instrumentation, please wait...",
+    "translation": "正在執行插樁，請稍候..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "ProfilerClient_TargetJvmErrorMsg",
+    "source": "Target JVM terminated unexpectedly or does not respond.\nWhen tried to send a message to it, got an IOException:\n{0}",
+    "translation": "目標 JVM 意外終止或沒有回應。\n嘗試傳送訊息給它時，發生 IOException：\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "ProfilerClient_UnsupportedJvmMsg",
+    "source": "Since the application you are trying to profile runs on {0} VM not supported by the Profiler, profiling will STOP now.\n\nPlease use 1.5.0 VM (Update 4 and higher) or 1.6.0 VM starting from build 26.",
+    "translation": "由於您嘗試剖析的應用程式執行於效能剖析器不支援的 {0} VM，效能剖析現在將停止。\n\n請使用 1.5.0 VM (Update 4 及更新版本)，或從 build 26 開始的 1.6.0 VM。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_AvgMethodTimeMsg",
+    "source": "Average time per method group hotswapping/instrumentation operation: {0} ms.",
+    "translation": "每個方法群組熱替換/插樁作業的平均時間：{0} ms。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_ByteCodeCommTimeMsg",
+    "source": "Time spent in bytecode analysis/rewriting and wire communication in client: {0} ms ({1} %)",
+    "translation": "用戶端花費於位元組碼分析/改寫及網路通訊的時間：{0} ms ({1} %)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_CalibrationErrorMsg",
+    "source": "Data transfer error during instrumentation calibration",
+    "translation": "插樁校正期間資料傳輸錯誤"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_CalibrationResultsMsg",
+    "source": "Approximate time in one methodEntry()/methodExit() call pair:\nWhen getting absolute timestamp only: {0} microseconds\nWhen getting thread CPU timestamp only: {1} microseconds\nWhen getting both timestamps: {2} microseconds\n\nApproximate time in one methodEntry()/methodExit() call pair\nin sampled instrumentation mode: {3} microseconds\n",
+    "translation": "一組 methodEntry()/methodExit() 呼叫的近似時間：\n僅取得絕對時間戳記時：{0} 微秒\n僅取得執行緒 CPU 時間戳記時：{1} 微秒\n同時取得兩個時間戳記時：{2} 微秒\n\n取樣插樁模式下，一組 methodEntry()/methodExit() 呼叫\n的近似時間：{3} 微秒\n"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_CalibrationSummaryDetailsMsg",
+    "source": "Some of the obtained calibration data is as follows:\n\n",
+    "translation": "取得的部分校正資料如下：\n\n"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_CalibrationSummaryShortMsg",
+    "source": "The calibration was successful.\nClick Show Details to see calibration results.\n\nWarning: If your computer uses dynamic CPU frequency switching,\nplease disable it and rerun calibration as changing the CPU frequency\nduring profiling would produce inaccurate results.",
+    "translation": "校正成功。\n按一下「顯示詳細資料」以查看校正結果。\n\n警告：若您的電腦使用動態 CPU 頻率切換，\n請停用該功能並重新執行校正，因為效能剖析期間變更 CPU 頻率\n會產生不準確的結果。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_ClassLoadFirstInvCountMsg",
+    "source": "Issued {0} class load events, {1} first method invocation events",
+    "translation": "已發出 {0} 個類別載入事件、{1} 個首次方法呼叫事件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_ClasspathSettingsIgnoredMsg",
+    "source": "The value of '-classpath' specified through 'Profile/Edit Settings' menu will be ignored.\nYou should specify the class path through 'File/Set class path' menu.",
+    "translation": "透過「效能剖析/編輯設定」功能表指定的 '-classpath' 值將被忽略。\n您應透過「檔案/設定類別路徑」功能表指定類別路徑。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_ClientByteCodeTimeMsg",
+    "source": "Time spent in bytecode analysis/rewriting in client: {0} ms",
+    "translation": "用戶端花費於位元組碼分析/改寫的時間：{0} ms"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_ClientDiskProcessTimeMsg",
+    "source": "Time spent in disk I/O and results processing in client: {0} ms ({1} %)",
+    "translation": "用戶端花費於磁碟 I/O 及結果處理的時間：{0} ms ({1} %)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_ClientResultsProcessTimeMsg",
+    "source": "Time spent in results processing in client: {0} ms.",
+    "translation": "用戶端花費於結果處理的時間：{0} ms。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_EmptyImgCountMsg",
+    "source": "Issued {0} empty InstrumentMethodGroup responses",
+    "translation": "已發出 {0} 個空的 InstrumentMethodGroup 回應"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_ErrorStartingJvmMsg",
+    "source": "When starting target JVM, with command: {0}, caught an exception: {1}",
+    "translation": "使用指令 {0} 啟動目標 JVM 時，攔截到例外狀況：{1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_FailedEstablishConnMsg",
+    "source": "Failed to establish socket connection with the target JVM.",
+    "translation": "無法與目標 JVM 建立通訊端連線。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_FailedStartAppCauseMsg",
+    "source": "Failed to start the target application. Cause:\n{0}",
+    "translation": "無法啟動目標應用程式。原因：\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_InjInstrTimeMsg",
+    "source": "Time spent in injected instrumentation code for displayed thread: {0} ms ({1} %)",
+    "translation": "顯示的執行緒花費於注入之插樁程式碼的時間：{0} ms ({1} %)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_InstrMethodsCountMsg",
+    "source": "Instrumented/hotswapped total of {0} methods",
+    "translation": "已插樁/熱替換總計 {0} 個方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_InternalProblemString",
+    "source": "Internal problem",
+    "translation": "內部問題"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_InternalStatisticsOnlyMsg",
+    "source": "This is internal statistics that should be used only to estimate the efficiency\nof CPU profiling implementation. It is not for end-user results measurements.\n\n",
+    "translation": "這是內部統計資料，僅應用來估算 CPU 效能剖析實作的效率。\n不適用於終端使用者的結果測量。\n\n"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_JvmTerminatedNotRespondString",
+    "source": "Target VM terminated or does not respond",
+    "translation": "目標 VM 已終止或沒有回應"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_MaxMethodTimeMsg",
+    "source": "Maximum time per method group hotswapping/instrumentation operation: {0} ms.",
+    "translation": "每個方法群組熱替換/插樁作業的最長時間：{0} 毫秒。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_MinMethodTimeMsg",
+    "source": "Minimum time per method group hotswapping/instrumentation operation: {0} ms.",
+    "translation": "每個方法群組熱替換/插樁作業的最短時間：{0} 毫秒。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_NonEmptyImgCountMsg",
+    "source": "Issued {0} non-empty InstrumentMethodGroup responses",
+    "translation": "已發出 {0} 個非空白的 InstrumentMethodGroup 回應"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_PerformingCalibrationMsg",
+    "source": "Performing calibration, please wait...",
+    "translation": "正在進行校正，請稍候..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_SingleImgCountMsg",
+    "source": "Issued {0} single method InstrumentMethodGroup responses",
+    "translation": "已發出 {0} 個單一方法的 InstrumentMethodGroup 回應"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_TotalInstrHotSwapTimeMsg",
+    "source": "Total time spent in instrumentation/hotswapping in server: {0} ms ({1} %)",
+    "translation": "伺服器端插樁/熱替換總共花費的時間：{0} 毫秒 ({1} %)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_TotalRunTimeMsg",
+    "source": "Total run time: {0} ms.",
+    "translation": "總執行時間：{0} 毫秒。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/Bundle.properties",
+    "key": "TargetAppRunner_UnexpectedProblemStartingAppMsg",
+    "source": "Unexpected problem when trying to start target application:\n",
+    "translation": "嘗試啟動目標應用程式時發生未預期的問題：\n"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_CalibrationDataCorruptedPrefix",
+    "source": "Saved calibration data file is corrupted:",
+    "translation": "已儲存的校正資料檔案已損毀："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_CalibrationFileNotExistMsg",
+    "source": "Profiler calibration data file does not exist:\n{0}",
+    "translation": "效能剖析器校正資料檔案不存在：\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_CalibrationFileNotReadableMsg",
+    "source": "Saved calibration data file\n{0}\nexists, but is not readable.\nPlease make it readable or delete it.",
+    "translation": "已儲存的校正資料檔案\n{0}\n存在，但無法讀取。\n請使其可讀取或將其刪除。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_ErrorWritingCalibrationFilePrefix",
+    "source": "Error writing saved calibration data file:",
+    "translation": "寫入已儲存的校正資料檔案時發生錯誤："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_OriginalMessageString",
+    "source": "Original message:",
+    "translation": "原始訊息："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_ReExecuteCalibrationMsg",
+    "source": "JFluid will re-execute instrumentation calibration on the next run.",
+    "translation": "JFluid 將於下次執行時重新執行插樁校正。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_ReRunCalibrationMsg",
+    "source": "Will need to re-run instrumentation calibration.",
+    "translation": "將需要重新執行插樁校正。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CalibrationDataFileIO_ShorterThanExpectedString",
+    "source": "shorter than expected",
+    "translation": "比預期短"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusMonitorString",
+    "source": "Monitor",
+    "translation": "等待監視器鎖"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusParkString",
+    "source": "Park",
+    "translation": "暫停等待"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusRunningString",
+    "source": "Running",
+    "translation": "執行中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusSleepingString",
+    "source": "Sleeping",
+    "translation": "休眠中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusUnknownString",
+    "source": "Unknown",
+    "translation": "未知"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusWaitString",
+    "source": "Wait",
+    "translation": "等待中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/global/Bundle.properties",
+    "key": "CommonConstants_ThreadStatusZombieString",
+    "source": "Finished",
+    "translation": "已結束"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/instrumentation/Bundle.properties",
+    "key": "BadLocationException_CannotFindMethodCursorMsg",
+    "source": "Can't find a method for the given source line.\nPerhaps you placed cursor on a line consisting only of '{', '}',\nor a statement such as 'do {' or 'try {'?",
+    "translation": "找不到對應所指定原始碼行的方法。\n也許您將游標放在只包含 '{'、'}' 的行上，\n或放在 'do {' 或 'try {' 這類陳述式上？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/instrumentation/Bundle.properties",
+    "key": "BadLocationException_CannotFindMethodSelectionMsg",
+    "source": "Can't find a method for the given source lines.\nPerhaps your selection's first or last line consists only of '{', '}',\nor a statement such as 'do {' or 'try{'?",
+    "translation": "找不到對應所指定原始碼行範圍的方法。\n也許您選取範圍的第一行或最後一行只包含 '{'、'}'，\n或包含 'do {' 或 'try{' 這類陳述式？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/Bundle.properties",
+    "key": "FilteringSupport_FilteredOutLbl",
+    "source": "Filtered out",
+    "translation": "已篩除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/coderegion/Bundle.properties",
+    "key": "CodeRegionResultsSnapshot_CodeFragmentMsg",
+    "source": "Code Fragment: {0}",
+    "translation": "程式碼片段：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/cpu/Bundle.properties",
+    "key": "AllThreadsMergedCPUCCTContainer_AllThreadsString",
+    "source": "All threads",
+    "translation": "所有執行緒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/cpu/Bundle.properties",
+    "key": "CPUResultsSnapshot_CpuMsg",
+    "source": "CPU: {0}",
+    "translation": "CPU：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/cpu/Bundle.properties",
+    "key": "MSG_INVALID_METHODID",
+    "source": "\"Invalid methodId={0} (max. accomodated methodId is {1})\"",
+    "translation": "\"無效的 methodId={0} (可容納的最大 methodId 為 {1})\""
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/cpu/Bundle.properties",
+    "key": "MethodIdMap_AnonymousPackageString",
+    "source": "<unnamed package>",
+    "translation": "<未命名套件>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/cpu/Bundle.properties",
+    "key": "PrestimeCPUCCTNode_SelfTimeString",
+    "source": "Self time",
+    "translation": "本身時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/locks/Bundle.properties",
+    "key": "MonitorCCTNode_OwnerThreads",
+    "source": "owned by",
+    "translation": "擁有者為"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/locks/Bundle.properties",
+    "key": "MonitorCCTNode_OwnerThreadsWait",
+    "source": "blocked {0}",
+    "translation": "阻塞 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/locks/Bundle.properties",
+    "key": "MonitorCCTNode_WaitThreads",
+    "source": "blocked",
+    "translation": "阻塞"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/locks/Bundle.properties",
+    "key": "MonitorCCTNode_WaitThreadsOwner",
+    "source": "held by {0}",
+    "translation": "由 {0} 持有"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/locks/Bundle.properties",
+    "key": "ThreadLockCCTNode_OwnerMonitors",
+    "source": "held",
+    "translation": "持有"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/locks/Bundle.properties",
+    "key": "ThreadLockCCTNode_OwnerMonitorsWait",
+    "source": "blocked {0}",
+    "translation": "阻塞 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/locks/Bundle.properties",
+    "key": "ThreadLockCCTNode_WaitMonitors",
+    "source": "was blocked by",
+    "translation": "被下列項目封鎖"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/locks/Bundle.properties",
+    "key": "ThreadLockCCTNode_WaitMonitorsOwner",
+    "source": "held by {0}",
+    "translation": "由 {0} 持有"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/memory/Bundle.properties",
+    "key": "AllocMemoryResultsSnapshot_MemoryAllocMsg",
+    "source": "Memory (Allocations): {0}",
+    "translation": "記憶體 (配置)：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/memory/Bundle.properties",
+    "key": "LivenessMemoryResultsSnapshot_MemoryLivenessMsg",
+    "source": "Memory (Liveness): {0}",
+    "translation": "記憶體 (存活性)：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/memory/Bundle.properties",
+    "key": "PresoObjAllocCCTNode_UnknownMsg",
+    "source": "<Unknown>",
+    "translation": "<未知>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/memory/Bundle.properties",
+    "key": "PresoObjAllocCCTNode_VMAllocMsg",
+    "source": "Objects allocated by reflection",
+    "translation": "透過反射配置的物件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/results/memory/Bundle.properties",
+    "key": "SampledMemoryResultsSnapshot_MemorySamledMsg",
+    "source": "Memory (Sampling): {0}",
+    "translation": "記憶體 (取樣)：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/utils/Bundle.properties",
+    "key": "MiscUtils_FileNotExistMsg",
+    "source": "File does not exist.",
+    "translation": "檔案不存在。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/utils/Bundle.properties",
+    "key": "MiscUtils_FileNotReadableMsg",
+    "source": "File {0} found, but it is not readable.",
+    "translation": "找到檔案 {0}，但無法讀取。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/utils/Bundle.properties",
+    "key": "MiscUtils_NotDirectoryMsg",
+    "source": "File {0} found, but it is not a directory.",
+    "translation": "找到檔案 {0}，但它不是目錄。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/utils/Bundle.properties",
+    "key": "MiscUtils_NotFileMsg",
+    "source": "File {0} found, but it is not a normal file.",
+    "translation": "找到檔案 {0}，但它不是一般檔案。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/utils/Bundle.properties",
+    "key": "MiscUtils_VmIncompatibleMsg",
+    "source": "This is an incompatible Java VM - need standard HotSpot VM 1.5.x and newer",
+    "translation": "這是不相容的 Java VM - 需要標準 HotSpot VM 1.5.x 及更新版本"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/utils/Bundle.properties",
+    "key": "MiscUtils_VmUnknownMsg",
+    "source": "Unrecognized Java Virtual Machine - probably not a Sun HotSpot VM.",
+    "translation": "無法辨識的 Java 虛擬機器 - 可能不是 Sun HotSpot VM。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/utils/Bundle.properties",
+    "key": "MiscUtils_VmVersionMsg",
+    "source": "Version string printed by the specified VM:",
+    "translation": "所指定 VM 列印的版本字串："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/utils/Bundle.properties",
+    "key": "StringUtils_LastWeekFormat",
+    "source": "'Last' EEEE, h:mm:ss a",
+    "translation": "'上' EEEE, h:mm:ss a"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/utils/Bundle.properties",
+    "key": "StringUtils_ThisWeekFormat",
+    "source": "EEEE, h:mm:ss a",
+    "translation": "EEEE, h:mm:ss a"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/jfluid/utils/Bundle.properties",
+    "key": "StringUtils_YesterdayFormat",
+    "source": "'Yesterday,' h:mm:ss a",
+    "translation": "昨天, h:mm:ss a"
+  }
+]

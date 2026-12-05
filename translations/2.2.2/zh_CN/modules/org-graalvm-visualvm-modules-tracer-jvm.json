@@ -1,0 +1,50 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvm/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tracer",
+    "translation": "跟踪器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvm/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Tracer probes to monitor JVM internals: JIT Compiler, GC, NIO Buffers and Java I/O.\n<BR>\n<BR>\n<B>Technologies:</B>\n<BR>\nJMX, BTrace (optional, see Requirements)\n<BR>\n<BR>\n<B>Requirements:</B>\n<BR>\nJava I/O monitoring requires the BTrace Deployer plugin to be installed.\n<BR>\nNIO Buffers monitoring requires the monitored application to run on JDK 7.",
+    "translation": "用于监控 JVM 内部机制的跟踪器探针：JIT 编译器、GC、NIO 缓冲区和 Java I/O。\n<BR>\n<BR>\n<B>技术：</B>\n<BR>\nJMX、BTrace（可选，请参阅要求）\n<BR>\n<BR>\n<B>要求：</B>\n<BR>\nJava I/O 监控需要安装 BTrace 部署器插件。\n<BR>\nNIO 缓冲区监控需要受监控的应用程序在 JDK 7 上运行。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvm/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Tracer-JVM Probes",
+    "translation": "跟踪器-JVM 探针"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvm/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "JVM Internals Tracer Probes",
+    "translation": "JVM 内部跟踪器探针"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvm/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/platformMX",
+    "source": "Extra JVM Metrics",
+    "translation": "额外 JVM 指标"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvm/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/platformMX/probes/hotspot_compiler",
+    "source": "HotSpot Compiler",
+    "translation": "HotSpot 编译器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvm/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/platformMX/probes/hotspot_compiler/properties/CpuUsage",
+    "source": "CPU Usage",
+    "translation": "CPU 使用率"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/jvm/Bundle.properties",
+    "key": "VisualVM/Tracer/packages/platform_mx.js",
+    "source": "Extra JVM Metrics",
+    "translation": "额外 JVM 指标"
+  }
+]

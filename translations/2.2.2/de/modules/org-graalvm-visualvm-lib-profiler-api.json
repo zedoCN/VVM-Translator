@@ -1,0 +1,80 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "NoSourceFoundMessage",
+    "source": "No source found for class {0}",
+    "translation": "Kein Quellcode für Klasse {0} gefunden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "OpenFileFailsMessage",
+    "source": "File \"{0}\" does not exist or the offset \"{1}\" is out of range",
+    "translation": "Datei \"{0}\" existiert nicht oder der Offset \"{1}\" liegt außerhalb des gültigen Bereichs"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "Profilierung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "API and SPI module for Java Profiler",
+    "translation": "API- und SPI-Modul für den Java Profiler"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Java Profiler (API & SPI)",
+    "translation": "Java Profiler (API & SPI)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "OpeningFileMsg",
+    "source": "Opening source file {0}",
+    "translation": "Quelldatei {0} wird geöffnet"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "OpeningSourceMsg",
+    "source": "Opening source for class {0}",
+    "translation": "Quellcode für Klasse {0} wird geöffnet"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "ProfilerIDESettings_Name",
+    "source": "Profiler Settings",
+    "translation": "Profiler-Einstellungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "USG_PROFILER_ATTACH",
+    "source": "Profiler Attach",
+    "translation": "Profiler anhängen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "USG_PROFILER_CONFIG",
+    "source": "Profiler Settings",
+    "translation": "Profiler-Einstellungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "USG_PROFILER_PROFILE_APP",
+    "source": "Profile Application",
+    "translation": "Anwendung profilieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "USG_PROFILER_PROFILE_CLASS",
+    "source": "Profile Single Class",
+    "translation": "Einzelne Klasse profilieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "USG_PROFILER_RMS_SEARCH",
+    "source": "Search in Root Method Selector",
+    "translation": "In der Auswahl der Root-Methode suchen"
+  }
+]

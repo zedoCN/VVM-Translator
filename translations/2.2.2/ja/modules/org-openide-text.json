@@ -1,0 +1,302 @@
+[
+  {
+    "bundle": "org/netbeans/modules/openide/text/Bundle.properties",
+    "key": "ASK_OnReload",
+    "source": "ask",
+    "translation": "確認"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "ACSD_CloneableEditor_QuietEditorPane",
+    "source": "Editor for {0}",
+    "translation": "{0} のエディタ"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "ACS_CloneableEditor_QuietEditorPane",
+    "source": "Editor for {0}",
+    "translation": "{0} のエディタ"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Bad_File",
+    "source": "You have specified an invalid file. Check the path.",
+    "translation": "無効なファイルが指定されました。パスを確認してください。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_CENTER",
+    "source": "CENTER",
+    "translation": "中央"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Cancel",
+    "source": "Cancel",
+    "translation": "キャンセル"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Discard",
+    "source": "Discard",
+    "translation": "破棄"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Footer_format",
+    "source": "Page {0}",
+    "translation": "ページ {0}"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Header_format",
+    "source": "Printing {2} at {1}",
+    "translation": "{1} に {2} を印刷中"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_LEFT",
+    "source": "LEFT",
+    "translation": "左"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_ModeName",
+    "source": "Editor",
+    "translation": "エディタ"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Print_cancellation",
+    "source": "Print Job Progress",
+    "translation": "印刷ジョブの進行状況"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Print_progress",
+    "source": "Page number {0} was printed.",
+    "translation": "ページ番号 {0} を印刷しました。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Print_settings",
+    "source": "Print Settings",
+    "translation": "印刷設定"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Printer_Abort",
+    "source": "Current printer job was aborted.",
+    "translation": "現在の印刷ジョブは中止されました。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_RIGHT",
+    "source": "RIGHT",
+    "translation": "右"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Save",
+    "source": "Save",
+    "translation": "保存"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "EXC_LoadDocument",
+    "source": "The document {0} could not be loaded.",
+    "translation": "ドキュメント {0} を読み込めませんでした。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "EXC_Printer_Problem",
+    "source": "Printer problem: {0}",
+    "translation": "プリンタの問題: {0}"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "EXC_ReadOnlyFile",
+    "source": "File {0} is read-only.",
+    "translation": "ファイル {0} は読み取り専用です。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "FMT_External_change",
+    "source": "File {0} was modified externally. Reload it?",
+    "translation": "ファイル {0} が外部で変更されました。再読み込みしますか?"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "FMT_External_change_write",
+    "source": "File {0} was modified externally. Overwrite it?",
+    "translation": "ファイル {0} が外部で変更されました。上書きしますか?"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "FMT_FileNotFound",
+    "source": "Warning: File {0} was not found or could not be accessed.",
+    "translation": "警告: ファイル {0} が見つからないか、アクセスできませんでした。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "HINT_FOOTER_ALIGNMENT",
+    "source": "Page Footer Alignment - LEFT, CENTER, RIGHT.",
+    "translation": "ページフッターの配置 - LEFT、CENTER、RIGHT。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "HINT_FOOTER_FONT",
+    "source": "Set the page footer font.",
+    "translation": "ページフッターのフォントを設定します。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "HINT_FOOTER_FORMAT",
+    "source": "For example, \"Bottom of page {0} (printed on date {1}) of file {2}\".",
+    "translation": "例: \"{2} のファイルの {0} ページの下部 ({1} に印刷)\"。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "HINT_HEADER_ALIGNMENT",
+    "source": "Page Header Alignment - LEFT, CENTER, RIGHT.",
+    "translation": "ページヘッダーの配置 - LEFT、CENTER、RIGHT。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "HINT_HEADER_FONT",
+    "source": "Set the page header font.",
+    "translation": "ページヘッダーのフォントを設定します。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "HINT_HEADER_FORMAT",
+    "source": "For example, \"Top of page {0} (printed on date {1}) of file {2}\".",
+    "translation": "例: \"{2} のファイルの {0} ページの上部 ({1} に印刷)\"。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "HINT_LINE_ASCENT_CORRECTION",
+    "source": "Multiplier to correct the line ascent.",
+    "translation": "行のアセントを補正する乗数。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "HINT_PAGE_FORMAT",
+    "source": "Page Format",
+    "translation": "ページフォーマット"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "HINT_WRAP",
+    "source": "Should lines be wrapped?",
+    "translation": "行を折り返しますか?"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "LBL_EditorLoading",
+    "source": "Loading...",
+    "translation": "読み込み中..."
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "LBL_SaveFile_Title",
+    "source": "Question",
+    "translation": "確認"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "MSG_Empty_string",
+    "source": "Unable to insert empty string",
+    "translation": "空の文字列を挿入できません"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provide support for defining components that embed Swing text editors.",
+    "translation": "Swing テキストエディタを埋め込むコンポーネントの定義をサポートします。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Text API",
+    "translation": "テキスト API"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Generic API wrapping Swing based EditorKits.",
+    "translation": "Swing ベースの EditorKit をラップする汎用 API。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "PROP_FOOTER_ALIGNMENT",
+    "source": "Page Footer Alignment",
+    "translation": "ページフッターの配置"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "PROP_FOOTER_FONT",
+    "source": "Page Footer Font",
+    "translation": "ページフッターのフォント"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "PROP_FOOTER_FORMAT",
+    "source": "Page Footer Format",
+    "translation": "ページフッターのフォーマット"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "PROP_HEADER_ALIGNMENT",
+    "source": "Page Header Alignment",
+    "translation": "ページヘッダーの配置"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "PROP_HEADER_FONT",
+    "source": "Page Header Font",
+    "translation": "ページヘッダーのフォント"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "PROP_HEADER_FORMAT",
+    "source": "Page Header Format",
+    "translation": "ページヘッダーのフォーマット"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "PROP_LINE_ASCENT_CORRECTION",
+    "source": "Line Ascent Correction",
+    "translation": "行のアセント補正"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "PROP_PAGE_FORMAT",
+    "source": "Page Format",
+    "translation": "ページフォーマット"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "PROP_WRAP",
+    "source": "Wrap Lines",
+    "translation": "行を折り返す"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "TITLE_SourceButton",
+    "source": "Source",
+    "translation": "ソース"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "TXT_Question",
+    "source": "Question",
+    "translation": "確認"
+  }
+]

@@ -1,0 +1,884 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "Argument_Snapshot_ShortDescr",
+    "source": "take sampler snapshot for the provided process",
+    "translation": "Sampler-Momentaufnahme für den angegebenen Prozess erstellen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "Argument_StartCpu_ShortDescr",
+    "source": "start CPU sampler for the provided process",
+    "translation": "CPU-Sampler für den angegebenen Prozess starten"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "Argument_StartMemory_ShortDescr",
+    "source": "start Memory sampler for the provided process",
+    "translation": "Speicher-Sampler für den angegebenen Prozess starten"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "Argument_Stop_ShortDescr",
+    "source": "stop sampling the provided process",
+    "translation": "Stichprobenerfassung für den angegebenen Prozess beenden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "BTN_InitializeAutomatically",
+    "source": "&Initialize Sampler automatically when displayed",
+    "translation": "Sampler automat&isch initialisieren, wenn angezeigt"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "CAP_High_Sampling_Frequency",
+    "source": "High Sampling Frequency",
+    "translation": "Hohe Stichprobenfrequenz"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "CAP_SectionName",
+    "source": "Sampler Initialization",
+    "translation": "Sampler-Initialisierung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "DESCR_Sample",
+    "source": "Analysis by sampling profiler",
+    "translation": "Analyse durch Sampling-Profiler"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Cpu",
+    "source": "CPU",
+    "translation": "CPU"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Cpu_samples",
+    "source": "CPU samples",
+    "translation": "CPU-Stichproben"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Cpu_sampling",
+    "source": "<b>CPU sampling:</b><br>",
+    "translation": "<b>CPU-Stichprobenerfassung:</b><br>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Cpu_settings",
+    "source": "CPU settings",
+    "translation": "CPU-Einstellungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Information",
+    "source": "Information",
+    "translation": "Informationen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Initialization_Automatically",
+    "source": "automatically",
+    "translation": "automatisch"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Initialization_Configuration",
+    "source": "<br><br><br>Sampler configured to initialize {0}. <a href='#'>Click to change.</a>",
+    "translation": "<br><br><br>Sampler konfiguriert für die Initialisierung {0}. <a href='#'>Zum Ändern klicken.</a>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Initialization_Manually",
+    "source": "manually",
+    "translation": "manuell"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Memory",
+    "source": "Memory",
+    "translation": "Speicher"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Memory_samples",
+    "source": "Memory samples",
+    "translation": "Speicher-Stichproben"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Memory_sampling",
+    "source": "<br><br><b>Memory sampling:</b><br>",
+    "translation": "<br><br><b>Speicher-Stichprobenerfassung:</b><br>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Memory_settings",
+    "source": "Memory settings",
+    "translation": "Speichereinstellungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Profile",
+    "source": "Profile:",
+    "translation": "Profil:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Refreshing",
+    "source": "refreshing...",
+    "translation": "Aktualisierung..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Sample",
+    "source": "Sample:",
+    "translation": "Stichprobe:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Sampler",
+    "source": "Sampler",
+    "translation": "Sampler"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Settings",
+    "source": "Settings",
+    "translation": "Einstellungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Status",
+    "source": "Status:",
+    "translation": "Status:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Stop",
+    "source": "Stop",
+    "translation": "Beenden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Summary",
+    "source": "Summary",
+    "translation": "Zusammenfassung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "LBL_Undefined",
+    "source": "<undefined>",
+    "translation": "<nicht definiert>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Application_terminated",
+    "source": "application terminated",
+    "translation": "Anwendung beendet"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Available",
+    "source": "Available.",
+    "translation": "Verfügbar."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Available_details",
+    "source": "Available ({0}).",
+    "translation": "Verfügbar ({0})."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Available_details2",
+    "source": "Available ({0}, {1}).",
+    "translation": "Verfügbar ({0}, {1})."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Available_details3",
+    "source": "Available ({0}, {1}, {2}).",
+    "translation": "Verfügbar ({0}, {1}, {2})."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Checking_Availability",
+    "source": "Checking availability...",
+    "translation": "Verfügbarkeit wird geprüft..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Cpu_progress",
+    "source": "CPU sampling in progress",
+    "translation": "CPU-Stichprobenerfassung läuft"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Gc_unsupported",
+    "source": "perform GC not supported",
+    "translation": "GC ausführen wird nicht unterstützt"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_HeapDump_unsupported",
+    "source": "heap dump not supported",
+    "translation": "Heap-Dump wird nicht unterstützt"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_High_Sampling_Frequency",
+    "source": "<html><br><b>Configured sampling frequency is high.</b><br><br>This may affect performance of the target application<br>and bias the collected results.<br><br></html>",
+    "translation": "<html><br><b>Die konfigurierte Stichprobenfrequenz ist hoch.</b><br><br>Dies kann die Leistung der Zielanwendung beeinträchtigen<br>und die erfassten Ergebnisse verfälschen.<br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Incorrect_CPU_settings",
+    "source": "Provided CPU settings are invalid.",
+    "translation": "Die angegebenen CPU-Einstellungen sind ungültig."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Incorrect_Memory_settings",
+    "source": "Provided Memory settings are invalid.",
+    "translation": "Die angegebenen Speichereinstellungen sind ungültig."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Memory_progress",
+    "source": "memory sampling in progress",
+    "translation": "Speicher-Stichprobenerfassung läuft"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_NO_APP_PID",
+    "source": "Cannot find application with pid {0}.",
+    "translation": "Anwendung mit PID {0} kann nicht gefunden werden."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_No_save_data_cpu",
+    "source": "<html><b>No data to save</b><br><br>Make sure the application performs some code<br>and the selected filter is not filtering out the calls.</html>",
+    "translation": "<html><b>Keine zu speichernden Daten</b><br><br>Stellen Sie sicher, dass die Anwendung Code ausführt<br>und der ausgewählte Filter die Aufrufe nicht herausfiltert.</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_No_save_data_memory",
+    "source": "<html><b>No data to save</b><br><br>Make sure the application performs some code.</html>",
+    "translation": "<html><b>Keine zu speichernden Daten</b><br><br>Stellen Sie sicher, dass die Anwendung Code ausführt.</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Not_Initialized_Cpu",
+    "source": "Not initialized. Press the 'CPU' button to initialize.",
+    "translation": "Nicht initialisiert. Drücken Sie die Schaltfläche 'CPU', um zu initialisieren."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Not_Initialized_Memory",
+    "source": "Not initialized. Press the 'Memory' button to initialize.",
+    "translation": "Nicht initialisiert. Drücken Sie die Schaltfläche 'Speicher', um zu initialisieren."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Press_cpu",
+    "source": "Press the 'CPU' button to start collecting performance data.",
+    "translation": "Drücken Sie die Schaltfläche 'CPU', um die Erfassung von Leistungsdaten zu starten."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Press_mem",
+    "source": "Press the 'Memory' button to start collecting memory data.",
+    "translation": "Drücken Sie die Schaltfläche 'Speicher', um die Erfassung von Speicherdaten zu starten."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Sample",
+    "source": "&Sample",
+    "translation": "&Stichprobe"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Sampling_inactive",
+    "source": "sampling inactive",
+    "translation": "Stichprobenerfassung inaktiv"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_ThreadCPU_unsupported",
+    "source": "thread CPU time not supported",
+    "translation": "CPU-Zeit des Threads wird nicht unterstützt"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_ThreadMemory_unsupported",
+    "source": "thread memory allocation not supported",
+    "translation": "Speicherzuweisung des Threads wird nicht unterstützt"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Thread_dump_unsupported",
+    "source": "thread dump not supported",
+    "translation": "Thread-Dump wird nicht unterstützt"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Unavailable",
+    "source": "Not available.",
+    "translation": "Nicht verfügbar."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Unavailable_connect_jdk",
+    "source": "Not available. Cannot connect to target application. Make sure the application is running on a supported Java 6+.",
+    "translation": "Nicht verfügbar. Verbindung zur Zielanwendung nicht möglich. Stellen Sie sicher, dass die Anwendung auf einem unterstützten Java 6+ läuft."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Unavailable_connect_log",
+    "source": "Not available. Cannot connect to target application. Check the VisualVM logfile ({0}).",
+    "translation": "Nicht verfügbar. Verbindung zur Zielanwendung nicht möglich. Prüfen Sie die VisualVM-Protokolldatei ({0})."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Unavailable_read_log",
+    "source": "Not available. Failed to read objects in target application. Check the VisualVM logfile ({0}).",
+    "translation": "Nicht verfügbar. Objekte in der Zielanwendung konnten nicht gelesen werden. Prüfen Sie die VisualVM-Protokolldatei ({0})."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "MSG_Unavailable_remote",
+    "source": "Not available. Remote sampling is only supported for Java 8+ applications.",
+    "translation": "Nicht verfügbar. Remotestichprobenerfassung wird nur für Java 8+-Anwendungen unterstützt."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "Profilierung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This module implements a sampling CPU and memory profiler (in contrast to the Profiler which uses instrumentation).<BR><BR>\nCPU profiling requires a JMX connection to the monitored application, once correctly set up you can profile both local and remote applications.<BR><BR>\nMemory profiling requires Attach API, so only local applications running on JDK 6+ are supported.",
+    "translation": "Dieses Modul implementiert einen Stichproben-Profiler für CPU und Speicher (im Gegensatz zum Profiler, der Instrumentierung verwendet).<BR><BR>\nCPU-Profilierung erfordert eine JMX-Verbindung zur überwachten Anwendung; nach korrekter Einrichtung können sowohl lokale als auch Remote-Anwendungen profiliert werden.<BR><BR>\nSpeicherprofilierung erfordert die Attach-API, daher werden nur lokale Anwendungen auf JDK 6+ unterstützt."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Sampler",
+    "translation": "VisualVM-Sampler"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Sampling CPU and memory profiler",
+    "translation": "Stichproben-Profiler für CPU und Speicher"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "COL_ABytes",
+    "source": "Thread Time (CPU)",
+    "translation": "Thread-Zeit (CPU)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "COL_ABytes_Sec",
+    "source": "Thread Time (CPU) / sec",
+    "translation": "Thread-Zeit (CPU) / Sek."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "COL_Thread_name",
+    "source": "Name",
+    "translation": "Name"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_CPUTime",
+    "source": "<b>Total CPU Time [ms]: </b>{0}",
+    "translation": "<b>Gesamte CPU-Zeit [ms]: </b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_Cpu_samples",
+    "source": "CPU samples",
+    "translation": "CPU-Stichproben"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_Cpu_settings",
+    "source": "CPU settings",
+    "translation": "CPU-Einstellungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_Deltas",
+    "source": "Deltas",
+    "translation": "Deltas"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_No_data",
+    "source": "<No Data>",
+    "translation": "<Keine Daten>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_Snapshot",
+    "source": "Snapshot",
+    "translation": "Momentaufnahme"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_ThreadAlloc",
+    "source": "Thread CPU time",
+    "translation": "CPU-Zeit des Threads"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_Thread_dump",
+    "source": "Thread Dump",
+    "translation": "Thread-Dump"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_Thread_filter",
+    "source": "Thread Name Filter",
+    "translation": "Thread-Namensfilter"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "LBL_Threads",
+    "source": "<b>Threads: </b>{0}",
+    "translation": "<b>Threads: </b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MSG_unavailable",
+    "source": "Not available.",
+    "translation": "Nicht verfügbar."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MSG_unavailable_create_jmx",
+    "source": "Not available. Failed to create JMX connection to target application. Use 'Add JMX Connection' action to attach to the application.",
+    "translation": "Nicht verfügbar. JMX-Verbindung zur Zielanwendung konnte nicht erstellt werden. Verwenden Sie die Aktion 'JMX-Verbindung hinzufügen', um sich mit der Anwendung zu verbinden."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MSG_unavailable_init_jmx",
+    "source": "Not available. Cannot initialize JMX connection to target application. Use 'Add JMX Connection' action to attach to the application.",
+    "translation": "Nicht verfügbar. JMX-Verbindung zur Zielanwendung konnte nicht initialisiert werden. Verwenden Sie die Aktion 'JMX-Verbindung hinzufügen', um sich mit der Anwendung zu verbinden."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MSG_unavailable_threads",
+    "source": "Not available. Cannot access threads in target application. Check the VisualVM logfile ({0}).",
+    "translation": "Nicht verfügbar. Auf Threads in der Zielanwendung kann nicht zugegriffen werden. Prüfen Sie die VisualVM-Protokolldatei ({0})."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_liveResults",
+    "source": "Results:",
+    "translation": "Ergebnisse:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_pauseResults",
+    "source": "Pause live results",
+    "translation": "Live-Ergebnisse pausieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_profilingData",
+    "source": "Collected data:",
+    "translation": "Gesammelte Daten:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_resultsMode",
+    "source": "Results mode",
+    "translation": "Ergebnisdarstellung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_selectedMethods",
+    "source": "Selected methods",
+    "translation": "Ausgewählte Methoden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_showAbsolute",
+    "source": "Show absolute values",
+    "translation": "Absolute Werte anzeigen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_showDeltas",
+    "source": "Show delta values",
+    "translation": "Deltawerte anzeigen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_snapshot",
+    "source": "Snapshot",
+    "translation": "Momentaufnahme"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_updateResults",
+    "source": "Update live results",
+    "translation": "Live-Ergebnisse aktualisieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_view",
+    "source": "View:",
+    "translation": "Ansicht:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_viewForward",
+    "source": "Forward calls",
+    "translation": "Aufrufe vorwärts"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_viewHotSpots",
+    "source": "Hot spots",
+    "translation": "Hotspots"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "MethodsFeatureUI_viewReverse",
+    "source": "Reverse calls",
+    "translation": "Aufrufe rückwärts"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "TOOLTIP_Deltas",
+    "source": "Show delta values",
+    "translation": "Deltawerte anzeigen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "TOOLTIP_Pause_results",
+    "source": "Pause live results",
+    "translation": "Live-Ergebnisse pausieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "TOOLTIP_Snapshot",
+    "source": "Take snapshot of collected results",
+    "translation": "Momentaufnahme der gesammelten Ergebnisse erstellen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "TOOLTIP_Thread_dump",
+    "source": "Take thread dump",
+    "translation": "Thread-Dump erstellen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "TOOLTIP_Update_results",
+    "source": "Update live results now",
+    "translation": "Live-Ergebnisse jetzt aktualisieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "ThreadsCPUView_LBL_Statistics",
+    "source": "Statistics:",
+    "translation": "Statistik:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "ThreadsCPUView_LBL_TCount",
+    "source": "Threads Count:",
+    "translation": "Thread-Anzahl:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "ThreadsCPUView_LBL_Total_time",
+    "source": "Total Time (CPU):",
+    "translation": "Gesamtzeit (CPU):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "ThreadsCPUView_TOOLTIP_Col_name",
+    "source": "Thread name",
+    "translation": "Thread-Name"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "ThreadsCPUView_TOOLTIP_Col_time",
+    "source": "Total thread CPU time",
+    "translation": "Gesamte CPU-Zeit des Threads"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/cpu/Bundle.properties",
+    "key": "ThreadsCPUView_TOOLTIP_Col_timesec",
+    "source": "Thread CPU time in last 1 second",
+    "translation": "CPU-Zeit des Threads in der letzten Sekunde"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "COL_ABytes",
+    "source": "Allocated Bytes",
+    "translation": "Zugewiesene Bytes"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "COL_ABytes_Sec",
+    "source": "Allocated Bytes / sec",
+    "translation": "Zugewiesene Bytes / Sek."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "COL_ABytes_rel",
+    "source": "Allocated Bytes [%]",
+    "translation": "Zugewiesene Bytes [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "COL_Bytes",
+    "source": "Live Bytes",
+    "translation": "Live-Bytes"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "COL_Bytes_rel",
+    "source": "Bytes [%]",
+    "translation": "Bytes [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "COL_Class_name",
+    "source": "Name",
+    "translation": "Name"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "COL_Instances",
+    "source": "Live Objects",
+    "translation": "Live-Objekte"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "COL_Thread_name",
+    "source": "Name",
+    "translation": "Name"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_ABytes",
+    "source": "<b>Total Allocated Bytes: </b>{0}",
+    "translation": "<b>Gesamte zugewiesene Bytes: </b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Bytes",
+    "source": "<b>Bytes: </b>{0}",
+    "translation": "<b>Bytes: </b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Class_filter",
+    "source": "Class Name Filter",
+    "translation": "Klassennamensfilter"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Classes",
+    "source": "<b>Classes: </b>{0}",
+    "translation": "<b>Klassen: </b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Deltas",
+    "source": "Deltas",
+    "translation": "Deltas"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Gc",
+    "source": "Perform GC",
+    "translation": "GC ausführen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_HeapDump",
+    "source": "Heap Dump",
+    "translation": "Heap-Dump"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Heap_histogram",
+    "source": "Heap histogram",
+    "translation": "Heap-Histogramm"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Instances",
+    "source": "<b>Instances: </b>{0}",
+    "translation": "<b>Instanzen: </b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Memory_settings",
+    "source": "Memory settings",
+    "translation": "Speichereinstellungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_PermGen_histogram",
+    "source": "PermGen histogram",
+    "translation": "PermGen-Histogramm"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Snapshot",
+    "source": "Snapshot",
+    "translation": "Momentaufnahme"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_ThreadAlloc",
+    "source": "Per thread allocations",
+    "translation": "Zuweisungen pro Thread"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Thread_filter",
+    "source": "Thread Name Filter",
+    "translation": "Thread-Namen-Filter"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "LBL_Threads",
+    "source": "<b>Threads: </b>{0}",
+    "translation": "<b>Threads: </b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "MemoryView_Context_GoToSource",
+    "source": "Go to Source",
+    "translation": "Zum Quellcode"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "MemoryView_LBL_Data",
+    "source": "Collected data:",
+    "translation": "Erfasste Daten:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "MemoryView_LBL_Results",
+    "source": "Results:",
+    "translation": "Ergebnisse:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "MemoryView_LBL_Snapshot",
+    "source": "Snapshot",
+    "translation": "Momentaufnahme"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "MemoryView_TOOLTIP_Col_count",
+    "source": "Number of live instances",
+    "translation": "Anzahl der aktiven Instanzen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "MemoryView_TOOLTIP_Col_name",
+    "source": "Class name",
+    "translation": "Klassenname"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "MemoryView_TOOLTIP_Col_size",
+    "source": "Size of live instances",
+    "translation": "Größe der aktiven Instanzen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "TOOLTIP_Deltas",
+    "source": "Show delta values",
+    "translation": "Deltawerte anzeigen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "TOOLTIP_Gc",
+    "source": "Perform garbage collection in target application",
+    "translation": "Garbage Collection in der Zielanwendung ausführen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "TOOLTIP_HeapDump",
+    "source": "Take heap dump",
+    "translation": "Heap-Dump erstellen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "TOOLTIP_Pause_results",
+    "source": "Pause live results",
+    "translation": "Live-Ergebnisse anhalten"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "TOOLTIP_Snapshot",
+    "source": "Take snapshot of collected results",
+    "translation": "Momentaufnahme der erfassten Ergebnisse erstellen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "TOOLTIP_Update_results",
+    "source": "Update live results now",
+    "translation": "Live-Ergebnisse jetzt aktualisieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "ThreadsMemoryView_LBL_Results",
+    "source": "Results:",
+    "translation": "Ergebnisse:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "ThreadsMemoryView_LBL_Statistics",
+    "source": "Statistics:",
+    "translation": "Statistik:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "ThreadsMemoryView_LBL_TCount",
+    "source": "Threads Count:",
+    "translation": "Thread-Anzahl:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "ThreadsMemoryView_LBL_Total_bytes",
+    "source": "Total Allocated Bytes:",
+    "translation": "Zugewiesene Bytes gesamt:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "ThreadsMemoryView_TOOLTIP_Col_bytes",
+    "source": "Total bytes allocated by thread",
+    "translation": "Vom Thread zugewiesene Bytes gesamt"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "ThreadsMemoryView_TOOLTIP_Col_bytessec",
+    "source": "Bytes allocated by thread in last 1 second",
+    "translation": "Vom Thread in der letzten Sekunde zugewiesene Bytes"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/sampler/memory/Bundle.properties",
+    "key": "ThreadsMemoryView_TOOLTIP_Col_name",
+    "source": "Thread name",
+    "translation": "Thread-Name"
+  }
+]

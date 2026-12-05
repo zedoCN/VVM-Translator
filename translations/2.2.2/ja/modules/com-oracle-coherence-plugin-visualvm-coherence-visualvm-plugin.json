@@ -1,0 +1,3992 @@
+[
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "BTN_OK",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "BTN_admin",
+    "source": "Cluster Heap Dump",
+    "translation": "クラスタヒープダンプ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "BTN_clear_notifications",
+    "source": "Clear Notifications",
+    "translation": "通知をクリア"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "DESCR_CoherenceClusterProperties",
+    "source": "Properties",
+    "translation": "プロパティ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "ERR_Failed_to_run_report",
+    "source": "The report {0} failed to run with exception {1}. Falling back from reporter.",
+    "translation": "レポート {0} の実行に失敗しました。例外: {1}。レポーターからフォールバックします。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "ERR_Invalid_Cluster_Name",
+    "source": "The provided cluster name is not valid.",
+    "translation": "指定されたクラスタ名は有効ではありません。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "ERR_Invalid_URL",
+    "source": "The provided Management URL is not valid or cannot connect to the URL \"{0}\".\nThe URL must be in the format of\nhttp://<host>:<management-port>/management/coherence/cluster \nOR \nhttp://<admin-host>:<admin-port>/management/coherence/<version>/clusters for Managed Coherence Servers.  \nNote: The version number should be full 5 digits such as 12.2.1.4.0 or can also be the string \"latest\".",
+    "translation": "指定された管理 URL は有効でないか、URL \"{0}\" に接続できません。\nURL は次の形式である必要があります:\nhttp://<host>:<management-port>/management/coherence/cluster \nまたは \nManaged Coherence Server の場合は http://<admin-host>:<admin-port>/management/coherence/<version>/clusters  \n注: バージョン番号は 12.2.1.4.0 のような 5 桁の完全な形式か、文字列 \"latest\" である必要があります。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "ERR_cannot_run",
+    "source": "You cannot issue this command against the service {0}",
+    "translation": "サービス {0} に対してこのコマンドを発行できません"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "ERR_cannot_run_cache_operation",
+    "source": "Unable to run this operation against the cache {0}",
+    "translation": "キャッシュ {0} に対してこの操作を実行できません"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "ERR_error_invoking",
+    "source": "Error invoking operation {0}",
+    "translation": "操作 {0} の呼び出し中にエラーが発生しました"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "ERR_error_running_report",
+    "source": "Error running report XML {0} for class {1}. Falling back to old method of getting stats. Error {2}",
+    "translation": "クラス {1} のレポート XML {0} の実行中にエラーが発生しました。統計を取得する従来の方法にフォールバックします。エラー {2}"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "ERR_instance",
+    "source": "No instance exists for class {0}. Please add to StatsDataType enum.",
+    "translation": "クラス {0} のインスタンスが存在しません。StatsDataType 列挙型に追加してください。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "ERR_local_member",
+    "source": "Unable to get local member Id: {0}",
+    "translation": "ローカルメンバー ID を取得できません: {0}"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_average",
+    "source": "Average",
+    "translation": "平均"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_average_get_time",
+    "source": "Average Get Time (µs)",
+    "translation": "平均 Get 時間 (µs)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_average_operation_rates",
+    "source": "Cache Performance - {0} (µs)",
+    "translation": "キャッシュパフォーマンス - {0} (µs)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_average_put_time",
+    "source": "Average Put Time (µs)",
+    "translation": "平均 Put 時間 (µs)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_average_remove_time",
+    "source": "Average Remove Time (µs)",
+    "translation": "平均 Remove 時間 (µs)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_average_request_per_second",
+    "source": "Average Requests/Second for {0}",
+    "translation": "{0} の 1 秒あたりの平均リクエスト数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_average_request_time",
+    "source": "Average Request Time for {0} (ms)",
+    "translation": "{0} の平均リクエスト時間 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_backup_space",
+    "source": "Total Backup Space",
+    "translation": "合計バックアップ領域"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_bandwidth_util",
+    "source": "Bandwidth Utilization (Mbps)",
+    "translation": "帯域幅使用率 (Mbps)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_cache_hit_percentage",
+    "source": "Cache Hit Rate - {0}",
+    "translation": "キャッシュヒット率 - {0}"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_cluster_memory_details",
+    "source": "Storage Members Heap Overview",
+    "translation": "ストレージメンバーのヒープ概要"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_compactions",
+    "source": "Compactions",
+    "translation": "コンパクション"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_completed_tasks",
+    "source": "Completed Tasks (All Executors)",
+    "translation": "完了したタスク (すべてのエグゼキュータ)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_completed_tasks_count",
+    "source": "Completed Tasks",
+    "translation": "完了したタスク"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_connection_count",
+    "source": "Connection Count",
+    "translation": "接続数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_cpu_load",
+    "source": "Cluster Machines CPU Load",
+    "translation": "クラスタマシンの CPU 負荷"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_current_average",
+    "source": "Current Average",
+    "translation": "現在の平均"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_current_average_persistence",
+    "source": "Current Average (µs)",
+    "translation": "現在の平均 (µs)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_current_bandwidth",
+    "source": "Current Bandwidth",
+    "translation": "現在の帯域幅"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_current_maximum",
+    "source": "Current Maximum",
+    "translation": "現在の最大値"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_current_minimum",
+    "source": "Current Minimum",
+    "translation": "現在の最小値"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_exhaustive_compactions",
+    "source": "Exhaustive Compactions",
+    "translation": "徹底コンパクション"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_flashjournal_compactions",
+    "source": "Flash Journal Compactions (All Nodes)",
+    "translation": "フラッシュジャーナルのコンパクション (すべてのノード)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_flashjournal_usage_details",
+    "source": "Cluster Flash Journal Space",
+    "translation": "クラスタフラッシュジャーナル領域"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_grpc_messages",
+    "source": "gRPC Message Rates (All Servers)",
+    "translation": "gRPC メッセージレート (すべてのサーバー)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_hotcache_meanvalue",
+    "source": "Mean Value",
+    "translation": "平均値"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_hotcache_millis",
+    "source": "Values(ms)",
+    "translation": "値 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_hotcache_nanos",
+    "source": "Values(ns)",
+    "translation": "値 (ns)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_hotcache_values",
+    "source": "Values",
+    "translation": "値"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_load_average",
+    "source": "Cluster Machines Load Average",
+    "translation": "クラスタマシンのロードアベレージ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_max_bandwidth",
+    "source": "Max Bandwidth",
+    "translation": "最大帯域幅"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_maximum",
+    "source": "Maximum",
+    "translation": "最大"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_mean_values",
+    "source": "gRPC Mean Duration (All Servers) ",
+    "translation": "gRPC 平均所要時間 (すべてのサーバー) "
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_message_count",
+    "source": "Message Count",
+    "translation": "メッセージ数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_minimum",
+    "source": "Minimum",
+    "translation": "最小"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_msg_apply_time_inbound",
+    "source": "Local Processing Delay",
+    "translation": "ローカル処理遅延"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_msg_apply_time_outbound",
+    "source": "Destination Processing Delay",
+    "translation": "宛先処理遅延"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_msg_network_roundtrip_outbound",
+    "source": "Network Roundtrip Delay",
+    "translation": "ネットワーク往復遅延"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_packet_publisher",
+    "source": "Packet Publisher Success Rate",
+    "translation": "パケットパブリッシャー成功率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_packet_receiver",
+    "source": "Packet Receiver Success Rate",
+    "translation": "パケットレシーバー成功率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_persistence_latency",
+    "source": "Latency Average Across all 'active' Services (µs)",
+    "translation": "すべての 'active' サービス全体の平均レイテンシ (µs)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_proxy_server_stats",
+    "source": "Proxy Server Data Rates (All Proxies)",
+    "translation": "プロキシサーバーデータレート (すべてのプロキシ)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_ramjournal_compactions",
+    "source": "RAM Journal Compactions (All Nodes)",
+    "translation": "RAM ジャーナルのコンパクション (すべてのノード)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_ramjournal_memory_details",
+    "source": "Cluster RAM Journal Memory",
+    "translation": "クラスタRAMジャーナルメモリー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_reap_druation",
+    "source": "Last Reap Duration Maximum (ms)",
+    "translation": "最終リープ最大時間 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_record_backlog_delay_inbound",
+    "source": "Origin Sending Delay",
+    "translation": "発信元送信遅延"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_record_backlog_delay_outbound",
+    "source": "Local Sending Delay",
+    "translation": "ローカル送信遅延"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_rejected_tasks_count",
+    "source": "Rejected Tasks",
+    "translation": "拒否されたタスク"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_replication_percentiles_millis",
+    "source": "Message Replication 90th Percentile Millis (ms)",
+    "translation": "メッセージレプリケーション90パーセンタイル (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_request_average",
+    "source": "Request Average Duration for {0} (ms)",
+    "translation": "{0} の平均リクエスト時間 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_requests_over_time",
+    "source": "Request Details for {0}",
+    "translation": "{0} のリクエスト詳細"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_response_over_time",
+    "source": "Response Details for {0}",
+    "translation": "{0} のレスポンス詳細"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_service_partitions",
+    "source": "Partition Details for {0}",
+    "translation": "{0} のパーティション詳細"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_session_sizes",
+    "source": "HTTP Session Cache Count",
+    "translation": "HTTPセッションキャッシュ数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_task_average",
+    "source": "Task Average Duration for {0} (ms)",
+    "translation": "{0} の平均タスク時間 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_task_backlog",
+    "source": "Task Backlog for {0}",
+    "translation": "{0} のタスクバックログ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_task_count",
+    "source": "Task Count",
+    "translation": "タスク数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_tasks_in_progress",
+    "source": "Tasks In Progress (All Executors)",
+    "translation": "進行中のタスク (全エグゼキュータ)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_thread_util",
+    "source": "Thread Utilization Percent",
+    "translation": "スレッド使用率 (%)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_thread_util_percent",
+    "source": "Total Thread Util % for {0}",
+    "translation": "{0} の合計スレッド使用率 %"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_topics_stats",
+    "source": "Topics Publisher Rates (All Members)",
+    "translation": "トピックパブリッシャーレート (全メンバー)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_active_space",
+    "source": "Total Active/Backup Space Used",
+    "translation": "使用中の合計アクティブ/バックアップ領域"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_cache",
+    "source": "Total Primary Cache Data Memory (MB)",
+    "translation": "プライマリキャッシュデータの合計メモリー (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_cluster_memory",
+    "source": "Total Heap",
+    "translation": "合計ヒープ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_connections",
+    "source": "Total Proxy Server Connections",
+    "translation": "プロキシサーバー接続の合計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_flashjournal_space",
+    "source": "Committed Flash",
+    "translation": "コミット済みフラッシュ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_memory",
+    "source": "Total Memory (MB)",
+    "translation": "合計メモリー (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_overflow_count",
+    "source": "Total Overflow Count",
+    "translation": "オーバーフロー合計数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_ramjournal_memory",
+    "source": "Committed RAM",
+    "translation": "コミット済みRAM"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_session_count",
+    "source": "Total Session Count",
+    "translation": "合計セッション数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_space",
+    "source": "Total Active Space",
+    "translation": "合計アクティブ領域"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_unconsumed",
+    "source": "Total Unconsumed Topics Messages",
+    "translation": "未消費トピックメッセージの合計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_used_cluster_memory",
+    "source": "Used Heap",
+    "translation": "使用ヒープ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_used_flashjournal_space",
+    "source": "Used Flash",
+    "translation": "使用フラッシュ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_used_ramjournal_memory",
+    "source": "Used RAM",
+    "translation": "使用RAM"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_15min",
+    "source": "15 Min Rate",
+    "translation": "15分間レート"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_1min",
+    "source": "1 Min Rate",
+    "translation": "1分間レート"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_5min",
+    "source": "5 Min Rate",
+    "translation": "5分間レート"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_Add_Coherence_Cluster",
+    "source": "Add Coherence Cluster",
+    "translation": "Coherenceクラスタを追加"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_CacheOperation",
+    "source": "Cachename/Operation",
+    "translation": "キャッシュ名/操作"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_CoherenceClusterProperties",
+    "source": "Properties",
+    "translation": "プロパティ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_Coherence_Cluster",
+    "source": "Name",
+    "translation": "名前"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_Coherence_REST_url",
+    "source": "Management REST URL",
+    "translation": "管理REST URL"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_Coherence_web",
+    "source": "Coherence*Web",
+    "translation": "Coherence*Web"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_Count",
+    "source": "Count",
+    "translation": "件数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ExecTimePerOp",
+    "source": "Execution Time Per Operation",
+    "translation": "操作あたりの実行時間"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ExecTimePerTr",
+    "source": "Execution Time Per Transaction",
+    "translation": "トランザクションあたりの実行時間"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_InvPerOp",
+    "source": "Invocations Per Operation Statistics",
+    "translation": "操作あたりの呼び出し統計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_JCache",
+    "source": "JCache",
+    "translation": "JCache"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_LastExecTimePerOp",
+    "source": "Last Execution Time Per Operation Statistics",
+    "translation": "操作あたりの最終実行時間統計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_LastOpRepLag",
+    "source": "Last Operation Replication Lag Statistics",
+    "translation": "最終操作レプリケーション遅延統計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_OpPerTr",
+    "source": "Operations Per Transaction Statistics",
+    "translation": "トランザクションあたりの操作統計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_OpRepLag",
+    "source": "Replication Lag Statistics",
+    "translation": "レプリケーション遅延統計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_UUID",
+    "source": "UUID",
+    "translation": "UUID"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_active_space",
+    "source": "Active Space Used on disk",
+    "translation": "ディスク上の使用アクティブ領域"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_active_space_bytes",
+    "source": "Active Space Used on disk (bytes)",
+    "translation": "ディスク上の使用アクティブ領域 (バイト)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_active_space_desc",
+    "source": "Monitors the total disk space usage for active persistence by all partitioned services.",
+    "translation": "すべてのパーティション化サービスによるアクティブ永続化のディスク領域使用量の合計を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_active_space_mb",
+    "source": "Active Space Used on disk (MB)",
+    "translation": "ディスク上の使用アクティブ領域 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_all_caches",
+    "source": "All Caches",
+    "translation": "すべてのキャッシュ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_analyze_log_file",
+    "source": "Analyze Unavailable Time in Logfile",
+    "translation": "ログファイルの利用不可時間を分析"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_application_id",
+    "source": "Application Id",
+    "translation": "アプリケーション ID"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_archive_snapshot",
+    "source": "Archive snapshot",
+    "translation": "スナップショットをアーカイブ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_archived_snapshots",
+    "source": "Archived Snapshots for service {0}:\n",
+    "translation": "サービス {0} のアーカイブ済みスナップショット:\n"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_average_indexing_total_millis",
+    "source": "Average indexing total millis across all members",
+    "translation": "全メンバーにわたる平均インデックス作成合計ミリ秒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_average_object_size",
+    "source": "Avg object Size (bytes)",
+    "translation": "平均オブジェクトサイズ (バイト)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_average_request_per_second",
+    "source": "Average Requests/Second",
+    "translation": "平均リクエスト数/秒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_average_request_time",
+    "source": "Average Request Time (ms)",
+    "translation": "平均リクエスト時間 (ミリ秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avg_batch",
+    "source": "Avg Batch Size",
+    "translation": "平均バッチサイズ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avg_partition_size",
+    "source": "Average partition storage size in kilobytes:",
+    "translation": "平均パーティションストレージサイズ (キロバイト):"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avg_read",
+    "source": "Avg Read (ms)",
+    "translation": "平均読み取り (ミリ秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avg_request_per_second",
+    "source": "Avge Req/Sec",
+    "translation": "平均リクエスト数/秒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avg_request_time",
+    "source": "Avge Request Time (ms)",
+    "translation": "平均リクエスト時間 (ミリ秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avg_storage_size",
+    "source": "Average node storage size in kilobytes:",
+    "translation": "平均ノードストレージサイズ (キロバイト):"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avg_write",
+    "source": "Avg Write (ms)",
+    "translation": "平均書き込み (ミリ秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avge_persistence",
+    "source": "Average Additional Latency (ms)",
+    "translation": "平均追加レイテンシ (ミリ秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avge_reap_duration",
+    "source": "Avge Reap Duration",
+    "translation": "平均リープ時間"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avge_reaped_sessions",
+    "source": "Avge Reaped Sessions",
+    "translation": "平均リープ済みセッション数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avge_session_size",
+    "source": "Avge Session Size",
+    "translation": "平均セッションサイズ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_backlog",
+    "source": "Backlog",
+    "translation": "バックログ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_backup_space",
+    "source": "Backup Space Used on disk",
+    "translation": "ディスク使用中のバックアップスペース"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_backup_space_desc",
+    "source": "Monitors the total disk space usage for backup persistence by all partitioned services.",
+    "translation": "すべてのパーティション化サービスのバックアップ永続化による合計ディスク使用量を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_backup_space_mb",
+    "source": "Backup Space Used on disk (MB)",
+    "translation": "ディスク使用中のバックアップスペース (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_bandwidth_utilization",
+    "source": "Bandwidth Utilization",
+    "translation": "帯域幅使用率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache",
+    "source": "Cache",
+    "translation": "キャッシュ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_hits",
+    "source": "Cache Hits",
+    "translation": "キャッシュヒット"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_memory_size_desc",
+    "source": "Monitors the total memory usage by all caches across all partitioned services.",
+    "translation": "すべてのパーティション化サービスにわたるすべてのキャッシュによる合計メモリ使用量を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_misses",
+    "source": "Cache Misses",
+    "translation": "キャッシュミス"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_operation_completed",
+    "source": "Operation {0} completed",
+    "translation": "操作 {0} が完了しました"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_partition_stats",
+    "source": "Cache partition stats",
+    "translation": "キャッシュパーティション統計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_partition_stats_csv",
+    "source": "Cache partition stats - CSV",
+    "translation": "キャッシュパーティション統計 - CSV"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_partition_stats_json",
+    "source": "Cache partition stats - JSON",
+    "translation": "キャッシュパーティション統計 - JSON"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_probe",
+    "source": "Coherence Caches - Overall",
+    "translation": "Coherence キャッシュ - 全体"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_probe_description",
+    "source": "Provides cache based metrics.",
+    "translation": "キャッシュベースのメトリックを提供します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_prunes",
+    "source": "Cache Prunes",
+    "translation": "キャッシュプルーニング"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_prunes_millis",
+    "source": "Cache Prunes Millis",
+    "translation": "キャッシュプルーニング (ミリ秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_size_desc",
+    "source": "Monitors the total number of cache entries in all caches across all partitioned services.",
+    "translation": "すべてのパーティション化サービスにわたるすべてのキャッシュ内のキャッシュエントリの合計数を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_store_type",
+    "source": "Cache Store Type",
+    "translation": "キャッシュストアタイプ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_values",
+    "source": "Cache Values?",
+    "translation": "キャッシュ値?"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_caches",
+    "source": "Caches",
+    "translation": "キャッシュ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_channel_details",
+    "source": "Channel Details",
+    "translation": "チャネル詳細"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_channels",
+    "source": "Channels",
+    "translation": "チャネル"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_choose_option",
+    "source": "Choose Option...",
+    "translation": "オプションを選択..."
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_clear",
+    "source": "Clear Cache",
+    "translation": "キャッシュをクリア"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_clear_confirmation",
+    "source": "Are you sure you want to clear the notifications?",
+    "translation": "通知をクリアしてもよろしいですか?"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_click_for_detail",
+    "source": "Click for more detail...",
+    "translation": "クリックして詳細を表示..."
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_client_process",
+    "source": "Client Process",
+    "translation": "クライアントプロセス"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cluster_heap_dump",
+    "source": "Generate Cluster Heap Dump",
+    "translation": "クラスタヒープダンプを生成"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cluster_information",
+    "source": "Cluster Information: {0} ({1})",
+    "translation": "クラスタ情報: {0} ({1})"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cluster_members",
+    "source": "Cluster Members",
+    "translation": "クラスタメンバー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cluster_name",
+    "source": "Cluster Name",
+    "translation": "クラスタ名"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cluster_overview",
+    "source": "Cluster Overview",
+    "translation": "クラスタ概要"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cluster_probe",
+    "source": "Coherence Cluster Overview",
+    "translation": "Coherence クラスタ概要"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cluster_probe_description",
+    "source": "Provides cluster based metrics.",
+    "translation": "クラスタベースのメトリックを提供します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cluster_snapshot",
+    "source": "Cluster Snapshot",
+    "translation": "クラスタスナップショット"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cluster_statusha",
+    "source": "Cluster StatusHA",
+    "translation": "クラスタ StatusHA"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_collect_notifications",
+    "source": "Collect Notifications",
+    "translation": "通知を収集"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_committed",
+    "source": "Committed",
+    "translation": "コミット済み"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_compaction_count",
+    "source": "Compaction Count",
+    "translation": "コンパクション回数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_compactions",
+    "source": "Compactions",
+    "translation": "コンパクション"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_config_cache",
+    "source": "Configuration / Cache",
+    "translation": "構成 / キャッシュ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirm",
+    "source": "Please confirm overwrite of file ?",
+    "translation": "ファイルを上書きしてよろしいですか？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirm_add_clusters",
+    "source": "Are you sure you want to add the following clusters discovered on this host?\n",
+    "translation": "このホストで検出された以下のクラスタを追加してよろしいですか？\n"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirm_cache_operation",
+    "source": "WARNING: This operation will remove the cache contents.\nAre you sure you want to perform operation {0} against cache {1}?",
+    "translation": "警告: この操作はキャッシュの内容を削除します。\nキャッシュ {1} に対して操作 {0} を実行してよろしいですか？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirm_disconnect_topic",
+    "source": "Are you sure you want to disconnect all subscribers from topic {0}?",
+    "translation": "トピック {0} からすべてのサブスクライバを切断してよろしいですか？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirm_disconnect_topic_sub_group",
+    "source": "Are you sure you want to disconnect all subscribers from topic {0} and subscriber group {1}?",
+    "translation": "トピック {0} およびサブスクライバグループ {1} からすべてのサブスクライバを切断してよろしいですか？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirm_operation",
+    "source": "Please confirm operation",
+    "translation": "操作を確認してください"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirm_recovery",
+    "source": "Proceeding with recovery despite the dynamic quorum policy objections may lead \nto the partial or full data loss at the corresponding cache service. \nAre you sure you want to force recovery?",
+    "translation": "動的クォーラムポリシーの異議があるにもかかわらずリカバリを続行すると、\n対応するキャッシュサービスでデータの一部または全部が失われる可能性があります。\n強制的にリカバリを実行してよろしいですか？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirm_snapshot",
+    "source": "Are you sure you want to run operation {0} with snapshot {1}?",
+    "translation": "スナップショット {1} を使用して操作 {0} を実行してよろしいですか？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirm_topic",
+    "source": "Are you sure you want to perform operation {0} against subscriber {1}",
+    "translation": "サブスクライバ {1} に対して操作 {0} を実行してよろしいですか？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirmation",
+    "source": "Confirmation",
+    "translation": "確認"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_connect_subscriber",
+    "source": "Connect subscriber",
+    "translation": "サブスクライバを接続"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_connection_count",
+    "source": "Connection Count",
+    "translation": "接続数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_connection_millis",
+    "source": "Connection ms",
+    "translation": "接続時間 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_connection_time",
+    "source": "Connection Time",
+    "translation": "接続時間"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_copied",
+    "source": "Data has been copied to the Clipboard.",
+    "translation": "データがクリップボードにコピーされました。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_copy_html_to_clipboard",
+    "source": "Copy HTML Contents to Clipboard",
+    "translation": "HTML の内容をクリップボードにコピー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_copy_to_clipboard",
+    "source": "Copy contents to Clipboard",
+    "translation": "内容をクリップボードにコピー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_core_count",
+    "source": "Core Count",
+    "translation": "コア数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_create_snapshot",
+    "source": "Create snapshot",
+    "translation": "スナップショットを作成"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_csv_file",
+    "source": "CSV file",
+    "translation": "CSV ファイル"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_current_bandwidth",
+    "source": "Current Throughput (Mbps)",
+    "translation": "現在のスループット (Mbps)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_current_collector_load_factor",
+    "source": "Current Collector Load Factor",
+    "translation": "現在のコレクタ負荷率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_current_status",
+    "source": "Current status",
+    "translation": "現在の状態"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_current_status_result",
+    "source": "Current status for service {0}:\n   {1}",
+    "translation": "サービス {0} の現在の状態:\n   {1}"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_data_rec",
+    "source": "Data Rec",
+    "translation": "データ受信"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_data_saved",
+    "source": "Thread Dump has been saved to {0}.",
+    "translation": "スレッドダンプが {0} に保存されました。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_data_sent",
+    "source": "Data Sent",
+    "translation": "データ送信"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_departure_count",
+    "source": "Monitors the number of cluster members that have left.",
+    "translation": "クラスタから離脱したメンバーの数を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_details",
+    "source": "JMX Details",
+    "translation": "JMX 詳細"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_details_connections",
+    "source": "Connection Details for Proxy Service {0}",
+    "translation": "プロキシサービス {0} の接続詳細"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_details_service",
+    "source": "Details for Service {0}",
+    "translation": "サービス {0} の詳細"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_disable_cert_validation",
+    "source": "Disable SSL Certificate Validation* :",
+    "translation": "SSL 証明書の検証を無効化* :"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_disable_mbean_check",
+    "source": "Disable MBean Check* :",
+    "translation": "MBean チェックを無効化* :"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_disconnect_all",
+    "source": "Disconnect all subscribers",
+    "translation": "すべてのサブスクライバを切断"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_disconnect_subscriber",
+    "source": "Disconnect subscriber",
+    "translation": "サブスクライバを切断"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_discover_cluster",
+    "source": "Discover Coherence Clusters...",
+    "translation": "Coherence クラスタを検出..."
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_discovering_clusters",
+    "source": "Discovering clusters on host {0}, port {1}...",
+    "translation": "ホスト {0}、ポート {1} でクラスタを検出中..."
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_duration",
+    "source": "Duration (ms)",
+    "translation": "期間 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_edition",
+    "source": "Edition",
+    "translation": "エディション"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_elastic_data",
+    "source": "Elastic Data",
+    "translation": "Elastic Data"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_elasticdata_probe",
+    "source": "Coherence Elastic Data",
+    "translation": "Coherence Elastic Data"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_elasticdata_probe_description",
+    "source": "Provides elastic data based metrics.",
+    "translation": "Elastic Data に基づくメトリクスを提供します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_enable_admin_functions",
+    "source": "Enable Cluster Heap Dump* :",
+    "translation": "クラスタヒープダンプを有効化* :"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_enable_cluster_snapshot",
+    "source": "Enable Cluster Snapshot Tab* :",
+    "translation": "クラスタスナップショットタブを有効化* :"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_enable_persistence_list",
+    "source": "Enable Persistence List* :",
+    "translation": "永続化リストを有効化* :"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_enable_rest_debug",
+    "source": "Enable REST debug:",
+    "translation": "REST デバッグを有効化:"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_enable_zoom",
+    "source": "Enable Zoom on Graphs* :",
+    "translation": "グラフのズームを有効化* :"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_end_time",
+    "source": "End Time",
+    "translation": "終了時刻"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_endangered",
+    "source": "Endangered",
+    "translation": "危険"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_enter_channel",
+    "source": "Please enter a channel",
+    "translation": "チャネルを入力してください"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_enter_cluster_port",
+    "source": "Enter cluster port",
+    "translation": "クラスタポートを入力してください"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_enter_snapshot",
+    "source": "Enter {0}snapshot name",
+    "translation": "{0}スナップショット名を入力"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_environment_for_node",
+    "source": "Environment for Node",
+    "translation": "ノードの環境"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_error",
+    "source": "Error",
+    "translation": "エラー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_error_description",
+    "source": "Error Description",
+    "translation": "エラーの説明"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_error_discovering",
+    "source": "Error discovering clusters on host {0}:{1}, {2}.",
+    "translation": "ホスト {0}:{1} でクラスタの検出中にエラーが発生しました: {2}。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_error_requests",
+    "source": "Error Requests",
+    "translation": "リクエストのエラー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_errors",
+    "source": "Errors",
+    "translation": "エラー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_evictions",
+    "source": "Total Evictions",
+    "translation": "合計エビクション数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_exec_description",
+    "source": "Executor Description",
+    "translation": "エグゼキュータの説明"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_executor",
+    "source": "Executor Name",
+    "translation": "エグゼキュータ名"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_executor_count",
+    "source": "Executor Count",
+    "translation": "エグゼキュータ数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_executors",
+    "source": "Executors",
+    "translation": "エグゼキュータ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_exhaustive_compaction_count",
+    "source": "Exhaustive Compaction Count",
+    "translation": "完全コンパクション回数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_failures",
+    "source": "Failures",
+    "translation": "失敗"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_federation",
+    "source": "Federation",
+    "translation": "フェデレーション"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_federation_bytes_rec_desc",
+    "source": "Monitors the current bytes received/ second across all federated services and participants.",
+    "translation": "すべてのフェデレーションサービスと参加者における現在の受信バイト数/秒をモニターします。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_federation_bytes_sent_desc",
+    "source": "Monitors the current bytes sent/ second across all federated services and participants.",
+    "translation": "すべてのフェデレーションサービスと参加者における現在の送信バイト数/秒をモニターします。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_federation_msgs_rec_desc",
+    "source": "Monitors the current msgs received/ second across all federated services and participants.",
+    "translation": "すべてのフェデレーションサービスと参加者における現在の受信メッセージ数/秒をモニターします。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_federation_msgs_sent_desc",
+    "source": "Monitors the current msgs sent/ second across all federated services and participants.",
+    "translation": "すべてのフェデレーションサービスと参加者における現在の送信メッセージ数/秒をモニターします。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_federation_probe",
+    "source": "Coherence Federation",
+    "translation": "Coherence フェデレーション"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_federation_probe_description",
+    "source": "Provides federation based metrics.",
+    "translation": "フェデレーションベースのメトリックを提供します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_file_already_exists",
+    "source": "The file {0} already exists. Are you sure you want to overwrite it?",
+    "translation": "ファイル {0} は既に存在します。上書きしてもよろしいですか?"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_file_count",
+    "source": "File Count",
+    "translation": "ファイル数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_filter",
+    "source": "Filter",
+    "translation": "フィルター"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_flash",
+    "source": "Flash",
+    "translation": "フラッシュ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_flash_journal_detail",
+    "source": "Flash Journal Detail",
+    "translation": "フラッシュジャーナルの詳細"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_flash_journal_files",
+    "source": "Flash Journal File Usage (Committed)",
+    "translation": "フラッシュジャーナルファイル使用量 (コミット済み)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_flashjournal_files_desc",
+    "source": "Monitors the used and committed flash journal files.",
+    "translation": "使用済みおよびコミット済みのフラッシュジャーナルファイルをモニターします。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_flashjournal_size_desc",
+    "source": "Monitors the committed and used ram journal space.",
+    "translation": "コミット済みおよび使用済みの RAM ジャーナル領域をモニターします。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_force_recovery",
+    "source": "Force Recovery",
+    "translation": "強制リカバリ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_free_memory",
+    "source": "Free Heap (MB)",
+    "translation": "空きヒープ (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_free_physical_mem",
+    "source": "Free Physical Memory (bytes)",
+    "translation": "空き物理メモリ (バイト)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_general",
+    "source": "General",
+    "translation": "一般"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_geo_ip",
+    "source": "Geo IP",
+    "translation": "Geo IP"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_grpc",
+    "source": "gRPC Proxies",
+    "translation": "gRPC プロキシ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_grpc_version",
+    "source": "gRPC Version:",
+    "translation": "gRPC バージョン:"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_grpc_version2",
+    "source": "gRPC Version MBean",
+    "translation": "gRPC バージョン MBean"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_health",
+    "source": "Health",
+    "translation": "ヘルス"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_health_class",
+    "source": "Class Name",
+    "translation": "クラス名"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_health_name",
+    "source": "Name",
+    "translation": "名前"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_health_subtype",
+    "source": "Sub-Type",
+    "translation": "サブタイプ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_heap_dump_completed",
+    "source": "Please check the Coherence log files for locations of the generated heap dumps.",
+    "translation": "生成されたヒープダンプの場所については、Coherence ログファイルを確認してください。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_heap_dump_confirm",
+    "source": "Please confirm heap dump",
+    "translation": "ヒープダンプの確認"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_heap_dump_failed",
+    "source": "Heap dump failed: {0}.",
+    "translation": "ヒープダンプに失敗しました: {0}。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_heap_dump_question",
+    "source": "WARNING: This operation will have a performance impact on your running cluster\nand may write large amounts of data to your heap dump location, usually temp directory. \nAre you sure you want to instruct the cluster to perform a head dump across all members?",
+    "translation": "警告: この操作は実行中のクラスタのパフォーマンスに影響を与え、\n通常は一時ディレクトリであるヒープダンプの場所に大量のデータを書き込む可能性があります。\nすべてのメンバーに対してヒープダンプを実行するようクラスタに指示してもよろしいですか?"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_hit_percentage",
+    "source": "Cache Hit %",
+    "translation": "キャッシュヒット率 %"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_hit_probability",
+    "source": "Hit Probability",
+    "translation": "ヒット確率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_hotcache",
+    "source": "HotCache",
+    "translation": "HotCache"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_hotcacheMember",
+    "source": "Member",
+    "translation": "メンバー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_http_proxy_servers",
+    "source": "HTTP Servers",
+    "translation": "HTTP サーバー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_http_server_type",
+    "source": "Http Server Type",
+    "translation": "Http サーバータイプ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_idle_threads",
+    "source": "Idle Threads",
+    "translation": "アイドルスレッド"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_include_name_service",
+    "source": "Include NameService in List?",
+    "translation": "一覧に NameService を含めますか?"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_incoming_msg_result_menu",
+    "source": "Are you sure you want to retrieve Pending Incoming Messages for {0}?",
+    "translation": "{0} の保留中の受信メッセージを取得してもよろしいですか?"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_index_info",
+    "source": "Index Information",
+    "translation": "インデックス情報"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_index_memory",
+    "source": "Total Index Memory",
+    "translation": "合計インデックスメモリ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_index_units",
+    "source": "Index Total Units (bytes)",
+    "translation": "インデックス合計ユニット数 (バイト)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_index_units_bytes",
+    "source": "Index total units across all members (bytes)",
+    "translation": "全メンバーのインデックス合計ユニット数 (バイト)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_index_units_mb",
+    "source": "Index total units across all members (MB)",
+    "translation": "全メンバーのインデックス合計ユニット数 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_indexing_total_millis",
+    "source": "Indexing Total Millis (ms)",
+    "translation": "インデックス作成合計ミリ秒 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_invalid_channel",
+    "source": "Channel must be between 0 and {0}",
+    "translation": "チャネルは 0 から {0} の間である必要があります"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_invalid_cluster_port",
+    "source": "Invalid cluster port {0}.",
+    "translation": "無効なクラスタポート {0}。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ip_port",
+    "source": "IP Address/Port",
+    "translation": "IP アドレス/ポート"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_journal_files",
+    "source": "Journal Files",
+    "translation": "ジャーナルファイル"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_journal_files_used",
+    "source": "Journal Files Used",
+    "translation": "使用中のジャーナルファイル"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_key_type",
+    "source": "Key Type",
+    "translation": "キー型"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_last_reap_max",
+    "source": "Last Reap Duration Max",
+    "translation": "前回のリープ最大時間"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_license_mode",
+    "source": "License Mode",
+    "translation": "ライセンスモード"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_list_archived_snapshots",
+    "source": "List archived snapshots",
+    "translation": "アーカイブ済みスナップショットの一覧"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_list_snapshots",
+    "source": "List snapshots",
+    "translation": "スナップショットの一覧"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_listener_filter_count",
+    "source": "Filter Listeners",
+    "translation": "フィルターリスナー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_listener_key_count",
+    "source": "Key Listeners",
+    "translation": "キーリスナー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_live",
+    "source": "Live",
+    "translation": "ライブ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_load_average",
+    "source": "Load Average",
+    "translation": "ロードアベレージ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_load_average_desc",
+    "source": "Monitors average and maximum load average across all machines.",
+    "translation": "すべてのマシンの平均および最大ロードアベレージを監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_locks_granted",
+    "source": "Locks Granted",
+    "translation": "許可されたロック"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_locks_pending",
+    "source": "Locks Pending",
+    "translation": "保留中のロック"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_log_query_times",
+    "source": "Log Query Times:",
+    "translation": "ログクエリ時間:"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_machine_name",
+    "source": "Machine Name",
+    "translation": "マシン名"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_machines",
+    "source": "Machines",
+    "translation": "マシン"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max",
+    "source": "Max value",
+    "translation": "最大値"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_Load_node",
+    "source": "Node ID with the maximum node storage size:",
+    "translation": "最大ノードストレージサイズを持つノード ID:"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_bandwidth",
+    "source": "Maximum Bandwidth (Mbps)",
+    "translation": "最大帯域幅 (Mbps)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_committed_bytes",
+    "source": "Max Committed",
+    "translation": "最大コミット済み"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_file_size",
+    "source": "Max File Size",
+    "translation": "最大ファイルサイズ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_indexing_total_millis",
+    "source": "Maximum indexing total millis across all members",
+    "translation": "全メンバーのインデックス作成合計ミリ秒の最大値"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_journal_files",
+    "source": "Max Journal Files",
+    "translation": "最大ジャーナルファイル数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_latency_across_services",
+    "source": "Max Latency Across Services (ms)",
+    "translation": "サービス間の最大レイテンシ (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_latency_desc",
+    "source": "Monitors the maximum latency across all services running active persistence.",
+    "translation": "アクティブパーシステンスを実行しているすべてのサービス間の最大レイテンシを監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_memory",
+    "source": "Max Heap (MB)",
+    "translation": "最大ヒープ (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_partition_size",
+    "source": "Max partition storage size in kilobytes:",
+    "translation": "最大パーティションストレージサイズ (キロバイト):"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_persistence",
+    "source": "Maximum Additional Latency (ms)",
+    "translation": "最大追加レイテンシ (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_query_desc",
+    "source": "Max Query Description",
+    "translation": "最大クエリの説明"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_query_millis",
+    "source": "Max Query (ms)",
+    "translation": "最大クエリ (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_reap_duration",
+    "source": "Maximum Reap Duration (ms)",
+    "translation": "最大リープ時間 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_storage_size",
+    "source": "Max node storage size in kilobytes:",
+    "translation": "最大ノードストレージサイズ (キロバイト):"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_mean",
+    "source": "Mean value",
+    "translation": "平均値"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_mean_rate",
+    "source": "Mean Rate",
+    "translation": "平均レート"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_member",
+    "source": "Member",
+    "translation": "メンバー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_member_departure_count",
+    "source": "Member Departure Count",
+    "translation": "メンバー離脱数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_members",
+    "source": "Members",
+    "translation": "メンバー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_members_desc",
+    "source": "Monitors the number of total cluster members as well as the number of storage-enabled members.",
+    "translation": "クラスタメンバーの総数とストレージ有効メンバー数を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_memory_bytes",
+    "source": "Memory Size (bytes)",
+    "translation": "メモリサイズ (バイト)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_memory_heat_map",
+    "source": "Show Memory Heat Map",
+    "translation": "メモリヒートマップの表示"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_memory_mb",
+    "source": "Memory Size (MB)",
+    "translation": "メモリサイズ (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_message",
+    "source": "Message",
+    "translation": "メッセージ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_message_duration_max",
+    "source": "Max Msg Duration (ms)",
+    "translation": "最大メッセージ時間 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_message_duration_mean",
+    "source": "Mean Msg Duration (ms)",
+    "translation": "平均メッセージ時間 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_messages_received",
+    "source": "Messages Received",
+    "translation": "受信メッセージ数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_millis",
+    "source": "millis.",
+    "translation": "ミリ秒。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_min",
+    "source": "Min value",
+    "translation": "最小値"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_miss_percentage",
+    "source": "Cache Miss %",
+    "translation": "キャッシュミス %"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_monitors",
+    "source": "Monitors",
+    "translation": "モニター"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_mt_warning",
+    "source": "You have connected to a multi-tenant environment as a WebLogic Administrator.\nAs a result you can see all Domain Partitions. When carrying out any operations, please\nensure that you choose the correct partition for your operation.",
+    "translation": "WebLogic管理者としてマルチテナント環境に接続しています。\nそのため、すべてのドメインパーティションが表示されます。操作を実行する際は、\n操作に適したパーティションを選択してください。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_multi",
+    "source": "Please enter the number of thread dumps and seconds between each",
+    "translation": "スレッドダンプの回数と各ダンプ間の秒数を入力してください"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_must_select_row",
+    "source": "You must select a row",
+    "translation": "行を選択してください"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_name",
+    "source": "Name",
+    "translation": "名前"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_no_caches",
+    "source": "No caches are defined or all caches have zero size. Unable to create Heat Map.",
+    "translation": "キャッシュが定義されていないか、すべてのキャッシュのサイズがゼロです。ヒートマップを作成できません。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_no_clusters",
+    "source": "No clusters found on host {0}, port {1}.",
+    "translation": "ホスト {0}、ポート {1} にクラスタが見つかりません。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_no_data",
+    "source": "You have selected a new row, please wait for the data to be refreshed and try viewing the heat map again.",
+    "translation": "新しい行を選択しました。データが更新されるまで待ってから、ヒートマップをもう一度表示してください。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_no_snapshots",
+    "source": "No {0}snapshots exist",
+    "translation": "{0}スナップショットが存在しません"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_node_id",
+    "source": "Node Id",
+    "translation": "ノード ID"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_node_not_available",
+    "source": "Node no longer available.",
+    "translation": "ノードは利用できなくなりました。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_non_opt_avge",
+    "source": "Non Opt Query Avg (ms)",
+    "translation": "非最適化クエリ平均 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_none_selected",
+    "source": "None selected",
+    "translation": "選択されていません"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_notify_populated",
+    "source": "Notify populated",
+    "translation": "通知済み"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_numberOfOperationsProcessed",
+    "source": "Number Of Operations Processed",
+    "translation": "処理済み操作数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_number_thread_dumps",
+    "source": "Thread Dumps",
+    "translation": "スレッドダンプ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_operation",
+    "source": "Operation",
+    "translation": "操作"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_operation_completed",
+    "source": "Operation against subscriber completed",
+    "translation": "サブスクライバに対する操作が完了しました"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_operation_not_available",
+    "source": "Operation is not available in this version.",
+    "translation": "このバージョンでは操作を利用できません。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_operation_ok",
+    "source": "{0} operation succeeded for snapshot {1} for\nservice {2}.",
+    "translation": "スナップショット {1}、サービス {2} に対する\n{0} 操作が成功しました。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_operation_result_done",
+    "source": "Executed action {0} on participant {1}",
+    "translation": "参加者 {1} でアクション {0} を実行しました"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_operation_result_menu",
+    "source": "Are you sure you want to execute action {0} on participant {1}?",
+    "translation": "参加者 {1} でアクション {0} を実行してもよろしいですか?"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_operation_submitted",
+    "source": "{0} operation submitted for snapshot {1} and service {2}.\nPlease check 'Current status' and wait for the outcome of the operation \nin the 'Notifications' tab or JMX notification.",
+    "translation": "スナップショット {1}、サービス {2} の {0} 操作を送信しました。\n「現在のステータス」を確認し、「通知」タブまたは JMX 通知で\n操作の結果を待ってください。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_opt_avge",
+    "source": "Optimized Query Avg (ms)",
+    "translation": "最適化クエリ平均 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_other",
+    "source": "Other / Experimental",
+    "translation": "その他 / 実験的"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_outgoing_msg_backlog",
+    "source": "Outgoing Msg Backlog",
+    "translation": "送信メッセージバックログ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_outgoing_msg_result_menu",
+    "source": "Are you sure you want to retrieve Pending Outgoing Messages for {0}?",
+    "translation": "{0} の保留中の送信メッセージを取得してもよろしいですか?"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_overflow_cache_name",
+    "source": "Overflow Cache",
+    "translation": "オーバーフローキャッシュ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_overview",
+    "source": "Overview",
+    "translation": "概要"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_packet_publisher_desc",
+    "source": "Monitors average and minimum packet publisher rates across all members.",
+    "translation": "全メンバーのパケットパブリッシャレートの平均と最小値をモニターします。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_packet_receiver_desc",
+    "source": "Monitors average and minimum packet receiver rates across all members.",
+    "translation": "全メンバーのパケットレシーバレートの平均と最小値をモニターします。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_page_capacity",
+    "source": "Page Capacity",
+    "translation": "ページ容量"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_participant",
+    "source": "Participant Name",
+    "translation": "参加者名"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_partition_stats",
+    "source": "Show Partition Statistics",
+    "translation": "パーティション統計を表示"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_partitions",
+    "source": "Partitions",
+    "translation": "パーティション"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_partitions_stats_title",
+    "source": "Partition Statistics for {0}:",
+    "translation": "{0} のパーティション統計:"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_pause_menu",
+    "source": "Pause",
+    "translation": "一時停止"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_pause_refresh",
+    "source": "Pause Refresh",
+    "translation": "更新の一時停止"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_paused",
+    "source": "Paused",
+    "translation": "一時停止中"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_pending",
+    "source": "Pending Requests",
+    "translation": "保留中のリクエスト"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_percent_free_mem",
+    "source": "Percentage Free Memory",
+    "translation": "空きメモリの割合"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_persistence",
+    "source": "Persistence",
+    "translation": "永続性"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_persistence_description",
+    "source": "Provides persistence based metrics.",
+    "translation": "永続性ベースのメトリックを提供します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_persistence_mode",
+    "source": "Mode",
+    "translation": "モード"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_persistence_probe",
+    "source": "Coherence Persistence",
+    "translation": "Coherence 永続性"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_platform",
+    "source": "Platform",
+    "translation": "プラットフォーム"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_polled",
+    "source": "Polled",
+    "translation": "ポーリング済み"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_port",
+    "source": "Port",
+    "translation": "ポート"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_proxy_connections",
+    "source": "Show connections...",
+    "translation": "接続を表示..."
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_proxy_connections_title",
+    "source": "Proxy Connections for member {0}",
+    "translation": "メンバー {0} のプロキシ接続"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_proxy_desc",
+    "source": "Monitors the total number of proxy server connections across all proxy servers.",
+    "translation": "すべてのプロキシサーバーにわたるプロキシサーバー接続の合計数をモニターします。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_proxy_outgoing_desc",
+    "source": "Monitors the total outgoing message backlog across all proxy servers.",
+    "translation": "すべてのプロキシサーバーにわたる送信メッセージバックログの合計をモニターします。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_proxy_probe",
+    "source": "Coherence Proxy Servers",
+    "translation": "Coherence プロキシサーバー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_proxy_probe_description",
+    "source": "Provides proxy server based metrics.",
+    "translation": "プロキシサーバーベースのメトリックを提供します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_proxy_servers",
+    "source": "Proxy Servers",
+    "translation": "プロキシサーバー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_published",
+    "source": "Published",
+    "translation": "公開済み"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_publisher",
+    "source": "Publisher",
+    "translation": "パブリッシャ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_publisher_rate",
+    "source": "Publisher Success Rate",
+    "translation": "パブリッシャ成功率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_purge_snapshot",
+    "source": "Remove archived snapshot",
+    "translation": "アーカイブ済みスナップショットの削除"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_queue_size",
+    "source": "Queue Size",
+    "translation": "キューのサイズ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ram",
+    "source": "RAM",
+    "translation": "RAM"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ram_journal_detail",
+    "source": "RAM Journal Detail",
+    "translation": "RAM ジャーナルの詳細"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ram_journal_files",
+    "source": "RAM Journal File Usage (Committed)",
+    "translation": "RAM ジャーナルファイル使用量 (コミット済み)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ramjournal_files_desc",
+    "source": "Monitors the used and committed ram journal files.",
+    "translation": "使用済みおよびコミット済みの RAM ジャーナルファイルを監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ramjournal_memory_desc",
+    "source": "Monitors the committed and used ram journal memory.",
+    "translation": "コミット済みおよび使用済みの RAM ジャーナルメモリーを監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_read_only",
+    "source": "Read Only?",
+    "translation": "読み取り専用?"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_read_through",
+    "source": "Read Through",
+    "translation": "リードスルー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_reads",
+    "source": "Reads",
+    "translation": "読み取り"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ready",
+    "source": "Ready",
+    "translation": "準備完了"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_received",
+    "source": "Received",
+    "translation": "受信済み"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_receiver",
+    "source": "Receiver",
+    "translation": "レシーバ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_receiver_rate",
+    "source": "Receiver Success Rate",
+    "translation": "レシーバ成功率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_reconnect",
+    "source": "Items marked with (*) take effect when you reconnect to a Coherence cluster.",
+    "translation": "(*) が付いた項目は、Coherence クラスタに再接続したときに有効になります。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_reconnect_Interval",
+    "source": "Reconnect Interval",
+    "translation": "再接続間隔"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_reconnect_retry",
+    "source": "Reconnect Retry",
+    "translation": "再接続の再試行"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_reconnect_timeout",
+    "source": "Reconnect Timeout",
+    "translation": "再接続のタイムアウト"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_reconnect_wait",
+    "source": "Reconnect Wait",
+    "translation": "再接続の待機"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_recover_note",
+    "source": "Note: Please check the statusHA for service {0}\nto identify When this is no longer ENDANGERED after recovery.",
+    "translation": "注: サービス {0} の statusHA を確認して、\nリカバリ後にこれが ENDANGERED でなくなるタイミングを特定してください。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_recover_snapshot",
+    "source": "Recover snapshot",
+    "translation": "スナップショットのリカバリ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_recovery_forced",
+    "source": "Recovery has been forced",
+    "translation": "リカバリが強制されました"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_refresh_date",
+    "source": "Refresh Date",
+    "translation": "更新日"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_refresh_status",
+    "source": "Refresh Status",
+    "translation": "更新ステータス"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_refresh_time",
+    "source": "Data Refresh Time:",
+    "translation": "データ更新時間:"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_refreshing",
+    "source": "Enabled",
+    "translation": "有効"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_remote_address",
+    "source": "Remote Address",
+    "translation": "リモートアドレス"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_removals",
+    "source": "Total Removals",
+    "translation": "削除の合計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_remove_snapshot",
+    "source": "Remove snapshot",
+    "translation": "スナップショットの削除"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_replicate_all_menu",
+    "source": "Replicate All",
+    "translation": "すべてレプリケート"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_replication_percentile_millis",
+    "source": "Replication Percentile Millis",
+    "translation": "レプリケーション・パーセンタイル (ミリ秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_report_node_environment",
+    "source": "Report Environment",
+    "translation": "環境をレポート"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_report_node_state",
+    "source": "Generate Thread Dump",
+    "translation": "スレッドダンプの生成"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_report_node_state_multi",
+    "source": "Generate Multiple Thread Dumps",
+    "translation": "複数のスレッドダンプの生成"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_report_sched_dist",
+    "source": "Report Scheduled Distributions",
+    "translation": "スケジュール済みディストリビューションをレポート"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_request_average",
+    "source": "Request Avge (ms)",
+    "translation": "リクエスト平均 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_request_average_duration",
+    "source": "Request Average Duration (ms)",
+    "translation": "リクエスト平均所要時間 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_request_duration_mean",
+    "source": "Mean Response Duration (ms)",
+    "translation": "平均応答所要時間 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_request_history",
+    "source": "Requests",
+    "translation": "リクエスト"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_response_history",
+    "source": "Response Codes",
+    "translation": "レスポンスコード"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_responses_sent",
+    "source": "Responses Sent",
+    "translation": "送信済みレスポンス"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_rest",
+    "source": "REST",
+    "translation": "REST"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_rest_request_timeout",
+    "source": "REST Request Timeout:",
+    "translation": "REST リクエストタイムアウト:"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_result",
+    "source": "Result",
+    "translation": "結果"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_result_is",
+    "source": "Result: {0}",
+    "translation": "結果: {0}"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_resume_refresh",
+    "source": "Resume Refresh",
+    "translation": "更新の再開"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_retain_consumed",
+    "source": "Retain Consumed",
+    "translation": "消費済みを保持"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_retrieve_heads",
+    "source": "Retrieve heads",
+    "translation": "ヘッドを取得"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_retrieve_incoming_menu",
+    "source": "Retrieve Pending Incoming Messages",
+    "translation": "保留中の受信メッセージを取得"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_retrieve_outgoing_menu",
+    "source": "Retrieve Pending Outgoing Messages",
+    "translation": "保留中の送信メッセージを取得"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_retrieve_remaining",
+    "source": "Retrieve remaining",
+    "translation": "残りを取得"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_retrieve_snapshot",
+    "source": "Retrieve archived snapshot",
+    "translation": "アーカイブ済みスナップショットの取得"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_role",
+    "source": "Role",
+    "translation": "ロール"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_safe",
+    "source": "Safe",
+    "translation": "安全"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_save_data_as",
+    "source": "Save data as...",
+    "translation": "データを名前を付けて保存..."
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_seconds",
+    "source": "sec.",
+    "translation": "秒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_select_cluster",
+    "source": "Select cluster to manage",
+    "translation": "管理するクラスタを選択"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_index",
+    "source": "Selected Cache - Index",
+    "translation": "選択したキャッシュ - インデックス"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_listeners",
+    "source": "Selected Cache - Listeners",
+    "translation": "選択したキャッシュ - リスナー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_listeners_desc",
+    "source": "Monitors the total key and filter listeners for the currently selected cache for all members.",
+    "translation": "全メンバーの現在選択中のキャッシュについて、キーリスナーとフィルタリスナーの合計を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_memory",
+    "source": "Selected Cache - Memory",
+    "translation": "選択したキャッシュ - メモリー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_memory_desc",
+    "source": "Monitors the total cache memory and index memory for the currently selected cache for all members.",
+    "translation": "全メンバーの現在選択中のキャッシュについて、キャッシュメモリーとインデックスメモリーの合計を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_probe",
+    "source": "Coherence Caches - Selected",
+    "translation": "Coherence キャッシュ - 選択"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_probe_description",
+    "source": "Provides caches based metrics for the currently selected cache.",
+    "translation": "現在選択中のキャッシュのキャッシュベースのメトリクスを提供します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_query",
+    "source": "Selected Cache - Queries",
+    "translation": "選択したキャッシュ - クエリー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_query_desc",
+    "source": "Monitors the max query duration, optimized and non-optimized queries for the currently selected cache for all members.",
+    "translation": "全メンバーの現在選択中のキャッシュについて、最大クエリー時間、最適化クエリー数、非最適化クエリー数を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_size",
+    "source": "Selected Cache - Count",
+    "translation": "選択したキャッシュ - 件数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_size_desc",
+    "source": "Monitors the number of entries for the currently selected cache.",
+    "translation": "現在選択中のキャッシュのエントリ数を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_config_cache",
+    "source": "Selected Configuration/Cache",
+    "translation": "選択した構成/キャッシュ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service",
+    "source": "Selected Service",
+    "translation": "選択したサービス"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_cache",
+    "source": "Selected Service/ Cache",
+    "translation": "選択したサービス/キャッシュ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_desc",
+    "source": "Monitors the total number and total idle threads for the currently selected service.",
+    "translation": "現在選択中のサービスの合計スレッド数とアイドルスレッド数の合計を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_partitions",
+    "source": "Selected Service - Partitions",
+    "translation": "選択したサービス - パーティション"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_partitions_desc",
+    "source": "Monitors the partition information for the currently selected service.",
+    "translation": "現在選択中のサービスのパーティション情報を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_probe",
+    "source": "Coherence Services - Selected",
+    "translation": "Coherence サービス - 選択"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_probe_description",
+    "source": "Provides service based metrics for the currently selected service.",
+    "translation": "現在選択中のサービスのサービスベースのメトリクスを提供します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_request_avg",
+    "source": "Selected Service - Request Average",
+    "translation": "選択したサービス - リクエスト平均"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_request_avg_desc",
+    "source": "Monitors the current and maximum request average duration for the currently selected service.",
+    "translation": "現在選択中のサービスの現在および最大のリクエスト平均時間を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_task_avg",
+    "source": "Selected Service - Task Average",
+    "translation": "選択したサービス - タスク平均"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_task_avg_desc",
+    "source": "Monitors the current and maximum task average duration for the currently selected service.",
+    "translation": "現在選択中のサービスの現在および最大のタスク平均時間を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_task_backlog",
+    "source": "Selected Service - Task Backlog",
+    "translation": "選択したサービス - タスクバックログ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_task_backlog_desc",
+    "source": "Monitors the total task backlog for the currently selected service.",
+    "translation": "現在選択中のサービスのタスクバックログの合計を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_thread_count",
+    "source": "Selected Service - Thread Count",
+    "translation": "選択サービス - スレッド数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_topic",
+    "source": "Selected Service/ Topic",
+    "translation": "選択サービス/トピック"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_utilization",
+    "source": "Selected Service - Thread Utilization",
+    "translation": "選択サービス - スレッド使用率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_utilization_desc",
+    "source": "Monitors the total thread utilization for the currently selected service",
+    "translation": "現在選択されているサービスの合計スレッド使用率を監視します"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_send_q",
+    "source": "Send Q Size",
+    "translation": "送信キューサイズ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_send_time_out",
+    "source": "Send Timeout Millis (ms)",
+    "translation": "送信タイムアウト (ミリ秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_sequence",
+    "source": "Sequence",
+    "translation": "シーケンス"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_service_cache_name",
+    "source": "Service / Cache Name",
+    "translation": "サービス/キャッシュ名"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_service_endangered_desc",
+    "source": "Monitors the total number of endangered partitions across all partitioned services.",
+    "translation": "すべてのパーティション化サービスの危機的パーティションの合計数を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_service_name",
+    "source": "Service Name",
+    "translation": "サービス名"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_service_partitions",
+    "source": "Partitions",
+    "translation": "パーティション"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_service_pending_desc",
+    "source": "Monitors the total number of pending requests across all partitioned services.",
+    "translation": "すべてのパーティション化サービスの保留中リクエストの合計数を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_service_probe",
+    "source": "Coherence Services - Overall",
+    "translation": "Coherence サービス - 全体"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_service_probe_description",
+    "source": "Provides service based metrics.",
+    "translation": "サービスベースのメトリックを提供します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_service_unbalanced_desc",
+    "source": "Monitors the total number of unbalanced partitions across all partitioned services.",
+    "translation": "すべてのパーティション化サービスのアンバランスパーティションの合計数を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_service_vulnerable_desc",
+    "source": "Monitors the total number of vulnerable partitions across all partitioned services.",
+    "translation": "すべてのパーティション化サービスの脆弱なパーティションの合計数を監視します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_services",
+    "source": "Services",
+    "translation": "サービス"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_session_cache_name",
+    "source": "Session Cache",
+    "translation": "セッションキャッシュ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_session_timeout",
+    "source": "Session Timeout",
+    "translation": "セッションタイムアウト"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_session_updates",
+    "source": "Session Updates",
+    "translation": "セッション更新"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_show_channels",
+    "source": "Show channel details",
+    "translation": "チャネルの詳細を表示"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_show_description",
+    "source": "Show Description",
+    "translation": "説明を表示"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_show_details",
+    "source": "Show details",
+    "translation": "詳細を表示"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_show_help",
+    "source": "Show help...",
+    "translation": "ヘルプを表示..."
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_show_jcache_details",
+    "source": "Show CacheStatistics details",
+    "translation": "CacheStatistics の詳細を表示"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_show_service_description",
+    "source": "Show Description",
+    "translation": "説明を表示"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_show_service_ownership",
+    "source": "Show Partition Ownership",
+    "translation": "パーティション所有権を表示"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_size",
+    "source": "Count",
+    "translation": "件数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_size_heat_map",
+    "source": "Show Size Heat Map",
+    "translation": "サイズヒートマップを表示"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_snapshot_count",
+    "source": "Snapshot Count",
+    "translation": "スナップショット数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_snapshots",
+    "source": "Snapshots for service {0}:\n",
+    "translation": "サービス {0} のスナップショット:\n"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ssl_validation_disabled",
+    "source": "WARNING: SSL Certification validation has been explicitly disabled in Coherence options.",
+    "translation": "警告: SSL 証明書の検証が Coherence オプションで明示的に無効化されています。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_startTime",
+    "source": "StartTime",
+    "translation": "開始時刻"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_start_menu",
+    "source": "Start",
+    "translation": "開始"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_start_menu_with_no_backlog",
+    "source": "Start with No backlog",
+    "translation": "バックログなしで開始"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_start_menu_with_sync",
+    "source": "Start with sync",
+    "translation": "同期して開始"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_start_time",
+    "source": "Start Time",
+    "translation": "開始時刻"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_started",
+    "source": "Started",
+    "translation": "開始済み"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_state",
+    "source": "State",
+    "translation": "状態"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_state_for_node",
+    "source": "Thread Dump(s) for Node",
+    "translation": "ノードのスレッドダンプ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_statistics_enabled",
+    "source": "Statistics Enabled",
+    "translation": "統計有効"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_status",
+    "source": "Status",
+    "translation": "ステータス"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_status_ha",
+    "source": "StatusHA",
+    "translation": "StatusHA"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_stop_menu",
+    "source": "Stop",
+    "translation": "停止"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_storage_enabled",
+    "source": "Storage Enabled",
+    "translation": "ストレージ有効"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_storage_members_heap_desc",
+    "source": "Monitors allocated and used Heap size for storage members.",
+    "translation": "ストレージメンバーのヒープサイズの割り当てと使用状況をモニターします。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_store_by_value",
+    "source": "Store By Value",
+    "translation": "値渡しで格納"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_subscriber_group",
+    "source": "Subscriber Group",
+    "translation": "サブスクライバグループ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_subscriber_id",
+    "source": "Subscriber Id",
+    "translation": "サブスクライバ ID"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_subscribers",
+    "source": "Subscribers",
+    "translation": "サブスクライバ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_successful_requests",
+    "source": "Successful Requests",
+    "translation": "成功したリクエスト"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_task_active",
+    "source": "Task Active (ms)",
+    "translation": "タスクアクティブ (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_task_average",
+    "source": "Task Avge (ms)",
+    "translation": "タスク平均 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_task_average_duration",
+    "source": "Task Average Duration (ms)",
+    "translation": "タスク平均所要時間 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_task_backlog",
+    "source": "Task Backlog",
+    "translation": "タスクバックログ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_tasks_completed",
+    "source": "Tasks Completed",
+    "translation": "完了タスク数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_tasks_in_progress",
+    "source": "Tasks In Progress",
+    "translation": "進行中のタスク"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_tasks_rejected",
+    "source": "Tasks Rejected",
+    "translation": "拒否されたタスク"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_thread_dump_completed",
+    "source": "Completed.",
+    "translation": "完了しました。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_thread_dump_confirmation",
+    "source": "Please follow the progress in the status bar at the bottom left of VisualVM.",
+    "translation": "VisualVM の左下にあるステータスバーで進行状況を確認してください。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_thread_dump_progress",
+    "source": "Generated thread dump {0} of {1} ({2}% complete)",
+    "translation": "スレッドダンプ {0}/{1} を生成しました ({2}% 完了)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_thread_util",
+    "source": "Thread Util %",
+    "translation": "スレッド使用率 %"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_thread_utilization",
+    "source": "Thread Utilization",
+    "translation": "スレッド使用率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_threads",
+    "source": "Threads",
+    "translation": "スレッド"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_time_between",
+    "source": "Time Between Each (seconds)",
+    "translation": "実行間隔 (秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_title_memory_heat_map",
+    "source": "Primary Memory Heat Map for All Caches",
+    "translation": "すべてのキャッシュのプライマリメモリヒートマップ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_title_size_heat_map",
+    "source": "Cache Size Heat Map for All Caches",
+    "translation": "すべてのキャッシュのキャッシュサイズヒートマップ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_topic_name",
+    "source": "Service / Topic Name",
+    "translation": "サービス / トピック名"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_topics",
+    "source": "Topics",
+    "translation": "トピック"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_active_space",
+    "source": "Total Active Persistence Space Used (MB)",
+    "translation": "アクティブな永続化領域の総使用量 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_applications",
+    "source": "Total Applications",
+    "translation": "アプリケーション合計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_backup_space",
+    "source": "Total Backyup Persistence Space Used (MB)",
+    "translation": "バックアップ永続化領域の総使用量 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_bytes_rcv",
+    "source": "Total Bytes Rcv",
+    "translation": "受信バイト合計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_bytes_received",
+    "source": "Total Bytes Received",
+    "translation": "受信バイト合計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_bytes_received_sec",
+    "source": "Current Bytes Received /sec",
+    "translation": "現在の受信バイト/秒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_bytes_sent",
+    "source": "Total Bytes Sent",
+    "translation": "送信バイト合計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_bytes_sent_sec",
+    "source": "Current Bytes Sent /sec",
+    "translation": "現在の送信バイト/秒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_cache",
+    "source": "Total Primary Cache Data Memory",
+    "translation": "プライマリキャッシュデータメモリ合計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_caches",
+    "source": "Total Caches",
+    "translation": "キャッシュ合計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_cluster_memory",
+    "source": "Total Storage Heap (MB)",
+    "translation": "ストレージヒープ合計 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_cluster_memory_avail",
+    "source": "Total Storage Heap Avail (MB)",
+    "translation": "ストレージヒープ空き合計 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_cluster_memory_used",
+    "source": "Total Storage Heap Used (MB)",
+    "translation": "ストレージヒープ使用合計 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_committed_bytes",
+    "source": "Total Committed",
+    "translation": "コミット済み合計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_completed_tasks",
+    "source": "Total Completed Tasks",
+    "translation": "完了タスク合計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_connections",
+    "source": "Total Connections",
+    "translation": "合計接続数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_cores",
+    "source": "Total Cluster Cores",
+    "translation": "合計クラスタコア数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_data",
+    "source": "Total Primary Data Memory (MB)",
+    "translation": "合計プライマリデータメモリー (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_data_size",
+    "source": "Total Data Size",
+    "translation": "合計データサイズ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_entries_received",
+    "source": "Total Entries Received",
+    "translation": "合計受信エントリ数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_entries_sent",
+    "source": "Total Entries Sent",
+    "translation": "合計送信エントリ数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_error_count",
+    "source": "Total Errors",
+    "translation": "合計エラー数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_executors",
+    "source": "Total Executors",
+    "translation": "合計エグゼキュータ数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_gets",
+    "source": "Total Gets",
+    "translation": "合計Get数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_grpc_msg_rec",
+    "source": "Total Messages Received",
+    "translation": "合計受信メッセージ数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_grpc_resp_sent",
+    "source": "Total Responses Sent",
+    "translation": "合計送信レスポンス数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_grpc_servers",
+    "source": "Total gRPC Proxy Servers",
+    "translation": "合計gRPCプロキシサーバー数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_health_checks",
+    "source": "Total Health Checks - All Members",
+    "translation": "合計ヘルスチェック数 - 全メンバー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_idle",
+    "source": "Total Idle",
+    "translation": "合計アイドル数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_machines",
+    "source": "Total Machines",
+    "translation": "合計マシン数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_members",
+    "source": "Total Members",
+    "translation": "合計メンバー数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_msg_rcv",
+    "source": "Total Msgs Rcv",
+    "translation": "合計受信メッセージ数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_msg_received",
+    "source": "Total Msgs Received",
+    "translation": "合計受信メッセージ数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_msg_sent",
+    "source": "Total Msgs Sent",
+    "translation": "合計送信メッセージ数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_msg_unacked",
+    "source": "Total Msgs Unacked",
+    "translation": "合計未確認メッセージ数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_msgs_received_sec",
+    "source": "Current Msgs Received /sec",
+    "translation": "現在の受信メッセージ数/秒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_msgs_sent_sec",
+    "source": "Current Msgs Sent /sec",
+    "translation": "現在の送信メッセージ数/秒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_physical_mem",
+    "source": "Total Physical Memory (bytes)",
+    "translation": "合計物理メモリー (バイト)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_proxy_servers",
+    "source": "Total Proxy Servers",
+    "translation": "合計プロキシサーバー数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_published_count",
+    "source": "Total Published Messages (All Topics)",
+    "translation": "合計発行メッセージ数 (全トピック)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_puts",
+    "source": "Total Puts",
+    "translation": "合計Put数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_reaped_sessions",
+    "source": "Total Reaped Sessions",
+    "translation": "合計回収セッション数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_records_received",
+    "source": "Total Records Received",
+    "translation": "合計受信レコード数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_records_sent",
+    "source": "Total Records Sent",
+    "translation": "合計送信レコード数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_request_count",
+    "source": "Total Requests",
+    "translation": "合計リクエスト数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_running_tasks",
+    "source": "Total Running Tasks",
+    "translation": "合計実行中タスク数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_storage_members",
+    "source": "Total Storage Members",
+    "translation": "合計ストレージメンバー数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_threads",
+    "source": "Total Threads",
+    "translation": "合計スレッド数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_topics",
+    "source": "Total Topics",
+    "translation": "合計トピック数"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_utilization",
+    "source": "Total Utilization",
+    "translation": "合計使用率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_trailFileName",
+    "source": "Trail File Name",
+    "translation": "トレイルファイル名"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_trailFilePos",
+    "source": "Trail File Position",
+    "translation": "トレイルファイル位置"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_transformed",
+    "source": "Transformed?",
+    "translation": "変換済み?"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_transformer",
+    "source": "Transformer",
+    "translation": "トランスフォーマー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_truncate",
+    "source": "Truncate Cache",
+    "translation": "キャッシュの切り詰め"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_type",
+    "source": "Type",
+    "translation": "タイプ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_unable_to_open",
+    "source": "Unable to open desktop browser.",
+    "translation": "デスクトップブラウザを開けません。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_unable_to_save",
+    "source": "Unable to save data to file {0}. Error: {1}",
+    "translation": "データをファイル {0} に保存できません。エラー: {1}"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_unbalanced",
+    "source": "Unbalanced",
+    "translation": "アンバランス"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_unicast_address",
+    "source": "Unicast Address",
+    "translation": "ユニキャストアドレス"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_unit_calculator",
+    "source": "Unit Calculator",
+    "translation": "単位計算機"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_used_memory",
+    "source": "Used Heap (MB)",
+    "translation": "使用ヒープ (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_value",
+    "source": "Value",
+    "translation": "値"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_value_type",
+    "source": "Value Type",
+    "translation": "値の型"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_verbose",
+    "source": "Do you want to include verbose partition level output?",
+    "translation": "詳細なパーティションレベルの出力を含めますか?"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_version",
+    "source": "Version",
+    "translation": "バージョン"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_view_cache",
+    "source": "View Cache",
+    "translation": "キャッシュの表示"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_vulnerable",
+    "source": "Vulnerable",
+    "translation": "脆弱"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_wait",
+    "source": "Duration: {0} seconds",
+    "translation": "期間: {0} 秒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_warning",
+    "source": "Warning",
+    "translation": "警告"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_write_through",
+    "source": "Write Through",
+    "translation": "ライトスルー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_writes",
+    "source": "Writes",
+    "translation": "書き込み"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "ツール"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This plug-in provides a GUI to allow developers to view information about a running Coherence Cluster. <br> Once installed, when you connect to a local or remote process running a Coherence MBean server you will see a \"Coherence Tab\" which allows you to view Coherence related information for that cluster. <br><br> Version 1.7.0+ includes support for the VisualVM Tracer framework and includes various Coherence probes, which gather metrics from Coherence and display the data in a timeline. <br> See the documentation on <a href=\"https://github.com/oracle/coherence-visualvm\">GitHub</a> for more information.<br><br> The following tabs are displayed: <ul> <li>Cluster Overview - Displays high-level information about the Coherence cluster including cluster name, version, member count and 'Cluster StatusHA'. Summary graphs show total cluster memory available and used, packet publisher and receiver success rates and load averages for machines running Coherence.</li> <li>Machines - Displays a list of the physical machines that make up the Coherence cluster as well as information about the load averages and available memory on these machines.</li> <li>Members  - Displays the full list of Coherence members/nodes including individual publisher/ receiver success rates, memory and send queue sizes.</li> <li>Services - Displays information about the running services including partition counts and statusHA values. If you select a service, on the next data refresh you will see detailed thread information for each node of the service as well as graphs of that information. </li> <li>Caches   - Displays information about any caches including size, and memory usage information. To get the correct information to be displayed for memory usage, you must be using the binary unit-calculator. If you select a cache, on the next data refresh you will see detailed information about each node hosting that service and cache as well as view caches if any exist.</li> <li>Topics   - Displays information about any active Topics including size, message rates and unconsumed messages.</li> <li>Proxy Servers  - If your cluster is running proxy servers, this tab displays information about the proxy servers and the number of connections across each proxy server and total connections. </li> <li>HTTP Servers  - If your cluster is running proxy servers with HTTP acceptors, this tab displays information about the HTTP servers, the number of connections across each server, total connections and graphs of response codes, errors and requests over time for a selected service. </li> <li>Executors - If your cluster is configured to run the Executor Service, this tab displays information about the number of tasks completed, in-progress and rejected. </li> <li>gRPC Proxies - If your cluster is configured to run gRPC Proxies, this tab displays information regarding the gRPC requests and responses. Note: This currently only works when connected via JMX. </li> <li>Health - If your cluster supports the Health Check API, this tab displays information regarding the status of all health endpoints. </li> <li>Coherence*Web - If your cluster is configured for Coherence*Web, this tab displays information about the number applications deployed, the number of HTTP sessions being stored as well as other information regarding session reaping. (**)</li> <li>Federation - If your cluster is configured with Federated Caching, this tab displays information about each federated service. If you select a service, on the next data refresh you will see detailed outbound/inbound federation traffic information for each node of the service as well as graphs of that information. (**)</li> <li>Persistence - If your cluster is configured with Persistence, this tab displays information about each service configured with Persistence.  Graphs showing active space used and any additional latencies incurred are also showed. </li> <li>Elastic Data - If your cluster is configured with Elastic Data, this tab displays graphs and information about RAM Journal and Flash Journal usage.  You can click on each of the usage bars to show detailed node information. (**)</li><li>JCache - If your cluster is being used to store JCache caches, this tab displays JCache \"Management\" and \"Statistics\" MBean information regarding the configured caches.</li><li>HotCache - If your cluster contains HotCache node(s), then this tab lists the running HotCache instances. If you select an instance, on the next data refresh the console will display statistics and graphs for the operations performed. You may click on tabs and cache-ops to see further fine-grained information. (**)</li></ul> <br> Please see https://docs.oracle.com/en/middleware/standalone/coherence/14.1.1.2206/manage/using-jmx-manage-oracle-coherence.html for more information on enabling JMX on your Coherence cluster. <br><br>Note: This is a developer tool for viewing information about a single cluster at a time. For more time based enterprise monitoring you can enable Coherence metrics and use Grafana Dashboards or use a tool such as Oracle's Enterprise Manager for enterprise level monitoring, management and alerting. <br><br>Note: Items marked with ** will only show when connected to a commercial edition of Coherence where the feature is utilized.",
+    "translation": "このプラグインは、実行中の Coherence クラスタに関する情報を表示する GUI を開発者に提供します。<br>インストール後、Coherence MBean サーバーを実行しているローカルまたはリモートのプロセスに接続すると、「Coherence タブ」が表示され、そのクラスタに関する Coherence 関連情報を表示できます。<br><br>バージョン 1.7.0 以降では VisualVM Tracer フレームワークをサポートし、Coherence からメトリクスを収集してタイムラインに表示する各種 Coherence プローブが含まれています。<br>詳細は <a href=\"https://github.com/oracle/coherence-visualvm\">GitHub</a> のドキュメントを参照してください。<br><br>以下のタブが表示されます:<ul><li>クラスタの概要 - クラスタ名、バージョン、メンバー数、'Cluster StatusHA' など、Coherence クラスタの概要情報を表示します。サマリーグラフには、クラスタの総メモリ量と使用量、パケット発行側と受信側の成功率、Coherence を実行しているマシンのロードアベレージが表示されます。</li><li>マシン - Coherence クラスタを構成する物理マシンの一覧と、それらのマシンのロードアベレージおよび使用可能メモリに関する情報を表示します。</li><li>メンバー - 個々の発行側/受信側の成功率、メモリ、送信キューのサイズなど、Coherence メンバー/ノードの完全な一覧を表示します。</li><li>サービス - パーティション数や statusHA 値を含む、実行中のサービスに関する情報を表示します。サービスを選択すると、次回のデータ更新時に、そのサービスの各ノードの詳細なスレッド情報とそのグラフが表示されます。</li><li>キャッシュ - サイズやメモリ使用量など、キャッシュに関する情報を表示します。メモリ使用量について正しい情報を表示するには、binary unit-calculator を使用している必要があります。キャッシュを選択すると、次回のデータ更新時に、そのサービスとキャッシュをホストする各ノードの詳細情報、および存在する場合はビューキャッシュが表示されます。</li><li>トピック - サイズ、メッセージレート、未消費メッセージなど、アクティブなトピックに関する情報を表示します。</li><li>プロキシサーバー - クラスタでプロキシサーバーが実行されている場合、このタブにはプロキシサーバーに関する情報、各プロキシサーバーごとの接続数、合計接続数が表示されます。</li><li>HTTP サーバー - クラスタで HTTP アクセプタ付きのプロキシサーバーが実行されている場合、このタブには HTTP サーバーに関する情報、各サーバーごとの接続数、合計接続数、選択したサービスのレスポンスコード、エラー、リクエストの経時グラフが表示されます。</li><li>エグゼキュータ - クラスタで Executor サービスを実行するように構成されている場合、このタブには完了、進行中、拒否されたタスク数に関する情報が表示されます。</li><li>gRPC プロキシ - クラスタで gRPC プロキシを実行するように構成されている場合、このタブには gRPC のリクエストとレスポンスに関する情報が表示されます。注: これは現在 JMX 経由で接続している場合にのみ機能します。</li><li>ヘルス - クラスタが Health Check API をサポートしている場合、このタブにはすべてのヘルスエンドポイントのステータスに関する情報が表示されます。</li><li>Coherence*Web - クラスタが Coherence*Web 用に構成されている場合、このタブにはデプロイされたアプリケーション数、保存されている HTTP セッション数、その他セッションのリーピングに関する情報が表示されます。(**)</li><li>フェデレーション - クラスタがフェデレーテッドキャッシュで構成されている場合、このタブには各フェデレーテッドサービスに関する情報が表示されます。サービスを選択すると、次回のデータ更新時に、そのサービスの各ノードの送信/受信フェデレーショントラフィックの詳細情報とそのグラフが表示されます。(**)</li><li>永続性 - クラスタが永続性で構成されている場合、このタブには永続性で構成された各サービスに関する情報が表示されます。使用中のアクティブスペースと、追加で発生したレイテンシを示すグラフも表示されます。</li><li>エラスティックデータ - クラスタがエラスティックデータで構成されている場合、このタブには RAM ジャーナルとフラッシュジャーナルの使用状況に関するグラフと情報が表示されます。各使用状況バーをクリックすると、ノードの詳細情報が表示されます。(**)</li><li>JCache - クラスタが JCache キャッシュの保存に使用されている場合、このタブには構成されたキャッシュに関する JCache の「Management」および「Statistics」MBean 情報が表示されます。</li><li>HotCache - クラスタに HotCache ノードが含まれている場合、このタブには実行中の HotCache インスタンスが一覧表示されます。インスタンスを選択すると、次回のデータ更新時に、実行された操作の統計とグラフがコンソールに表示されます。タブやキャッシュ操作をクリックすると、さらに詳細な情報を確認できます。(**)</li></ul><br>Coherence クラスタで JMX を有効にする方法の詳細は、https://docs.oracle.com/en/middleware/standalone/coherence/14.1.1.2206/manage/using-jmx-manage-oracle-coherence.html を参照してください。<br><br>注: これは一度に 1 つのクラスタの情報を表示するための開発者向けツールです。時間ベースのエンタープライズ監視には、Coherence メトリクスを有効にして Grafana ダッシュボードを使用するか、Oracle Enterprise Manager などのツールをエンタープライズレベルの監視、管理、アラートに使用できます。<br><br>注: ** が付いた項目は、その機能が利用される Coherence の商用エディションに接続している場合にのみ表示されます。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Coherence",
+    "translation": "VisualVM-Coherence"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "A Developer plug-in for providing high level information and statistics about a running Coherence Cluster.",
+    "translation": "実行中の Coherence クラスタに関する概要情報と統計を提供する開発者向けプラグイン。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "OptionsCategory_Name_Coherence",
+    "source": "Coherence",
+    "translation": "Coherence"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_cache",
+    "source": "Cache Size and Access Details",
+    "translation": "キャッシュサイズとアクセス詳細"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_details",
+    "source": "Storage and Latency Details",
+    "translation": "ストレージとレイテンシの詳細"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_front_cache_detail",
+    "source": "Front Cache Size and Access Details",
+    "translation": "フロントキャッシュサイズとアクセス詳細"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_inbound",
+    "source": "Incoming",
+    "translation": "受信"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_notifications",
+    "source": "Notifications",
+    "translation": "通知"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_outbound",
+    "source": "Outgoing",
+    "translation": "送信"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_storage",
+    "source": "Cache Storage Details",
+    "translation": "キャッシュストレージの詳細"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_subscriber_groups",
+    "source": "Subscriber Groups",
+    "translation": "サブスクライバグループ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_subscribers",
+    "source": "Subscribers",
+    "translation": "サブスクライバ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_topic_members",
+    "source": "Topic Members",
+    "translation": "トピックメンバー"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_view_caches",
+    "source": "View Caches",
+    "translation": "ビューキャッシュ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_Add_Coherence_Cluster",
+    "source": "Add Coherence Cluster",
+    "translation": "Coherence クラスタを追加"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_LBL_analyze_log_file",
+    "source": "Analyzes a Coherence log file that has Partition Events Logging enabled.",
+    "translation": "Partition Events Logging が有効になっている Coherence ログファイルを分析します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_admin",
+    "source": "Issue a Heap Dump across all cluster members",
+    "translation": "すべてのクラスタメンバーでヒープダンプを発行します"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_backlog_excessive",
+    "source": "Warning: There is a backlog of messages to be sent to remote destination. Pausing sending until this is cleared.",
+    "translation": "警告: リモート宛先に送信するメッセージのバックログがあります。これが解消されるまで送信を一時停止します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_cache_size",
+    "source": "The memory sizes shown here and displayed below are only meaningful if the binary unit-calculator is used for caches.",
+    "translation": "ここおよび以下に表示されるメモリサイズは、キャッシュに binary unit-calculator が使用されている場合にのみ意味があります。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_compactions",
+    "source": "Compactions / Exhaustive Compactions",
+    "translation": "コンパクション / 徹底的コンパクション"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_disable_mbean_check",
+    "source": "Disables the MBean check when connecting to WebLogic Server. This allows the plugin to startup without checking for Cluster MBean.",
+    "translation": "WebLogic Server への接続時の MBean チェックを無効にします。これにより、プラグインは Cluster MBean をチェックせずに起動できます。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_enable_cluster_head_dump",
+    "source": "Enables the cluster heap dump button on the Cluster Overview tab.",
+    "translation": "クラスタの概要タブでクラスタヒープダンプボタンを有効にします。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_enable_cluster_snapshot",
+    "source": "Enables experimental cluster snapshot tab.",
+    "translation": "実験的なクラスタスナップショットタブを有効にします。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_endangered",
+    "source": "Warning: The value of ENDANGERED indicates that abnormal termination of any cluster node that runs this service may cause data loss.",
+    "translation": "警告: ENDANGERED の値は、このサービスを実行しているクラスタノードが異常終了するとデータ損失が発生する可能性があることを示します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_fixed_unit_calculator",
+    "source": "Note: Since the FIXED unit-calculator is being used, the values of zero for memory related fields indicates the values are unknown.",
+    "translation": "注: FIXED unit-calculator が使用されているため、メモリ関連フィールドの値がゼロの場合は値が不明であることを示します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_grpc_version",
+    "source": "gRPC Version to show metrics for, either 0 or 1.",
+    "translation": "メトリクスを表示する gRPC バージョン (0 または 1)。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_grpc_version2",
+    "source": "What version of gRPC clients to display metrics for. Change using Coherence options tab.",
+    "translation": "メトリクスを表示する gRPC クライアントのバージョン。Coherence オプションタブで変更します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_log_query_times",
+    "source": "Enables logging of query times to the VisualVM logfile when retrieving data.",
+    "translation": "データ取得時にクエリ時間を VisualVM ログファイルに記録できるようにします。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_machine_safe",
+    "source": "The value of MACHINE-SAFE means that all the cluster nodes running on any given machine could be stopped at once without data loss.",
+    "translation": "MACHINE-SAFE の値は、任意のマシン上で実行されているすべてのクラスタノードを一度に停止してもデータ損失が発生しないことを意味します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_mem_15",
+    "source": "Warning: This machine has less than 15% free physical memory.",
+    "translation": "警告: このマシンの空き物理メモリは 15% 未満です。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_mem_25",
+    "source": "Warning: This machine has less than 25% free physical memory.",
+    "translation": "警告: このマシンの空き物理メモリは 25% 未満です。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_node_safe",
+    "source": "Warning: The value of NODE-SAFE means that any individual cluster node could be stopped without data loss.",
+    "translation": "警告: NODE-SAFE の値は、データ損失なしで任意の個別クラスタノードを停止できることを意味します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_persistence_list",
+    "source": "Enables dropdown list of snapshots rather than having to enter the snapshot when performing snapshot operations.",
+    "translation": "スナップショット操作を実行する際に、スナップショットを入力する代わりにスナップショットのドロップダウンリストを有効にします。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_publisher",
+    "source": "Warning: The publisher success rate is less than 90%. This indicates considerable problems with this node communicating with other nodes. Further analysis of the network health detail should be carried out.",
+    "translation": "警告: パブリッシャーの成功率が 90% 未満です。これは、このノードが他のノードと通信する際にかなりの問題があることを示しています。ネットワークヘルスの詳細をさらに分析してください。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_rack_safe",
+    "source": "The value of RACK-SAFE means that all the cluster nodes running on any given rack could be stopped at once without data loss.",
+    "translation": "RACK-SAFE の値は、任意のラック上で実行されているすべてのクラスタノードをデータ損失なしで一度に停止できることを意味します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_receiver",
+    "source": "Warning: The publisher success rate is less than 95%. Further analysis of the network health detail should be carried out.",
+    "translation": "警告: パブリッシャーの成功率が 95% 未満です。ネットワークヘルスの詳細をさらに分析してください。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_refresh",
+    "source": "Pause or Resume refresh for Cluster Snapshot tab only",
+    "translation": "クラスタスナップショットタブのみの更新を一時停止または再開します"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_refresh_time",
+    "source": "Time (in seconds) between refreshing data from the cluster. Do not set too low as this could adversely affect performance in large clusters.",
+    "translation": "クラスタからデータを更新する間隔 (秒)。値を小さくしすぎると、大規模なクラスタのパフォーマンスに悪影響を及ぼす可能性があります。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_rest_debug",
+    "source": "Enables HTTP request debugging when using REST to connect to a cluster.",
+    "translation": "REST を使用してクラスタに接続する際に HTTP リクエストのデバッグを有効にします。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_rest_request_timeout",
+    "source": "The request timeout (in ms) when using REST to connect to a cluster.",
+    "translation": "REST を使用してクラスタに接続する際のリクエストタイムアウト (ミリ秒)。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_site_safe",
+    "source": "The value of SITE-SAFE means that all the cluster nodes running on any given site could be stopped at once without data loss.",
+    "translation": "SITE-SAFE の値は、任意のサイト上で実行されているすべてのクラスタノードをデータ損失なしで一度に停止できることを意味します。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_ssl_disable",
+    "source": "If selected, will disable SSL certificate validation. Note: You should only use this option when you are sure of the identify of the target server.",
+    "translation": "選択すると、SSL 証明書の検証を無効にします。注意: このオプションは、ターゲットサーバーの身元を確信している場合にのみ使用してください。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_used_maximum",
+    "source": "Used / Maximum",
+    "translation": "使用済み / 最大"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_zoom_enabled",
+    "source": "Enables additional zoom function for all graphs.",
+    "translation": "すべてのグラフに追加のズーム機能を有効にします。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TXT_Coherence_Data_Source",
+    "source": "Coherence Clusters",
+    "translation": "Coherence クラスタ"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TXT_Coherence_Data_Source_Description",
+    "source": "Remote Coherence cluster using Management over REST\nURL: {0}",
+    "translation": "Management over REST を使用したリモート Coherence クラスタ\nURL: {0}"
+  }
+]

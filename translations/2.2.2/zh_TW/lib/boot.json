@@ -1,0 +1,74 @@
+[
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "EXC_not_a_module",
+    "source": "{0} is not a valid NetBeans module.",
+    "translation": "{0} 不是有效的 NetBeans 模組。"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "MSG_AlreadyRunning",
+    "source": "An instance of the program seems to be already running with your user directory.\nEither a previous session of the program did not exit correctly, or another instance\nof the program is running on a different computer and using the same user directory.\n\nIf another session of the program is running with the same user directory, please click\nCancel to prevent the corruption of the user directory. If you are sure that no other\ninstances of the program are running with your user directory, click OK to continue.",
+    "translation": "程式似乎已有執行個體在使用您的使用者目錄。\n可能是先前的程式工作階段未正常結束，或是另一個執行個體\n正在其他電腦上執行，並使用相同的使用者目錄。\n\n若另一個程式工作階段正在使用相同的使用者目錄，請按一下\n「取消」以避免使用者目錄損毀。若您確定沒有其他程式執行個體\n正在使用您的使用者目錄，請按一下「確定」繼續。"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "MSG_AlreadyRunningTitle",
+    "source": "Warning",
+    "translation": "警告"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "MSG_CannotWrite",
+    "source": "An instance of the program cannot access specified user directory.\nThis is a serious problem that may prevent the program to function properly.\nMake sure {0} is writable.\n\nClick OK to continue in spite of previous error.",
+    "translation": "程式執行個體無法存取指定的使用者目錄。\n這是嚴重問題，可能導致程式無法正常運作。\n請確認 {0} 可寫入。\n\n按一下「確定」以忽略先前的錯誤並繼續。"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "MSG_CannotWriteTitle",
+    "source": "Warning",
+    "translation": "警告"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "MSG_ENABLE_MISSING",
+    "source": "Cannot enable {0}",
+    "translation": "無法啟用 {0}"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "MSG_InstallJava7",
+    "source": "Cannot run on older versions of Java than Java 7 Standard Edition.\nPlease install Java 7 Standard Edition or newer or use --jdkhome\nswitch to point to its installation directory.",
+    "translation": "無法在比 Java 7 Standard Edition 更舊的 Java 版本上執行。\n請安裝 Java 7 Standard Edition 或更新版本，或使用 --jdkhome\n參數指向其安裝目錄。"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "MSG_NeedsJava7",
+    "source": "Java 7 Standard Edition or newer required",
+    "translation": "需要 Java 7 Standard Edition 或更新版本"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This module provides the initial infrastructure that loads all other parts of the application. It cannot be disabled.",
+    "translation": "此模組提供載入應用程式所有其他部分所需的初始基礎架構。無法停用。"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Bootstrap",
+    "translation": "啟動載入器"
+  },
+  {
+    "bundle": "org/netbeans/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "The core bootstrap of NetBeans-based applications.",
+    "translation": "以 NetBeans 為基礎之應用程式的核心啟動載入器。"
+  }
+]

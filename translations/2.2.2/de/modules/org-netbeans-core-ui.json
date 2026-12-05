@@ -1,0 +1,1562 @@
+[
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "AdvancedOption.displayName",
+    "source": "Files",
+    "translation": "Dateien"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "AdvancedOption.tooltip",
+    "source": "Files",
+    "translation": "Dateien"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "ERR_CantConvert",
+    "source": "Cannot convert {0} object to {1} type",
+    "translation": "{0}-Objekt kann nicht in Typ {1} konvertiert werden"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "ERR_CantOpen",
+    "source": "Cannot open {0}",
+    "translation": "{0} kann nicht geöffnet werden"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.autoScan.text",
+    "source": "Enable auto-scanning of sources",
+    "translation": "Automatische Überprüfung der Quellen aktivieren"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.btnDefault.AD",
+    "source": "Restore Default Setting for Selected File Extension",
+    "translation": "Standardeinstellung für ausgewählte Dateierweiterung wiederherstellen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.btnDefault.AN",
+    "source": "Restore Default Setting",
+    "translation": "Standardeinstellung wiederherstellen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.btnDefault.text",
+    "source": "&Default",
+    "translation": "Standard (&D)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.btnDefault.tooltip",
+    "source": "Restore default setting for selected file extension",
+    "translation": "Standardeinstellung für ausgewählte Dateierweiterung wiederherstellen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.btnDefaultIgnored.AD",
+    "source": "Restore Default Ignored Files Pattern",
+    "translation": "Standardmuster für ignorierte Dateien wiederherstellen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.btnDefaultIgnored.AN",
+    "source": "Restore Default Ignored Files Pattern",
+    "translation": "Standardmuster für ignorierte Dateien wiederherstellen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.btnDefaultIgnored.text",
+    "source": "De&fault",
+    "translation": "Standard (&F)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.btnNew.AD",
+    "source": "New File Extension",
+    "translation": "Neue Dateierweiterung"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.btnNew.AN",
+    "source": "New File Extension",
+    "translation": "Neue Dateierweiterung"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.btnNew.text",
+    "source": "&New...",
+    "translation": "Neu (&N)..."
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.btnRemove.AD",
+    "source": "Remove Selected File Extension",
+    "translation": "Ausgewählte Dateierweiterung entfernen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.btnRemove.AN",
+    "source": "Remove Selected File Extension",
+    "translation": "Ausgewählte Dateierweiterung entfernen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.btnRemove.text",
+    "source": "&Remove",
+    "translation": "Entfernen (&R)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.cbExtension.AD",
+    "source": "File Extension",
+    "translation": "Dateierweiterung"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.cbExtension.AN",
+    "source": "List of File Extensions",
+    "translation": "Liste der Dateierweiterungen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.cbExtension.choose",
+    "source": "< Choose the extension >",
+    "translation": "< Erweiterung auswählen >"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.cbType.AD",
+    "source": "List of File Types",
+    "translation": "Liste der Dateitypen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.cbType.AN",
+    "source": "List of File Types",
+    "translation": "Liste der Dateitypen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.ignoreHiddenInHome.text",
+    "source": "Ignore all .dotted files in home folder",
+    "translation": "Alle .dotted-Dateien im Home-Verzeichnis ignorieren"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.lblAssociatedAlso.AD",
+    "source": "File Type Associated Also with Extensions",
+    "translation": "Dateityp auch mit Erweiterungen verknüpft"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.lblAssociatedAlso.AN",
+    "source": "File Type Associated Also with Extensions",
+    "translation": "Dateityp auch mit Erweiterungen verknüpft"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.lblAssociatedAlso.text",
+    "source": "Associated also with:",
+    "translation": "Auch verknüpft mit:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.lblExtension.AD",
+    "source": "List of File Extensions",
+    "translation": "Liste der Dateierweiterungen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.lblExtension.AN",
+    "source": "File Extension",
+    "translation": "Dateierweiterung"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.lblExtension.text",
+    "source": "File &Extension:",
+    "translation": "Dateierweiterung (&E):"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.lblFileAssociations.text",
+    "source": "File Associations",
+    "translation": "Dateizuordnungen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.lblFilesIgnored.text",
+    "source": "Files Ignored by the IDE",
+    "translation": "Von der IDE ignorierte Dateien"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.lblPattern.AD",
+    "source": "Regular expression of files to ignore. Match whole name, no path. Blank for none.",
+    "translation": "Regulärer Ausdruck für zu ignorierende Dateien. Übereinstimmung mit dem gesamten Namen, ohne Pfad. Leer für keine."
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.lblPattern.AN",
+    "source": "Ignored Files Pattern",
+    "translation": "Muster für ignorierte Dateien"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.lblPattern.text",
+    "source": "&Ignored Files Pattern:",
+    "translation": "Muster für ignorierte Dateien (&I):"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.lblPattern.tooltip",
+    "source": "Regular expression of files to ignore. Match whole name, no path. Blank for none.",
+    "translation": "Regulärer Ausdruck für zu ignorierende Dateien. Übereinstimmung mit dem gesamten Namen, ohne Pfad. Leer für keine."
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.lblScanning.text",
+    "source": "Scanning",
+    "translation": "Überprüfung"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.lblType.AD",
+    "source": "List of Associated File Types",
+    "translation": "Liste der zugeordneten Dateitypen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.lblType.AN",
+    "source": "List of Associated File Types",
+    "translation": "Liste der zugeordneten Dateitypen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.lblType.text",
+    "source": "Associated File &Type (MIME):",
+    "translation": "Zugeordneter Datei&typ (MIME):"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.txtPatternError.AD",
+    "source": "Syntax error in ignored files regular expression",
+    "translation": "Syntaxfehler im regulären Ausdruck für ignorierte Dateien"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "FileAssociationsPanel.txtPatternError.AN",
+    "source": "Ignored Files Pattern Syntax Error",
+    "translation": "Syntaxfehler im Muster für ignorierte Dateien"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "Files.Options.Export.displayName",
+    "source": "Files",
+    "translation": "Dateien"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "KW_FilesOptions",
+    "source": "File Extensions,File Types,MIME Types,Ignored Files,Source Scanning",
+    "translation": "Dateierweiterungen,Dateitypen,MIME-Typen,Ignorierte Dateien,Quellüberprüfung"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "NewExtensionPanel.AD",
+    "source": "Enter New File Extension",
+    "translation": "Neue Dateierweiterung eingeben"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "NewExtensionPanel.lblExtension.AD",
+    "source": "File Extension",
+    "translation": "Dateierweiterung"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "NewExtensionPanel.lblExtension.AN",
+    "source": "File Extension",
+    "translation": "Dateierweiterung"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "NewExtensionPanel.lblExtension.text",
+    "source": "File &Extension:",
+    "translation": "Dateierweiterung (&E):"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "NewExtensionPanel.title",
+    "source": "Enter New File Extension",
+    "translation": "Neue Dateierweiterung eingeben"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "OpenAsAction.name",
+    "source": "Open As...",
+    "translation": "Öffnen als..."
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "OpenAsPanel.AD",
+    "source": "Choose type of file",
+    "translation": "Dateityp auswählen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "OpenAsPanel.lblDescription.text",
+    "source": "NetBeans does not know this type of file. Please specify how should these files be treated.",
+    "translation": "NetBeans kennt diesen Dateityp nicht. Bitte geben Sie an, wie diese Dateien behandelt werden sollen."
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "OpenAsPanel.lblExtension.text",
+    "source": "Treat {0} files as:",
+    "translation": "{0}-Dateien behandeln als:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "OpenAsPanel.open",
+    "source": "Open",
+    "translation": "Öffnen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "OpenAsPanel.title",
+    "source": "Open as...",
+    "translation": "Öffnen als..."
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "OpenAsPanel.txtDescription.AD",
+    "source": "Hint",
+    "translation": "Hinweis"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/filetypes/Bundle.properties",
+    "key": "OpenAsPanel.txtDescription.AN",
+    "source": "Hint",
+    "translation": "Hinweis"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "ACS_AddWebBrowserButton",
+    "source": "Add new web browser",
+    "translation": "Neuen Webbrowser hinzufügen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "ACS_BrowseExecutableButton",
+    "source": "Browse web browser executable",
+    "translation": "Webbrowser-Programmdatei durchsuchen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "ACS_BrowserExecutableField",
+    "source": "Web browser executable",
+    "translation": "Webbrowser-Programmdatei"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "ACS_BrowserNameField",
+    "source": "Web browser name",
+    "translation": "Webbrowser-Name"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "ACS_BrowserParametersField",
+    "source": "Web browser executable parameters",
+    "translation": "Parameter der Webbrowser-Programmdatei"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "ACS_RemoveWebBrowserButton",
+    "source": "Remove selected web browser",
+    "translation": "Ausgewählten Webbrowser entfernen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "ACS_WebBrowsersList",
+    "source": "List of available web browsers",
+    "translation": "Liste der verfügbaren Webbrowser"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AD_Ask_Before_Check",
+    "source": "Ask Before Check",
+    "translation": "Vor Prüfung fragen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AD_Flattern_Packages",
+    "source": "List",
+    "translation": "Liste"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AD_Host",
+    "source": "Host",
+    "translation": "Host"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AD_Learn_More",
+    "source": "Learn more",
+    "translation": "Weitere Informationen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AD_No_Proxy",
+    "source": "No Proxy",
+    "translation": "Kein Proxy"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AD_NonProxy",
+    "source": "No Proxy For",
+    "translation": "Kein Proxy für"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AD_Port",
+    "source": "Port",
+    "translation": "Port"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AD_Tree_Packages",
+    "source": "Tree",
+    "translation": "Baum"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AD_Update_Period",
+    "source": "Update Period",
+    "translation": "Aktualisierungsintervall"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AD_Usage_Check",
+    "source": "Help us improve the NetBeans IDE by providing anonymous usage data",
+    "translation": "Helfen Sie uns, die NetBeans IDE zu verbessern, indem Sie anonyme Nutzungsdaten bereitstellen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AD_Usage_Info",
+    "source": "The usage statistics help us better understand user requirements and prioritize improvements in future releases. We will never reverse-engineer the collected data to find specific details about your projects.",
+    "translation": "Die Nutzungsstatistiken helfen uns, die Anforderungen der Benutzer besser zu verstehen und Verbesserungen in zukünftigen Versionen zu priorisieren. Wir werden die gesammelten Daten niemals zurückentwickeln, um spezifische Details zu Ihren Projekten zu ermitteln."
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AD_Usage_Statistics",
+    "source": "Usage Statistics",
+    "translation": "Nutzungsstatistiken"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AD_Use_HTTP_Proxy",
+    "source": "HTTP Proxy",
+    "translation": "HTTP-Proxy"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AD_Use_System_Proxy_Settings",
+    "source": "Use System Proxy Settings",
+    "translation": "System-Proxy-Einstellungen verwenden"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AD_Web_Browser",
+    "source": "Web Browser",
+    "translation": "Webbrowser"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AN_Ask_Before_Check",
+    "source": "Ask Before Check",
+    "translation": "Vor Prüfung fragen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AN_Flattern_Packages",
+    "source": "List",
+    "translation": "Liste"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AN_Host",
+    "source": "Host",
+    "translation": "Host"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AN_Learn_More",
+    "source": "Learn more",
+    "translation": "Weitere Informationen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AN_No_Proxy",
+    "source": "No Proxy",
+    "translation": "Kein Proxy"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AN_NonProxy",
+    "source": "No Proxy For",
+    "translation": "Kein Proxy für"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AN_Port",
+    "source": "Port",
+    "translation": "Port"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AN_Tree_Packages",
+    "source": "Tree",
+    "translation": "Baum"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AN_Update_Period",
+    "source": "Update Period",
+    "translation": "Aktualisierungszeitraum"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AN_Usage_Check",
+    "source": "Help us improve the NetBeans IDE by providing anonymous usage data",
+    "translation": "Helfen Sie uns, die NetBeans IDE zu verbessern, indem Sie anonyme Nutzungsdaten bereitstellen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AN_Usage_Info",
+    "source": "Usage statistics info",
+    "translation": "Informationen zu Nutzungsstatistiken"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AN_Usage_Statistics",
+    "source": "Usage Statistics",
+    "translation": "Nutzungsstatistiken"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AN_Use_HTTP_Proxy",
+    "source": "HTTP Proxy",
+    "translation": "HTTP-Proxy"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AN_Use_System_Proxy_Settings",
+    "source": "Use System Proxy Settings",
+    "translation": "System-Proxy-Einstellungen verwenden"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AN_Web_Browser",
+    "source": "Web Browser",
+    "translation": "Webbrowser"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AdvancedProxyPanel.cbUseProxyAuthentication.actionCommand",
+    "source": "Proxy Re&quires Explicit Authentication",
+    "translation": "Proxy erfordert explizite Authentifizierung(&Q)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "AdvancedProxyPanel.lblBasicAuthNote.text",
+    "source": "NOTE: See https://netbeans.apache.org/wiki/ProxyBasicAuth  if your proxy uses Basic auth.",
+    "translation": "HINWEIS: Siehe https://netbeans.apache.org/wiki/ProxyBasicAuth, wenn Ihr Proxy Basic-Auth verwendet."
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Antialiasing",
+    "source": "Antialiasing:",
+    "translation": "Kantenglättung:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Auto_Popup",
+    "source": "Auto Popup:",
+    "translation": "Automatisches Popup:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Auto_Popup_Completion",
+    "source": "Completion Window",
+    "translation": "Vervollständigungsfenster"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Auto_Popup_JavaDoc",
+    "source": "Javadoc Window",
+    "translation": "Javadoc-Fenster"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Ask_Before_Check",
+    "source": "Ask &Before Check:",
+    "translation": "Vor Prüfung fragen(&B):"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Auto_Update",
+    "source": "Auto Update",
+    "translation": "Automatische Aktualisierung"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Check_Period",
+    "source": "Check Perio&d:",
+    "translation": "Prüfintervall(&D):"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Default_System_Browser",
+    "source": "Default System Browser",
+    "translation": "Standard-Systembrowser"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Firefox",
+    "source": "Firefox",
+    "translation": "Firefox"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Flattern_Packages",
+    "source": "&List",
+    "translation": "&Liste"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_General",
+    "source": "General",
+    "translation": "Allgemein"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_General_Options",
+    "source": "&General",
+    "translation": "All&gemein"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_General_Options_Category",
+    "source": "General",
+    "translation": "Allgemein"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_General_Options_Description",
+    "source": "General options, Proxy settings, Editor settings",
+    "translation": "Allgemeine Optionen, Proxy-Einstellungen, Editor-Einstellungen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_General_Options_Title",
+    "source": "General",
+    "translation": "Allgemein"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Internet_Explorer",
+    "source": "Internet Explorer",
+    "translation": "Internet Explorer"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Learn_More",
+    "source": "<html><a href=\"_blank\">Learn more</a></html>",
+    "translation": "<html><a href=\"_blank\">Weitere Informationen</a></html>"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Mozilla",
+    "source": "Mozilla",
+    "translation": "Mozilla"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_No_Proxy",
+    "source": "&No Proxy",
+    "translation": "Kei&n Proxy"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Non_Proxy",
+    "source": "No Prox&y For:",
+    "translation": "Kein Prox&y für:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Package_View_Type",
+    "source": "View Java Packages as:",
+    "translation": "Java-Pakete anzeigen als:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Proxy_Host",
+    "source": "HTTP Pro&xy:",
+    "translation": "HTTP-Pro&xy:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Proxy_Port",
+    "source": "Po&rt:",
+    "translation": "Po&rt:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Proxy_Settings",
+    "source": "Proxy",
+    "translation": "Proxy"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Swing_HTML_Browser",
+    "source": "Internal Browser",
+    "translation": "Interner Browser"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Tree_Packages",
+    "source": "Tree",
+    "translation": "Baum"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Update_every_2weeks",
+    "source": "Every Two Weeks",
+    "translation": "Alle zwei Wochen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Update_every_day",
+    "source": "Every Day",
+    "translation": "Täglich"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Update_every_month",
+    "source": "Every Month",
+    "translation": "Monatlich"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Update_every_startup",
+    "source": "Every Startup",
+    "translation": "Bei jedem Start"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Update_every_week",
+    "source": "Every Week",
+    "translation": "Wöchentlich"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Update_never",
+    "source": "Never",
+    "translation": "Nie"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Usage_Check",
+    "source": "Hel&p us improve the NetBeans IDE by providing anonymous usage data",
+    "translation": "Helfen Sie uns, die NetBeans IDE zu verbessern, indem Sie anonyme Nutzungsdaten bereitstellen(&P)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Usage_Info",
+    "source": "<html>The usage statistics help us better understand user requirements and prioritize improvements in future releases. We will never reverse-engineer the collected data to find specific details about your projects.</html>",
+    "translation": "<html>Die Nutzungsstatistiken helfen uns, die Anforderungen der Benutzer besser zu verstehen und Verbesserungen in zukünftigen Versionen zu priorisieren. Wir werden die gesammelten Daten niemals zurückentwickeln, um spezifische Details zu Ihren Projekten zu ermitteln.</html>"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Usage_Statistics",
+    "source": "Usage Statistics:",
+    "translation": "Nutzungsstatistiken:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Use_HTTP_Proxy",
+    "source": "&Manual Proxy Settings",
+    "translation": "&Manuelle Proxy-Einstellungen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Use_System_Proxy_Settings",
+    "source": "&Use System Proxy Settings",
+    "translation": "System-Proxy-Einstell&ungen verwenden"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Web_Browser",
+    "source": "&Web Browser:",
+    "translation": "&Webbrowser:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "CTL_Web_Proxy",
+    "source": "Proxy Settings:",
+    "translation": "Proxy-Einstellungen:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Code_Folding",
+    "source": "Code Folding:",
+    "translation": "Code-Faltung:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Confirm_Delete",
+    "source": "&Confirm Delete:",
+    "translation": "Lös&chen bestätigen:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Default_System_Browser",
+    "source": "<Default Browser>",
+    "translation": "<Standardbrowser>"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Editor",
+    "source": "Editor",
+    "translation": "Editor"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Fold_Classes",
+    "source": "Fol&d Inner Classes",
+    "translation": "Innere Klassen einklappen (&d)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Fold_Imports",
+    "source": "Fold Import&s",
+    "translation": "Importe einklappen (&s)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Fold_JavaDoc",
+    "source": "Fold &Javadoc Comments",
+    "translation": "&Javadoc-Kommentare falten"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Fold_Licence",
+    "source": "F&old Initial Comment",
+    "translation": "Ersten Kommentar einklappen (&O)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Fold_Methods",
+    "source": "Fold &Methods",
+    "translation": "&Methoden falten"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "General.Options.Export.Category.displayName",
+    "source": "General",
+    "translation": "Allgemein"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "General.Options.Export.displayName",
+    "source": "General",
+    "translation": "Allgemein"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "GeneralOptionsPanel.bReloadProxy.text",
+    "source": "Re&load",
+    "translation": "Neu &laden"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "GeneralOptionsPanel.bTestConnection.text",
+    "source": "Test &connection",
+    "translation": "Verbindung testen(&C)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "GeneralOptionsPanel.editBrowserButton.AD",
+    "source": "Edit Web Browsers",
+    "translation": "Webbrowser bearbeiten"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "GeneralOptionsPanel.editBrowserButton.AN",
+    "source": "Edit Web Browsers",
+    "translation": "Webbrowser bearbeiten"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "GeneralOptionsPanel.editBrowserButton.text",
+    "source": "&Edit...",
+    "translation": "B&earbeiten..."
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "GeneralOptionsPanel.lWebBrowser.text",
+    "source": "&Web Browser:",
+    "translation": "&Webbrowser:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "GeneralOptionsPanel.proxy.result.failed",
+    "source": "Connection failed ({0})",
+    "translation": "Verbindung fehlgeschlagen ({0})"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "GeneralOptionsPanel.proxy.result.ok",
+    "source": "Connection passed",
+    "translation": "Verbindung erfolgreich"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "GeneralOptionsPanel.rbNoProxy.text",
+    "source": "&No Proxy",
+    "translation": "Kei&n Proxy"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "GeneralOptionsPanel.rbUseSystemProxy.text",
+    "source": "&Use System Proxy Settings",
+    "translation": "System-Proxy-Einstell&ungen verwenden"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "GeneralOptionsPanel_rbUseSystemProxy_Direct",
+    "source": "<html><i>Direct connection.</i></html>",
+    "translation": "<html><i>Direkte Verbindung.</i></html>"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "GeneralOptionsPanel_rbUseSystemProxy_Format",
+    "source": "<html><i>{0}:{1}</i></html>",
+    "translation": "<html><i>{0}:{1}</i></html>"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Internet_Explorer",
+    "source": "Internet Explorer",
+    "translation": "Internet Explorer"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "KW_AdvancedProxy",
+    "source": "advanced proxy",
+    "translation": "erweiterter Proxy"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "KW_General",
+    "source": "Proxy Settings,Web Browser,General Options, Usage Statistics",
+    "translation": "Proxy-Einstellungen,Webbrowser,Allgemeine Optionen, Nutzungsstatistiken"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "KW_WebBrowser",
+    "source": "web browser",
+    "translation": "Webbrowser"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_AdvancedProxyPanel_PortError",
+    "source": "Port number must be an integer value.",
+    "translation": "Die Portnummer muss ein ganzzahliger Wert sein."
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_AdvancedProxyPanel_Title",
+    "source": "Advanced Proxy Options",
+    "translation": "Erweiterte Proxy-Optionen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_AdvancedProxyPanel_cbSameProxySettings",
+    "source": "Use the same proxy settings for &all protocols",
+    "translation": "Dieselben Proxy-Einstellungen für &alle Protokolle verwenden"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_AdvancedProxyPanel_cbUseProxyAuthentication",
+    "source": "Proxy Re&quires Explicit Authentication",
+    "translation": "Proxy erfordert explizite Authentifizierung(&Q)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_AdvancedProxyPanel_lHttpProxyHost",
+    "source": "HTTP &Proxy:",
+    "translation": "HTTP-&Proxy:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_AdvancedProxyPanel_lHttpProxyPort",
+    "source": "P&ort:",
+    "translation": "P&ort:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_AdvancedProxyPanel_lHttpsProxyHots",
+    "source": "&HTTPS Proxy:",
+    "translation": "&HTTPS-Proxy:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_AdvancedProxyPanel_lHttpsProxyPort",
+    "source": "Po&rt:",
+    "translation": "Po&rt:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_AdvancedProxyPanel_lNonProxyHosts",
+    "source": "No Pro&xy Hosts:",
+    "translation": "Keine Pro&xy-Hosts:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_AdvancedProxyPanel_lNonProxyHostsDescription",
+    "source": "(e.g. localhost, *.netbeans.org, 127.0.0.1)",
+    "translation": "(z. B. localhost, *.netbeans.org, 127.0.0.1)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_AdvancedProxyPanel_lSocksHost",
+    "source": "&SOCKS Proxy:",
+    "translation": "&SOCKS-Proxy:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_AdvancedProxyPanel_lSocksPort",
+    "source": "Por&t:",
+    "translation": "Por&t:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_AdvancedProxyPanel_lUserName",
+    "source": "&Username:",
+    "translation": "Ben&utzername:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_AdvancedProxyPanel_lUserPassword",
+    "source": "Pass&word:",
+    "translation": "Pass&wort:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_ExternalBrowser_Name",
+    "source": "External Browser",
+    "translation": "Externer Browser"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_GeneralOptionsPanel_PortError",
+    "source": "Port number must be an integer value.",
+    "translation": "Die Portnummer muss ein ganzzahliger Wert sein."
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_GeneralOptionsPanel_bMoreProxy",
+    "source": "M&ore...",
+    "translation": "Mehr(&O)..."
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_GeneralOptionsPanel_bMoreProxy.AD",
+    "source": "Open Advanced Proxy Settings",
+    "translation": "Erweiterte Proxy-Einstellungen öffnen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_GeneralOptionsPanel_bMoreProxy.AN",
+    "source": "Advanced Proxy Settings",
+    "translation": "Erweiterte Proxy-Einstellungen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_GeneralOptionsPanel_lWebProxy",
+    "source": "Proxy Settings:",
+    "translation": "Proxy-Einstellungen:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "LBL_WebBrowsersPanel_Title",
+    "source": "Web Browsers Manager",
+    "translation": "Webbrowser-Manager"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Line_Numbers",
+    "source": "&Line Numbers",
+    "translation": "Zei&lennummern"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "MDI_Window_Mode",
+    "source": "MDI Window Mode",
+    "translation": "MDI-Fenstermodus"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Mozilla",
+    "source": "Mozilla",
+    "translation": "Mozilla"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Non_Proxy_Hint",
+    "source": "(e.g. localhost, *.netbeans.org, *.mydomain.com)",
+    "translation": "(z.B. localhost, *.netbeans.org, *.mydomain.com)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Other.Options.Export.displayName",
+    "source": "All Other Unspecified",
+    "translation": "Alle anderen nicht spezifizierten"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Package_View",
+    "source": "Package View",
+    "translation": "Paketansicht"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "SDI_Window_Mode",
+    "source": "SDI Window Mode",
+    "translation": "SDI-Fenstermodus"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Show",
+    "source": "Show:",
+    "translation": "Anzeigen:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Swing_HTML_Browser",
+    "source": "Swing Browser",
+    "translation": "Swing-Browser"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Text_Antialiasing",
+    "source": "Use Antialiasing",
+    "translation": "Antialiasing verwenden"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Toolbar",
+    "source": "&Toolbar",
+    "translation": "Symbolleis&te"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Tree_View",
+    "source": "Tree View",
+    "translation": "Baumansicht"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "Use_Folding",
+    "source": "&Use Code Folding",
+    "translation": "Code-Falt&ung verwenden"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersOptionsPanel.AccessibleContext.accessibleDescription",
+    "source": "Web Browsers",
+    "translation": "Webbrowser"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersOptionsPanel.AccessibleContext.accessibleName",
+    "source": "Web Browsers",
+    "translation": "Webbrowser"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersOptionsPanel.addButton.AccessibleContext.accessibleDescription",
+    "source": "Add button",
+    "translation": "Hinzufügen-Schaltfläche"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersOptionsPanel.addButton.text",
+    "source": "A&dd...",
+    "translation": "Hinzufügen(&D)..."
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersOptionsPanel.browsersLabel.AccessibleContext.accessibleDescription",
+    "source": "Web Browsers",
+    "translation": "Webbrowser"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersOptionsPanel.browsersLabel.text",
+    "source": "&Web Browsers:",
+    "translation": "&Webbrowser:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersOptionsPanel.browsersList.AccessibleContext.accessibleDescription",
+    "source": "List of Web Browsers",
+    "translation": "Liste der Webbrowser"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersOptionsPanel.browsersList.AccessibleContext.accessibleName",
+    "source": "Browsers list",
+    "translation": "Browserliste"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersOptionsPanel.nameLabel.AccessibleContext.accessibleDescription",
+    "source": "Browser name",
+    "translation": "Browsername"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersOptionsPanel.nameLabel.text",
+    "source": "&Name:",
+    "translation": "&Name:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersOptionsPanel.nameTextField.AccessibleContext.accessibleDescription",
+    "source": "Browser name",
+    "translation": "Browsername"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersOptionsPanel.nameTextField.AccessibleContext.accessibleName",
+    "source": "Browser name",
+    "translation": "Browsername"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersOptionsPanel.removeButton.AccessibleContext.accessibleDescription",
+    "source": "Remove button",
+    "translation": "Entfernen-Schaltfläche"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersOptionsPanel.removeButton.text",
+    "source": "&Remove",
+    "translation": "Entfe&rnen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersPanel.addButton.text",
+    "source": "Add...",
+    "translation": "Hinzufügen..."
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersPanel.browseButton.text",
+    "source": "Browse...",
+    "translation": "Durchsuchen..."
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersPanel.browsersLabel.text",
+    "source": "Web Browsers:",
+    "translation": "Webbrowser:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersPanel.executableLabel.text",
+    "source": "Executable:",
+    "translation": "Ausführbare Datei:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersPanel.nameLabel.text",
+    "source": "Name:",
+    "translation": "Name:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersPanel.parametersLabel.text",
+    "source": "Parameters:",
+    "translation": "Parameter:"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsersPanel.removeButton.text",
+    "source": "Remove",
+    "translation": "Entfernen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/options/general/Bundle.properties",
+    "key": "WebBrowsers_URL_Hint",
+    "source": "Hint: {URL} = URL of the page to be loaded by the web browser",
+    "translation": "Hinweis: {URL} = URL der Seite, die vom Webbrowser geladen werden soll"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Actions",
+    "source": "Actions",
+    "translation": "Aktionen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Actions/Edit",
+    "source": "Edit",
+    "translation": "Bearbeiten"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Actions/Help",
+    "source": "Help",
+    "translation": "Hilfe"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Actions/System",
+    "source": "System",
+    "translation": "System"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Actions/Tools",
+    "source": "Tools",
+    "translation": "Werkzeuge"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Actions/View",
+    "source": "View",
+    "translation": "Ansicht"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Actions/Window/SelectDocumentNode",
+    "source": "Select Document in",
+    "translation": "Aktuelles Dokument auswählen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Menu",
+    "source": "Menu Bar",
+    "translation": "Menüleiste"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Menu/Edit",
+    "source": "&Edit",
+    "translation": "B&earbeiten"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Menu/File",
+    "source": "&File",
+    "translation": "Datei(&F)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Menu/GoTo",
+    "source": "&Navigate",
+    "translation": "&Navigieren"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Menu/Help",
+    "source": "&Help",
+    "translation": "&Hilfe"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Menu/Tools",
+    "source": "&Tools",
+    "translation": "Ex&tras"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Menu/View",
+    "source": "&View",
+    "translation": "Ansicht(&V)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Menu/Window/SelectDocumentNode",
+    "source": "Select Docume&nt in",
+    "translation": "Aktuelles Dokume&nt auswählen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Menu/Window/Tools",
+    "source": "IDE &Tools",
+    "translation": "IDE-&Tools"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Menu/Window/Web",
+    "source": "&Web",
+    "translation": "&Web"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provides classes and resources for the standard basic user interface of the platform and for applications built on top of the platform.",
+    "translation": "Stellt Klassen und Ressourcen für die standardmäßige grundlegende Benutzeroberfläche der Plattform und für Anwendungen bereit, die auf der Plattform aufbauen."
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Core - UI",
+    "translation": "Core - UI"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "User interface of the platform.",
+    "translation": "Benutzeroberfläche der Plattform."
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "ProgressDisplayName_FileSystemRefresh",
+    "source": "Refreshing files",
+    "translation": "Dateien werden aktualisiert"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Services/Browsers",
+    "source": "Web Browsers",
+    "translation": "Webbrowser"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Templates/Services/Browsers",
+    "source": "Web Browsers",
+    "translation": "Webbrowser"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Toolbars",
+    "source": "Toolbars",
+    "translation": "Werkzeugleisten"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Toolbars/Clipboard",
+    "source": "Cli&pboard",
+    "translation": "Zwischenablage(&P)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Toolbars/File",
+    "source": "&File",
+    "translation": "Datei(&F)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Toolbars/Memory",
+    "source": "&Performance",
+    "translation": "Leistung(&P)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Toolbars/Standard.xml",
+    "source": "Coding",
+    "translation": "Programmierung"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "Toolbars/UndoRedo",
+    "source": "&Undo/Redo",
+    "translation": "Rückgängig/Wiederholen(&U)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/resources/Bundle.properties",
+    "key": "UI/Services",
+    "source": "Options",
+    "translation": "Optionen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/sampler/Bundle.properties",
+    "key": "SelfSamplerAction_ActionDescription",
+    "source": "Will take a snapshot based on the thread dump",
+    "translation": "Erstellt eine Momentaufnahme basierend auf dem Thread-Dump"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/sampler/Bundle.properties",
+    "key": "SelfSamplerAction_ActionNameStart",
+    "source": "Profile the Application",
+    "translation": "Anwendung profilieren"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/sampler/Bundle.properties",
+    "key": "SelfSamplerAction_ActionNameStop",
+    "source": "Stop Application Profiling and Take a Snapshot",
+    "translation": "Anwendungsprofilierung beenden und Momentaufnahme erstellen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/sampler/Bundle.properties",
+    "key": "SelfSamplerAction_NotSupported",
+    "source": "Self Sampler is not available.",
+    "translation": "Selbst-Sampler ist nicht verfügbar."
+  },
+  {
+    "bundle": "org/netbeans/core/ui/sysopen/Bundle.properties",
+    "key": "CTL_SystemOpenAction",
+    "source": "Open in System",
+    "translation": "Im System öffnen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/warmup/Bundle.properties",
+    "key": "LOG_WINDOW_ACTIVATED",
+    "source": "Main Window Activated, refresh took {0} ms",
+    "translation": "Hauptfenster aktiviert, Aktualisierung dauerte {0} ms"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/warmup/Bundle.properties",
+    "key": "LOG_WINDOW_DEACTIVATED",
+    "source": "Main Window Deactivated",
+    "translation": "Hauptfenster deaktiviert"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/warmup/Bundle.properties",
+    "key": "LOG_WINDOW_REFRESH_CANCEL",
+    "source": "Refresh cancelled for {0} time",
+    "translation": "Aktualisierung zum {0}. Mal abgebrochen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/warmup/Bundle.properties",
+    "key": "MEMORY",
+    "source": "Total physical memory {0}",
+    "translation": "Gesamter physischer Speicher {0}"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/warmup/Bundle.properties",
+    "key": "MSG_Refresh",
+    "source": "Checking for external changes",
+    "translation": "Suche nach externen Änderungen"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/warmup/Bundle.properties",
+    "key": "MSG_Refresh_Suspend",
+    "source": "Suspended",
+    "translation": "Angehalten"
+  }
+]

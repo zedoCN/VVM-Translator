@@ -1,0 +1,770 @@
+[
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Actions",
+    "source": "Actions",
+    "translation": "動作"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Add_Shortcut",
+    "source": "Add",
+    "translation": "新增"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Clear",
+    "source": "Clear the shortcut field",
+    "translation": "清除快速鍵欄位"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Delete",
+    "source": "Delete",
+    "translation": "刪除"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Duplicate",
+    "source": "Duplicate",
+    "translation": "複製"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Profiles",
+    "source": "Profiles",
+    "translation": "設定檔"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Remove_Shortcut",
+    "source": "Remove",
+    "translation": "移除"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Restore",
+    "source": "Restore",
+    "translation": "還原"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Shortcut",
+    "source": "Shortcut field",
+    "translation": "快速鍵欄位"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Shortcuts",
+    "source": "Shortcuts",
+    "translation": "快速鍵"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_ShortcutsDialog",
+    "source": "Enter new shortcut",
+    "translation": "輸入新的快速鍵"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Show_Actions",
+    "source": "Actions",
+    "translation": "動作"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Show_Shortcuts",
+    "source": "Shortcuts",
+    "translation": "快速鍵"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Tab",
+    "source": "Insert Tab character",
+    "translation": "插入 Tab 字元"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Actions",
+    "source": "Actions",
+    "translation": "動作"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Add_Shortcut",
+    "source": "Add",
+    "translation": "新增"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Clear",
+    "source": "Clear shortcut button",
+    "translation": "清除快速鍵按鈕"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Delete",
+    "source": "Delete",
+    "translation": "刪除"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Duplicate",
+    "source": "Duplicate",
+    "translation": "複製"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Profiles",
+    "source": "Profiles",
+    "translation": "設定檔"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Remove_Shortcut",
+    "source": "Remove",
+    "translation": "移除"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Restore",
+    "source": "Restore",
+    "translation": "還原"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Shortcut",
+    "source": "Shortcut field",
+    "translation": "快速鍵欄位"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Shortcuts",
+    "source": "Shortcuts",
+    "translation": "快速鍵"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_ShortcutsDialog",
+    "source": "Enter new shortcut",
+    "translation": "輸入新的快速鍵"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Show_Actions",
+    "source": "Actions",
+    "translation": "動作"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Show_Shortcuts",
+    "source": "Shortcuts",
+    "translation": "快速鍵"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Tab",
+    "source": "Insert Tab character button",
+    "translation": "插入 Tab 字元按鈕"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ActionsColumnName",
+    "source": "Actions",
+    "translation": "動作"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Add_Alternative",
+    "source": "Add Alternative",
+    "translation": "新增替代快速鍵"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Add_Shortcut_Dialog",
+    "source": "Add Shortcut",
+    "translation": "新增快速鍵"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Alternative_Shortcut",
+    "source": "(alternative shortcut)",
+    "translation": "(替代快速鍵)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Actions",
+    "source": "Actio&ns:",
+    "translation": "動作(&N)："
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Add_Shortcut",
+    "source": "A&dd ...",
+    "translation": "新增(&D) ..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Clear",
+    "source": "&Clear",
+    "translation": "清除(&C)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Create_New_Profile_Message",
+    "source": "Profile &Name:",
+    "translation": "設定檔名稱(&N)："
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Create_New_Profile_Title",
+    "source": "Create New Profile Dialog",
+    "translation": "建立新設定檔對話方塊"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Delete",
+    "source": "Dele&te",
+    "translation": "刪除(&T)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Duplicate",
+    "source": "&Manage Profiles...",
+    "translation": "管理設定檔(&M)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Duplicate_Profile_Name",
+    "source": "Profile with such name already exists.\n Choose different name, please.",
+    "translation": "此名稱的設定檔已存在。\n請選擇其他名稱。"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Export_Editor_Shortcuts_Action",
+    "source": "Export Editor Shortcuts to XML",
+    "translation": "將編輯器快速鍵匯出為 XML"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Export_IDE_Actions_Action",
+    "source": "Export IDE Actions to XML",
+    "translation": "將 IDE 動作匯出為 XML"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Export_IDE_Shortcuts_Action",
+    "source": "Export IDE Shortcuts to XML",
+    "translation": "將 IDE 快速鍵匯出為 XML"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Export_Shortcuts_to_HTML_Action",
+    "source": "Export Shortcuts to HTML",
+    "translation": "將快速鍵匯出為 HTML"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Files",
+    "source": "Files",
+    "translation": "檔案"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Keymap_Name",
+    "source": "&Profile:",
+    "translation": "設定檔(&P)："
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Keymap_Options",
+    "source": "&Keymap",
+    "translation": "按鍵對應(&K)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Keymap_Options_Description",
+    "source": "Keymap",
+    "translation": "按鍵對應"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Keymap_Options_Title",
+    "source": "Keymap",
+    "translation": "按鍵對應"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Manage_Keymap_Profiles",
+    "source": "Manage Keymap Profiles",
+    "translation": "管理按鍵對應設定檔"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Other",
+    "source": "Other",
+    "translation": "其他"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Remove_Shortcut",
+    "source": "Remo&ve",
+    "translation": "移除(&V)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Restore",
+    "source": "&Restore",
+    "translation": "還原(&R)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Shortcuts",
+    "source": "&Shortcuts:",
+    "translation": "快速鍵(&S)："
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Show_Actions",
+    "source": "Actio&ns",
+    "translation": "動作(&N)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Show_Shortcuts",
+    "source": "&Shortcuts",
+    "translation": "快速鍵(&S)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Tab",
+    "source": "&Tab",
+    "translation": "分頁(&T)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CategoryColumnName",
+    "source": "Category",
+    "translation": "類別"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Clear",
+    "source": "Clear",
+    "translation": "清除"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Conflicting_Shortcut_Dialog",
+    "source": "Conflicting Shortcut Dialog",
+    "translation": "快速鍵衝突對話方塊"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Edit",
+    "source": "Edit...",
+    "translation": "編輯..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Export.failed.title",
+    "source": "Export Keymap Profile",
+    "translation": "匯出按鍵對應設定檔"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Export.io.error",
+    "source": "Error writing file: {0}",
+    "translation": "寫入檔案時發生錯誤：{0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Import.failed.title",
+    "source": "Import Keymap Profile",
+    "translation": "匯入按鍵對應設定檔"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Import.failed.unknown.id",
+    "source": "Some actions were not found and their bidnings were not imported, see log for details",
+    "translation": "找不到部分動作，因此未匯入其繫結，詳情請參閱記錄"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Import.invalid.file",
+    "source": "Invalid file format",
+    "translation": "檔案格式無效"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Import.io.error",
+    "source": "Error reading file: {0}",
+    "translation": "讀取檔案時發生錯誤：{0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "KEYMAP_SET_PROFILE",
+    "source": "Switching keymap profile from {1} to {0}",
+    "translation": "正在將按鍵對應設定檔從 {1} 切換為 {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "KW_KeymapOptions",
+    "source": "Keymap Options,Keyboard Shortcuts,Keybindings,Keys,Profile",
+    "translation": "按鍵對應選項,鍵盤快速鍵,按鍵繫結,按鍵,設定檔"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "KeymapPanel.actionProgress.string",
+    "source": "Please wait while actions load",
+    "translation": "請稍候，正在載入動作"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "KeymapPanel.btnPrintAsHTML.text",
+    "source": "Show &as HTML",
+    "translation": "以 HTML 顯示(&A)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "KeymapPanel.btnPrintAsHTML.toolTipText",
+    "source": "Generate a printable HTML-file for the current keymap-profile and open it in the HTML-Browser.",
+    "translation": "為目前按鍵對應設定檔產生可列印的 HTML 檔案，並在 HTML 瀏覽器中開啟。"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "KeymapPanel.searchField.AccessibleContext.accessibleDescription",
+    "source": "Field used to narrow list of shortcuts",
+    "translation": "用來縮小快速鍵清單範圍的欄位"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "KeymapPanel.searchLabel.text",
+    "source": "&Search:",
+    "translation": "搜尋(&S)："
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "KeymapPanel.searchSCLabel.text",
+    "source": "Search in Sho&rtcuts:",
+    "translation": "在快速鍵中搜尋(&R)："
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "KeymapPanel.waitLabel.text",
+    "source": "Please wait while actions are collected",
+    "translation": "請稍候，正在收集動作"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Keymaps",
+    "source": "&Keymaps",
+    "translation": "按鍵對應(&K)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Keymaps.Options.Export.Category.displayName",
+    "source": "Keymaps",
+    "translation": "按鍵對應"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Keymaps.Options.Export.Profiles.displayName",
+    "source": "Keymap Profiles",
+    "translation": "按鍵對應設定檔"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "LOG_QUICKSEARCH_ACTION",
+    "source": "Quick Search: Invoking {1} action, class {0}",
+    "translation": "快速搜尋：正在叫用 {1} 動作，類別 {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "MSG_ActionFailure",
+    "source": "{0} action can not be invoked through Quick Search...",
+    "translation": "無法透過快速搜尋叫用 {0} 動作..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "No_Free_Shortcut",
+    "source": "No recommended free shortcut with prefix \"{0}\"",
+    "translation": "沒有前置字元為「{0}」的建議可用快速鍵"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Keymap Options",
+    "translation": "按鍵對應選項"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Override_All",
+    "source": "<html>Following Action(s): <br>{0} conflict with this restore. Do you wish to override all?",
+    "translation": "<html>下列動作：<br>{0} 與此還原動作衝突。您要全部覆寫嗎？"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Override_Shortcut",
+    "source": "<html>Following Action(s): <ul>{0}</ul> conflict with the new assignment. Do you wish to remove the old ones ?",
+    "translation": "<html>下列動作：<ul>{0}</ul> 與新的指派衝突。您要移除舊的指派嗎？"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Override_Shortcut2",
+    "source": "<html>Following Action(s): <ul>{0}</ul> may conflict with the new assignment. Do you wish to remove the old ones ? <p/><p/><i>Note: \"<b>No</b>\" preserves old assignments and adds the new one, \"<b>Cancel</b>\" discards the change</i>.</html>",
+    "translation": "<html>下列動作：<ul>{0}</ul> 可能與新的指派衝突。您要移除舊的指派嗎？<p/><p/><i>注意：「<b>否</b>」會保留舊的指派並加入新的指派，「<b>取消</b>」則會捨棄變更</i>。</html>"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.AccessibleContext.accessibleDescription",
+    "source": "Profiles Panel",
+    "translation": "設定檔面板"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.AccessibleContext.accessibleName",
+    "source": "ProfilesPanel",
+    "translation": "設定檔面板"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.deleteButton.AccessibleContext.accessibleDescription",
+    "source": "Deletes selected custom profile",
+    "translation": "刪除所選的自訂設定檔"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.deleteButton.text",
+    "source": "De&lete",
+    "translation": "刪除(&L)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.duplicateButton.AccessibleContext.accessibleDescription",
+    "source": "Duplicates existing profile",
+    "translation": "複製現有的設定檔"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.duplicateButton.text",
+    "source": "&Duplicate",
+    "translation": "複製(&D)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.exportButton.AccessibleContext.accessibleDescription",
+    "source": "Exports current profile",
+    "translation": "匯出目前的設定檔"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.exportButton.text",
+    "source": "&Export",
+    "translation": "匯出(&E)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.importButton.AccessibleContext.accessibleDescription",
+    "source": "Imports profile from external file",
+    "translation": "從外部檔案匯入設定檔"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.importButton.text",
+    "source": "&Import",
+    "translation": "&Import"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.jScrollPane1.AccessibleContext.accessibleDescription",
+    "source": "Scroll pane for profiles",
+    "translation": "設定檔的捲動窗格"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.jScrollPane1.AccessibleContext.accessibleName",
+    "source": "Profiles scroll pane",
+    "translation": "設定檔捲動窗格"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.profilesList.AccessibleContext.accessibleDescription",
+    "source": "List of keymap profiles",
+    "translation": "快速鍵對應設定檔清單"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.profilesList.AccessibleContext.accessibleName",
+    "source": "ProfilesList",
+    "translation": "設定檔清單"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.restoreButton.AccessibleContext.accessibleDescription",
+    "source": "Restores stored defaults",
+    "translation": "還原已儲存的預設值"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.restoreButton.text",
+    "source": "&Restore Defaults",
+    "translation": "恢復預設值(&R)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "QuickSearch/Actions",
+    "source": "Actions",
+    "translation": "動作"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Reset_to_Default",
+    "source": "Reset to Default",
+    "translation": "重設為預設值"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ScopeColumnName",
+    "source": "Scope",
+    "translation": "範圍"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Shortcut",
+    "source": "&Shortcut:",
+    "translation": "快速鍵(&S)："
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ShortcutColumnName",
+    "source": "Shortcut",
+    "translation": "快速鍵"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Shortcut_Conflict",
+    "source": "<html>Shortcut already assigned to {0} action. If you proceed the shortcut will be reassigned.",
+    "translation": "<html>快速鍵已指派給 {0} 動作。若繼續，此快速鍵將重新指派。"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Show_Actions",
+    "source": "Actio&ns",
+    "translation": "動作(&N)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Show_Shortcuts",
+    "source": "&Shortcuts",
+    "translation": "快速鍵(&S)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.jButton1.text",
+    "source": "jButton1",
+    "translation": "jButton1"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.jButton10.text",
+    "source": "jButton10",
+    "translation": "jButton10"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.jButton15.text",
+    "source": "jButton15",
+    "translation": "jButton15"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.jButton2.text",
+    "source": "jButton2",
+    "translation": "jButton2"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.jButton3.text",
+    "source": "jButton3",
+    "translation": "jButton3"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.jButton4.text",
+    "source": "jButton4",
+    "translation": "jButton4"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.jButton5.text",
+    "source": "jButton5",
+    "translation": "jButton5"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.jButton6.text",
+    "source": "jButton6",
+    "translation": "jButton6"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.jButton7.text",
+    "source": "jButton7",
+    "translation": "jButton7"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.mouseButton4.text",
+    "source": "Mouse 4",
+    "translation": "滑鼠 4"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.mouseButton5.text",
+    "source": "Mouse 5",
+    "translation": "滑鼠 5"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.mouseButton6.text",
+    "source": "Mouse 6",
+    "translation": "滑鼠 6"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.mouseButton7.text",
+    "source": "Mouse 7",
+    "translation": "滑鼠 7"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.mouseButton8.text",
+    "source": "Mouse 8",
+    "translation": "滑鼠 8"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.mouseButton9.text",
+    "source": "Mouse 9",
+    "translation": "滑鼠 9"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.wheelDownButton.text_1",
+    "source": "Wheel Down",
+    "translation": "滾輪向下"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.wheelUpButton.text_1",
+    "source": "Wheel Up",
+    "translation": "滾輪向上"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "View_By",
+    "source": "&View By",
+    "translation": "檢視方式(&V)"
+  }
+]

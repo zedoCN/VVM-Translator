@@ -1,0 +1,374 @@
+[
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_EmptySubMenu",
+    "source": "Empty",
+    "translation": "空"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_GC",
+    "source": "Click to force garbage collection",
+    "translation": "クリックしてガベージコレクションを強制実行"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_GarbageCollect",
+    "source": "Garbage Collect",
+    "translation": "ガベージコレクション"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_NewName",
+    "source": "New Name",
+    "translation": "新しい名前"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_NewNameTitle",
+    "source": "&New",
+    "translation": "新規(&N)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_RenameLabel",
+    "source": "&New Name:",
+    "translation": "新しい名前(&N):"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_RenameTitle",
+    "source": "Rename",
+    "translation": "名前変更"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_TemplateWizard",
+    "source": "New From Template",
+    "translation": "テンプレートから新規作成"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_Template_Dialog_RootTitle",
+    "source": "Save &In:",
+    "translation": "保存先(&I):"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_Template_Dialog_Title",
+    "source": "Instantiate Template",
+    "translation": "テンプレートのインスタンス化"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_Template_Name",
+    "source": "Object &Name:",
+    "translation": "オブジェクト名(&N):"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CTL_Tools",
+    "source": "Tools",
+    "translation": "ツール"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CloneView",
+    "source": "&Clone View",
+    "translation": "ビューを複製(&C)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "CloseView",
+    "source": "Close",
+    "translation": "閉じる"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Copy",
+    "source": "Cop&y",
+    "translation": "コピー(&Y)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Customize",
+    "source": "Customize",
+    "translation": "カスタマイズ"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Cut",
+    "source": "Cu&t",
+    "translation": "切り取り(&T)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Delete",
+    "source": "&Delete",
+    "translation": "削除(&D)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "DockWindow",
+    "source": "&Dock View",
+    "translation": "ビューをドッキング(&D)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "EXC_notsaved",
+    "source": "There were some problems while saving {0}\nCause: {1}",
+    "translation": "{0} の保存中に問題が発生しました\n原因: {1}"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Edit",
+    "source": "Edit",
+    "translation": "編集"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Execute",
+    "source": "&Execute",
+    "translation": "実行(&E)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Find",
+    "source": "&Find...",
+    "translation": "検索(&F)..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Goto",
+    "source": "Go to &Line...",
+    "translation": "行へ移動(&L)..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "LAB_ToolsActionInitializing",
+    "source": "Initializing...",
+    "translation": "初期化中..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "LBL_CannotRedo",
+    "source": "Cannot Redo",
+    "translation": "やり直しできません"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "LBL_CannotUndo",
+    "source": "Cannot Undo",
+    "translation": "元に戻せません"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "LBL_DropShadow",
+    "source": "Drop Shadow",
+    "translation": "ドロップシャドウ"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "LBL_OverlayGrid",
+    "source": "Overlay Grid",
+    "translation": "オーバーレイグリッド"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "LBL_ShowText",
+    "source": "Show Text",
+    "translation": "テキストを表示"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "MSG_BadFormat",
+    "source": "This object cannot be renamed from {0} to {1}.",
+    "translation": "このオブジェクトの名前を {0} から {1} に変更できません。"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "MSG_GC",
+    "source": "GC...",
+    "translation": "GC..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "MSG_saved",
+    "source": "{0} saved.",
+    "translation": "{0} を保存しました。"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "MoveDown",
+    "source": "Move Down",
+    "translation": "下へ移動"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "MoveUp",
+    "source": "Move Up",
+    "translation": "上へ移動"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "New",
+    "source": "&Add",
+    "translation": "追加(&A)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "NewArg",
+    "source": "&Add {0}",
+    "translation": "{0} を追加(&A)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "NewFromTemplate",
+    "source": "&New",
+    "translation": "新規(&N)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "NextTab",
+    "source": "&Next View",
+    "translation": "次のビュー(&N)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Open",
+    "source": "Open",
+    "translation": "開く"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provides list of common actions used by any NetBeans application.",
+    "translation": "任意の NetBeans アプリケーションで使用される共通アクションの一覧を提供します。"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Actions APIs",
+    "translation": "アクション API"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Definition of common actions for NetBeans",
+    "translation": "NetBeans の共通アクションの定義"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "OpenLocalExplorer",
+    "source": "Explore From &Here",
+    "translation": "ここからエクスプローラで開く(&H)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "PageSetup",
+    "source": "Pa&ge Setup...",
+    "translation": "ページ設定(&G)..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Paste",
+    "source": "&Paste",
+    "translation": "貼り付け(&P)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Popup",
+    "source": "Popup",
+    "translation": "ポップアップ"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "PreviousTab",
+    "source": "&Previous View",
+    "translation": "前のビュー(&P)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Print",
+    "source": "&Print...",
+    "translation": "印刷(&P)..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Properties",
+    "source": "&Properties",
+    "translation": "プロパティ(&P)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "RedoSimple",
+    "source": "&Redo",
+    "translation": "やり直し(&R)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "RedoWithParameter",
+    "source": "&Redo {0}",
+    "translation": "{0} をやり直し(&R)"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Rename",
+    "source": "Rename...",
+    "translation": "名前変更..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Reorder",
+    "source": "Change Order...",
+    "translation": "順序の変更..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Replace",
+    "source": "R&eplace...",
+    "translation": "&eplace..."
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "Save",
+    "source": "&Save",
+    "translation": "&Save"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "UndoSimple",
+    "source": "&Undo",
+    "translation": "&Undo"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "UndoWithParameter",
+    "source": "&Undo {0}",
+    "translation": "&Undo {0}"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "UndockWindow",
+    "source": "&Undock View",
+    "translation": "&Undock View"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "View",
+    "source": "View",
+    "translation": "View"
+  },
+  {
+    "bundle": "org/openide/actions/Bundle.properties",
+    "key": "WorkspacesItems",
+    "source": "&Workspaces",
+    "translation": "&Workspaces"
+  }
+]

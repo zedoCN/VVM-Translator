@@ -1,0 +1,290 @@
+[
+  {
+    "bundle": "org/netbeans/modules/openide/filesystems/declmime/Bundle.properties",
+    "key": "Invalid_XML_document",
+    "source": "Invalid XML document:",
+    "translation": "無效的 XML 文件："
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/filesystems/declmime/Bundle.properties",
+    "key": "W-003",
+    "source": "Warning: XML parser does not support lexical-handler feature.",
+    "translation": "警告：XML 剖析器不支援 lexical-handler 功能。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "CTL_MultiFileSystem",
+    "source": "Multi-Filesystem",
+    "translation": "多重檔案系統"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_ApplicationCreateError",
+    "source": "File {1} cannot be found in folder {0}.",
+    "translation": "在資料夾 {0} 中找不到檔案 {1}。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_ApplicationCreateErrorMulti",
+    "source": "File {1} cannot be found in folder {0} (FileSystem {2}, FileObject {3}).",
+    "translation": "在資料夾 {0} 中找不到檔案 {1} (FileSystem {2}、FileObject {3})。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotCreateD",
+    "source": "Cannot create file {2}.{3} in folder {0} on filesystem {1}.",
+    "translation": "無法在檔案系統 {1} 的資料夾 {0} 中建立檔案 {2}.{3}。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotCreateF",
+    "source": "Cannot create folder {0} in {1} ({2}).",
+    "translation": "無法在 {1} ({2}) 中建立資料夾 {0}。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotDelete",
+    "source": "Cannot delete file {0} in {1}.",
+    "translation": "無法刪除 {1} 中的檔案 {0}。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotDeleteRoot",
+    "source": "Cannot delete root of filesystem {0}.",
+    "translation": "無法刪除檔案系統 {0} 的根目錄。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotLock",
+    "source": "{2} is read-only.",
+    "translation": "{2} 為唯讀。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotLock_JAR",
+    "source": "{0} is read-only because it is inside {1}.",
+    "translation": "{0} 為唯讀，因為它位於 {1} 內。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotRename",
+    "source": "Cannot rename file {0} in {1} to {2}. New file exists: {3}. Rename result: {4}.",
+    "translation": "無法將 {1} 中的檔案 {0} 重新命名為 {2}。新檔案已存在：{3}。重新命名結果：{4}。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotRenameFromTo",
+    "source": "Cannot rename file {0} to {2} on {1}",
+    "translation": "無法在 {1} 上將檔案 {0} 重新命名為 {2}"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CannotRenameRoot",
+    "source": "Cannot rename root of filesystem {0}.",
+    "translation": "無法重新命名檔案系統 {0} 的根目錄。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_Cannot_modify",
+    "source": "Cannot modify filesystem.attributes file:",
+    "translation": "無法修改 filesystem.attributes 檔案："
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CanntRead",
+    "source": "Cannot read from file {0}.",
+    "translation": "無法從檔案 {0} 讀取。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_CopyChild",
+    "source": "Can't perform the copy as {0} is child of {1}.",
+    "translation": "無法執行複製，因為 {0} 是 {1} 的子項。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_DataAlreadyExist",
+    "source": "File {0} already exists in filesystem {1} ({2}).",
+    "translation": "檔案 {0} 已存在於檔案系統 {1} ({2}) 中。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_DefAttrReadErr",
+    "source": "Cannot read DefaultAttributes.",
+    "translation": "無法讀取 DefaultAttributes。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FSisRO",
+    "source": "Filesystem {0} is read-only.",
+    "translation": "檔案系統 {0} 為唯讀。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FileNotExists",
+    "source": "File {0} does not exist.",
+    "translation": "檔案 {0} 不存在。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FileOutsideModified",
+    "source": "File {0} not found. Another application may have moved the file or changed the name.",
+    "translation": "找不到檔案 {0}。其他應用程式可能已移動或變更了檔案名稱。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FisRO",
+    "source": "File {0} in {1} is read-only.",
+    "translation": "{1} 中的檔案 {0} 為唯讀。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FoNotFolder",
+    "source": "Cannot create file {0} because {1} on filesystem {2} is not a folder.",
+    "translation": "無法建立檔案 {0}，因為檔案系統 {2} 上的 {1} 不是資料夾。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FolderAlreadyExist",
+    "source": "Folder {0} already exists in {1} ({2}).",
+    "translation": "資料夾 {0} 已存在於 {1} ({2}) 中。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_FolderCopy",
+    "source": "Folder copying not supported.",
+    "translation": "不支援複製資料夾。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_InvalidLock",
+    "source": "Invalid lock [{0}] for file {1} in {2} with current lock [{3}].",
+    "translation": "檔案 {1} 在 {2} 中的鎖定 [{0}] 無效，目前鎖定為 [{3}]。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_MoveChild",
+    "source": "Can't perform the copy as {0} is child of {1}.",
+    "translation": "無法執行複製，因為 {0} 是 {1} 的子項。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_NotValidFile",
+    "source": "Error in file {0}.",
+    "translation": "檔案 {0} 發生錯誤。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_NotValidJarFile2",
+    "source": "Error in JAR file {1}: {0}",
+    "translation": "JAR 檔案 {1} 發生錯誤：{0}"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_OperateChild",
+    "source": "Can't perform the operation as {0} is child of {1}.",
+    "translation": "無法執行操作，因為 {0} 是 {1} 的子項。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_RootNotExist",
+    "source": "Root {0} does not exist.",
+    "translation": "根目錄 {0} 不存在。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_SlashNotAllowed",
+    "source": "Slash in folder name \"{0}\" not allowed.",
+    "translation": "資料夾名稱「{0}」中不允許斜線。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "EXC_UnreachableCode",
+    "source": "Internal error: unreachable code.",
+    "translation": "內部錯誤：無法執行的程式碼。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "JAR_UnknownJar",
+    "source": "Unknown JAR",
+    "translation": "未知的 JAR"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "LAB_FileSystemInvalid",
+    "source": "Invalid {0}",
+    "translation": "無效的 {0}"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "LBL_file_in_filesystem",
+    "source": "{0} in {1}",
+    "translation": "{1} 中的 {0}"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "MSG_CACHED_INPUT_STREAM",
+    "source": "Opening stream for {0}",
+    "translation": "正在開啟 {0} 的串流"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Allows access to file like resources in a way independent on actual OS files. Supports notification of changes on disk.",
+    "translation": "以獨立於實際作業系統檔案的方式，允許存取類檔案資源。支援磁碟變更通知。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "File System API",
+    "translation": "檔案系統 API"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Virtual File System API.",
+    "translation": "虛擬檔案系統 API。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "XML_DuplElement",
+    "source": "Duplicated FileObject:",
+    "translation": "重複的 FileObject："
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "XML_InaccurateParam",
+    "source": "Inaccurate number of parameters",
+    "translation": "參數數量不正確"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "XML_MisssingAttr",
+    "source": "Attribute \"name\" is missing",
+    "translation": "缺少屬性「name」"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "XML_NotValidXMLFileSystem",
+    "source": "Invalid XML FileSystem.",
+    "translation": "無效的 XML 檔案系統。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "XML_RootInvalid",
+    "source": "FileSystem element must be the root element.",
+    "translation": "FileSystem 元素必須是根元素。"
+  },
+  {
+    "bundle": "org/openide/filesystems/Bundle.properties",
+    "key": "XML_UnknownElement",
+    "source": "Unknown element.",
+    "translation": "未知的元素。"
+  }
+]

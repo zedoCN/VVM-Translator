@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/modules/settings/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/modules/settings/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This module provides the Settings API for storing module-defined settings in custom formats. It also provides several useful settings format implementations.",
+    "translation": "Dieses Modul stellt die Settings-API zum Speichern moduldefinierter Einstellungen in benutzerdefinierten Formaten bereit. Es bietet außerdem mehrere nützliche Implementierungen von Einstellungsformaten."
+  },
+  {
+    "bundle": "org/netbeans/modules/settings/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Settings API",
+    "translation": "Settings-API"
+  },
+  {
+    "bundle": "org/netbeans/modules/settings/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "A library for storing settings in custom formats.",
+    "translation": "Eine Bibliothek zum Speichern von Einstellungen in benutzerdefinierten Formaten."
+  }
+]

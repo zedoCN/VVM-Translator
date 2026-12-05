@@ -1,0 +1,14 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/host/remote/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/host/remote/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Host Remote",
+    "translation": "VisualVM-Host Remote"
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/jfr/jdk11/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "JFR Loaders",
+    "translation": "JFR 載入器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/jdk11/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Support for the JFR loader bundled with JDK 11 and newer (requires running VisualVM on JDK 11+) reading JFR snapshots created from JDK 9 and newer. Requires VisualVM-JFR-JDK9 to be installed as well.",
+    "translation": "支援 JDK 11 及更新版本隨附的 JFR 載入器 (需要在 JDK 11+ 上執行 VisualVM)，可讀取從 JDK 9 及更新版本建立的 JFR 快照。還需要一併安裝 VisualVM-JFR-JDK9。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/jdk11/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-JFR-JDK11",
+    "translation": "VisualVM-JFR-JDK11"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/jdk11/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Support for the JFR loader bundled with JDK 11 and newer reading JFR snapshots created from JDK 11 and newer",
+    "translation": "支援 JDK 11 及更新版本隨附的 JFR 載入器，可讀取從 JDK 11 及更新版本建立的 JFR 快照"
+  }
+]

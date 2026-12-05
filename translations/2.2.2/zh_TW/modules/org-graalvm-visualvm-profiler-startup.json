@@ -1,0 +1,212 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "BTN_Clipboard",
+    "source": "Copy to clipboard",
+    "translation": "複製到剪貼簿"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "BTN_Profile",
+    "source": "Profile",
+    "translation": "效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "CAP_Clipboard",
+    "source": "Copy to Clipboard",
+    "translation": "複製到剪貼簿"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "CAP_InvalidSettings",
+    "source": "Invalid Profiler Settings",
+    "translation": "效能剖析器設定無效"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "CAP_OnlineHelp",
+    "source": "Online Help",
+    "translation": "線上說明"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "CAP_ProfileStartup",
+    "source": "Profile Startup",
+    "translation": "啟動效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "DESC_ProfileStartup",
+    "source": "Start new process and profile its startup",
+    "translation": "啟動新處理程序並對其啟動過程進行效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "HINT_ConfigureApp",
+    "source": "Configure the application to run using {0} {1} and add the following parameter to its JVM arguments:",
+    "translation": "設定應用程式以使用 {0} {1} 執行，並在其 JVM 引數中加入下列參數："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "HINT_ProfileStartup",
+    "source": "Profile manually started local application from its startup. Follow these steps to start the profiling session.",
+    "translation": "從啟動過程開始對手動啟動的本機應用程式進行效能剖析。請依照下列步驟啟動效能剖析工作階段。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "HINT_StartApp",
+    "source": "Click the Profile button to submit this dialog and then start the application as {0}.",
+    "translation": "按一下 [效能剖析] 按鈕以提交此對話方塊，然後以 {0} 啟動應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "LBL_Architecture",
+    "source": "Architecture:",
+    "translation": "架構："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "LBL_CPU",
+    "source": "CPU",
+    "translation": "CPU"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "LBL_Continue",
+    "source": "Continue >>>",
+    "translation": "繼續 >>>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "LBL_JDBC",
+    "source": "JDBC",
+    "translation": "JDBC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "LBL_Memory",
+    "source": "Memory",
+    "translation": "記憶體"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "LBL_OnlineHelp",
+    "source": "Online help",
+    "translation": "線上說明"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "LBL_Platform",
+    "source": "Platform:",
+    "translation": "平台："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "LBL_Port",
+    "source": "Port:",
+    "translation": "連接埠："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "LBL_Profile",
+    "source": "Profile:",
+    "translation": "效能剖析："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "MSG_AnotherSessionRunning",
+    "source": "<html><b>Another profiling session in progress.</b><br><br>Please finish profiling of {0}<br>before starting a new profiling session.</html>",
+    "translation": "<html><b>另一個效能剖析工作階段正在進行中。</b><br><br>請先完成 {0} 的效能剖析<br>，再啟動新的效能剖析工作階段。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "MSG_Clipboard",
+    "source": "Profiler parameter copied to clipboard",
+    "translation": "效能剖析器參數已複製到剪貼簿"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "MSG_InvalidCPUSettings",
+    "source": "Provided CPU settings are invalid.",
+    "translation": "提供的 CPU 設定無效。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "MSG_InvalidMemorySettings",
+    "source": "Provided memory settings are invalid.",
+    "translation": "提供的記憶體設定無效。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "MSG_OnlineHelp",
+    "source": "Please open the following address in your browser:",
+    "translation": "請在瀏覽器中開啟下列網址："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "NAME_ProfileStartup",
+    "source": "Prof&ile Startup",
+    "translation": "啟動效能剖析(&I)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Startup Profiler plugin enables instrumented profiling of local applications from their startup. Java 5+ applications started by the user running VisualVM are supported. See the <a href=\"https://visualvm.github.io/startupprofiler.html\">online documentation</a> for more.",
+    "translation": "啟動效能剖析器外掛程式可從啟動過程開始對本機應用程式進行插樁效能剖析。支援由執行 VisualVM 的使用者啟動的 Java 5+ 應用程式。如需詳細資訊，請參閱<a href=\"https://visualvm.github.io/startupprofiler.html\">線上文件</a>。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Startup Profiler",
+    "translation": "啟動效能剖析器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Startup Profiler",
+    "translation": "啟動效能剖析器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "STEP_1",
+    "source": "1. Specify application configuration:",
+    "translation": "1. 指定應用程式設定："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "STEP_2",
+    "source": "2. Define profiler settings:",
+    "translation": "2. 定義效能剖析器設定："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "STEP_3",
+    "source": "3. Setup profiled application:",
+    "translation": "3. 設定受剖析的應用程式："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "STR_CurrentUser",
+    "source": "the current user",
+    "translation": "目前使用者"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "STR_User",
+    "source": "user {0}",
+    "translation": "使用者 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/startup/Bundle.properties",
+    "key": "Toolbars/StartupProfiler",
+    "source": "S&tartup Profiler",
+    "translation": "啟動效能剖析器(&T)"
+  }
+]

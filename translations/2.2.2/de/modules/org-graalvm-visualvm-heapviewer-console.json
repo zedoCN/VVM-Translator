@@ -1,0 +1,332 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "Profilierung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-HeapViewer-Console",
+    "translation": "VisualVM-HeapViewer-Console"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "CustomRQueries_LoadFailed",
+    "source": "Failed to load saved R scripts.",
+    "translation": "Gespeicherte R-Skripte konnten nicht geladen werden."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "CustomRQueries_SaveFailed",
+    "source": "Failed to save R scripts.",
+    "translation": "R-Skripte konnten nicht gespeichert werden."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_CancelAction",
+    "source": "Cancel",
+    "translation": "Abbrechen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_CancelActionTooltip",
+    "source": "Cancel R script execution",
+    "translation": "Ausführung des R-Skripts abbrechen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_CannotResolveClassMsg",
+    "source": "Cannot resolve class",
+    "translation": "Klasse kann nicht aufgelöst werden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_CannotResolveInstanceMsg",
+    "source": "Cannot resolve instance",
+    "translation": "Instanz kann nicht aufgelöst werden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_Description",
+    "source": "R Console",
+    "translation": "R-Konsole"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_EditAction",
+    "source": "Edit Scripts",
+    "translation": "Skripte bearbeiten"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_EditActionTooltip",
+    "source": "Edit Custom R scripts",
+    "translation": "Benutzerdefinierte R-Skripte bearbeiten"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_ExecutingProgress",
+    "source": "Executing...",
+    "translation": "Wird ausgeführt..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_LoadAction",
+    "source": "Load Script",
+    "translation": "Skript laden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_LoadActionTooltip",
+    "source": "Load R script",
+    "translation": "R-Skript laden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_Name",
+    "source": "R Console",
+    "translation": "R-Konsole"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_NoSaveOnCloseBtn",
+    "source": "Close Without Saving",
+    "translation": "Ohne Speichern schließen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_NothingExecuted",
+    "source": "<no script executed yet>",
+    "translation": "<noch kein Skript ausgeführt>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_RQuery",
+    "source": "R Query:",
+    "translation": "R-Abfrage:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_ResultsLimit",
+    "source": "Results Limit:",
+    "translation": "Ergebnislimit:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_RunAction",
+    "source": "Run",
+    "translation": "Ausführen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_RunActionTooltip",
+    "source": "Execute R script - Crtl+R",
+    "translation": "R-Skript ausführen – Strg+R"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_SaveAction",
+    "source": "Save Script",
+    "translation": "Skript speichern"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_SaveActionTooltip",
+    "source": "Save R script",
+    "translation": "R-Skript speichern"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_SaveOnClosingCaption",
+    "source": "R Script Not Saved",
+    "translation": "R-Skript nicht gespeichert"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_SaveOnClosingMsg",
+    "source": "<html><b>The R script has been modified.</b><br><br>Save it before closing the heap viewer?</html>",
+    "translation": "<html><b>Das R-Skript wurde geändert.</b><br><br>Vor dem Schließen des Heap-Viewers speichern?</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_CurrentScriptFlag",
+    "source": "[current]",
+    "translation": "[aktuell]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_InvalidScript",
+    "source": "Invalid R script file.",
+    "translation": "Ungültige R-Skriptdatei."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_LoadExternalCaption",
+    "source": "Load External R Script",
+    "translation": "Externes R-Skript laden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_LoadFailed",
+    "source": "Failed to load R script.",
+    "translation": "R-Skript konnte nicht geladen werden."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_LoadingProgress",
+    "source": "Loading Saved R scripts...",
+    "translation": "Gespeicherte R-Skripte werden geladen..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupDeleteAllCustom",
+    "source": "Delete All Custom Scripts",
+    "translation": "Alle benutzerdefinierten Skripte löschen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupDeleteCustom",
+    "source": "Delete",
+    "translation": "Löschen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupEditCustom",
+    "source": "Edit Properties",
+    "translation": "Eigenschaften bearbeiten"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupLoadCustomScript",
+    "source": "Load Custom Script:",
+    "translation": "Benutzerdefiniertes Skript laden:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupLoadExternalScript",
+    "source": "Load External Script:",
+    "translation": "Externes Skript laden:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupLoadFromFile",
+    "source": "Load From File...",
+    "translation": "Aus Datei laden..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupLoadPredefinedScript",
+    "source": "Load Predefined Script:",
+    "translation": "Vordefiniertes Skript laden:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupLoadSampleScript",
+    "source": "Load Sample Script:",
+    "translation": "Beispielskript laden:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupLoadingScripts",
+    "source": "Loading Saved R scripts...",
+    "translation": "Gespeicherte R-Skripte werden geladen..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupNoCustom",
+    "source": "<no custom scripts>",
+    "translation": "<keine benutzerdefinierten Skripte>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupNoSaved",
+    "source": "<no saved scripts>",
+    "translation": "<keine gespeicherten Skripte>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupSaveCustomScript",
+    "source": "Save Custom Script:",
+    "translation": "Benutzerdefiniertes Skript speichern:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupSaveExternalScript",
+    "source": "Save External Script:",
+    "translation": "Externes Skript speichern:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupSaveFile",
+    "source": "Save To New File...",
+    "translation": "In neuer Datei speichern..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupSaveNew",
+    "source": "Save As New...",
+    "translation": "Speichern als neu..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_RFileFilter",
+    "source": "R Script Files ({0})",
+    "translation": "R-Skriptdateien ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_SaveExternalCaption",
+    "source": "Save External R Script",
+    "translation": "Externes R-Skript speichern"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_SaveFailed",
+    "source": "Failed to save R script.",
+    "translation": "R-Skript konnte nicht gespeichert werden."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_CloseButtonText",
+    "source": "Close",
+    "translation": "Schließen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_DefaultQueryName",
+    "source": "Custom Script",
+    "translation": "Benutzerdefiniertes Skript"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_DescriptionLabelText",
+    "source": "&Description (optional):",
+    "translation": "Beschreibung (optional)(&D):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_EditQueryCaption",
+    "source": "Edit Custom R Script Properties",
+    "translation": "Eigenschaften des benutzerdefinierten R-Skripts bearbeiten"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_NameLabelText",
+    "source": "&Name:",
+    "translation": "&Name:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_OkButtonText",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_SaveQueryCaption",
+    "source": "Save Custom R Script",
+    "translation": "Benutzerdefiniertes R-Skript speichern"
+  }
+]

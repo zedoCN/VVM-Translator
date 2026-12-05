@@ -1,0 +1,50 @@
+[
+  {
+    "bundle": "org/netbeans/modules/applemenu/Bundle.properties",
+    "key": "CTL_ShowInFinder",
+    "source": "Show In Finder",
+    "translation": "Finder で表示"
+  },
+  {
+    "bundle": "org/netbeans/modules/applemenu/Bundle.properties",
+    "key": "MSG_MinimizeWindowAction",
+    "source": "&Minimize Window",
+    "translation": "ウィンドウを最小化(&M)"
+  },
+  {
+    "bundle": "org/netbeans/modules/applemenu/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/netbeans/modules/applemenu/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Enables Apple menu items to work properly, and moves some standard menu items there - Tools | Options becomes Preferences, Help | About becomes about, File | Exit becomes Quit.",
+    "translation": "Apple メニューの項目が正しく動作するようにし、一部の標準メニュー項目をそこに移動します - ツール | オプションは環境設定に、ヘルプ | バージョン情報は about に、ファイル | 終了は終了に変わります。"
+  },
+  {
+    "bundle": "org/netbeans/modules/applemenu/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Apple Application Menu",
+    "translation": "Apple アプリケーションメニュー"
+  },
+  {
+    "bundle": "org/netbeans/modules/applemenu/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Enables proper support for the Apple Application menu",
+    "translation": "Apple アプリケーションメニューを正しくサポートできるようにします"
+  },
+  {
+    "bundle": "org/netbeans/modules/applemenu/Bundle.properties",
+    "key": "TXT_NoLocalFile",
+    "source": "Cannot find selected file.",
+    "translation": "選択したファイルが見つかりません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/applemenu/Bundle.properties",
+    "key": "Toolbars/QuickSearch",
+    "source": "&Quick Search",
+    "translation": "クイック検索(&Q)"
+  }
+]

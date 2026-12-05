@@ -1,0 +1,50 @@
+[
+  {
+    "bundle": "org/openjdk/btrace/visualvm/api/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "Profilierung"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/api/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "With this plugin you can create, deploy and save BTrace tracing scripts directly from the VisualVM.\nFor more information, user guide and tracing samples visit BTrace homepage https://github.com/btraceio/btrace",
+    "translation": "Mit diesem Plugin können Sie BTrace-Tracing-Skripte direkt aus VisualVM erstellen, bereitstellen und speichern.\nWeitere Informationen, eine Benutzeranleitung und Tracing-Beispiele finden Sie auf der BTrace-Homepage https://github.com/btraceio/btrace"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/api/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "BTrace API",
+    "translation": "BTrace-API"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/api/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "VisualVM BTrace Integration",
+    "translation": "VisualVM-BTrace-Integration"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/api/options/impl/Bundle.properties",
+    "key": "BTrace",
+    "source": "BTrace",
+    "translation": "BTrace"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/api/options/impl/Bundle.properties",
+    "key": "BTraceCustomizer.debugCheck.text",
+    "source": "Debug Mode",
+    "translation": "Debug-Modus"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/api/options/impl/Bundle.properties",
+    "key": "BTraceCustomizer.dumpCheck.text",
+    "source": "Dump Generated Classes",
+    "translation": "Generierte Klassen ausgeben"
+  },
+  {
+    "bundle": "org/openjdk/btrace/visualvm/api/options/impl/Bundle.properties",
+    "key": "BTraceCustomizer.dumpClassPathLabel.text",
+    "source": "Dump Classes To",
+    "translation": "Klassen ausgeben nach"
+  }
+]

@@ -1,0 +1,656 @@
+[
+  {
+    "bundle": "org/netbeans/api/options/Bundle.properties",
+    "key": "CTL_Loading_Options_Waiting",
+    "source": "Loading Options Settings",
+    "translation": "Optionseinstellungen werden geladen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "ACS_APPLYButton",
+    "source": "Apply button",
+    "translation": "Schaltfläche \"Übernehmen\""
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "ACS_ClassicButton",
+    "source": "Invokes Advanced Options dialog",
+    "translation": "Öffnet den Dialog \"Erweiterte Optionen\""
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "ACS_Export",
+    "source": "Export Options",
+    "translation": "Optionen exportieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "ACS_Import",
+    "source": "Import Options",
+    "translation": "Optionen importieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "ACS_OKButton",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "ACS_OptionsPanel",
+    "source": "Options Dialog",
+    "translation": "Optionsdialog"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_APPLY",
+    "source": "Apply",
+    "translation": "Übernehmen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Classic",
+    "source": "Advanced Options",
+    "translation": "Erweiterte Optionen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Classic_Title",
+    "source": "Advanced Options",
+    "translation": "Erweiterte Optionen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Error_Loading_Options",
+    "source": "Loading Options Failed.",
+    "translation": "Laden der Optionen fehlgeschlagen."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Export",
+    "source": "Expor&t...",
+    "translation": "Expor&tieren..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Import",
+    "source": "&Import...",
+    "translation": "&Importieren..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Loading_Options",
+    "source": "Loading Settings ...",
+    "translation": "Einstellungen werden geladen ..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Modern",
+    "source": "&Basic Options",
+    "translation": "&Basiseinstellungen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_OK",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Options_Dialog_Title",
+    "source": "Options",
+    "translation": "Optionen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Options_Search_Nothing_Found",
+    "source": "Nothing found",
+    "translation": "Nichts gefunden"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Options_Window_Action",
+    "source": "&Options",
+    "translation": "&Optionen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Searching_Options",
+    "source": "Searching Settings ...",
+    "translation": "Einstellungen werden durchsucht ..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CTL_Some_values_changed",
+    "source": "There are some changes. Do you want to apply them?",
+    "translation": "Es gibt Änderungen. Möchten Sie diese übernehmen?"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "CategoryButton_AccessibleDescription",
+    "source": "{0} category button. Use the arrow keys to move between top level categories.",
+    "translation": "{0} Kategorie-Schaltfläche. Mit den Pfeiltasten zwischen den übergeordneten Kategorien wechseln."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "Filter_Textfield_Hint",
+    "source": "Filter ({0})",
+    "translation": "Filter ({0})"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "Filter_Textfield_Tooltip",
+    "source": "Press Esc or Enter with empty text to clear the filter",
+    "translation": "Esc oder Eingabe bei leerem Text drücken, um den Filter zu löschen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "Get_Config_File_Lengthy_Operation",
+    "source": "Please wait while getting config file.",
+    "translation": "Bitte warten, Konfigurationsdatei wird abgerufen."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "Loading_HelpCtx_Lengthy_Operation",
+    "source": "Please wait while help context is being loaded.",
+    "translation": "Bitte warten, Hilfe-Kontext wird geladen."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "Werkzeuge"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provides the Tools | Options dialog. The SPI lets you add whole new panels, or sections to the Miscellaneous panel.",
+    "translation": "Stellt den Dialog Extras | Optionen bereit. Über die SPI können vollständig neue Bereiche oder Abschnitte zum Bereich Verschiedenes hinzugefügt werden."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Options Dialog and SPI",
+    "translation": "Optionsdialog und SPI"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Provides the Options dialog and an SPI to add panels to it.",
+    "translation": "Stellt den Optionsdialog und eine SPI bereit, um Bereiche hinzuzufügen."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "QuickSearch/GoToOption",
+    "source": "Options",
+    "translation": "Optionen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "Saving_Options_Lengthy_Operation",
+    "source": "Please wait while options are being saved.",
+    "translation": "Bitte warten, Optionen werden gespeichert."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "Saving_Options_Lengthy_Operation_Title",
+    "source": "Lengthy operation in progress",
+    "translation": "Länger andauernder Vorgang"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/Bundle.properties",
+    "key": "TabbedController.pane.AD",
+    "source": "Options Panel",
+    "translation": "Optionsbereich"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/advanced/Bundle.properties",
+    "key": "Advanced.Export.Category",
+    "source": "Miscellaneous",
+    "translation": "Verschiedenes"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/advanced/Bundle.properties",
+    "key": "AdvancedPanel.tabbedPanel.AD",
+    "source": "Miscellaneous tabbed panel",
+    "translation": "Registerkartenbereich Verschiedenes"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/advanced/Bundle.properties",
+    "key": "CTL_Advanced_Options",
+    "source": "&Miscellaneous",
+    "translation": "Verschiedenes(&M)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/advanced/Bundle.properties",
+    "key": "CTL_Advanced_Options_Description",
+    "source": "Miscellaneous",
+    "translation": "Verschiedenes"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/advanced/Bundle.properties",
+    "key": "CTL_Advanced_Options_Title",
+    "source": "Miscellaneous",
+    "translation": "Verschiedenes"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "ACSN_ExplorerBeanTree",
+    "source": "Explorer Tree",
+    "translation": "Explorer-Baum"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "CTL_ExplorerTitle",
+    "source": "Explorer",
+    "translation": "Explorer"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "CTL_Templates_name",
+    "source": "Templates",
+    "translation": "Vorlagen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "CTL_close_button",
+    "source": "&Close",
+    "translation": "S&chließen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_FSP_Desc_Modules-Layer",
+    "source": "Default Installation Settings Level",
+    "translation": "Standardstufe der Installationseinstellungen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_FSP_Desc_Session-Layer",
+    "source": "Session Settings Level",
+    "translation": "Sitzungsstufe der Einstellungen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_FSP_Modules-Layer",
+    "source": "Default",
+    "translation": "Standard"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_FSP_Session-Layer",
+    "source": "User",
+    "translation": "Benutzer"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_IndicatorProperty_Description",
+    "source": "Show Levels (press +)",
+    "translation": "Stufen anzeigen (+ drücken)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_IndicatorProperty_Description_Expanded",
+    "source": "Hide Levels (press +)",
+    "translation": "Stufen ausblenden (+ drücken)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_action_define",
+    "source": "Define Here",
+    "translation": "Hier definieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_action_delete",
+    "source": "Delete",
+    "translation": "Löschen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_action_revert",
+    "source": "Revert Def.",
+    "translation": "Auf Standard zurücksetzen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_computing",
+    "source": "Initializing settings ...",
+    "translation": "Einstellungen werden initialisiert ..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_fstate_defined",
+    "source": "Setting Definition",
+    "translation": "Einstellungsdefinition"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_fstate_ignored",
+    "source": "Unused Setting Value",
+    "translation": "Ungenutzter Einstellungswert"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_fstate_inherited",
+    "source": "Setting Inherited",
+    "translation": "Einstellung geerbt"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "LBL_fstate_undefined",
+    "source": "Setting value is not defined here",
+    "translation": "Einstellungswert ist hier nicht definiert"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "MSG_ask_remove_above_defined_files",
+    "source": "Moving the definition here will remove any values stored in layers left of the selected column.\n\nDo you want to proceed?",
+    "translation": "Wenn die Definition hierher verschoben wird, werden alle Werte entfernt, die in Ebenen links der ausgewählten Spalte gespeichert sind.\n\nMöchten Sie fortfahren?"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/classic/Bundle.properties",
+    "key": "Options",
+    "source": "&Options",
+    "translation": "&Optionen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ExportConfirmationPanel.AD",
+    "source": "Stored passwords warning",
+    "translation": "Warnung zu gespeicherten Passwörtern"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ExportConfirmationPanel.AN",
+    "source": "Stored passwords warning",
+    "translation": "Warnung zu gespeicherten Passwörtern"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ExportConfirmationPanel.cbSkip.AD",
+    "source": "Decide whether skip or show this warning next time",
+    "translation": "Festlegen, ob diese Warnung beim nächsten Mal übersprungen oder angezeigt wird"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ExportConfirmationPanel.cbSkip.AN",
+    "source": "Skip this warning next time?",
+    "translation": "Diese Warnung beim nächsten Mal überspringen?"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ExportConfirmationPanel.cbSkip.text",
+    "source": "&Skip this warning next time",
+    "translation": "Die&se Warnung beim nächsten Mal überspringen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ExportConfirmationPanel.lblMessage.AD",
+    "source": "Confirmation message",
+    "translation": "Bestätigungsmeldung"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ExportConfirmationPanel.lblMessage.text",
+    "source": "Exported settings <b>contain stored passwords</b>. Sharing your settings with other users represents a potential security risk. Do you want to continue?",
+    "translation": "Exportierte Einstellungen <b>enthalten gespeicherte Passwörter</b>. Das Weitergeben Ihrer Einstellungen an andere Benutzer stellt ein potenzielles Sicherheitsrisiko dar. Möchten Sie fortfahren?"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ExportConfirmationPanel.title",
+    "source": "Stored Passwords Warning",
+    "translation": "Warnung zu gespeicherten Passwörtern"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "Export_Notification_DetailsText",
+    "source": "File saved at {0}",
+    "translation": "Datei gespeichert unter {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ImportConfirmationPanel.AD",
+    "source": "Import Confirmation",
+    "translation": "Importbestätigung"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ImportConfirmationPanel.AN",
+    "source": "Import Confirmation",
+    "translation": "Importbestätigung"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ImportConfirmationPanel.cbRestart.AD",
+    "source": "Decide whether restart the application now or later",
+    "translation": "Festlegen, ob die Anwendung jetzt oder später neu gestartet wird"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ImportConfirmationPanel.cbRestart.AN",
+    "source": "Restart the application now?",
+    "translation": "Anwendung jetzt neu starten?"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ImportConfirmationPanel.lblMessage.AD",
+    "source": "Confirmation message",
+    "translation": "Bestätigungsmeldung"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ImportConfirmationPanel.lblMessage.text",
+    "source": "<html>Import may irreversibly overwrite your current settings.<br>Perform export first to backup current options.<br><br><b>The application will restart</b><br>(without restart imported settings may not work)<br><br>Do you want to continue?</html>",
+    "translation": "<html>Der Import kann Ihre aktuellen Einstellungen unwiderruflich überschreiben.<br>Führen Sie zuerst einen Export durch, um die aktuellen Optionen zu sichern.<br><br><b>Die Anwendung wird neu gestartet</b><br>(ohne Neustart funktionieren importierte Einstellungen möglicherweise nicht)<br><br>Möchten Sie fortfahren?</html>"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ImportConfirmationPanel.title",
+    "source": "Import Confirmation",
+    "translation": "Importbestätigung"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.AD",
+    "source": "Panel to choose options for export/import",
+    "translation": "Bereich zur Auswahl der Optionen für Export/Import"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.btnBrowse",
+    "source": "B&rowse...",
+    "translation": "Du&rchsuchen..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.btnBrowse.AD",
+    "source": "Browse",
+    "translation": "Durchsuchen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.btnBrowse.AN",
+    "source": "Browse",
+    "translation": "Durchsuchen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.export.passwords.category.displayName",
+    "source": "Keyring & Passwords",
+    "translation": "Schlüsselbund && Passwörter"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.export.passwords.displayName",
+    "source": "Passwords",
+    "translation": "Passwörter"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.export.status.text",
+    "source": "Options Export Finished.",
+    "translation": "Optionsexport abgeschlossen."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.export.title",
+    "source": "Select Options to Export",
+    "translation": "Zu exportierende Optionen auswählen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.file.chooser.approve",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.file.chooser.title",
+    "source": "Select target zip file",
+    "translation": "Ziel-ZIP-Datei auswählen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.file.warning",
+    "source": "Please, select a valid target zip file",
+    "translation": "Bitte wählen Sie eine gültige Ziel-ZIP-Datei aus"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.import.error",
+    "source": "Error while importing options. Run the application with parameter -J-Dorg.netbeans.modules.options.export.level=100 and look at the log for details.",
+    "translation": "Fehler beim Importieren der Optionen. Starten Sie die Anwendung mit dem Parameter -J-Dorg.netbeans.modules.options.export.level=100 und sehen Sie im Protokoll nach Details."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.import.file.chooser.title",
+    "source": "Select zip file or userdir",
+    "translation": "ZIP-Datei oder Benutzerverzeichnis auswählen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.import.file.warning",
+    "source": "Please, select a valid zip file or userdir",
+    "translation": "Bitte wählen Sie eine gültige ZIP-Datei oder ein Benutzerverzeichnis aus"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.import.invalid.userdir",
+    "source": "Folder {0} does not seem to be a valid userdir. Importing options from this location cannot proceed.",
+    "translation": "Der Ordner {0} scheint kein gültiges Benutzerverzeichnis zu sein. Das Importieren von Optionen von diesem Ort kann nicht fortgesetzt werden."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.import.invalid.userdir.title",
+    "source": "Invalid Userdir?",
+    "translation": "Ungültiges Benutzerverzeichnis?"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.import.lblFile.text",
+    "source": "&Import Source:",
+    "translation": "&Importquelle:"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.import.lblHint.text",
+    "source": "&Select Options for Import:",
+    "translation": "Optionen zum Importieren au&swählen:"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.import.nooption.warning",
+    "source": "Please, select something to import",
+    "translation": "Bitte wählen Sie etwas zum Importieren aus"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.import.title",
+    "source": "Select Options to Import",
+    "translation": "Zu importierende Optionen auswählen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.lblFile.text",
+    "source": "&Target zip file:",
+    "translation": "Ziel-ZIP-Da&tei:"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.lblHint.text",
+    "source": "&Select Options for Export:",
+    "translation": "Optionen zum Exportieren au&swählen:"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.loading",
+    "source": "Loading...",
+    "translation": "Wird geladen..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.nooption.warning",
+    "source": "Please, select something to export",
+    "translation": "Bitte wählen Sie etwas zum Exportieren aus"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.noparent.warning",
+    "source": "Please, specify the canonical path for the target zip file",
+    "translation": "Bitte geben Sie den kanonischen Pfad für die Ziel-ZIP-Datei an"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.nowrite.warning",
+    "source": "The zip file's targeting folder is not writable",
+    "translation": "Der Zielordner der ZIP-Datei ist nicht beschreibbar"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.outline.AD",
+    "source": "Tree of available options",
+    "translation": "Baum der verfügbaren Optionen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.outline.AN",
+    "source": "Available Options",
+    "translation": "Verfügbare Optionen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.outline.all",
+    "source": "All",
+    "translation": "Alle"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.outline.header.tree",
+    "source": "Available Options",
+    "translation": "Verfügbare Optionen"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsChooserPanel.txtFile.AD",
+    "source": "Source or target of import/export.",
+    "translation": "Quelle oder Ziel von Import/Export."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsExportModel.export.zip.error",
+    "source": "Writing to file {0} failed.",
+    "translation": "Schreiben in Datei {0} fehlgeschlagen."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "OptionsExportModel.invalid.zipfile",
+    "source": "Invalid zip file: {0}",
+    "translation": "Ungültige ZIP-Datei: {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/export/Bundle.properties",
+    "key": "ProgressHandle_Export_DisplayName",
+    "source": "Exporting Options",
+    "translation": "Optionen werden exportiert"
+  }
+]

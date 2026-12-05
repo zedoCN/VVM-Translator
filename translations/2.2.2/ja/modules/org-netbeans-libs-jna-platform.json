@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/libs/jna/platform/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Libraries",
+    "translation": "ライブラリ"
+  },
+  {
+    "bundle": "org/netbeans/libs/jna/platform/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This module bundles JNA platform library.",
+    "translation": "このモジュールは JNA プラットフォームライブラリを同梱します。"
+  },
+  {
+    "bundle": "org/netbeans/libs/jna/platform/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "JNA Platform",
+    "translation": "JNA Platform"
+  },
+  {
+    "bundle": "org/netbeans/libs/jna/platform/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Bundles JNA platform library.",
+    "translation": "JNA プラットフォームライブラリを同梱します。"
+  }
+]

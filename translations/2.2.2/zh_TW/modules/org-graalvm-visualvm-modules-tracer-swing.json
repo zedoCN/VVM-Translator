@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/swing/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tracer",
+    "translation": "Tracer"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/swing/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Tracer probes to monitor the Swing and AWT frameworks.\n<BR>\n<BR>\n<B>Technologies:</B>\n<BR>\nJMX, BTrace\n<BR>\n<BR>\n<B>Requirements:</B>\n<BR>\nThis plugin requires the BTrace Deployer plugin to be installed.",
+    "translation": "用於監控 Swing 與 AWT 架構的 Tracer 探測器。\n<BR>\n<BR>\n<B>技術：</B>\n<BR>\nJMX、BTrace\n<BR>\n<BR>\n<B>需求：</B>\n<BR>\n此外掛程式需要安裝 BTrace Deployer 外掛程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/swing/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Tracer-Swing Probes",
+    "translation": "Tracer-Swing 探測器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/tracer/swing/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Swing Tracer Probes",
+    "translation": "Swing Tracer 探測器"
+  }
+]

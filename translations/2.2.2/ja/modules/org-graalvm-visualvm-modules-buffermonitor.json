@@ -1,0 +1,62 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/buffermonitor/Bundle.properties",
+    "key": "Buffer_Pools",
+    "source": "Buffer Pools",
+    "translation": "バッファプール"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/buffermonitor/Bundle.properties",
+    "key": "LBL_Count",
+    "source": "Count",
+    "translation": "数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/buffermonitor/Bundle.properties",
+    "key": "LBL_DIRECT",
+    "source": "Direct",
+    "translation": "ダイレクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/buffermonitor/Bundle.properties",
+    "key": "LBL_MAPPED",
+    "source": "Mapped",
+    "translation": "マップ済み"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/buffermonitor/Bundle.properties",
+    "key": "LBL_Memory_Used",
+    "source": "Memory Used",
+    "translation": "使用メモリー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/buffermonitor/Bundle.properties",
+    "key": "LBL_Total_Capacity",
+    "source": "Total Capacity",
+    "translation": "合計容量"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/buffermonitor/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "ツール"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/buffermonitor/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "A plugin to monitor usage of direct buffers created by <CODE>ByteBuffer.allocateDirect</CODE> and mapped buffers created by <CODE>FileChannel.map</CODE>. Note that the buffers monitoring requires the monitored application to run JDK 7 starting from Build 36.",
+    "translation": "<CODE>ByteBuffer.allocateDirect</CODE> で作成されたダイレクトバッファーと <CODE>FileChannel.map</CODE> で作成されたマップ済みバッファーの使用状況を監視するプラグインです。バッファーの監視には、監視対象のアプリケーションが Build 36 以降の JDK 7 で実行されている必要があります。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/buffermonitor/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-BufferMonitor",
+    "translation": "VisualVM-BufferMonitor"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/buffermonitor/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "VisualVM Buffer Pools Monitor",
+    "translation": "VisualVM バッファプールモニター"
+  }
+]

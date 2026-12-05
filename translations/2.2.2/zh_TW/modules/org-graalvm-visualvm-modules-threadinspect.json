@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/threadinspect/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "工具"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/threadinspect/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Threads Inspector adds a new section to the Threads tab showing stack traces for the selected live threads.",
+    "translation": "執行緒檢查器會在執行緒標籤中新增區段，顯示所選作用中執行緒的堆疊追蹤。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/threadinspect/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Threads Inspector",
+    "translation": "執行緒檢查器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/threadinspect/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Threads Inspector plugin for VisualVM",
+    "translation": "VisualVM 的執行緒檢查器外掛程式"
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "NoSourceFoundMessage",
+    "source": "No source found for class {0}",
+    "translation": "找不到類別 {0} 的原始碼"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "OpenFileFailsMessage",
+    "source": "File \"{0}\" does not exist or the offset \"{1}\" is out of range",
+    "translation": "檔案 \"{0}\" 不存在或位移 \"{1}\" 超出範圍"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "API and SPI module for Java Profiler",
+    "translation": "Java 效能剖析器的 API 與 SPI 模組"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Java Profiler (API & SPI)",
+    "translation": "Java 效能剖析器 (API & SPI)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "OpeningFileMsg",
+    "source": "Opening source file {0}",
+    "translation": "正在開啟原始碼檔案 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "OpeningSourceMsg",
+    "source": "Opening source for class {0}",
+    "translation": "正在開啟類別 {0} 的原始碼"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "ProfilerIDESettings_Name",
+    "source": "Profiler Settings",
+    "translation": "效能剖析器設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "USG_PROFILER_ATTACH",
+    "source": "Profiler Attach",
+    "translation": "效能剖析器附加"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "USG_PROFILER_CONFIG",
+    "source": "Profiler Settings",
+    "translation": "效能剖析器設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "USG_PROFILER_PROFILE_APP",
+    "source": "Profile Application",
+    "translation": "剖析應用程式"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "USG_PROFILER_PROFILE_CLASS",
+    "source": "Profile Single Class",
+    "translation": "剖析單一類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/api/Bundle.properties",
+    "key": "USG_PROFILER_RMS_SEARCH",
+    "source": "Search in Root Method Selector",
+    "translation": "在根方法選擇器中搜尋"
+  }
+]

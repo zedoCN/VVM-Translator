@@ -1,0 +1,1334 @@
+[
+  {
+    "bundle": "org/netbeans/api/search/Bundle.properties",
+    "key": "LBL_MatchType_Basic_Wildcards",
+    "source": "Basic Wildcards",
+    "translation": "基本ワイルドカード"
+  },
+  {
+    "bundle": "org/netbeans/api/search/Bundle.properties",
+    "key": "LBL_MatchType_Literal",
+    "source": "Literal",
+    "translation": "リテラル"
+  },
+  {
+    "bundle": "org/netbeans/api/search/Bundle.properties",
+    "key": "LBL_MatchType_Regular_Expression",
+    "source": "Regular Expression",
+    "translation": "正規表現"
+  },
+  {
+    "bundle": "org/netbeans/api/search/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/netbeans/api/search/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Search API",
+    "translation": "検索 API"
+  },
+  {
+    "bundle": "org/netbeans/api/search/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "API for controlling search in projects and for implementing custom search providers",
+    "translation": "プロジェクト内の検索を制御し、カスタム検索プロバイダーを実装するための API"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSD_ResultTree",
+    "source": "List of found files, optionally with occurences of a given string",
+    "translation": "検出されたファイルのリスト(オプションで指定文字列の出現箇所付き)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSD_ResultViewTopComponent",
+    "source": "Window displaying search results",
+    "translation": "検索結果を表示するウィンドウ"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSD_ShowContext",
+    "source": "Toggles display of the matching string's context",
+    "translation": "一致した文字列のコンテキスト表示を切り替えます"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSN_HorizontalScrollbar",
+    "source": "Horizontal scrollbar",
+    "translation": "水平スクロールバー"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSN_ResultTree",
+    "source": "List of found files",
+    "translation": "検出されたファイルのリスト"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSN_ResultViewTopComponent",
+    "source": "Search Results",
+    "translation": "検索結果"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSN_Tabs",
+    "source": "Each tab contains different search criterion",
+    "translation": "各タブには異なる検索条件が含まれます"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSN_VerticalScrollbar",
+    "source": "Vertical scrollbar",
+    "translation": "垂直スクロールバー"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_DIALOG_DESC",
+    "source": "Dialog for searching by criteria",
+    "translation": "条件による検索用のダイアログ"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_SearchPanel",
+    "source": "Panel which shows all enabled search types for user allowing to select appropriate criteria for new search.",
+    "translation": "有効なすべての検索タイプを表示し、ユーザーが新しい検索に適切な条件を選択できるようにするパネル。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_TEXT_BUTTON_CUSTOMIZE",
+    "source": "Displays a Find dialog which allows to modify the search criteria",
+    "translation": "検索条件を変更できる検索ダイアログを表示します"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_TEXT_BUTTON_FILL",
+    "source": "Displays links to all found occurences of the pattern to the Output Window",
+    "translation": "パターンの検出されたすべての出現箇所へのリンクを出力ウィンドウに表示します"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_TEXT_BUTTON_NEW_TAB",
+    "source": "Open search results in new tab rather than reuse previous tab",
+    "translation": "検索結果を前のタブで再利用せず、新しいタブで開きます"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_TEXT_BUTTON_REPLACE",
+    "source": "Performs replace of all matches selected with a checked check-box",
+    "translation": "チェックボックスで選択されたすべての一致箇所を置換します"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_TEXT_BUTTON_SEARCH_CONTINUE",
+    "source": "Find occurances and select what to replace",
+    "translation": "出現箇所を検索し、置換対象を選択します"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_TEXT_BUTTON_STOP",
+    "source": "Stops searching and displays files found so far",
+    "translation": "検索を停止し、これまでに検出されたファイルを表示します"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.btnBrowse.text",
+    "source": "&Browse...",
+    "translation": "参照(&B)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.btnEditIgnoreList.text",
+    "source": "edit",
+    "translation": "編集"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.btnTestFileNamePattern.text",
+    "source": "test",
+    "translation": "テスト"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.btnTestTextToFind.text",
+    "source": "test",
+    "translation": "テスト"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.btnTestTextToFind.tooltip",
+    "source": "Open window for testing of regular expressions",
+    "translation": "正規表現テスト用のウィンドウを開きます"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cbox.Replacement.AccessibleDescription",
+    "source": "Text to replace found matches with.",
+    "translation": "検出された一致箇所を置換するテキスト。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cboxFileNamePattern.allFiles",
+    "source": "(all files)",
+    "translation": "(すべてのファイル)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cboxFileNamePattern.example",
+    "source": "(Example: *.java, FZP??.jsp)",
+    "translation": "(例: *.java, FZP??.jsp)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cboxFileNamePattern.example.re",
+    "source": "(Example: {0}test{0}.*{0}TestBug\\d+\\.java$)",
+    "translation": "(例: {0}test{0}.*{0}TestBug\\d+\\.java$)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cboxTextToFind.info",
+    "source": "(* = any string, ? = any character, \\ = escape for * ?)",
+    "translation": "(* = 任意の文字列, ? = 任意の文字, \\ = * ? のエスケープ)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cboxTextToFind.info.literal",
+    "source": "(The text will be used literally)",
+    "translation": "(テキストはリテラルとして使用されます)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cboxTextToFind.info.re",
+    "source": "(Use java.util.regex.Pattern syntax)",
+    "translation": "(java.util.regex.Pattern 構文を使用)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkArchives.text",
+    "source": "Search i&n Archives",
+    "translation": "アーカイブ内を検索(&N)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkCaseSensitive.AccessibleDescription",
+    "source": "Whether the fulltext search should be case-sensitive.",
+    "translation": "全文検索で大文字と小文字を区別するかどうか。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkCaseSensitive.text",
+    "source": "&Match Case",
+    "translation": "大文字と小文字を区別(&M)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkFileNameRegex.text",
+    "source": "File Path Regular E&xpression",
+    "translation": "ファイルパスの正規表現(&X)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkFileNameRegex.tooltip",
+    "source": "Use regular expression for the file path",
+    "translation": "ファイルパスに正規表現を使用します"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkGenerated.text",
+    "source": "Search in &Generated Sources",
+    "translation": "生成されたソース内を検索(&G)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkPreserveCase.AccessibleDescription",
+    "source": "Preserve case according to found instance of word.",
+    "translation": "検出された単語のインスタンスに応じて大文字と小文字を保持します。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkPreserveCase.text",
+    "source": "Preser&ve Case when Replacing",
+    "translation": "置換時に大文字と小文字を保持(&V)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkUseIgnoreList.text",
+    "source": "Use &Ignore List",
+    "translation": "無視リストを使用(&I)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkWholeWords.AccessibleDescription",
+    "source": "If checked, matches not having word boundaries on both ends will be ignored.",
+    "translation": "チェックした場合、両端に単語境界がない一致は無視されます。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkWholeWords.text",
+    "source": "&Whole Words",
+    "translation": "単語単位(&W)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.lblFileNamePattern.text",
+    "source": "File Name &Patterns:",
+    "translation": "ファイル名パターン(&P):"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.lblReplacement.text",
+    "source": "&Replace With:",
+    "translation": "置換後の文字列(&R):"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.lblScope.text",
+    "source": "&Scope:",
+    "translation": "スコープ(&S):"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.lblTextToFind.text",
+    "source": "Containing &Text:",
+    "translation": "含まれるテキスト(&T):"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.tabText",
+    "source": "Default Search",
+    "translation": "デフォルト検索"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.textToFindType.AccessibleDescription",
+    "source": "Choose whether you want to use the Text to Find value as literal text, text with basic wildcards, or regular expression.",
+    "translation": "検索するテキストをリテラルテキスト、基本的なワイルドカードを含むテキスト、または正規表現のいずれとして使用するかを選択します。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.textToFindType.label.text",
+    "source": "M&atch:",
+    "translation": "一致条件(&A):"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.txtErrorFileName",
+    "source": "File Name Patterns field contains invalid regular expression",
+    "translation": "ファイル名パターン フィールドに無効な正規表現が含まれています"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.txtErrorMissingCriteria",
+    "source": "Please specify text to find or file name pattern.",
+    "translation": "検索するテキストまたはファイル名パターンを指定してください。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.txtErrorReplacePattern",
+    "source": "Replace With field contains invalid expression",
+    "translation": "置換後の文字列 フィールドに無効な式が含まれています"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.txtErrorTextPattern",
+    "source": "Containing Text field contains invalid regular expression",
+    "translation": "含まれるテキスト フィールドに無効な正規表現が含まれています"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.txtInfoMultiline",
+    "source": "Resize Window for multi-line search (SHIFT+ENTER for line breaks).",
+    "translation": "複数行検索を行うにはウィンドウをサイズ変更してください(改行は SHIFT+ENTER)。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.txtInfoNoWildcards",
+    "source": "File Name Pattern contains no wildcards. It may be a mistake.",
+    "translation": "ファイル名パターンにワイルドカードが含まれていません。間違いの可能性があります。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.detailsCount",
+    "source": "Matches",
+    "translation": "一致数"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.detailsCount.desc",
+    "source": "Number of matches in the file",
+    "translation": "ファイル内の一致数"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.lastModified",
+    "source": "Modified",
+    "translation": "変更日時"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.lastModified.desc",
+    "source": "Time of the last file modification",
+    "translation": "ファイルの最終変更日時"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.nodes",
+    "source": "File",
+    "translation": "ファイル"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.path",
+    "source": "Path",
+    "translation": "パス"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.path.desc",
+    "source": "Full file path",
+    "translation": "ファイルの完全なパス"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.size",
+    "source": "Size",
+    "translation": "サイズ"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.size.desc",
+    "source": "Size of the file",
+    "translation": "ファイルのサイズ"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "HINT_SHOW_EXPLORER",
+    "source": "Show node in Explorer",
+    "translation": "エクスプローラでノードを表示"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.btnBrowse.text",
+    "source": "Add &Folder...",
+    "translation": "フォルダを追加(&F)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.btnClose.text",
+    "source": "&Close",
+    "translation": "閉じる(&C)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.btnDelete.text",
+    "source": "&Delete",
+    "translation": "削除(&D)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.btnEdit.text",
+    "source": "&Edit",
+    "translation": "編集(&E)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.btnPattern.text",
+    "source": "Add Path &Pattern...",
+    "translation": "パスパターンを追加(&P)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.item.type",
+    "source": "Type",
+    "translation": "種類"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.item.value",
+    "source": "Value",
+    "translation": "値"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.title",
+    "source": "List of Ignored Folders and Path Patterns",
+    "translation": "無視するフォルダとパスパターンのリスト"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.type.file",
+    "source": "File",
+    "translation": "ファイル"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.type.folder",
+    "source": "Folder",
+    "translation": "フォルダ"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.type.invalid",
+    "source": "Invalid",
+    "translation": "無効"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.type.pattern",
+    "source": "Simple Pattern",
+    "translation": "単純パターン"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.type.regexp",
+    "source": "Regular Expression",
+    "translation": "正規表現"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "Inv_status_Err_became_dir",
+    "source": "File {0} is a directory now",
+    "translation": "ファイル {0} は現在ディレクトリです"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "Inv_status_Err_cannot_read",
+    "source": "File {0} cannot be read",
+    "translation": "ファイル {0} を読み取れません"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "Inv_status_Err_changed",
+    "source": "File {0} has changed since the start of the search",
+    "translation": "ファイル {0} は検索開始後に変更されました"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "Inv_status_Err_deleted",
+    "source": "File {0} has been deleted",
+    "translation": "ファイル {0} は削除されました"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "Inv_status_Err_too_big",
+    "source": "File {0} is too big",
+    "translation": "ファイル {0} は大きすぎます"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_Action_FindInProjects",
+    "source": "Find in Pro&jects...",
+    "translation": "プロジェクト内を検索(&J)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_Action_ReplaceInProjects",
+    "source": "Repla&ce in Projects...",
+    "translation": "プロジェクト内で置換(&C)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_CloseAll",
+    "source": "Close All Tabs",
+    "translation": "すべてのタブを閉じる"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_CloseAllButCurrent",
+    "source": "Close Other Tabs",
+    "translation": "他のタブを閉じる"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_CloseWindow",
+    "source": "Close Tab",
+    "translation": "タブを閉じる"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ContextView_ApplyAll",
+    "source": "Apply to all big files",
+    "translation": "すべての大きいファイルに適用"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ContextView_Show",
+    "source": "Show",
+    "translation": "表示"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ContextView_Skip",
+    "source": "Do Not Show",
+    "translation": "表示しない"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_CopyFilePathAction",
+    "source": "Copy File Path",
+    "translation": "ファイルパスをコピー"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_EditAction",
+    "source": "Edit",
+    "translation": "編集"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_FindInProjects",
+    "source": "Find in Projects",
+    "translation": "プロジェクト内を検索"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_GotoDetailAction",
+    "source": "Go to Detail",
+    "translation": "詳細へ移動"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_InvalidFile",
+    "source": "removed",
+    "translation": "削除済み"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_LineEnding",
+    "source": "Line endin&g: ",
+    "translation": "行末(&G): "
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_LineEnding.accName",
+    "source": "Line ending sequence",
+    "translation": "行末シーケンス"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_LineEnding.tooltip",
+    "source": "Line ending sequence that is used in the text pane",
+    "translation": "テキストペインで使用される行末シーケンス"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_MacOld",
+    "source": "\\r: Old Mac",
+    "translation": "\\r: 旧 Mac"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_OpenFileScope",
+    "source": "Open {0,choice,0#Documents|1#Document|1<Documents} ({0,choice,0#0 files|1#1 file|1<{0,number,integer} files})",
+    "translation": "{0,choice,0#ドキュメント|1#ドキュメント|1<ドキュメント}を開く ({0,choice,0#0 個のファイル|1#1 個のファイル|1<{0,number,integer} 個のファイル})"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_OptionsPanelTitle",
+    "source": "Options",
+    "translation": "オプション"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ReplaceInProjects",
+    "source": "Replace in Projects",
+    "translation": "プロジェクト内で置換"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_Replacing",
+    "source": "Replacing...",
+    "translation": "置換中..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_Rerun",
+    "source": "Rescan",
+    "translation": "再スキャン"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ScopeBrowseFileChooserApprove",
+    "source": "Select",
+    "translation": "選択"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ScopeBrowseFileChooserTitle",
+    "source": "Select files and folders for search",
+    "translation": "検索するファイルとフォルダを選択"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ScopeBrowseName",
+    "source": "Browse...",
+    "translation": "参照..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ScopeLastName",
+    "source": "Last",
+    "translation": "前回"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ScopePanelTitle",
+    "source": "Scope",
+    "translation": "スコープ"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_Unix",
+    "source": "\\n: Unix (Linux, Mac)",
+    "translation": "\\n: Unix (Linux、Mac)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_Windows",
+    "source": "\\r\\n: Windows",
+    "translation": "\\r\\n: Windows"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_CannotShowTextDetai",
+    "source": "The text match cannot be shown.",
+    "translation": "テキストの一致を表示できません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_Cannot_display_the_node",
+    "source": "Cannot display the corresponding node.",
+    "translation": "対応するノードを表示できません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_Cannot_start_search__replacing",
+    "source": "Cannot start a new search because the previous replace task has not finished yet.",
+    "translation": "前回の置換タスクがまだ完了していないため、新しい検索を開始できません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_ContextView_fileTooBig",
+    "source": "File is too big",
+    "translation": "ファイルが大きすぎます"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_ContextView_showBigFile",
+    "source": "File {0} is quite big ({1} kB).\nShowing it can cause memory and performance problems.\nDo you want to show content of this file?",
+    "translation": "ファイル {0} はかなり大きいです ({1} kB)。\n表示するとメモリーやパフォーマンスの問題が発生する可能性があります。\nこのファイルの内容を表示しますか?"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_FileDoesNotExist",
+    "source": "File {0} does not exist.",
+    "translation": "ファイル {0} は存在しません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_IssuesFound_Rescan_",
+    "source": "Some issues were found before the replace operation was started. Rescan files?",
+    "translation": "置換操作を開始する前にいくつかの問題が見つかりました。ファイルを再スキャンしますか?"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_Issues_found_during_precheck",
+    "source": "The following issues were found before replacing started:",
+    "translation": "置換を開始する前に、次の問題が見つかりました:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_Issues_found_during_replace",
+    "source": "The following issues were encountered while replacing:",
+    "translation": "置換中に、次の問題が発生しました:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_PatternSansboxTimout",
+    "source": "Pattern Matching took too long and was cancelled.",
+    "translation": "パターン一致に時間がかかりすぎたため、キャンセルされました。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_Success",
+    "source": "Replace over files completed",
+    "translation": "ファイルの置換が完了しました"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_TextTooLong",
+    "source": "The text cannot be pasted into search field. Limit is {0} characters.",
+    "translation": "テキストを検索フィールドに貼り付けられません。上限は {0} 文字です。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_cannot_access_file_already_locked",
+    "source": "Cannot access file {0} - it is currently being accessed by another action.",
+    "translation": "ファイル {0} にアクセスできません - 現在別の操作がアクセスしています。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MsgMultipleFilesSelected",
+    "source": "Multiple items selected",
+    "translation": "複数の項目が選択されています"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MsgNoFileSelected",
+    "source": "No file selected",
+    "translation": "ファイルが選択されていません"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "PathPatternSandbox.browseButton.text",
+    "source": "&Browse",
+    "translation": "参照(&B)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "PathPatternSandbox.textPane.text.default",
+    "source": "You can put any paths and file names to check the pattern above. Matches will be highlighted.",
+    "translation": "上記のパターンを確認するために任意のパスやファイル名を入力できます。一致部分は強調表示されます。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "PathPatternSandbox.title",
+    "source": "File Path Pattern",
+    "translation": "ファイルパスパターン"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "PatternSandbox.btnApply.text",
+    "source": "&Apply",
+    "translation": "適用(&A)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "PatternSandbox.btnCancel.text",
+    "source": "&Cancel",
+    "translation": "キャンセル(&C)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jButton1.text",
+    "source": "Browse...",
+    "translation": "参照..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jLabel1.text",
+    "source": "Root file/dir:",
+    "translation": "ルートファイル/ディレクトリ:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jLabel2.text",
+    "source": "Regexp:",
+    "translation": "正規表現:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jLabel3.text",
+    "source": "Matcher:",
+    "translation": "マッチャー:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jLabel4.text",
+    "source": "Time:",
+    "translation": "時間:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jLabel5.text",
+    "source": "Matches:",
+    "translation": "一致数:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jLabel6.text",
+    "source": "Current:",
+    "translation": "現在:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.regexpTextField.text",
+    "source": "private",
+    "translation": "private"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.runButton.text",
+    "source": "Run",
+    "translation": "実行"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_ACTION_SEARCH_RESULTS",
+    "source": "&Search Results",
+    "translation": "検索結果(&S)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_APPLY",
+    "source": " &Use This Criterion for Search",
+    "translation": " この条件を検索に使用(&U)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_CANCEL",
+    "source": "&Close",
+    "translation": "閉じる(&C)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_CUSTOMIZE",
+    "source": "Modify Criteria",
+    "translation": "条件を変更"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_EXPAND",
+    "source": "Expand/Collapse all nodes in the tree",
+    "translation": "ツリー内のすべてのノードを展開/折りたたむ"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_FILL",
+    "source": "Show All Details",
+    "translation": "すべての詳細を表示"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_FLAT_VIEW",
+    "source": "Show results as list of files",
+    "translation": "結果をファイルのリストとして表示"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_HELP",
+    "source": "&Help",
+    "translation": "ヘルプ(&H)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_NEW_TAB",
+    "source": "Open In New Tab",
+    "translation": "新しいタブで開く"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_NEXT_MATCH",
+    "source": "Go to the next matching string - Ctrl+Period",
+    "translation": "次の一致文字列に移動 - Ctrl+ピリオド"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_PREV_MATCH",
+    "source": "Go to the previous matching string - Ctrl+Comma",
+    "translation": "前の一致文字列に移動 - Ctrl+カンマ"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_REPLACE",
+    "source": "{0,choice,0#No matches selected|1#&Replace one match|1<&Replace {0} matches}",
+    "translation": "{0,choice,0#一致なし|1#1 件を置換(&R)|1<{0} 件を置換(&R)}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_REPLACE_INVALID",
+    "source": "Some of selected matches are outdated",
+    "translation": "選択した一致の一部は古くなっています"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_SEARCH",
+    "source": "&Find",
+    "translation": "検索(&F)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_SEARCH_CONTINUE",
+    "source": "C&ontinue",
+    "translation": "続行(&O)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_SHOW",
+    "source": "&Show in Filesystems",
+    "translation": "ファイルシステムで表示(&S)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_SHOW_TOOLTIP",
+    "source": "Locates and highlights the file in Explorer.",
+    "translation": "エクスプローラーでファイルを検索して強調表示します。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_STOP",
+    "source": "Stop Search",
+    "translation": "検索を停止"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_TREE_VIEW",
+    "source": "Show results as directory tree",
+    "translation": "結果をディレクトリツリーとして表示"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_CLEANING_RESULT",
+    "source": "Cleaning the previous results...",
+    "translation": "前回の結果をクリアしています..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_FULL1",
+    "source": "[{1} at line {2}, column {3}]  {0}",
+    "translation": "[{1} 行 {2}、列 {3}]  {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_FULL2",
+    "source": "[{1} line {2}]  {0}",
+    "translation": "[{1} 行 {2}]  {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_NAME1",
+    "source": "position {0}:{1}",
+    "translation": "位置 {0}:{1}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_NAME2",
+    "source": "line {0}",
+    "translation": "行 {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_NAME3",
+    "source": "column {0}",
+    "translation": "列 {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_SHORT1",
+    "source": "line {0}, column {1}",
+    "translation": "行 {0}、列 {1}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_SHORT2",
+    "source": "line {0}",
+    "translation": "行 {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_FINISHING_PREV_SEARCH",
+    "source": "Finishing the previous search...",
+    "translation": "前回の検索を終了しています..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_FINISHING_REPLACE",
+    "source": "Finishing the replace operation...",
+    "translation": "置換操作を終了しています..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_INFO_ERROR_ENCODING",
+    "source": "Failed to decode using charset {0}.",
+    "translation": "文字セット {0} を使用したデコードに失敗しました。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_INFO_ERROR_MATCHING",
+    "source": "{0} could not be read: {1}",
+    "translation": "{0} を読み取れませんでした: {1}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_INFO_LIMIT_REACHED",
+    "source": "Too many warnings. Displaying first 100.",
+    "translation": "警告が多すぎます。最初の 100 件を表示しています。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_INFO_REPLACE_FINISHED",
+    "source": "{0} {0,choice,0#matches|1#match|1<matches} replaced",
+    "translation": "{0} {0,choice,0#件|1#件|1<件}を置換しました"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_INFO_TITLE",
+    "source": "Warnings and Errors",
+    "translation": "警告とエラー"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_INFO_WARNING_UNSAVED",
+    "source": "Unsaved changes detected",
+    "translation": "未保存の変更が検出されました"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_LABEL_PATH",
+    "source": "P&ath:",
+    "translation": "パス(&A):"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_LABEL_POSITION",
+    "source": "P&osition within the file:",
+    "translation": "ファイル内の位置(&O):"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_LABEL_RE",
+    "source": "Regular Expression",
+    "translation": "正規表現"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_LABEL_RemoveFromSearchActionName",
+    "source": "Remove From Search",
+    "translation": "検索から削除"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_FOUND_X_NODES",
+    "source": "Found {0} {0,choice,1#matching file|1<matching files}.",
+    "translation": "一致するファイルが {0} {0,choice,1#件|1<件}見つかりました。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_FOUND_X_NODES_FULLTEXT",
+    "source": "Found {1} {1,choice,1#match|1<matches} of <b>{2}</b> in {0} {0,choice,1#file|1<files}.",
+    "translation": "<b>{2}</b> の {1,choice,1#一致|1<一致} を {0} {0,choice,1#ファイル|1<ファイル} で {1} 件見つかりました。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_FOUND_X_NODES_LIMIT",
+    "source": "Found {1} {1,choice,1#match|1<matches} in {0} {0,choice,1#file|1<files} so far.",
+    "translation": "これまでに {1} {1,choice,1#件|1<件}の一致が {0} {0,choice,1#個|1<個}のファイルで見つかりました。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_FOUND_X_NODES_REPLACE",
+    "source": "Found {1} {1,choice,1#match|1<matches} of <b>{2}</b> in {0} {0,choice,1#file|1<files}. To be replaced with <b>{3}</b>.",
+    "translation": "<b>{2}</b>に一致する箇所が {1} {1,choice,1#件|1<件}、{0} {0,choice,1#個|1<個}のファイルで見つかりました。<b>{3}</b>に置換します。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_LIMIT_REACHED_FILES_COUNT",
+    "source": "The search was stopped because the limit for number of matching files ({0,number}) was reached.",
+    "translation": "一致するファイル数の上限 ({0,number}) に達したため、検索を停止しました。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_LIMIT_REACHED_MATCHES_COUNT",
+    "source": "The search was stopped because the limit for number of matching occurences ({0,number}) was reached or exceeded.",
+    "translation": "一致する出現箇所数の上限 ({0,number}) に達したか超えたため、検索を停止しました。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_NOT_ENOUGH_MEMORY",
+    "source": "The search was stopped. Not enough memory for checking file {0} ({1} kB)",
+    "translation": "検索を停止しました。ファイル {0} ({1} kB) を確認するためのメモリが不足しています"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_NO_NODE_FOUND",
+    "source": "No matching files were found.",
+    "translation": "一致するファイルは見つかりませんでした。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_NUM_MATCHES_IN_NODE",
+    "source": "({0} {0,choice,1#match|1<matches})",
+    "translation": "({0} {0,choice,1#件|1<件})"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_PREPARE_SEARCH___",
+    "source": "Preparing data for searching...",
+    "translation": "検索データを準備しています..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_PRINTING_DETAILS",
+    "source": "Printing details of the previous results...",
+    "translation": "前回の結果の詳細を出力しています..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_SEARCHING___",
+    "source": "Searching...",
+    "translation": "検索しています..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_Search_in_filesystems",
+    "source": "Find in Projects",
+    "translation": "プロジェクト内で検索"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_TASK_CANCELLED",
+    "source": "Search cancelled",
+    "translation": "検索はキャンセルされました"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_TITLE_CUSTOMIZE",
+    "source": "Find",
+    "translation": "検索"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_WAITING_FOR_PREVIOUS",
+    "source": "Waiting for previous searches...",
+    "translation": "前回の検索を待機しています..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TITLE_SEARCH_RESULTS",
+    "source": "Search Results",
+    "translation": "検索結果"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TOOLTIP_SEARCH_RESULTS",
+    "source": "Search Results",
+    "translation": "検索結果"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TOOLTIP_ShowContext",
+    "source": "Show/hide context area",
+    "translation": "コンテキスト領域の表示/非表示"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TTL_ContextView_showBigFile",
+    "source": "Show Big File?",
+    "translation": "大きいファイルを表示しますか?"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TTL_FileDoesNotExist",
+    "source": "File Error",
+    "translation": "ファイルエラー"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_FILE_SIZE_B",
+    "source": "{0} B",
+    "translation": "{0} B"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_FILE_SIZE_GB",
+    "source": "{0} GB",
+    "translation": "{0} GB"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_FILE_SIZE_KB",
+    "source": "{0} KB",
+    "translation": "{0} KB"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_FILE_SIZE_MB",
+    "source": "{0} MB",
+    "translation": "{0} MB"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_LAST_MODIFIED_OLD",
+    "source": "{0,date,medium} {0,time,short}",
+    "translation": "{0,date,medium} {0,time,short}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_LAST_MODIFIED_RECENT",
+    "source": "{0} min ago",
+    "translation": "{0} 分前"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_LAST_MODIFIED_TODAY",
+    "source": "Today {0,time,short}",
+    "translation": "今日 {0,time,short}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_RootSearchedNodes",
+    "source": "Found {0} {0,choice,1#matching file|1<matching files} [searching...]",
+    "translation": "{0} {0,choice,1#個の一致ファイル|1<個の一致ファイル}を検出しました [検索中...]"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_RootSearchedNodesFulltext",
+    "source": "Found {1} {1,choice,0#matches|1#match|1<matches} in {0} {0,choice,1#file|1<files} [searching...]",
+    "translation": "{1} {1,choice,0#件|1#件|1<件}の一致が {0} {0,choice,1#個|1<個}のファイルで見つかりました（検索中…）"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TextPatternSandbox.textPane.text.default",
+    "source": "You can put any text here to check the pattern above. Matches will be highlighted.",
+    "translation": "ここに任意のテキストを入力して、上記のパターンを確認できます。一致部分はハイライト表示されます。"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TextPatternSandbox.title",
+    "source": "Text Pattern",
+    "translation": "テキストパターン"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "HideResultAction.displayName",
+    "source": "Hide",
+    "translation": "非表示"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "MoreAction.name",
+    "source": "More",
+    "translation": "詳細"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "RefreshAction.name",
+    "source": "Refresh",
+    "translation": "再読み込み"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "SelectIn.Favorites",
+    "source": "Favorites",
+    "translation": "お気に入り"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "SelectIn.Files",
+    "source": "Files",
+    "translation": "ファイル"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "SelectIn.Projects",
+    "source": "Projects",
+    "translation": "プロジェクト"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "SelectInAction.name",
+    "source": "Select In",
+    "translation": "選択範囲を表示"
+  }
+]

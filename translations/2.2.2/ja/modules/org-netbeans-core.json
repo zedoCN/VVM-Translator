@@ -1,0 +1,1208 @@
+[
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "ACSD_CustomStringEditor",
+    "source": "Editor for string properties",
+    "translation": "文字列プロパティのエディタ"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "ACSD_ObjectTree",
+    "source": "Select an object",
+    "translation": "オブジェクトを選択"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "ACSD_TextArea",
+    "source": "Enter the property text here",
+    "translation": "ここにプロパティのテキストを入力してください"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "ACSN_ObjectTree",
+    "source": "Available options",
+    "translation": "使用可能なオプション"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "ACS_Instructions",
+    "source": "Instructions",
+    "translation": "説明"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "ACS_PropertiesEditorPane",
+    "source": "Properties",
+    "translation": "プロパティ"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "ACS_TextArea",
+    "source": "Text:",
+    "translation": "テキスト:"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_AWTPalette",
+    "source": "AWT Palette",
+    "translation": "AWT パレット"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Add_StringArrayCustomEditor",
+    "source": "&Add",
+    "translation": "追加(&A)"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Bold",
+    "source": "Bold",
+    "translation": "太字"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_BoldItalic",
+    "source": "Bold Italic",
+    "translation": "太字斜体"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Bottom",
+    "source": "&Bottom:",
+    "translation": "下(&B):"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Change_StringArrayCustomEditor",
+    "source": "&Edit",
+    "translation": "編集(&E)"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_DialogTitleDirs",
+    "source": "Select a Directory",
+    "translation": "ディレクトリを選択"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_DialogTitleFiles",
+    "source": "Select a File",
+    "translation": "ファイルを選択"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_DialogTitleFilesAndDirs",
+    "source": "Select a File or Directory",
+    "translation": "ファイルまたはディレクトリを選択"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Dimension",
+    "source": "Dimension",
+    "translation": "ディメンション"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Empty",
+    "source": "<empty>",
+    "translation": "<空>"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Font",
+    "source": "Fon&t:",
+    "translation": "フォント(&T):"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_FontStyle",
+    "source": "Font St&yle:",
+    "translation": "フォントスタイル(&Y):"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Height",
+    "source": "&Height:",
+    "translation": "高さ(&H):"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_HintFormat",
+    "source": "[width,height]",
+    "translation": "[幅,高さ]"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_HintFormatIE",
+    "source": "[top,left,bottom,right]",
+    "translation": "[上,左,下,右]"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_HintFormatPE",
+    "source": "[x,y]",
+    "translation": "[x,y]"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_HintFormatRE",
+    "source": "[x,y,width,height]",
+    "translation": "[x,y,幅,高さ]"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Insets",
+    "source": "Insets",
+    "translation": "インセット"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_InvalidValue",
+    "source": "Invalid value entered",
+    "translation": "無効な値が入力されました"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_InvalidValueWithExc",
+    "source": "Invalid value entered. \nCause: {0}",
+    "translation": "無効な値が入力されました。\n原因: {0}"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_InvalidValueWithParam",
+    "source": "Invalid value {0} entered",
+    "translation": "無効な値 {0} が入力されました"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Italic",
+    "source": "Italic",
+    "translation": "斜体"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Item",
+    "source": "&Item:",
+    "translation": "項目(&I):"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_ItemList",
+    "source": "Item &List",
+    "translation": "項目一覧(&L)"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Left",
+    "source": "&Left:",
+    "translation": "左(&L):"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_MoveDown",
+    "source": "Do&wn",
+    "translation": "下へ(&W)"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_MoveUp",
+    "source": "&Up",
+    "translation": "上へ(&U)"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_NegativeSize",
+    "source": "The size cannot be negative",
+    "translation": "サイズを負の値にすることはできません"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_NullItem",
+    "source": "<null item>",
+    "translation": "<null 項目>"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_NullValue",
+    "source": "<null value>",
+    "translation": "<null 値>"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_OK",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Plain",
+    "source": "Plain",
+    "translation": "プレーン"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Point",
+    "source": "Point",
+    "translation": "ポイント"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Preview",
+    "source": "Preview",
+    "translation": "プレビュー"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Rectangle",
+    "source": "Rectangle",
+    "translation": "矩形"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Remove",
+    "source": "&Remove",
+    "translation": "削除(&R)"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Right",
+    "source": "&Right:",
+    "translation": "右(&R):"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Size",
+    "source": "&Size:",
+    "translation": "サイズ(&S):"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_SwingPalette",
+    "source": "Swing Palette",
+    "translation": "Swing パレット"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_SystemPalette",
+    "source": "System Palette",
+    "translation": "システムパレット"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Top",
+    "source": "&Top:",
+    "translation": "上(&T):"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_UnspecifiedBrowser",
+    "source": "<Unspecified>",
+    "translation": "<未指定>"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Width",
+    "source": "&Width:",
+    "translation": "幅(&W):"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_X",
+    "source": "&X:",
+    "translation": "X(&X):"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "CTL_Y",
+    "source": "&Y:",
+    "translation": "Y(&Y):"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "EXC_BadFormatValue",
+    "source": "Value of {0} should be in format {1}",
+    "translation": "{0} の値は {1} の形式である必要があります"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "EXC_ILLEGAL_STRING_TEXT_FIRST",
+    "source": "Illegal string kmsgey \"",
+    "translation": "不正な文字列キー \""
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "EXC_ILLEGAL_STRING_TEXT_SECOND",
+    "source": "\" - valid values are: \"",
+    "translation": "\" - 有効な値: \""
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "EXC_ILLEGAL_VALUE_TEXT",
+    "source": "Non integer input value: ",
+    "translation": "整数以外の入力値: "
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "FMT_EXC_BAD_URL",
+    "source": "Not a recognized URL: {0}",
+    "translation": "認識されない URL: {0}"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "FMT_EXC_CANT_LOAD_CLASS",
+    "source": "Unknown class: {0}",
+    "translation": "不明なクラス: {0}"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "FMT_EXC_GENERIC_BAD_VALUE",
+    "source": "Not a legal value: {0}",
+    "translation": "不正な値: {0}"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "FMT_IllegalEntry",
+    "source": "\"{0}\" is not a valid color identifier.  You may enter Swing or AWT constants or red/green/blue values.",
+    "translation": "\"{0}\" は有効な色識別子ではありません。Swing または AWT の定数、あるいは赤/緑/青の値を入力できます。"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_ActiveCaption",
+    "source": "Active Caption",
+    "translation": "アクティブキャプション"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_ActiveCaptionBorder",
+    "source": "Active Caption Border",
+    "translation": "アクティブキャプションの境界線"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_ActiveCaptionText",
+    "source": "Active Caption Text",
+    "translation": "アクティブキャプションのテキスト"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_Black",
+    "source": "Black",
+    "translation": "黒"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_Blue",
+    "source": "Blue",
+    "translation": "青"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_Control",
+    "source": "Control",
+    "translation": "コントロール"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_ControlDkShadow",
+    "source": "Control Dk Shadow",
+    "translation": "コントロールの濃い影"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_ControlHighlight",
+    "source": "Control Highlight",
+    "translation": "コントロールのハイライト"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_ControlLtHighlight",
+    "source": "Control Lt Highlight",
+    "translation": "コントロールの淡いハイライト"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_ControlShadow",
+    "source": "Control Shadow",
+    "translation": "コントロールの影"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_ControlText",
+    "source": "Control Text",
+    "translation": "コントロールのテキスト"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_Cyan",
+    "source": "Cyan",
+    "translation": "シアン"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_DarkGray",
+    "source": "Dark Gray",
+    "translation": "濃いグレー"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_Desktop",
+    "source": "Desktop",
+    "translation": "デスクトップ"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_Gray",
+    "source": "Gray",
+    "translation": "グレー"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_Green",
+    "source": "Green",
+    "translation": "緑"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_InactiveCaption",
+    "source": "Inactive Caption",
+    "translation": "非アクティブキャプション"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_InactiveCaptionBorder",
+    "source": "Inactive Caption Border",
+    "translation": "非アクティブキャプションの境界線"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_InactiveCaptionText",
+    "source": "Inactive Caption Text",
+    "translation": "非アクティブキャプションのテキスト"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_Info",
+    "source": "Info",
+    "translation": "情報"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_InfoText",
+    "source": "Info Text",
+    "translation": "情報テキスト"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_LightGray",
+    "source": "Light Gray",
+    "translation": "淡いグレー"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_Magenta",
+    "source": "Magenta",
+    "translation": "マゼンタ"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_Menu",
+    "source": "Menu",
+    "translation": "メニュー"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_MenuText",
+    "source": "Menu Text",
+    "translation": "メニューテキスト"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_Orange",
+    "source": "Orange",
+    "translation": "オレンジ"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_Pink",
+    "source": "Pink",
+    "translation": "ピンク"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_Red",
+    "source": "Red",
+    "translation": "赤"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_Scrollbar",
+    "source": "Scrollbar",
+    "translation": "スクロールバー"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_Text",
+    "source": "Text",
+    "translation": "テキスト"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_TextHighlight",
+    "source": "Text Highlight",
+    "translation": "テキストハイライト"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_TextHighlightText",
+    "source": "Text Highlight Text",
+    "translation": "テキストハイライトテキスト"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_TextInactiveText",
+    "source": "Text Inactive Text",
+    "translation": "テキスト非アクティブテキスト"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_TextText",
+    "source": "Text Text",
+    "translation": "テキストテキスト"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_White",
+    "source": "White",
+    "translation": "白"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_Window",
+    "source": "Window",
+    "translation": "ウィンドウ"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_WindowBorder",
+    "source": "Window Border",
+    "translation": "ウィンドウボーダー"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_WindowText",
+    "source": "Window Text",
+    "translation": "ウィンドウテキスト"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "LAB_Yellow",
+    "source": "Yellow",
+    "translation": "黄"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "MSG_AppleBug",
+    "source": "If you are seeing this message, an error occured while initializing the list of available fonts.  This is due to a bug in the Apple JVM triggered when bitmap fonts are installed on the system.  In order to use the font editor, you will need to uninstall all bitmap fonts on your system.  See Apple BugReporter issue 3121780 for further details.",
+    "translation": "このメッセージが表示される場合、使用可能なフォントのリストの初期化中にエラーが発生しました。これは、システムにビットマップフォントがインストールされている場合に発生する Apple JVM のバグによるものです。フォントエディタを使用するには、システム上のすべてのビットマップフォントをアンインストールする必要があります。詳細は Apple BugReporter の問題 3121780 を参照してください。"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "MSG_FontIsNotInitialized",
+    "source": "Storing to XML failed because the value of font is not initialized.",
+    "translation": "font の値が初期化されていないため、XML への保存に失敗しました。"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "MSG_NULL_OR_EMPTY",
+    "source": "Null, or an empty array",
+    "translation": "null または空の配列です"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "MSG_Preview",
+    "source": "The quick brown fox jumps over the lazy dog",
+    "translation": "素早い茶色の狐は怠惰な犬を飛び越えます"
+  },
+  {
+    "bundle": "org/netbeans/beaninfo/editors/Bundle.properties",
+    "key": "WARN_PropertiesComments",
+    "source": "Warning: comments will be discarded.",
+    "translation": "警告: コメントは破棄されます。"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ACSD_ActionsPanel.Dialog",
+    "source": "Add new shortcut to the selected action",
+    "translation": "選択したアクションに新しいショートカットを追加"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ACSD_DiscardAll",
+    "source": "Discard all.",
+    "translation": "すべて破棄します。"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ACSD_ExitDialog",
+    "source": "Dialog for save any changes",
+    "translation": "変更を保存するダイアログ"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ACSD_ListOfChangedFiles",
+    "source": "List of changed files for save",
+    "translation": "保存する変更済みファイルのリスト"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ACSD_Save",
+    "source": "Save.",
+    "translation": "保存します。"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ACSD_SaveAll",
+    "source": "Save all.",
+    "translation": "すべて保存します。"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ACSN_ActionsPanel.shortcutsList",
+    "source": "Shortcuts list",
+    "translation": "ショートカットのリスト"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ACSN_ListOfChangedFiles",
+    "source": "List",
+    "translation": "リスト"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ACSN_ShortcutsPanel.shortcutsList",
+    "source": "Shortcuts list",
+    "translation": "ショートカットのリスト"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ACS_ActionsPanel.ShortcutLabel.a11yDesc",
+    "source": "Fill Shorcut by Keys combination",
+    "translation": "キーの組み合わせでショートカットを設定"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ACS_ActionsPanel.ShortcutLabel.a11yName",
+    "source": "Fill Shorcut",
+    "translation": "ショートカットを設定"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ACS_ShortcutsEditor.actionsButton.text.a11yDesc",
+    "source": "Select View by Actions to Edit Shortcuts for an Action",
+    "translation": "アクション別表示を選択してアクションのショートカットを編集"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ACS_ShortcutsEditor.shortcutsButton.text.a11yDesc",
+    "source": "Select View by Shortcuts, but for Edit Shortcuts should be View by Action selected",
+    "translation": "ショートカット別表示を選択しますが、ショートカットの編集にはアクション別表示を選択する必要があります"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ACS_ShortcutsPanel.addButton.text.a11yDesc",
+    "source": "Add New Shortcuts for Actions",
+    "translation": "アクションに新しいショートカットを追加"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ACS_ShortcutsPanel.removeButton.text.a11yDesc",
+    "source": "Remove Shortcuts for Actions",
+    "translation": "アクションのショートカットを削除"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ACS_ShortcutsPanel.shortcutTextArea.text.a11yName",
+    "source": "Select View by Actions to Edit Shortcuts for an Action",
+    "translation": "アクション別表示を選択してアクションのショートカットを編集"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ActionsPanel.AddShortcut",
+    "source": "Add Shortcut",
+    "translation": "ショートカットを追加"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ActionsPanel.ShortcutLabel",
+    "source": "Shortcut:",
+    "translation": "ショートカット:"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ActionsPanel.ShortcutsTitle",
+    "source": "Edit Shortcuts",
+    "translation": "ショートカットを編集"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ActionsPanel.shortcutAddButton.text",
+    "source": "Add...",
+    "translation": "追加..."
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ActionsPanel.shortcutRemoveButton.text",
+    "source": "Remove",
+    "translation": "削除"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "CTL_Authentication",
+    "source": "Authentication Required",
+    "translation": "認証が必要です"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "CTL_Cannot_save",
+    "source": "Cannot save {0}",
+    "translation": "{0} を保存できません"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "CTL_DiscardAll",
+    "source": "&Discard All",
+    "translation": "すべて破棄(&D)"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "CTL_Exception_Hide_Details",
+    "source": "&Hide Details",
+    "translation": "詳細を非表示(&H)"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "CTL_Exception_Show_Details",
+    "source": "&Show Details",
+    "translation": "詳細を表示(&S)"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "CTL_ExitTitle",
+    "source": "Save",
+    "translation": "保存"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "CTL_FMT_SavingMessage",
+    "source": "Saving {0} ...",
+    "translation": "{0} を保存中..."
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "CTL_MdiMode",
+    "source": "MDI Mode",
+    "translation": "MDI モード"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "CTL_NextException",
+    "source": "&Next >",
+    "translation": "次へ(&N) >"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "CTL_NoWorkspaces",
+    "source": "No Workspaces",
+    "translation": "ワークスペースがありません"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "CTL_PasswordProtected",
+    "source": "Password Protected Site",
+    "translation": "パスワードで保護されたサイト"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "CTL_PreviousException",
+    "source": "< &Previous",
+    "translation": "< 前へ(&P)"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "CTL_Save",
+    "source": "&Save",
+    "translation": "保存(&S)"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "CTL_SaveAll",
+    "source": "Save &All",
+    "translation": "すべて保存(&A)"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "CTL_SdiMode",
+    "source": "SDI Mode",
+    "translation": "SDI モード"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "CTL_Title_Exception",
+    "source": "Exception",
+    "translation": "例外"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "EXC_Save",
+    "source": "An exception occurred while saving",
+    "translation": "保存中に例外が発生しました"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "FMT_ActionsPanel.AlreadyBound",
+    "source": "There is already an action bound to this shortcut ({0}).\nDo you want to use the newly selected action instead?",
+    "translation": "このショートカットにはすでにアクションがバインドされています ({0})。\n代わりに新しく選択したアクションを使用しますか?"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "LOG_EventQueueBlocked",
+    "source": "AWT Event Dispatch Thread is blocked for {0} ms",
+    "translation": "AWT イベントディスパッチスレッドが {0} ミリ秒間ブロックされています"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "MSG_AllSaved",
+    "source": "Save All finished.",
+    "translation": "すべて保存が完了しました。"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "MSG_ExceptionHeader",
+    "source": "{0}*********** Exception occurred ************ at {1,time,short} on {1,date,medium}",
+    "translation": "{0}*********** 例外が発生しました ************ {1,time,short} {1,date,medium}"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "MSG_MainWindowInit",
+    "source": "Initializing Main Window...",
+    "translation": "メインウィンドウを初期化しています..."
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "MSG_WindowShowInit",
+    "source": "Opening Main Window...",
+    "translation": "メインウィンドウを開いています..."
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "NTF_ExceptionWarning",
+    "source": "A {0} exception has occurred.<br/><br/>However, the system should continue working without further problems.<br/><br/>Click Show Details for the stack trace.",
+    "translation": "{0}例外が発生しました。<br/><br/>ただし、システムは引き続き問題なく動作します。<br/><br/>スタックトレースを表示するには「詳細を表示」をクリックしてください。"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "NTF_ExceptionWarningTitle",
+    "source": "Warning",
+    "translation": "警告"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "NTF_ExceptionalException",
+    "source": "A {0} exception has occurred.<br/><br/>Click Show Details or see the messages.log file located in your {1} folder.",
+    "translation": "{0}例外が発生しました。<br/><br/>「詳細を表示」をクリックするか、{1} フォルダにある messages.log ファイルを確認してください。"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "NTF_ExceptionalExceptionReport",
+    "source": "Show and Report Problem",
+    "translation": "問題を表示して報告"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "NTF_ExceptionalExceptionTitle",
+    "source": "Unexpected Exception",
+    "translation": "予期しない例外"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "NbAuthenticatorPanel.password.description",
+    "source": "Password for {0}",
+    "translation": "{0} のパスワード"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "NbAuthenticatorPanel.passwordLbl.text",
+    "source": "&Password:",
+    "translation": "パスワード(&P):"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "NbAuthenticatorPanel.userNameLbl.text",
+    "source": "&User Name:",
+    "translation": "ユーザー名(&U):"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This module provides the central infrastructure that lets NetBeans-based applications run. It cannot be disabled.",
+    "translation": "このモジュールは、NetBeans ベースのアプリケーションを実行するための中心的なインフラストラクチャを提供します。無効にすることはできません。"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Core",
+    "translation": "コア"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "The basic framework of NetBeans-based applications.",
+    "translation": "NetBeans ベースのアプリケーションの基本フレームワーク。"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ProxySettings.password.description",
+    "source": "Proxy password",
+    "translation": "プロキシパスワード"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ShortcutsEditor.actionsButton.text",
+    "source": "Actions",
+    "translation": "アクション"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ShortcutsEditor.shortcutsButton.text",
+    "source": "Shortcuts",
+    "translation": "ショートカット"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ShortcutsEditor.viewByLabel",
+    "source": "View By:",
+    "translation": "表示方法:"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ShortcutsPanel.AddActionTitle",
+    "source": "New Shortcut",
+    "translation": "新規ショートカット"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ShortcutsPanel.addButton.text",
+    "source": "Add...",
+    "translation": "追加..."
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ShortcutsPanel.removeButton.text",
+    "source": "Remove",
+    "translation": "削除"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "ShortcutsPanel.shortcutTextArea.text",
+    "source": "Select View by Actions to Edit Shortcuts for an Action",
+    "translation": "アクションのショートカットを編集するには「アクション」で表示を選択してください"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "StaticNonProxyHosts",
+    "source": "localhost|127.0.0.1",
+    "translation": "localhost|127.0.0.1"
+  },
+  {
+    "bundle": "org/netbeans/core/Bundle.properties",
+    "key": "Title_WebBrowser",
+    "source": "Web Browser",
+    "translation": "Web ブラウザ"
+  },
+  {
+    "bundle": "org/netbeans/core/actions/Bundle.properties",
+    "key": "About",
+    "source": "&About",
+    "translation": "バージョン情報(&A)"
+  },
+  {
+    "bundle": "org/netbeans/core/actions/Bundle.properties",
+    "key": "About_title",
+    "source": "About",
+    "translation": "バージョン情報"
+  },
+  {
+    "bundle": "org/netbeans/core/actions/Bundle.properties",
+    "key": "CTL_CopyButton_tooltip",
+    "source": "Copy NetBeans Product Information to clipboard",
+    "translation": "NetBeans 製品情報をクリップボードにコピー"
+  },
+  {
+    "bundle": "org/netbeans/core/actions/Bundle.properties",
+    "key": "CTL_OpeningBrowser",
+    "source": "Opening Browser ...",
+    "translation": "ブラウザを開いています..."
+  },
+  {
+    "bundle": "org/netbeans/core/actions/Bundle.properties",
+    "key": "CopyProductInfo",
+    "source": "Copy Info",
+    "translation": "情報をコピー"
+  },
+  {
+    "bundle": "org/netbeans/core/actions/Bundle.properties",
+    "key": "CopyProductInfoAction",
+    "source": "&Copy Info",
+    "translation": "情報をコピー(&C)"
+  },
+  {
+    "bundle": "org/netbeans/core/actions/Bundle.properties",
+    "key": "Exit",
+    "source": "E&xit",
+    "translation": "終了(&X)"
+  },
+  {
+    "bundle": "org/netbeans/core/actions/Bundle.properties",
+    "key": "HTMLView",
+    "source": "&Web Browser",
+    "translation": "Web ブラウザ(&W)"
+  },
+  {
+    "bundle": "org/netbeans/core/actions/Bundle.properties",
+    "key": "JumpNextAction",
+    "source": "Ne&xt Error",
+    "translation": "次のエラー(&X)"
+  },
+  {
+    "bundle": "org/netbeans/core/actions/Bundle.properties",
+    "key": "JumpPrevAction",
+    "source": "&Previous Error",
+    "translation": "前のエラー(&P)"
+  },
+  {
+    "bundle": "org/netbeans/core/actions/Bundle.properties",
+    "key": "LBL_NextViewCallbackAction",
+    "source": "Next Inner View",
+    "translation": "次の内部ビュー"
+  },
+  {
+    "bundle": "org/netbeans/core/actions/Bundle.properties",
+    "key": "LBL_PreviousViewCallbackAction",
+    "source": "Previous Inner View",
+    "translation": "前の内部ビュー"
+  },
+  {
+    "bundle": "org/netbeans/core/actions/Bundle.properties",
+    "key": "MSG_LogTab_name",
+    "source": "IDE &Log",
+    "translation": "IDE ログ(&L)"
+  },
+  {
+    "bundle": "org/netbeans/core/actions/Bundle.properties",
+    "key": "MSG_ShortLogTab_name",
+    "source": "IDE Log",
+    "translation": "IDE ログ"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/Bundle.properties",
+    "key": "ACSD_Close",
+    "source": "Close",
+    "translation": "閉じる"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/Bundle.properties",
+    "key": "ACSN_Close",
+    "source": "Close",
+    "translation": "閉じる"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/Bundle.properties",
+    "key": "Format_OperatingSystem_Value",
+    "source": "{0} version {1} running on {2}",
+    "translation": "{0} バージョン {1} ({2} 上で実行)"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/Bundle.properties",
+    "key": "LBL_AddOnCopyright",
+    "source": "<div style=\"font-size: {1}pt; font-family: Verdana, 'Verdana CE',  Arial, 'Arial CE', 'Lucida Grande CE', lucida, 'Helvetica CE', sans-serif;\">{0} </div>",
+    "translation": "<div style=\"font-size: {1}pt; font-family: Verdana, 'Verdana CE',  Arial, 'Arial CE', 'Lucida Grande CE', lucida, 'Helvetica CE', sans-serif;\">{0} </div>"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/Bundle.properties",
+    "key": "LBL_Close",
+    "source": "Close",
+    "translation": "閉じる"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/Bundle.properties",
+    "key": "LBL_Copyright",
+    "source": "<div style=\"font-size: {0}pt; font-family: Verdana, 'Verdana CE',  Arial, 'Arial CE', 'Lucida Grande CE', lucida, 'Helvetica CE', sans-serif;\">NetBeans IDE and NetBeans Platform are based on Apache NetBeans from the Apache Software Foundation and are licensed under <a href=\"https://www.apache.org/licenses/LICENSE-2.0\">Apache License Version 2.0</a>. For more information, please visit <a href=\"https://netbeans.apache.org/\">netbeans.apache.org</a>.</div>",
+    "translation": "<div style=\"font-size: {0}pt; font-family: Verdana, 'Verdana CE',  Arial, 'Arial CE', 'Lucida Grande CE', lucida, 'Helvetica CE', sans-serif;\">NetBeans IDE および NetBeans Platform は Apache Software Foundation の Apache NetBeans に基づいており、<a href=\"https://www.apache.org/licenses/LICENSE-2.0\">Apache License Version 2.0</a> の下でライセンスされています。詳細については、<a href=\"https://netbeans.apache.org/\">netbeans.apache.org</a> を参照してください。</div>"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/Bundle.properties",
+    "key": "LBL_SwingBrowserDescription",
+    "source": "Simple HTML Browser based on a Swing component",
+    "translation": "Swing コンポーネントベースのシンプルな HTML ブラウザ"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/Bundle.properties",
+    "key": "LBL_description",
+    "source": "<div style=\"white-space: nowrap; font-size: {9}pt; font-family: Verdana, 'Verdana CE',  Arial, 'Arial CE', 'Lucida Grande CE', lucida, 'Helvetica CE', sans-serif;\"><p style=\"margin: 0\"><b>Product Version:</b> {0}</p>\n {8}<p style=\"margin: 0\"><b>Java:</b> {1}; {2}</p>\n <p style=\"margin: 0\"><b>Runtime:</b> {10}</p>\n <p style=\"margin: 0\"><b>System:</b> {3}; {4}; {5}</p>\n <p style=\"margin: 0\"><b>User directory:</b> {6}</p>\n <p style=\"margin: 0\"><b>Cache directory:</b> {7}</p></div>",
+    "translation": "<div style=\"white-space: nowrap; font-size: {9}pt; font-family: Verdana, 'Verdana CE',  Arial, 'Arial CE', 'Lucida Grande CE', lucida, 'Helvetica CE', sans-serif;\"><p style=\"margin: 0\"><b>製品バージョン:</b> {0}</p>\n {8}<p style=\"margin: 0\"><b>Java:</b> {1}; {2}</p>\n <p style=\"margin: 0\"><b>ランタイム:</b> {10}</p>\n <p style=\"margin: 0\"><b>システム:</b> {3}; {4}; {5}</p>\n <p style=\"margin: 0\"><b>ユーザーディレクトリ:</b> {6}</p>\n <p style=\"margin: 0\"><b>キャッシュディレクトリ:</b> {7}</p></div>"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/Bundle.properties",
+    "key": "MNE_Close",
+    "source": "C",
+    "translation": "C"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/Bundle.properties",
+    "key": "MSG_cannot_create_browser",
+    "source": "Cannot create Swing HTML Browser.",
+    "translation": "Swing HTML ブラウザを作成できません。"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/Bundle.properties",
+    "key": "Services/Browsers/SwingBrowser.settings",
+    "source": "Swing HTML Browser",
+    "translation": "Swing HTML ブラウザ"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/Bundle.properties",
+    "key": "check_for_updates",
+    "source": "Check for Updates",
+    "translation": "更新を確認"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/Bundle.properties",
+    "key": "to_version",
+    "source": "to version {0}",
+    "translation": "バージョン {0} へ"
+  },
+  {
+    "bundle": "org/netbeans/core/ui/Bundle.properties",
+    "key": "updates_found",
+    "source": "<p style=\"margin: 0\"><b>Updates:</b> <a href=\"check-for-updates\">Updates available</a> {0}</p>\n ",
+    "translation": "<p style=\"margin: 0\"><b>更新:</b> <a href=\"check-for-updates\">更新が利用可能です</a> {0}</p>\n "
+  },
+  {
+    "bundle": "org/netbeans/core/ui/Bundle.properties",
+    "key": "updates_not_found",
+    "source": "<p style=\"margin: 0\"><b>Updates:</b> NetBeans IDE is updated to version {0}</p>\n ",
+    "translation": "<p style=\"margin: 0\"><b>更新:</b> NetBeans IDE はバージョン {0} に更新されています</p>\n "
+  },
+  {
+    "bundle": "org/netbeans/core/ui/Bundle_visualvm.properties",
+    "key": "LBL_ProductInformation",
+    "source": "VisualVM 2.2.2",
+    "translation": "VisualVM 2.2.2"
+  }
+]

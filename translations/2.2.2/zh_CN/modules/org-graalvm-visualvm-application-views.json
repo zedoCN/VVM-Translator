@@ -1,0 +1,530 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "FORMAT_hms",
+    "source": "{0} hrs {1} min {2} sec",
+    "translation": "{0} 小时 {1} 分 {2} 秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "FORMAT_ms",
+    "source": "{0} min {1} sec",
+    "translation": "{0} 分 {1} 秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_All_Threads_Bytes",
+    "source": "Allocated Bytes",
+    "translation": "分配字节数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Classes",
+    "source": "Classes",
+    "translation": "类"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Cpu",
+    "source": "CPU",
+    "translation": "CPU"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Cpu_Usage",
+    "source": "CPU usage",
+    "translation": "CPU 使用率"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Daemon_threads",
+    "source": "Daemon",
+    "translation": "守护线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Daemon_threads_leg",
+    "source": "Daemon threads",
+    "translation": "守护线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Gc_Usage",
+    "source": "GC activity",
+    "translation": "GC 活动"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Heap",
+    "source": "Heap",
+    "translation": "堆"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Heap_Dump",
+    "source": "Heap Dump",
+    "translation": "堆转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Heap_size",
+    "source": "Size",
+    "translation": "大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Heap_size_leg",
+    "source": "{0} size",
+    "translation": "{0}大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Live_threads",
+    "source": "Live",
+    "translation": "活动"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Live_threads_leg",
+    "source": "Live threads",
+    "translation": "活动线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Live_threads_peak",
+    "source": "Live peak",
+    "translation": "活动峰值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Max_Heap",
+    "source": "Max",
+    "translation": "最大值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Max_PermGen_size",
+    "source": "Max",
+    "translation": "最大值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Memory",
+    "source": "Memory",
+    "translation": "内存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Monitor",
+    "source": "Monitor",
+    "translation": "监控"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Mounted_virtual_thread_count",
+    "source": "Mounted VT count",
+    "translation": "挂载的虚拟线程数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Mounted_virtual_thread_count_leg",
+    "source": "Mounted VT count",
+    "translation": "挂载的虚拟线程数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Parallelism",
+    "source": "Parallelism",
+    "translation": "并行度"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Perform_GC",
+    "source": "Perform GC",
+    "translation": "执行 GC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_PermGen",
+    "source": "PermGen",
+    "translation": "永久代"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_PermGen_size",
+    "source": "Size",
+    "translation": "大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_PermGen_size_leg",
+    "source": "{0} size",
+    "translation": "{0}大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Pool_size",
+    "source": "Pool size",
+    "translation": "池大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Queued_virtual_thread_count",
+    "source": "Queued VT count",
+    "translation": "排队的虚拟线程数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Queued_virtual_thread_count_leg",
+    "source": "Queued VT count",
+    "translation": "排队的虚拟线程数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Shared_loaded_classes",
+    "source": "Shared loaded",
+    "translation": "共享已加载"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Shared_loaded_classes_leg",
+    "source": "Shared loaded classes",
+    "translation": "共享已加载类"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Shared_unloaded_classes",
+    "source": "Shared unloaded",
+    "translation": "共享已卸载"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Started_threads_total",
+    "source": "Total started",
+    "translation": "启动总数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Threads",
+    "source": "Threads",
+    "translation": "线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Total_Threads_Allocated_Bytes",
+    "source": "Total Allocated Bytes",
+    "translation": "已分配字节总数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Total_Threads_Bytes",
+    "source": "Total Allocated Bytes / sec",
+    "translation": "已分配字节总数/秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Total_Threads_Bytes_leg",
+    "source": "Total Threads Allocated Bytes per Second",
+    "translation": "线程每秒分配字节总数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Total_loaded_classes",
+    "source": "Total loaded",
+    "translation": "已加载总数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Total_loaded_classes_leg",
+    "source": "Total loaded classes",
+    "translation": "已加载类总数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Total_unloaded_classes",
+    "source": "Total unloaded",
+    "translation": "已卸载总数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Unknown",
+    "source": "&lt;unknown&gt;",
+    "translation": "&lt;未知&gt;"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Uptime",
+    "source": "<nobr><b>Uptime:</b> {0}</nobr>",
+    "translation": "<nobr><b>运行时间：</b> {0}</nobr>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Used_PermGen",
+    "source": "Used",
+    "translation": "已用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Used_PermGen_leg",
+    "source": "Used {0}",
+    "translation": "已用{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Used_heap",
+    "source": "Used",
+    "translation": "已用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Used_heap_leg",
+    "source": "Used {0}",
+    "translation": "已用{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "LBL_Virtual_Threads",
+    "source": "Virtual Threads",
+    "translation": "虚拟线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/monitor/Bundle.properties",
+    "key": "TXT_Perform_GC_failed",
+    "source": "Perform GC action failed.\n{0}",
+    "translation": "执行 GC 操作失败。\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Arguments",
+    "source": "Arguments",
+    "translation": "参数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Details",
+    "source": "Details",
+    "translation": "详细信息"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Heap_dump_on_OOME",
+    "source": "Heap dump on OOME",
+    "translation": "OOME 时堆转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Host",
+    "source": "Host",
+    "translation": "主机"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_JVM",
+    "source": "JVM",
+    "translation": "JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_JVM_Flags",
+    "source": "JVM Flags",
+    "translation": "JVM 标志"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_JVM_arguments",
+    "source": "JVM arguments",
+    "translation": "JVM 参数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Java",
+    "source": "Java",
+    "translation": "Java"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Java_Home",
+    "source": "Java Home",
+    "translation": "Java 主目录"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Java_Vendor",
+    "source": "vendor",
+    "translation": "供应商"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Java_Version",
+    "source": "version",
+    "translation": "版本"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Main_class",
+    "source": "Main class",
+    "translation": "主类"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Overview",
+    "source": "Overview",
+    "translation": "概述"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_PID",
+    "source": "PID",
+    "translation": "PID"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_Saved_data",
+    "source": "Saved data",
+    "translation": "已保存的数据"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_System_properties",
+    "source": "System properties",
+    "translation": "系统属性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_disabled",
+    "source": "disabled",
+    "translation": "已禁用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_enabled",
+    "source": "enabled",
+    "translation": "已启用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_none",
+    "source": "&lt;none&gt;",
+    "translation": "&lt;无&gt;"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/overview/Bundle.properties",
+    "key": "LBL_unknown",
+    "source": "&lt;unknown&gt;",
+    "translation": "&lt;未知&gt;"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础设施"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Application Views",
+    "translation": "VisualVM-应用程序视图"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "Deadlock_Alert_Text",
+    "source": "<b>Deadlock detected!</b><br>Take a thread dump to get more info.",
+    "translation": "<b>检测到死锁！</b><br>请执行线程转储以获取更多信息。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "LBL_Daemon_threads",
+    "source": "Daemon threads",
+    "translation": "守护线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "LBL_Details",
+    "source": "Details",
+    "translation": "详细信息"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "LBL_Live_threads",
+    "source": "Live threads",
+    "translation": "活动线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "LBL_Table",
+    "source": "Table",
+    "translation": "表格"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "LBL_Thread_Dump",
+    "source": "Thread Dump",
+    "translation": "线程转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "LBL_Threads",
+    "source": "Threads",
+    "translation": "线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "LBL_Threads_visualization",
+    "source": "Threads visualization",
+    "translation": "线程可视化"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "LBL_Timeline",
+    "source": "Timeline",
+    "translation": "时间线"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "ThreadsFeatureUI_filterAll",
+    "source": "All Threads",
+    "translation": "所有线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "ThreadsFeatureUI_filterFinished",
+    "source": "Finished Threads",
+    "translation": "已结束的线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "ThreadsFeatureUI_filterLive",
+    "source": "Live Threads",
+    "translation": "活动线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "ThreadsFeatureUI_filterSelected",
+    "source": "Selected Threads",
+    "translation": "选中的线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "ThreadsFeatureUI_noThreadsMsg",
+    "source": "<html><b>No threads are currently selected.</b><br><br>Use the Selected column or invoke Select thread action to select threads.</html>",
+    "translation": "<html><b>当前没有选中的线程。</b><br><br>请使用“选中”列或调用“选择线程”操作来选择线程。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "ThreadsFeatureUI_show",
+    "source": "Show:",
+    "translation": "显示："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "ThreadsFeatureUI_threadsFilter",
+    "source": "Threads filter",
+    "translation": "线程筛选器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/application/views/threads/Bundle.properties",
+    "key": "ThreadsFeatureUI_timeline",
+    "source": "Timeline:",
+    "translation": "时间线："
+  }
+]

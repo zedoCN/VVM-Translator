@@ -1,0 +1,362 @@
+[
+  {
+    "bundle": "org/netbeans/modules/openide/awt/Bundle.properties",
+    "key": "HINT_Loaders",
+    "source": "Action for a file type",
+    "translation": "Action for a file type"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/awt/Bundle.properties",
+    "key": "HINT_Menu",
+    "source": "Register action in menu",
+    "translation": "Register action in menu"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/awt/Bundle.properties",
+    "key": "HINT_Shortcuts",
+    "source": "Give action a keyboard shortcut",
+    "translation": "Give action a keyboard shortcut"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/awt/Bundle.properties",
+    "key": "HINT_Toolbars",
+    "source": "Register action in toolbar",
+    "translation": "Register action in toolbar"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "ACS_HtmlBrowser",
+    "source": "Browser view",
+    "translation": "Browser view"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "ACS_HtmlBrowser_Location",
+    "source": "Location",
+    "translation": "Location"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "ACS_SplittedPanel_Description",
+    "source": "First panel {0}. Second panel {1}.",
+    "translation": "First panel {0}. Second panel {1}."
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "ACS_SplittedPanel_Name",
+    "source": "First panel {0}. Second panel {1}.",
+    "translation": "First panel {0}. Second panel {1}."
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Black",
+    "source": "Black",
+    "translation": "Black"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Blue",
+    "source": "Blue",
+    "translation": "Blue"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "CTL_Back",
+    "source": "Back",
+    "translation": "Back"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "CTL_Document_done",
+    "source": "Document: Done",
+    "translation": "Document: Done"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "CTL_Forward",
+    "source": "Forward",
+    "translation": "Forward"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "CTL_Loading",
+    "source": "Loading",
+    "translation": "Loading"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "CTL_Reload",
+    "source": "Reload",
+    "translation": "Reload"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "CTL_Stop",
+    "source": "Stop",
+    "translation": "Stop"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "CTL_WebBrowser",
+    "source": "Web Browser",
+    "translation": "Web Browser"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Close",
+    "source": "Close",
+    "translation": "Close"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Custom",
+    "source": "Custom...",
+    "translation": "Custom..."
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Cyan",
+    "source": "Cyan",
+    "translation": "Cyan"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Dark_Gray",
+    "source": "Dark Gray",
+    "translation": "Dark Gray"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "ERROR_CATEGORY",
+    "source": "Error",
+    "translation": "Error"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "ERROR_CATEGORY_DESCRIPTION",
+    "source": "Error notifications",
+    "translation": "Error notifications"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "EXC_LoadMenu",
+    "source": "Unable to load menu {0}",
+    "translation": "Unable to load menu {0}"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "EXC_LoadMenuItem",
+    "source": "Unable to load menu item {0}",
+    "translation": "Unable to load menu item {0}"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "EXC_Module",
+    "source": "Exception during initialization of HTML browser module",
+    "translation": "Exception during initialization of HTML browser module"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Edit",
+    "source": "Edit",
+    "translation": "Edit"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "FMT_InvalidURL",
+    "source": "Invalid URL: {0}",
+    "translation": "Invalid URL: {0}"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "FMT_NoRouteToHost",
+    "source": "No route to host: {0}",
+    "translation": "No route to host: {0}"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "FMT_UnknownHost",
+    "source": "Unknown host: {0}",
+    "translation": "Unknown host: {0}"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Gray",
+    "source": "Gray",
+    "translation": "Gray"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Green",
+    "source": "Green",
+    "translation": "Green"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "HINT_WebBrowser",
+    "source": "Web Browser",
+    "translation": "Web Browser"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "INFO_CATEGORY",
+    "source": "Info",
+    "translation": "Info"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "INFO_CATEGORY_DESCRIPTION",
+    "source": "Informational notifications",
+    "translation": "Informational notifications"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "LBL_Loading",
+    "source": "Loading...",
+    "translation": "Loading..."
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "LBL_Untitled",
+    "source": "Untitled",
+    "translation": "Untitled"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Light_Gray",
+    "source": "Light Gray",
+    "translation": "Light Gray"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Magenta",
+    "source": "Magenta",
+    "translation": "Magenta"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Open",
+    "source": "Open",
+    "translation": "Open"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastructure"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Helper methods for various UI related tasks.",
+    "translation": "Helper methods for various UI related tasks."
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "UI Utilities API",
+    "translation": "UI Utilities API"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "User interface utilities.",
+    "translation": "User interface utilities."
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Orange",
+    "source": "Orange",
+    "translation": "Orange"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Pink",
+    "source": "Pink",
+    "translation": "Pink"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Print",
+    "source": "&Print...",
+    "translation": "&Print..."
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Red",
+    "source": "Red",
+    "translation": "Red"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "ResetSplitter",
+    "source": "Reset split line",
+    "translation": "Reset split line"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "SelectColor",
+    "source": "Select Color",
+    "translation": "色を選択"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "SplittedPanelHorizontal",
+    "source": "Horizontal",
+    "translation": "水平"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "SplittedPanelSwap",
+    "source": "Swap panels",
+    "translation": "パネルを入れ替え"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "SplittedPanelVertical",
+    "source": "Vertical",
+    "translation": "垂直"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "UI_ACTION_BUTTON_PRESS",
+    "source": "Invoking {4} implemented as {3} thru {1}",
+    "translation": "{3} を {1} で実装して {4} を呼び出し中"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "View",
+    "source": "View",
+    "translation": "表示"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "WARNING_CATEGORY",
+    "source": "Warning",
+    "translation": "警告"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "WARNING_CATEGORY_DESCRIPTION",
+    "source": "Warning notifications",
+    "translation": "警告通知"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "White",
+    "source": "White",
+    "translation": "白"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "Yellow",
+    "source": "Yellow",
+    "translation": "黄"
+  },
+  {
+    "bundle": "org/openide/awt/Bundle.properties",
+    "key": "key-prefix-numpad",
+    "source": "NumPad-",
+    "translation": "NumPad-"
+  }
+]

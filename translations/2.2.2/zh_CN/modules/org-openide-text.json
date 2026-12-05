@@ -1,0 +1,302 @@
+[
+  {
+    "bundle": "org/netbeans/modules/openide/text/Bundle.properties",
+    "key": "ASK_OnReload",
+    "source": "ask",
+    "translation": "询问"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "ACSD_CloneableEditor_QuietEditorPane",
+    "source": "Editor for {0}",
+    "translation": "{0} 的编辑器"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "ACS_CloneableEditor_QuietEditorPane",
+    "source": "Editor for {0}",
+    "translation": "{0} 的编辑器"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Bad_File",
+    "source": "You have specified an invalid file. Check the path.",
+    "translation": "您指定的文件无效。请检查路径。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_CENTER",
+    "source": "CENTER",
+    "translation": "居中"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Cancel",
+    "source": "Cancel",
+    "translation": "取消"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Discard",
+    "source": "Discard",
+    "translation": "放弃"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Footer_format",
+    "source": "Page {0}",
+    "translation": "第 {0} 页"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Header_format",
+    "source": "Printing {2} at {1}",
+    "translation": "正在打印 {2}，时间 {1}"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_LEFT",
+    "source": "LEFT",
+    "translation": "左对齐"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_ModeName",
+    "source": "Editor",
+    "translation": "编辑器"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Print_cancellation",
+    "source": "Print Job Progress",
+    "translation": "打印作业进度"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Print_progress",
+    "source": "Page number {0} was printed.",
+    "translation": "已打印第 {0} 页。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Print_settings",
+    "source": "Print Settings",
+    "translation": "打印设置"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Printer_Abort",
+    "source": "Current printer job was aborted.",
+    "translation": "当前打印任务已中止。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_RIGHT",
+    "source": "RIGHT",
+    "translation": "向右"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "CTL_Save",
+    "source": "Save",
+    "translation": "保存"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "EXC_LoadDocument",
+    "source": "The document {0} could not be loaded.",
+    "translation": "无法加载文档 {0}。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "EXC_Printer_Problem",
+    "source": "Printer problem: {0}",
+    "translation": "打印机问题：{0}"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "EXC_ReadOnlyFile",
+    "source": "File {0} is read-only.",
+    "translation": "文件 {0} 为只读。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "FMT_External_change",
+    "source": "File {0} was modified externally. Reload it?",
+    "translation": "文件 {0} 已在外部被修改。是否重新加载？"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "FMT_External_change_write",
+    "source": "File {0} was modified externally. Overwrite it?",
+    "translation": "文件 {0} 已在外部被修改。是否覆盖？"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "FMT_FileNotFound",
+    "source": "Warning: File {0} was not found or could not be accessed.",
+    "translation": "警告：文件 {0} 未找到或无法访问。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "HINT_FOOTER_ALIGNMENT",
+    "source": "Page Footer Alignment - LEFT, CENTER, RIGHT.",
+    "translation": "页脚对齐方式 - 左对齐、居中、右对齐。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "HINT_FOOTER_FONT",
+    "source": "Set the page footer font.",
+    "translation": "设置页脚字体。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "HINT_FOOTER_FORMAT",
+    "source": "For example, \"Bottom of page {0} (printed on date {1}) of file {2}\".",
+    "translation": "例如，“第 {0} 页底部（打印日期 {1}），文件 {2}”。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "HINT_HEADER_ALIGNMENT",
+    "source": "Page Header Alignment - LEFT, CENTER, RIGHT.",
+    "translation": "页眉对齐方式 - 左对齐、居中、右对齐。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "HINT_HEADER_FONT",
+    "source": "Set the page header font.",
+    "translation": "设置页眉字体。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "HINT_HEADER_FORMAT",
+    "source": "For example, \"Top of page {0} (printed on date {1}) of file {2}\".",
+    "translation": "例如，“第 {0} 页顶部（打印日期 {1}），文件 {2}”。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "HINT_LINE_ASCENT_CORRECTION",
+    "source": "Multiplier to correct the line ascent.",
+    "translation": "用于校正行上移量的乘数。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "HINT_PAGE_FORMAT",
+    "source": "Page Format",
+    "translation": "页面格式"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "HINT_WRAP",
+    "source": "Should lines be wrapped?",
+    "translation": "是否自动换行？"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "LBL_EditorLoading",
+    "source": "Loading...",
+    "translation": "正在加载..."
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "LBL_SaveFile_Title",
+    "source": "Question",
+    "translation": "问题"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "MSG_Empty_string",
+    "source": "Unable to insert empty string",
+    "translation": "无法插入空字符串"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础结构"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provide support for defining components that embed Swing text editors.",
+    "translation": "提供对定义嵌入 Swing 文本编辑器的组件的支持。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Text API",
+    "translation": "文本 API"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Generic API wrapping Swing based EditorKits.",
+    "translation": "封装基于 Swing 的 EditorKit 的通用 API。"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "PROP_FOOTER_ALIGNMENT",
+    "source": "Page Footer Alignment",
+    "translation": "页脚对齐方式"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "PROP_FOOTER_FONT",
+    "source": "Page Footer Font",
+    "translation": "页脚字体"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "PROP_FOOTER_FORMAT",
+    "source": "Page Footer Format",
+    "translation": "页脚格式"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "PROP_HEADER_ALIGNMENT",
+    "source": "Page Header Alignment",
+    "translation": "页眉对齐方式"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "PROP_HEADER_FONT",
+    "source": "Page Header Font",
+    "translation": "页眉字体"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "PROP_HEADER_FORMAT",
+    "source": "Page Header Format",
+    "translation": "页眉格式"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "PROP_LINE_ASCENT_CORRECTION",
+    "source": "Line Ascent Correction",
+    "translation": "行上升高度修正"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "PROP_PAGE_FORMAT",
+    "source": "Page Format",
+    "translation": "页面格式"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "PROP_WRAP",
+    "source": "Wrap Lines",
+    "translation": "自动换行"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "TITLE_SourceButton",
+    "source": "Source",
+    "translation": "源"
+  },
+  {
+    "bundle": "org/openide/text/Bundle.properties",
+    "key": "TXT_Question",
+    "source": "Question",
+    "translation": "问题"
+  }
+]

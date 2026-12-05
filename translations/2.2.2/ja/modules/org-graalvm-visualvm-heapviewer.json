@@ -1,0 +1,2522 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/Bundle.properties",
+    "key": "HeapViewer_HeapDumpEmpty",
+    "source": "heap dump (no content)",
+    "translation": "ヒープダンプ (内容なし)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/Bundle.properties",
+    "key": "HeapViewer_HeapDumpOOME",
+    "source": "heap dump (not enough memory)",
+    "translation": "ヒープダンプ (メモリ不足)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/Bundle.properties",
+    "key": "HeapViewer_LoadingDumpMsg",
+    "source": "Loading Heap Dump...",
+    "translation": "ヒープダンプをロード中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-HeapViewer",
+    "translation": "VisualVM-HeapViewer"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/Bundle.properties",
+    "key": "ClassesContainer_MoreNodes",
+    "source": "<another {0} classes left>",
+    "translation": "<残り {0} クラス>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/Bundle.properties",
+    "key": "ClassesContainer_NodesContainer",
+    "source": "<classes {0}-{1}>",
+    "translation": "<クラス {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/Bundle.properties",
+    "key": "ClassesContainer_SamplesContainer",
+    "source": "<sample {0} classes>",
+    "translation": "<{0} クラスのサンプル>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/Bundle.properties",
+    "key": "InstanceNode_GCRootFlag",
+    "source": "{0} [GC root - {1}]",
+    "translation": "{0} [GC ルート - {1}]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/Bundle.properties",
+    "key": "InstanceReferenceNodeRenderer_LoopTo",
+    "source": "loop to",
+    "translation": "ループ先"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/Bundle.properties",
+    "key": "InstancesContainer_MoreNodes",
+    "source": "<another {0} instances left>",
+    "translation": "<残り {0} インスタンス>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/Bundle.properties",
+    "key": "InstancesContainer_NodesContainer",
+    "source": "<instances {0}-{1}>",
+    "translation": "<インスタンス {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/Bundle.properties",
+    "key": "InstancesContainer_SamplesContainer",
+    "source": "<sample {0} instances>",
+    "translation": "<{0} インスタンスのサンプル>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/Bundle.properties",
+    "key": "JavaGoToSourceAction_GoToSource",
+    "source": "Go to Source",
+    "translation": "ソースへ移動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/Bundle.properties",
+    "key": "JavaHeapFragment_Description",
+    "source": "Java Heap",
+    "translation": "Java ヒープ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/Bundle.properties",
+    "key": "JavaHeapFragment_DescriptionSegment",
+    "source": "Java Heap (Segment {0})",
+    "translation": "Java ヒープ (セグメント {0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/Bundle.properties",
+    "key": "JavaHeapFragment_Name",
+    "source": "Java Heap",
+    "translation": "Java ヒープ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/Bundle.properties",
+    "key": "JavaHeapFragment_NameSegment",
+    "source": "Java Heap (Segment {0})",
+    "translation": "Java ヒープ (セグメント {0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/Bundle.properties",
+    "key": "LocalObjectNode_LocalObject",
+    "source": "local object",
+    "translation": "ローカルオブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/Bundle.properties",
+    "key": "LocalObjectNode_Unknown",
+    "source": "<unknown>",
+    "translation": "<不明>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/Bundle.properties",
+    "key": "LocalObjectNode_UnknownLocalObject",
+    "source": "unknown local object",
+    "translation": "不明なローカルオブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/Bundle.properties",
+    "key": "ThreadNode_UnknownThread",
+    "source": "unknown thread",
+    "translation": "不明なスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "ClassFieldsProvider_Name",
+    "source": "static fields",
+    "translation": "静的フィールド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "ClassHierarchyPlugin_Description",
+    "source": "Hierarchy",
+    "translation": "階層"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "ClassHierarchyPlugin_Name",
+    "source": "Hierarchy",
+    "translation": "階層"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "ClassHierarchyPlugin_NoInformation",
+    "source": "<no superclass information>",
+    "translation": "<スーパークラス情報なし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "ClassHierarchyPlugin_NoSelection",
+    "source": "<no class or instance selected>",
+    "translation": "<クラスまたはインスタンスが選択されていません>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "ClassesContainer_MoreNodes",
+    "source": "<another {0} GC roots left>",
+    "translation": "<残り {0} GC ルート>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "ClassesContainer_NodesContainer",
+    "source": "<GC roots {0}-{1}>",
+    "translation": "<GC ルート {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "ClassesContainer_SamplesContainer",
+    "source": "<sample {0} GC roots>",
+    "translation": "<{0} GC ルートのサンプル>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "Classes_Messages_MoreNodes",
+    "source": "<another {0} classes left>",
+    "translation": "<残り {0} クラス>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "Classes_Messages_NoClasses",
+    "source": "<no classes>",
+    "translation": "<クラスなし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "Classes_Messages_NoClassesFilter",
+    "source": "<no classes matching the filter>",
+    "translation": "<フィルタに一致するクラスなし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "Classes_Messages_NoPackages",
+    "source": "<no packages>",
+    "translation": "<パッケージなし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "Classes_Messages_NoPackagesFilter",
+    "source": "<no packages matching the filter>",
+    "translation": "<フィルタに一致するパッケージなし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "Classes_Messages_NodesContainer",
+    "source": "<classes {0}-{1}>",
+    "translation": "<クラス {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "Classes_Messages_SamplesContainer",
+    "source": "<sample {0} classes>",
+    "translation": "<{0} クラスのサンプル>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_BrowseButtonAccessDescr",
+    "source": "Select heap dump file",
+    "translation": "ヒープダンプファイルを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_BrowseButtonText",
+    "source": "&Browse",
+    "translation": "参照(&B)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_CaptionWarning",
+    "source": "Warning",
+    "translation": "警告"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_CompareRetainedHint",
+    "source": "Comparing retained sizes can take a significant amount of time!",
+    "translation": "保持サイズの比較にはかなりの時間がかかる場合があります。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_CompareRetainedRadio",
+    "source": "Compare &retained sizes",
+    "translation": "保持サイズを比較(&R)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_CompareRetainedRadioAccessDescr",
+    "source": "Compute and compare retained sizes by class",
+    "translation": "クラスごとの保持サイズを計算して比較"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_ComparingSameSnapshotsMsg",
+    "source": "The heap dump cannot be compared to itself.",
+    "translation": "ヒープダンプをそれ自身と比較することはできません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_DifferentObjectSize",
+    "source": "<html><b>Object sizes are different.</b><br><br>Size of the same objects differ for each heap dump and their comparison is invalid.<br>The heap dumps have likely been taken on different architectures (32bit vs. 64bit).</html>",
+    "translation": "<html><b>オブジェクトサイズが異なります。</b><br><br>同じオブジェクトのサイズが各ヒープダンプで異なるため、比較は無効です。<br>ヒープダンプは異なるアーキテクチャ (32bit と 64bit) で取得された可能性があります。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_EnterFileMsg",
+    "source": "Enter heap dump file",
+    "translation": "ヒープダンプファイルを入力"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_FromCurrentLocationRadioText",
+    "source": "From &current location:",
+    "translation": "現在の場所から(&C):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_FromFileRadioText",
+    "source": "From &file:",
+    "translation": "ファイルから(&F):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_FromProjectRadioText",
+    "source": "From &project:",
+    "translation": "プロジェクトから(&P):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_HeapSnapshotDisplayName",
+    "source": "[heap] {0}",
+    "translation": "[ヒープ] {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_InvalidFileMsg",
+    "source": "Invalid heap dump file",
+    "translation": "無効なヒープダンプファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_NoComparableSnapshotsFoundMsg",
+    "source": "<no comparable heap dumps found>",
+    "translation": "<比較可能なヒープダンプが見つかりません>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_OkButtonText",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_OpenChooserCaption",
+    "source": "Open Heap Dump",
+    "translation": "ヒープダンプを開く"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_OpenChooserFilter",
+    "source": "Heap Dump Files",
+    "translation": "ヒープダンプファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_SelectDialogCaption",
+    "source": "Select Heap Dump to Compare",
+    "translation": "比較するヒープダンプを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_SelectSnapshotString",
+    "source": "<html><b><nobr>Select heap dump to compare:</nobr></b></html>",
+    "translation": "<html><b><nobr>比較するヒープダンプを選択:</nobr></b></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "CompareSnapshotsHelper_SnapshotsListAccessDescr",
+    "source": "List of comparable heap dumps in current project",
+    "translation": "現在のプロジェクト内の比較可能なヒープダンプのリスト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "Dominators_Messages_MoreNodes",
+    "source": "<another {0} dominators left>",
+    "translation": "<残り {0} 支配者>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "Dominators_Messages_NoDominators",
+    "source": "<no dominators>",
+    "translation": "<支配者なし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "Dominators_Messages_NoDominatorsFilter",
+    "source": "<no dominators matching the filter>",
+    "translation": "<フィルタに一致する支配者なし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "Dominators_Messages_NoRetainedSizes",
+    "source": "<retained sizes not computed yet>",
+    "translation": "<保持サイズはまだ計算されていません>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "Dominators_Messages_NodesContainer",
+    "source": "<dominators {0}-{1}>",
+    "translation": "<支配者 {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "Dominators_Messages_SamplesContainer",
+    "source": "<sample {0} dominators>",
+    "translation": "<{0} 支配者のサンプル>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "GCRootNode_MoreNodes",
+    "source": "<another {0} instances left>",
+    "translation": "<残り {0} インスタンス>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "GCRootNode_NodesContainer",
+    "source": "<instances {0}-{1}>",
+    "translation": "<インスタンス {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "GCRootNode_SamplesContainer",
+    "source": "<sample {0} instances>",
+    "translation": "<{0} インスタンスのサンプル>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "GCRoots_Messages_MoreNodes",
+    "source": "<another {0} GC roots left>",
+    "translation": "<残り {0} GC ルート>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "GCRoots_Messages_NoGCRoots",
+    "source": "<no GC roots>",
+    "translation": "<GC ルートなし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "GCRoots_Messages_NoGCRootsFilter",
+    "source": "<no GC roots matching the filter>",
+    "translation": "<フィルタに一致する GC ルートなし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "GCRoots_Messages_NodesContainer",
+    "source": "<GC roots {0}-{1}>",
+    "translation": "<GC ルート {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "GCRoots_Messages_SamplesContainer",
+    "source": "<sample {0} GC roots>",
+    "translation": "<{0} GC ルートのサンプル>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "InstanceFieldsProvider_Name",
+    "source": "fields",
+    "translation": "フィールド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaArrayItemsProvider_MoreNodes",
+    "source": "<another {0} items left>",
+    "translation": "<残り {0} 項目>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaArrayItemsProvider_Name",
+    "source": "items",
+    "translation": "項目"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaArrayItemsProvider_NodesContainer",
+    "source": "<items {0}-{1}>",
+    "translation": "<項目 {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaArrayItemsProvider_SamplesContainer",
+    "source": "<sample {0} items>",
+    "translation": "<{0} 項目のサンプル>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaDiffObjectsView_CompareFailed",
+    "source": "Failed to load heap dump",
+    "translation": "ヒープダンプのロードに失敗しました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaDiffObjectsView_CompareFailedStatus",
+    "source": "<failed to load heap dump>",
+    "translation": "<ヒープダンプのロードに失敗しました>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaDiffObjectsView_CompareNoJava",
+    "source": "No comparable Java heap found",
+    "translation": "比較可能な Java ヒープが見つかりません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaDiffObjectsView_CompareNoJavaStatus",
+    "source": "<no comparable heap found>",
+    "translation": "<比較可能なヒープが見つかりません>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaDiffObjectsView_ComparingProgress",
+    "source": "comparing heap dumps...",
+    "translation": "ヒープダンプを比較しています..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaDiffObjectsView_Details",
+    "source": "Details:",
+    "translation": "詳細:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaDiffObjectsView_LoadingProgress",
+    "source": "loading heap dump...",
+    "translation": "ヒープダンプをロードしています..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaDiffObjectsView_Name",
+    "source": "Comparison",
+    "translation": "比較"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaDiffObjectsView_NamePrefix",
+    "source": "Comparison with {0}",
+    "translation": "{0}との比較"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsPlugin_Description",
+    "source": "Fields",
+    "translation": "フィールド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsPlugin_FieldHistogramMoreNodes",
+    "source": "<another {0} values left>",
+    "translation": "<残り {0} 個の値>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsPlugin_FieldHistogramNodesContainer",
+    "source": "<values {0}-{1}>",
+    "translation": "<値 {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsPlugin_FieldHistogramSamplesContainer",
+    "source": "<sample {0} values>",
+    "translation": "<サンプル {0} 個の値>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsPlugin_FieldsContainerMoreNodes",
+    "source": "<another {0} fields left>",
+    "translation": "<残り {0} 個のフィールド>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsPlugin_FieldsContainerNodesContainer",
+    "source": "<fields {0}-{1}>",
+    "translation": "<フィールド {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsPlugin_FieldsContainerSamplesContainer",
+    "source": "<sample {0} fields>",
+    "translation": "<サンプル {0} 個のフィールド>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsPlugin_MenuFields",
+    "source": "Fields",
+    "translation": "フィールド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsPlugin_MenuFieldsHisto",
+    "source": "Fields Histogram",
+    "translation": "フィールドヒストグラム"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsPlugin_MenuShowClass",
+    "source": "Show (Class)",
+    "translation": "表示 (クラス)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsPlugin_MenuShowInstance",
+    "source": "Show (Instance)",
+    "translation": "表示 (インスタンス)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsPlugin_MenuStaticFields",
+    "source": "Static Fields",
+    "translation": "静的フィールド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsPlugin_Name",
+    "source": "Fields",
+    "translation": "フィールド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsPlugin_NoFields",
+    "source": "<no fields>",
+    "translation": "<フィールドなし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsPlugin_NoFieldsFiltered",
+    "source": "<no fields - instance or class fields disabled>",
+    "translation": "<フィールドなし - インスタンスまたはクラスのフィールドが無効>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsPlugin_NoSelection",
+    "source": "<no class or instance selected>",
+    "translation": "<クラスまたはインスタンスが選択されていません>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsPlugin_ValuesCountHint",
+    "source": "({0} values)",
+    "translation": "({0} 個の値)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsProvider_MoreNodes",
+    "source": "<another {0} fields left>",
+    "translation": "<残り {0} 個のフィールド>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsProvider_NodesContainer",
+    "source": "<fields {0}-{1}>",
+    "translation": "<フィールド {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFieldsProvider_SamplesContainer",
+    "source": "<sample {0} fields>",
+    "translation": "<サンプル {0} フィールド>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFilterUtils_ActionFilter",
+    "source": "Filter",
+    "translation": "フィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFilterUtils_Close",
+    "source": "Close Filter sidebar ({0})",
+    "translation": "フィルタサイドバーを閉じる ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFilterUtils_FilterContains",
+    "source": "Contains",
+    "translation": "含む"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFilterUtils_FilterNotContains",
+    "source": "Does Not Contain",
+    "translation": "含まない"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFilterUtils_FilterRegExp",
+    "source": "Regular Expression",
+    "translation": "正規表現"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFilterUtils_FilterResults",
+    "source": "Filter results ({0})",
+    "translation": "結果をフィルタ ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFilterUtils_FilterSubclass",
+    "source": "Subclass Of",
+    "translation": "サブクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFilterUtils_FilterType",
+    "source": "Filter type: {0}",
+    "translation": "フィルタの種類: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFilterUtils_HideZeroInstances",
+    "source": "Hide Classes With No Instances",
+    "translation": "インスタンスのないクラスを非表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFilterUtils_InsertFilter",
+    "source": "Insert Defined Filter",
+    "translation": "定義済みフィルタを挿入"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFilterUtils_InvalidRegexp",
+    "source": "Entered regular expression is invalid:\n{0}",
+    "translation": "入力された正規表現が無効です:\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFilterUtils_MatchCase",
+    "source": "Match case",
+    "translation": "大文字と小文字を区別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaFilterUtils_SidebarCaption",
+    "source": "Class Filter:",
+    "translation": "クラスフィルタ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaInstancesProvider_MoreNodes",
+    "source": "<another {0} instances left>",
+    "translation": "<残り {0} 個のインスタンス>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaInstancesProvider_Name",
+    "source": "instances",
+    "translation": "インスタンス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaInstancesProvider_NoInstances",
+    "source": "<no instances>",
+    "translation": "<インスタンスなし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaInstancesProvider_NoInstancesFilter",
+    "source": "<no instances matching the filter>",
+    "translation": "<フィルタに一致するインスタンスなし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaInstancesProvider_NodesContainer",
+    "source": "<instances {0}-{1}>",
+    "translation": "<インスタンス {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaInstancesProvider_SamplesContainer",
+    "source": "<sample {0} instances>",
+    "translation": "<サンプル {0} インスタンス>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsSummary_ClassesInstancesCount",
+    "source": "Classes by Number of Instances",
+    "translation": "インスタンス数別のクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsSummary_ClassesInstancesSize",
+    "source": "Classes by Size of Instances",
+    "translation": "インスタンスのサイズ別のクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsSummary_ComputeRetainedSizesBtn",
+    "source": "Compute Retained Sizes",
+    "translation": "保持サイズを計算"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsSummary_ComputeRetainedSizesLbl",
+    "source": "Retained sizes must be computed first:",
+    "translation": "最初に保持サイズを計算する必要があります:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsSummary_ComputingProgress",
+    "source": "computing...",
+    "translation": "計算中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsSummary_ComputingRetainedSizes",
+    "source": "computing retained sizes...",
+    "translation": "保持サイズを計算中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsSummary_Description",
+    "source": "Statistics",
+    "translation": "統計"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsSummary_DominatorsRetainedSize",
+    "source": "Dominators by Retained Size",
+    "translation": "保持サイズ別の支配者"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsSummary_HeapSection",
+    "source": "Heap",
+    "translation": "ヒープ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsSummary_InstancesSize",
+    "source": "Instances by Size",
+    "translation": "サイズ別のインスタンス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsSummary_Name",
+    "source": "Statistics",
+    "translation": "統計"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsSummary_NameColumn",
+    "source": "Name",
+    "translation": "名前"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsSummary_ValueColumn",
+    "source": "Value",
+    "translation": "値"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsSummary_ViewAll",
+    "source": "view all",
+    "translation": "すべて表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsView_Aggregation",
+    "source": "Aggregation:",
+    "translation": "集計:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsView_AllObjects",
+    "source": "All Objects",
+    "translation": "すべてのオブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsView_Classes",
+    "source": "Classes",
+    "translation": "クラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsView_Compare",
+    "source": "Compare with another heap dump...",
+    "translation": "別のヒープダンプと比較..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsView_Description",
+    "source": "Objects",
+    "translation": "オブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsView_Details",
+    "source": "Details:",
+    "translation": "詳細:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsView_Dominators",
+    "source": "Dominators",
+    "translation": "ドミネータ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsView_FilterSubclasses",
+    "source": "Filter Subclasses",
+    "translation": "サブクラスをフィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsView_GcRoots",
+    "source": "GC Roots",
+    "translation": "GC ルート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsView_Instances",
+    "source": "Instances",
+    "translation": "インスタンス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsView_Name",
+    "source": "Objects",
+    "translation": "オブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsView_Packages",
+    "source": "Packages",
+    "translation": "パッケージ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsView_Preset",
+    "source": "Preset:",
+    "translation": "プリセット:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaObjectsView_Types",
+    "source": "Types",
+    "translation": "型"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOpenNodeAction_OpenClassTab",
+    "source": "Open Class in New Tab",
+    "translation": "新しいタブでクラスを開く"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_ArchitectureItemString",
+    "source": "Architecture:",
+    "translation": "アーキテクチャ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_ClassesItemString",
+    "source": "Classes:",
+    "translation": "クラス:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_ClassloadersItemString",
+    "source": "Classloaders:",
+    "translation": "クラスローダ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_Description",
+    "source": "Overview",
+    "translation": "概要"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_EnvironmentSection",
+    "source": "Environment",
+    "translation": "環境"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_EnvironmentString",
+    "source": "Environment:",
+    "translation": "環境:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_FORMAT_hms",
+    "source": "{0} hrs {1} min {2} sec",
+    "translation": "{0} 時間 {1} 分 {2} 秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_FORMAT_ms",
+    "source": "{0} min {1} sec",
+    "translation": "{0} 分 {1} 秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_FinalizersItemString",
+    "source": "Objects Pending for Finalization:",
+    "translation": "ファイナライズ待ちオブジェクト数:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_GcRootsItemString",
+    "source": "GC Roots:",
+    "translation": "GC ルート:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_HeapSection",
+    "source": "Heap",
+    "translation": "ヒープ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_InstancesItemString",
+    "source": "Instances:",
+    "translation": "インスタンス数:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_JavaHomeItemString",
+    "source": "Java Home:",
+    "translation": "Java ホーム:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_JavaVendorItemString",
+    "source": "Java Vendor:",
+    "translation": "Java ベンダー:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_JavaVersionItemString",
+    "source": "Java Version:",
+    "translation": "Java バージョン:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_JvmItemString",
+    "source": "Java Name:",
+    "translation": "Java 名:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_LinkHide",
+    "source": "hide",
+    "translation": "非表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_LinkShow",
+    "source": "show",
+    "translation": "表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_ModulesSection",
+    "source": "Enabled Modules",
+    "translation": "有効なモジュール"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_Name",
+    "source": "Overview",
+    "translation": "概要"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_NameColumn",
+    "source": "Name",
+    "translation": "名前"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_NoJvmArguments",
+    "source": "<no JVM arguments>",
+    "translation": "<JVM 引数なし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_NotAvailableMsg",
+    "source": "&lt;not available&gt;",
+    "translation": "&lt;利用不可&gt;"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_OsItemString",
+    "source": "System",
+    "translation": "システム"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_SizeItemString",
+    "source": "Size:",
+    "translation": "サイズ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_SummaryString",
+    "source": "Basic Info:",
+    "translation": "基本情報:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_SysPropsSection",
+    "source": "System Properties",
+    "translation": "システムプロパティ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_SystemPropertiesString",
+    "source": "System Properties:",
+    "translation": "システムプロパティ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_UptimeItemString",
+    "source": "JVM Uptime:",
+    "translation": "JVM 稼働時間:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_ValueColumn",
+    "source": "Value",
+    "translation": "値"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaOverviewSummary_VmArgsSection",
+    "source": "JVM Arguments",
+    "translation": "JVM 引数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaPreviewPlugin_Description",
+    "source": "Preview",
+    "translation": "プレビュー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaPreviewPlugin_Name",
+    "source": "Preview",
+    "translation": "プレビュー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaPreviewPlugin_NoDetails",
+    "source": "<no details>",
+    "translation": "<詳細なし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesPlugin_AutoComputeMergedReferencesLbl",
+    "source": "Compute Merged References Automatically",
+    "translation": "マージされた参照を自動計算"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesPlugin_AutoComputeMergedReferencesTtp",
+    "source": "Compute merged references automatically for each selected class",
+    "translation": "選択したクラスごとにマージされた参照を自動計算します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesPlugin_ComputeMergedReferencesLbl",
+    "source": "Compute Merged References",
+    "translation": "マージされた参照を計算"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesPlugin_ComputeMergedReferencesTtp",
+    "source": "Compute merged references for the selected class",
+    "translation": "選択したクラスのマージされた参照を計算します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesPlugin_Description",
+    "source": "References",
+    "translation": "参照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesPlugin_IMoreNodes",
+    "source": "<another {0} instances left>",
+    "translation": "<残り {0} 個のインスタンス>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesPlugin_INodesContainer",
+    "source": "<instances {0}-{1}>",
+    "translation": "<インスタンス {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesPlugin_ISamplesContainer",
+    "source": "<sample {0} instances>",
+    "translation": "<サンプル {0} 個のインスタンス>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesPlugin_MenuShowLogicalReferences",
+    "source": "Show Logical References",
+    "translation": "論理参照を表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesPlugin_MoreNodes",
+    "source": "<another {0} references left>",
+    "translation": "<残り {0} 個の参照>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesPlugin_Name",
+    "source": "References",
+    "translation": "参照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesPlugin_NoReferences",
+    "source": "<no references>",
+    "translation": "<参照なし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesPlugin_NoSelection",
+    "source": "<no class or instance selected>",
+    "translation": "<クラスまたはインスタンスが選択されていません>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesPlugin_NodesContainer",
+    "source": "<references {0}-{1}>",
+    "translation": "<参照 {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesPlugin_SamplesContainer",
+    "source": "<sample {0} references>",
+    "translation": "<サンプル {0} 個の参照>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesProvider_MoreNodes",
+    "source": "<another {0} references left>",
+    "translation": "<残り {0} 個の参照>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesProvider_Name",
+    "source": "references",
+    "translation": "参照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesProvider_NodesContainer",
+    "source": "<references {0}-{1}>",
+    "translation": "<参照 {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaReferencesProvider_SamplesContainer",
+    "source": "<sample {0} references>",
+    "translation": "<サンプル {0} 個の参照>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaSummaryView_Description",
+    "source": "Summary",
+    "translation": "サマリー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaSummaryView_Name",
+    "source": "Summary",
+    "translation": "サマリー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsProvider_CannotResolveClassMsg",
+    "source": "Cannot resolve class",
+    "translation": "クラスを解決できません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsProvider_CannotResolveInstanceMsg",
+    "source": "Cannot resolve instance",
+    "translation": "インスタンスを解決できません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsProvider_JniLocal",
+    "source": "JNI local",
+    "translation": "JNI ローカル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsProvider_LocalVariable",
+    "source": "local variable",
+    "translation": "ローカル変数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsProvider_UnknownJniLocal",
+    "source": "unknown JNI local",
+    "translation": "不明な JNI ローカル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsProvider_UnknownLocalVariable",
+    "source": "unknown local variable",
+    "translation": "不明なローカル変数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsProvider_UnknownThread",
+    "source": "unknown thread",
+    "translation": "不明なスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsSummary_Description",
+    "source": "OutOfMemoryError Thread",
+    "translation": "OutOfMemoryError スレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsSummary_Hint",
+    "source": "This heap dump has been created automatically on an OutOfMemoryError thrown in this thread:",
+    "translation": "このヒープダンプは、このスレッドで OutOfMemoryError が発生したときに自動的に作成されました:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsSummary_Name",
+    "source": "OutOfMemoryError Thread",
+    "translation": "OutOfMemoryError スレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsSummary_NameColumn",
+    "source": "Name",
+    "translation": "名前"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsSummary_ViewAll",
+    "source": "view all",
+    "translation": "すべて表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsView_Aggregation",
+    "source": "Aggregation:",
+    "translation": "集計:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsView_CollapseAction",
+    "source": "Collapse All Threads",
+    "translation": "すべてのスレッドを折りたたむ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsView_ComputingThreads",
+    "source": "<br>&nbsp;&nbsp;&lt;computing threads...&gt;",
+    "translation": "<br>&nbsp;&nbsp;&lt;スレッドを計算中...&gt;"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsView_Description",
+    "source": "Threads",
+    "translation": "スレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsView_Details",
+    "source": "Details:",
+    "translation": "詳細:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsView_ExpandAction",
+    "source": "Expand All Threads",
+    "translation": "すべてのスレッドを展開"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsView_Name",
+    "source": "Threads",
+    "translation": "スレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsView_Results",
+    "source": "Results:",
+    "translation": "結果:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsView_SelectAction",
+    "source": "Select in Threads",
+    "translation": "スレッド内で選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsView_TName",
+    "source": "Thread name",
+    "translation": "スレッド名"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsView_TState",
+    "source": "Thread state",
+    "translation": "スレッド状態"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsView_TooltipHTML",
+    "source": "HTML",
+    "translation": "HTML"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaThreadsView_TooltipObjects",
+    "source": "Objects",
+    "translation": "オブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaWindowsView_150px",
+    "source": "150px",
+    "translation": "150px"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaWindowsView_300px",
+    "source": "300px",
+    "translation": "300px"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaWindowsView_600px",
+    "source": "600px",
+    "translation": "600px"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaWindowsView_ComputingWindows",
+    "source": "computing windows...",
+    "translation": "ウィンドウを計算中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaWindowsView_Description",
+    "source": "Application Windows",
+    "translation": "アプリケーションウィンドウ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaWindowsView_Name",
+    "source": "Windows",
+    "translation": "ウィンドウ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaWindowsView_NoPreview",
+    "source": "<no preview>",
+    "translation": "<プレビューなし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaWindowsView_Preview",
+    "source": "Preview:",
+    "translation": "プレビュー:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaWindowsView_Tooltip100pc",
+    "source": "Window preview size: 100%",
+    "translation": "ウィンドウプレビューサイズ: 100%"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaWindowsView_Tooltip150px",
+    "source": "Window preview height: 150px",
+    "translation": "ウィンドウプレビューの高さ: 150px"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaWindowsView_Tooltip300px",
+    "source": "Window preview height: 300px",
+    "translation": "ウィンドウプレビューの高さ: 300px"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaWindowsView_Tooltip50pc",
+    "source": "Window preview size: 50%",
+    "translation": "ウィンドウプレビューサイズ: 50%"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "JavaWindowsView_Tooltip600px",
+    "source": "Window preview height: 600px",
+    "translation": "ウィンドウプレビューの高さ: 600px"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "PathToGCRootPlugin_AutoComputeMergedRootsLbl",
+    "source": "Compute Merged GC Roots Automatically",
+    "translation": "マージされた GC ルートを自動計算"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "PathToGCRootPlugin_AutoComputeMergedRootsTtp",
+    "source": "Compute merged GC roots automatically for each selected class",
+    "translation": "選択したクラスごとにマージされた GC ルートを自動計算します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "PathToGCRootPlugin_ComputeMergedRootsLbl",
+    "source": "Compute Merged GC Roots",
+    "translation": "マージされた GC ルートを計算"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "PathToGCRootPlugin_ComputeMergedRootsTtp",
+    "source": "Compute merged GC roots for the selected class",
+    "translation": "選択したクラスのマージされた GC ルートを計算します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "PathToGCRootPlugin_Description",
+    "source": "GC Root",
+    "translation": "GC ルート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "PathToGCRootPlugin_IsRoot",
+    "source": "<node is GC root>",
+    "translation": "<ノードは GC ルートです>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "PathToGCRootPlugin_MoreNodes",
+    "source": "<another {0} GC roots left>",
+    "translation": "<残り {0} 個の GC ルート>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "PathToGCRootPlugin_Name",
+    "source": "GC Root",
+    "translation": "GC ルート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "PathToGCRootPlugin_NoRoot",
+    "source": "<no GC root>",
+    "translation": "<GC ルートなし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "PathToGCRootPlugin_NoSelection",
+    "source": "<no class or instance selected>",
+    "translation": "<クラスまたはインスタンスが選択されていません>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "PathToGCRootPlugin_NodesContainer",
+    "source": "<GC roots {0}-{1}>",
+    "translation": "<GC ルート {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "PathToGCRootPlugin_SamplesContainer",
+    "source": "<sample {0} GC roots>",
+    "translation": "<サンプル {0} 個の GC ルート>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "ReferenceNode_MoreNodes",
+    "source": "<another {0} instances left>",
+    "translation": "<残り {0} 個のインスタンス>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "ReferenceNode_NodesContainer",
+    "source": "<instances {0}-{1}>",
+    "translation": "<インスタンス {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "ReferenceNode_SamplesContainer",
+    "source": "<sample {0} instances>",
+    "translation": "<サンプル {0} 個のインスタンス>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/java/impl/Bundle.properties",
+    "key": "SkipNodeRenderer_Instances",
+    "source": "in {0} collapsed instances of ",
+    "translation": "折りたたまれた {0} 個のインスタンス内 "
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/model/Bundle.properties",
+    "key": "ContainerNode_MoreNodes",
+    "source": "<another {0} nodes left>",
+    "translation": "<残り {0} 個のノード>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/model/Bundle.properties",
+    "key": "ContainerNode_NodesContainer",
+    "source": "<nodes {0}-{1}>",
+    "translation": "<ノード {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/model/Bundle.properties",
+    "key": "ContainerNode_SamplesContainer",
+    "source": "<sample {0} nodes>",
+    "translation": "<サンプル {0} 個のノード>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/model/Bundle.properties",
+    "key": "ErrorNode_OOME",
+    "source": "<not enough memory>",
+    "translation": "<メモリ不足>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/model/Bundle.properties",
+    "key": "LoopNode_Name",
+    "source": "{0} (loop to {1})",
+    "translation": "{0} ({1} へのループ)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/model/Bundle.properties",
+    "key": "ProgressNode_Computing",
+    "source": "computing...",
+    "translation": "計算中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/model/Bundle.properties",
+    "key": "ProgressNode_Done0pc",
+    "source": "0% done",
+    "translation": "0% 完了"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/model/Bundle.properties",
+    "key": "ProgressNode_Done100pc",
+    "source": "100% done",
+    "translation": "100% 完了"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/model/Bundle.properties",
+    "key": "ProgressNode_DoneProcessing",
+    "source": "done processing {0} objects",
+    "translation": "{0} 個のオブジェクトの処理が完了しました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/model/Bundle.properties",
+    "key": "ProgressNode_DoneProcessingPc",
+    "source": "{0} done, processing object {1}",
+    "translation": "{0} 完了、オブジェクト {1} を処理中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/model/Bundle.properties",
+    "key": "ProgressNode_Processing",
+    "source": "processing object {0}",
+    "translation": "オブジェクト {0} を処理中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/model/Bundle.properties",
+    "key": "RetainedSize_ComputeRetainedCaption",
+    "source": "Compute Retained Sizes",
+    "translation": "保持サイズを計算"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/model/Bundle.properties",
+    "key": "RetainedSize_ComputeRetainedMsg",
+    "source": "<html><b>Retained sizes will be computed.</b><br><br>For large heap dumps this operation can take a significant<br>amount of time. Do you want to continue?</html>",
+    "translation": "<html><b>保持サイズが計算されます。</b><br><br>大きなヒープダンプの場合、この操作にはかなりの<br>時間がかかることがあります。続行しますか?</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/options/Bundle.properties",
+    "key": "HeapViewerOptionsCategory_Name",
+    "source": "Heap Viewer",
+    "translation": "ヒープビューア"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/options/Bundle.properties",
+    "key": "HeapViewerOptionsPanel_CustomScript",
+    "source": "Custom Script",
+    "translation": "カスタムスクリプト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/options/Bundle.properties",
+    "key": "HeapViewerOptionsPanel_CustomScripts",
+    "source": "Custom OQL Scripts",
+    "translation": "カスタム OQL スクリプト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/options/Bundle.properties",
+    "key": "HeapViewerOptionsPanel_DeleteScriptTooltip",
+    "source": "Delete selected script",
+    "translation": "選択したスクリプトを削除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/options/Bundle.properties",
+    "key": "HeapViewerOptionsPanel_DescriptionLabel",
+    "source": "&Description (optional):",
+    "translation": "説明(&D) (オプション):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/options/Bundle.properties",
+    "key": "HeapViewerOptionsPanel_HintLabel",
+    "source": "To add custom script, use the Save OQL Script action in Heap Viewer | OQL Console.",
+    "translation": "カスタムスクリプトを追加するには、ヒープビューア | OQL コンソールの OQL スクリプトを保存アクションを使用します。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/options/Bundle.properties",
+    "key": "HeapViewerOptionsPanel_LoadingScripts",
+    "source": "<loading scripts>",
+    "translation": "<スクリプトを読み込み中>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/options/Bundle.properties",
+    "key": "HeapViewerOptionsPanel_MoveScriptDownTooltip",
+    "source": "Move selected script down",
+    "translation": "選択したスクリプトを下に移動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/options/Bundle.properties",
+    "key": "HeapViewerOptionsPanel_MoveScriptUpTooltip",
+    "source": "Move selected script up",
+    "translation": "選択したスクリプトを上に移動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/options/Bundle.properties",
+    "key": "HeapViewerOptionsPanel_NameLabel",
+    "source": "&Name:",
+    "translation": "名前(&N):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/options/Bundle.properties",
+    "key": "HeapViewerOptionsPanel_NoSavedScripts",
+    "source": "<no saved scripts>",
+    "translation": "<保存されたスクリプトはありません>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/options/Bundle.properties",
+    "key": "HeapViewerOptionsPanel_PreviewLabel",
+    "source": "&Preview:",
+    "translation": "プレビュー(&P):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "CustomOQLQueries_LoadFailed",
+    "source": "Failed to load saved OQL scripts.",
+    "translation": "保存された OQL スクリプトの読み込みに失敗しました。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "CustomOQLQueries_SaveFailed",
+    "source": "Failed to save OQL scripts.",
+    "translation": "OQL スクリプトの保存に失敗しました。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_Aggregation",
+    "source": "Aggregation:",
+    "translation": "集計:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_CancelAction",
+    "source": "Cancel",
+    "translation": "キャンセル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_CancelActionTooltip",
+    "source": "Cancel OQL script execution",
+    "translation": "OQL スクリプトの実行をキャンセル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_CannotResolveClassMsg",
+    "source": "Cannot resolve class",
+    "translation": "クラスを解決できません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_CannotResolveInstanceMsg",
+    "source": "Cannot resolve instance",
+    "translation": "インスタンスを解決できません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_Classes",
+    "source": "Classes",
+    "translation": "クラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_Description",
+    "source": "OQL Console",
+    "translation": "OQL コンソール"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_Details",
+    "source": "Details:",
+    "translation": "詳細:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_EditAction",
+    "source": "Edit Scripts",
+    "translation": "スクリプトを編集"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_EditActionTooltip",
+    "source": "Edit Custom OQL scripts",
+    "translation": "カスタム OQL スクリプトを編集"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_EngineFailed",
+    "source": "<OQL engine failed to initialize>",
+    "translation": "<OQL エンジンの初期化に失敗しました>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_EngineNotAvailable",
+    "source": "<OQL engine not available>",
+    "translation": "<OQL エンジンは利用できません>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_ExecutingProgress",
+    "source": "Executing...",
+    "translation": "実行中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_HTMLTooltip",
+    "source": "HTML",
+    "translation": "HTML"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_InitializingEngine",
+    "source": "<initializing OQL engine...>",
+    "translation": "<OQL エンジンを初期化中...>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_InstallJSEngine",
+    "source": "Download & install the GraalJS engine",
+    "translation": "GraalJS エンジンをダウンロードしてインストール"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_Instances",
+    "source": "Instances",
+    "translation": "インスタンス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_LoadAction",
+    "source": "Load Script",
+    "translation": "スクリプトを読み込む"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_LoadActionTooltip",
+    "source": "Load OQL script",
+    "translation": "OQL スクリプトを読み込む"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_Name",
+    "source": "OQL Console",
+    "translation": "OQL コンソール"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_NoJSEngine",
+    "source": "Required JavaScript engine not available in host JDK.",
+    "translation": "必要な JavaScript エンジンがホスト JDK で利用できません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_NoSaveOnCloseBtn",
+    "source": "Close Without Saving",
+    "translation": "保存せずに閉じる"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_OQLQuery",
+    "source": "OQL Query:",
+    "translation": "OQL クエリ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_ObjectsTooltip",
+    "source": "Objects",
+    "translation": "オブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_Packages",
+    "source": "Packages",
+    "translation": "パッケージ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_Results",
+    "source": "Results:",
+    "translation": "結果:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_ResultsLimit",
+    "source": "Results Limit:",
+    "translation": "結果の上限:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_RunAction",
+    "source": "Run",
+    "translation": "実行"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_RunActionTooltip",
+    "source": "Execute OQL script - Ctrl+R",
+    "translation": "OQL スクリプトを実行 - Ctrl+R"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_SaveAction",
+    "source": "Save Script",
+    "translation": "スクリプトを保存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_SaveActionTooltip",
+    "source": "Save OQL script",
+    "translation": "OQL スクリプトを保存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_SaveOnClosingCaption",
+    "source": "OQL Script Not Saved",
+    "translation": "OQL スクリプトが保存されていません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_SaveOnClosingMsg",
+    "source": "<html><b>The OQL script has been modified.</b><br><br>Save it before closing the heap viewer?</html>",
+    "translation": "<html><b>OQL スクリプトが変更されています。</b><br><br>ヒープビューアを閉じる前に保存しますか？</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLConsoleView_ViewName",
+    "source": "Results",
+    "translation": "結果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLFilterUtils_ActionFilter",
+    "source": "Filter",
+    "translation": "フィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLFilterUtils_Close",
+    "source": "Close Filter sidebar ({0})",
+    "translation": "フィルタサイドバーを閉じる ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLFilterUtils_FilterContains",
+    "source": "Contains",
+    "translation": "含む"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLFilterUtils_FilterNotContains",
+    "source": "Does Not Contain",
+    "translation": "含まない"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLFilterUtils_FilterRegExp",
+    "source": "Regular Expression",
+    "translation": "正規表現"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLFilterUtils_FilterResults",
+    "source": "Filter results ({0})",
+    "translation": "結果をフィルタ ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLFilterUtils_FilterSubclass",
+    "source": "Subclass Of",
+    "translation": "次のサブクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLFilterUtils_FilterType",
+    "source": "Filter type: {0}",
+    "translation": "フィルタタイプ: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLFilterUtils_InsertFilter",
+    "source": "Insert Defined Filter",
+    "translation": "定義済みフィルタを挿入"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLFilterUtils_InvalidRegexp",
+    "source": "Entered regular expression is invalid:\n{0}",
+    "translation": "入力された正規表現が無効です:\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLFilterUtils_MatchCase",
+    "source": "Match case",
+    "translation": "大文字と小文字を区別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLFilterUtils_SidebarCaption",
+    "source": "Object Filter:",
+    "translation": "オブジェクトフィルタ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueries_CurrentScriptFlag",
+    "source": "[current]",
+    "translation": "[現在]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueries_InvalidScript",
+    "source": "Invalid OQL script file.",
+    "translation": "無効な OQL スクリプトファイルです。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueries_LoadExternalCaption",
+    "source": "Load External OQL Script",
+    "translation": "外部 OQL スクリプトを読み込む"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueries_LoadFailed",
+    "source": "Failed to load OQL script.",
+    "translation": "OQL スクリプトの読み込みに失敗しました。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueries_LoadingProgress",
+    "source": "Loading Saved OQL scripts...",
+    "translation": "保存済み OQL スクリプトを読み込み中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueries_OQLFileFilter",
+    "source": "OQL Script Files ({0})",
+    "translation": "OQL スクリプトファイル ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueries_PopupLoadCustomScript",
+    "source": "Load Custom Script:",
+    "translation": "カスタムスクリプトを読み込む:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueries_PopupLoadExternalScript",
+    "source": "Load External Script:",
+    "translation": "外部スクリプトを読み込む:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueries_PopupLoadFromFile",
+    "source": "Load From File...",
+    "translation": "ファイルから読み込む..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueries_PopupLoadPredefinedScript",
+    "source": "Load Predefined Script:",
+    "translation": "定義済みスクリプトを読み込む:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueries_PopupLoadingScripts",
+    "source": "Loading Saved OQL scripts...",
+    "translation": "保存済み OQL スクリプトを読み込み中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueries_PopupNoSaved",
+    "source": "<no saved scripts>",
+    "translation": "<保存済みスクリプトなし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueries_PopupSaveCustomScript",
+    "source": "Save Custom Script:",
+    "translation": "カスタムスクリプトを保存:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueries_PopupSaveExternalScript",
+    "source": "Save External Script:",
+    "translation": "外部スクリプトを保存:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueries_PopupSaveFile",
+    "source": "Save To New File...",
+    "translation": "新しいファイルに保存..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueries_PopupSaveNew",
+    "source": "Save As New...",
+    "translation": "新規として保存..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueries_SaveExternalCaption",
+    "source": "Save External OQL Script",
+    "translation": "外部 OQL スクリプトを保存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueries_SaveFailed",
+    "source": "Failed to save OQL script.",
+    "translation": "OQL スクリプトの保存に失敗しました。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryCustomizer_CloseButtonText",
+    "source": "Close",
+    "translation": "閉じる"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryCustomizer_DefaultQueryName",
+    "source": "Custom Script",
+    "translation": "カスタムスクリプト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryCustomizer_DescriptionLabelText",
+    "source": "&Description (optional):",
+    "translation": "説明 (オプション)(&D):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryCustomizer_NameLabelText",
+    "source": "&Name:",
+    "translation": "名前(&N):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryCustomizer_OkButtonText",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryCustomizer_SaveQueryCaption",
+    "source": "Save Custom OQL Script",
+    "translation": "カスタム OQL スクリプトを保存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryExecutor_BadQuery",
+    "source": "Bad OQL query",
+    "translation": "不正な OQL クエリ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryExecutor_HTMLNotCollected",
+    "source": "<HTML results not collected>",
+    "translation": "<HTML 結果は収集されていません>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryExecutor_MoreNodes",
+    "source": "<another {0} objects left>",
+    "translation": "<残り {0} 個のオブジェクト>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryExecutor_NoClasses",
+    "source": "<no objects>",
+    "translation": "<オブジェクトなし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryExecutor_NoClassesFilter",
+    "source": "<no objects matching the filter>",
+    "translation": "<フィルタに一致するオブジェクトなし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryExecutor_NoResults",
+    "source": "<no results>",
+    "translation": "<結果なし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryExecutor_NodesContainer",
+    "source": "<objects {0}-{1}>",
+    "translation": "<オブジェクト {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryExecutor_NothingExecuted",
+    "source": "<no script executed yet>",
+    "translation": "<スクリプトはまだ実行されていません>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryExecutor_ObjectsNotCollected",
+    "source": "<objects results not collected>",
+    "translation": "<オブジェクトの結果は収集されていません>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryExecutor_QueryError",
+    "source": "Query error",
+    "translation": "クエリエラー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryExecutor_QueryRunning",
+    "source": "<query running...>",
+    "translation": "<クエリ実行中...>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryExecutor_SamplesContainer",
+    "source": "<sample {0} objects>",
+    "translation": "<{0} 個のオブジェクトのサンプル>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/oql/Bundle.properties",
+    "key": "OQLQueryExecutor_TooManyResults",
+    "source": "showing first {0} results",
+    "translation": "最初の {0} 件の結果を表示中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "BreadCrumbsNavigator_Class",
+    "source": "class",
+    "translation": "クラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "BreadCrumbsNavigator_Pin",
+    "source": "Pin",
+    "translation": "ピン"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "BreadCrumbsNavigator_ResetPin",
+    "source": "Reset Pin",
+    "translation": "ピンをリセット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "BreadCrumbsNavigator_ResetPinSelectNode",
+    "source": "Reset Pin and Select {0}",
+    "translation": "ピンをリセットして {0} を選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "BreadCrumbsNavigator_ResetView",
+    "source": "Reset View",
+    "translation": "ビューをリセット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "BreadCrumbsNavigator_SelectNode",
+    "source": "Select {0}",
+    "translation": "{0} を選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "HeapDumpInfoAction_ActionDescr",
+    "source": "Display heap dump information",
+    "translation": "ヒープダンプ情報を表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "HeapDumpInfoAction_ActionName",
+    "source": "Heap dump information",
+    "translation": "ヒープダンプ情報"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "HeapDumpInfoAction_ComputingInfo",
+    "source": "computing heap dump information...",
+    "translation": "ヒープダンプ情報を計算中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "HeapDumpInfoAction_DateTakenItemString",
+    "source": "<b>Date Taken: </b>{0}",
+    "translation": "<b>取得日時: </b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "HeapDumpInfoAction_FileItemString",
+    "source": "<b>File: </b>{0}",
+    "translation": "<b>ファイル: </b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "HeapDumpInfoAction_FileSizeItemString",
+    "source": "<b>File Size: </b>{0}",
+    "translation": "<b>ファイルサイズ: </b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "HeapDumpInfoAction_NotAvailableMsg",
+    "source": "&lt;not available&gt;",
+    "translation": "&lt;利用不可&gt;"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "HeapDumpInfoAction_SummaryString",
+    "source": "Summary:",
+    "translation": "概要:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "HeapDumpInfoAction_WindowCaption",
+    "source": "Heap Dump Information",
+    "translation": "ヒープダンプ情報"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "HeapViewerComponent_LoadingProgress",
+    "source": "Opening heap dump...",
+    "translation": "ヒープダンプを開いています..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "HeapViewerComponent_Scope",
+    "source": "Scope:",
+    "translation": "スコープ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "HeapViewerComponent_View",
+    "source": "View:",
+    "translation": "ビュー:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "NodeObjectsView_Details",
+    "source": "Details:",
+    "translation": "詳細:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "NodeObjectsView_NewTab",
+    "source": "Open in New Tab",
+    "translation": "新しいタブで開く"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "TreeTableViewColumn_ColCount",
+    "source": "Count",
+    "translation": "数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "TreeTableViewColumn_ColLogicalValue",
+    "source": "Logical Value",
+    "translation": "論理値"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "TreeTableViewColumn_ColName",
+    "source": "Name",
+    "translation": "名前"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "TreeTableViewColumn_ColObjectId",
+    "source": "Object ID",
+    "translation": "オブジェクト ID"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "TreeTableViewColumn_ColRetained",
+    "source": "Retained",
+    "translation": "保持"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "TreeTableViewColumn_ColSize",
+    "source": "Size",
+    "translation": "サイズ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "TreeTableViewColumn_GCRoots",
+    "source": "GC Roots",
+    "translation": "GC ルート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "TreeTableViewRenderer_Loop",
+    "source": "loop to {0}",
+    "translation": "{0} へのループ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "TreeTableView_Filter",
+    "source": "Filter",
+    "translation": "フィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "TreeTableView_FilteredFlag",
+    "source": "{0} (filtered)",
+    "translation": "{0} (フィルタ済み)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "TreeTableView_Pin",
+    "source": "Pin",
+    "translation": "ピン留め"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "TreeTableView_ResetPin",
+    "source": "Reset Pin",
+    "translation": "ピン留めを解除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/ui/Bundle.properties",
+    "key": "TreeTableView_SortToGet",
+    "source": "sort to get",
+    "translation": "取得するにはソート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/utils/Bundle.properties",
+    "key": "HeapOperations_ComputingGCRoots",
+    "source": "Computing GC Roots...",
+    "translation": "GC ルートを計算中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/utils/Bundle.properties",
+    "key": "HeapOperations_ComputingReferences",
+    "source": "Computing References...",
+    "translation": "参照を計算中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/utils/Bundle.properties",
+    "key": "HeapOperations_ComputingRetainedSizes",
+    "source": "Computing Retained Sizes...",
+    "translation": "保持サイズを計算中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/utils/Bundle.properties",
+    "key": "HeapUtils_Class",
+    "source": "class",
+    "translation": "クラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/utils/Bundle.properties",
+    "key": "HeapUtils_OomeCaption",
+    "source": "Out Of Memory",
+    "translation": "メモリ不足"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/utils/Bundle.properties",
+    "key": "HeapUtils_OomeMsg",
+    "source": "<html><b>Not enough memory to finish the operation.</b><br/><br/>To avoid this error please increase the -Xmx value<br>in the etc/visualvm.conf file in VisualVM directory.</html>",
+    "translation": "<html><b>操作を完了するのに十分なメモリがありません。</b><br/><br/>このエラーを回避するには、VisualVM ディレクトリの<br>etc/visualvm.conf ファイルの -Xmx 値を増やしてください。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/utils/Bundle.properties",
+    "key": "HeapUtils_UnknownClass",
+    "source": "unknown class",
+    "translation": "不明なクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/utils/Bundle.properties",
+    "key": "HeapUtils_UnknownInstance",
+    "source": "unknown instance",
+    "translation": "不明なインスタンス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/utils/Bundle.properties",
+    "key": "MoreObjectsNode_NodesContainer",
+    "source": "<objects {0}-{1}>",
+    "translation": "<オブジェクト {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/utils/Bundle.properties",
+    "key": "MoreObjectsNode_SamplesContainer",
+    "source": "<sample {0} objects>",
+    "translation": "<サンプル {0} 個のオブジェクト>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/utils/Bundle.properties",
+    "key": "MoreObjectsNode_ShuffleAction",
+    "source": "Different Sample",
+    "translation": "別のサンプル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/utils/Bundle.properties",
+    "key": "NodesComputer_MoreNodes",
+    "source": "<another {0} objects left>",
+    "translation": "<残り {0} 個のオブジェクト>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/utils/Bundle.properties",
+    "key": "NodesComputer_NodesContainer",
+    "source": "<objects {0}-{1}>",
+    "translation": "<オブジェクト {0}-{1}>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/utils/Bundle.properties",
+    "key": "NodesComputer_SamplesContainer",
+    "source": "<sample {0} objects>",
+    "translation": "<サンプル {0} 個のオブジェクト>"
+  }
+]

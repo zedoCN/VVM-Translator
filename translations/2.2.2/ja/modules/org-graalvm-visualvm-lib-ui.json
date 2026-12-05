@@ -1,0 +1,3110 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/Bundle.properties",
+    "key": "Formatters.BytesFormat",
+    "source": "{0} B",
+    "translation": "{0} B"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/Bundle.properties",
+    "key": "Formatters.MillisecondsFormat",
+    "source": "{0} ms",
+    "translation": "{0} ms"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "プロファイリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Java Profiler (JFluid-UI)",
+    "translation": "Java プロファイラ (JFluid-UI)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/Bundle.properties",
+    "key": "ResultsPanel_CornerButtonToolTip",
+    "source": "Show or hide result columns",
+    "translation": "結果の列を表示または非表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/charts/Bundle.properties",
+    "key": "DateTimeAxisUtils_DaysFormat",
+    "source": "EEE, MMM d",
+    "translation": "EEE, MMM d"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/charts/Bundle.properties",
+    "key": "DateTimeAxisUtils_HoursExtFormat",
+    "source": "EEE, H",
+    "translation": "EEE, H"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/charts/Bundle.properties",
+    "key": "DateTimeAxisUtils_HoursFormat",
+    "source": "H",
+    "translation": "H"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/charts/Bundle.properties",
+    "key": "DateTimeAxisUtils_MillisExtFormat",
+    "source": "EEE, H:mm:ss.SSS",
+    "translation": "EEE, H:mm:ss.SSS"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/charts/Bundle.properties",
+    "key": "DateTimeAxisUtils_MillisFormat",
+    "source": "H:mm:ss.SSS",
+    "translation": "H:mm:ss.SSS"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/charts/Bundle.properties",
+    "key": "DateTimeAxisUtils_MillisFullFormat",
+    "source": "EEE, MMM d, H:mm:ss.SSS",
+    "translation": "EEE, MMM d, H:mm:ss.SSS"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/charts/Bundle.properties",
+    "key": "DateTimeAxisUtils_MillisOnlyFormat",
+    "source": "SSS",
+    "translation": "SSS"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/charts/Bundle.properties",
+    "key": "DateTimeAxisUtils_MinutesExtFormat",
+    "source": "EEE, H:mm",
+    "translation": "EEE, H:mm"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/charts/Bundle.properties",
+    "key": "DateTimeAxisUtils_MinutesFormat",
+    "source": "H:mm",
+    "translation": "H:mm"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/charts/Bundle.properties",
+    "key": "DateTimeAxisUtils_SecondsExtFormat",
+    "source": "EEE, H:mm:ss",
+    "translation": "EEE, H:mm:ss"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/charts/Bundle.properties",
+    "key": "DateTimeAxisUtils_SecondsFormat",
+    "source": "H:mm:ss",
+    "translation": "H:mm:ss"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/charts/Bundle.properties",
+    "key": "SynchronousXYChart_FitToWindowString",
+    "source": "Zoom Out to Fit Window",
+    "translation": "ウィンドウに合わせて縮小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/charts/xy/Bundle.properties",
+    "key": "ProfilerXYChart_FixedScaleString",
+    "source": "Fixed Scale (Mouse Wheel Click)",
+    "translation": "固定スケール (マウスホイールクリック)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/charts/xy/Bundle.properties",
+    "key": "ProfilerXYChart_ScaleToFitString",
+    "source": "Scale To Fit (Mouse Wheel Click)",
+    "translation": "拡大して合わせる (マウスホイールクリック)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/charts/xy/Bundle.properties",
+    "key": "ProfilerXYChart_ZoomInString",
+    "source": "Zoom In (Mouse Wheel)",
+    "translation": "拡大 (マウスホイール)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/charts/xy/Bundle.properties",
+    "key": "ProfilerXYChart_ZoomOutString",
+    "source": "Zoom Out (Mouse Wheel)",
+    "translation": "縮小 (マウスホイール)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "FilterComponent_AccessDescr",
+    "source": "Enter value to filter displayed results",
+    "translation": "表示される結果をフィルタする値を入力してください"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "FilterComponent_AccessName",
+    "source": "Results filter",
+    "translation": "結果フィルター"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "FilterComponent_ClearFilterButtonToolTip",
+    "source": "Clear filter",
+    "translation": "フィルターをクリア"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "FilterComponent_FilterContains",
+    "source": "Contains",
+    "translation": "含む"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "FilterComponent_FilterNotContains",
+    "source": "Does Not Contain",
+    "translation": "含まない"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "FilterComponent_FilterRegexp",
+    "source": "Regular Expression",
+    "translation": "正規表現"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "FilterComponent_FilterTypeToolTip",
+    "source": "Filter: {0}",
+    "translation": "フィルター: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "FilterComponent_FilterValueToolTip",
+    "source": "Case insensitive filter (except regular expression). You can enter multiple filter values separated by space.",
+    "translation": "大文字と小文字を区別しないフィルター (正規表現を除く)。複数のフィルター値をスペースで区切って入力できます。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "FilterComponent_SetFilterButtonToolTip",
+    "source": "Apply filter",
+    "translation": "フィルターを適用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "HTMLTextAreaSearchUtils_BtnCloseTooltip",
+    "source": "Close Find sidebar ({0})",
+    "translation": "検索サイドバーを閉じる ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "HTMLTextAreaSearchUtils_BtnMatchCaseTooltip",
+    "source": "Match case",
+    "translation": "大文字と小文字を区別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "HTMLTextAreaSearchUtils_BtnNext",
+    "source": "Next",
+    "translation": "次へ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "HTMLTextAreaSearchUtils_BtnNextTooltip",
+    "source": "Find next occurence ({0})",
+    "translation": "次の出現箇所を検索 ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "HTMLTextAreaSearchUtils_BtnPrevious",
+    "source": "Previous",
+    "translation": "前へ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "HTMLTextAreaSearchUtils_BtnPreviousTooltip",
+    "source": "Find previous occurence ({0})",
+    "translation": "前の出現箇所を検索 ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "HTMLTextAreaSearchUtils_FindActionName",
+    "source": "Find",
+    "translation": "検索"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "HTMLTextAreaSearchUtils_MatchesPattern",
+    "source": "{0} of {1} matches",
+    "translation": "{1} 件中 {0} 件が一致"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "HTMLTextAreaSearchUtils_MatchesTooltip",
+    "source": "Highlight matches",
+    "translation": "一致箇所をハイライト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "HTMLTextAreaSearchUtils_NoMatches",
+    "source": "no matches",
+    "translation": "一致なし"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "HTMLTextAreaSearchUtils_SidebarCaption",
+    "source": "Find:",
+    "translation": "検索:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "HTMLTextArea_CopyString",
+    "source": "Copy",
+    "translation": "コピー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "HTMLTextArea_CutString",
+    "source": "Cut",
+    "translation": "切り取り"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "HTMLTextArea_DeleteString",
+    "source": "Delete",
+    "translation": "削除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "HTMLTextArea_PasteString",
+    "source": "Paste",
+    "translation": "貼り付け"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/components/Bundle.properties",
+    "key": "HTMLTextArea_SelectAllString",
+    "source": "Select All",
+    "translation": "すべて選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CCTDisplay_ClassColumnName",
+    "source": "Call Tree - Class",
+    "translation": "コールツリー - クラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CCTDisplay_ClassColumnToolTip",
+    "source": "Call Tree - Method calls aggregated per class",
+    "translation": "コールツリー - クラスごとに集計されたメソッド呼び出し"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CCTDisplay_ExportedAdditionalColumnName",
+    "source": "Parent Node",
+    "translation": "親ノード"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CCTDisplay_InvocationsColumnName",
+    "source": "Invocations",
+    "translation": "呼び出し回数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CCTDisplay_InvocationsColumnToolTip",
+    "source": "Number of times the method was called",
+    "translation": "メソッドが呼び出された回数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CCTDisplay_MethodColumnName",
+    "source": "Call Tree - Method",
+    "translation": "コールツリー - メソッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CCTDisplay_MethodColumnToolTip",
+    "source": "Call Tree - Method calls",
+    "translation": "コールツリー - メソッド呼び出し"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CCTDisplay_PackageColumnName",
+    "source": "Call Tree - Package",
+    "translation": "コールツリー - パッケージ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CCTDisplay_PackageColumnToolTip",
+    "source": "Call Tree - Method calls aggregated per package",
+    "translation": "コールツリー - パッケージごとに集計されたメソッド呼び出し"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CCTDisplay_SamplesColumnName",
+    "source": "Samples",
+    "translation": "サンプル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CCTDisplay_SamplesColumnToolTip",
+    "source": "Minimum number of times the method was called",
+    "translation": "メソッドが呼び出された最小回数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CCTDisplay_TimeColumnName",
+    "source": "Total Time",
+    "translation": "合計時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CCTDisplay_TimeColumnToolTip",
+    "source": "Time spent in all invocations of the method",
+    "translation": "メソッドのすべての呼び出しで費やされた時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CCTDisplay_TimeCpuColumnName",
+    "source": "Total Time (CPU)",
+    "translation": "合計時間 (CPU)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CCTDisplay_TimeCpuColumnToolTip",
+    "source": "Time spent in all invocations of the method (CPU Timer - estimated real CPU use time)",
+    "translation": "メソッドのすべての呼び出しで費やされた時間 (CPU タイマー - 推定実 CPU 使用時間)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CCTDisplay_TimeRelColumnName",
+    "source": "Total Time [%]",
+    "translation": "合計時間 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CCTDisplay_TimeRelColumnToolTip",
+    "source": "Time spent in all invocations of the method [%]",
+    "translation": "メソッドのすべての呼び出しで費やされた時間 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CCTDisplay_TreeTableAccessName",
+    "source": "Treetable with collected profiling results.",
+    "translation": "収集されたプロファイリング結果を表示するツリーテーブル。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUResultsPanel_BackTracesItemName",
+    "source": "Show Back Traces",
+    "translation": "バックトレースを表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUResultsPanel_GoToSourceItemName",
+    "source": "Go To Source",
+    "translation": "ソースへ移動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUResultsPanel_RootMethodsItemName",
+    "source": "Add to Instrumentation Roots...",
+    "translation": "インストゥルメンテーションルートに追加..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUResultsPanel_SubtreeItemName",
+    "source": "Show Subtree",
+    "translation": "サブツリーを表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ActionGoToSource",
+    "source": "Go to Source",
+    "translation": "ソースへ移動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ActionProfileClass",
+    "source": "Profile Class",
+    "translation": "クラスをプロファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ActionProfileMethod",
+    "source": "Profile Method",
+    "translation": "メソッドをプロファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_CollapseAllItem",
+    "source": "Collapse All",
+    "translation": "すべて折りたたむ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_CollapseChildrenItem",
+    "source": "Collapse Children",
+    "translation": "子を折りたたむ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ColumnHits",
+    "source": "Hits",
+    "translation": "ヒット数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ColumnInvocations",
+    "source": "Invocations",
+    "translation": "呼び出し回数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ColumnName",
+    "source": "Name",
+    "translation": "名前"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ColumnSelected",
+    "source": "Selected",
+    "translation": "選択済み"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ColumnSelfTime",
+    "source": "Self Time",
+    "translation": "セルフ時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ColumnSelfTimeCpu",
+    "source": "Self Time (CPU)",
+    "translation": "セルフ時間 (CPU)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ColumnTotalTime",
+    "source": "Total Time",
+    "translation": "合計時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ColumnTotalTimeCpu",
+    "source": "Total Time (CPU)",
+    "translation": "合計時間 (CPU)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ExpandMenu",
+    "source": "Expand / Collapse",
+    "translation": "展開 / 折りたたみ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ExpandPlainItem",
+    "source": "Expand Plain Path",
+    "translation": "プレーンパスを展開"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ExpandTopmostItem",
+    "source": "Expand Topmost Path",
+    "translation": "最上位パスを展開"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ExportForwardCalls",
+    "source": "Forward Calls",
+    "translation": "フォワードコール"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ExportHotSpots",
+    "source": "Hot Spots",
+    "translation": "ホットスポット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ExportMethods",
+    "source": "Export {0}",
+    "translation": "{0} をエクスポート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ExportReverseCalls",
+    "source": "Reverse Calls",
+    "translation": "リバースコール"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ExportTooltip",
+    "source": "Export data to file or image",
+    "translation": "データをファイルまたは画像にエクスポート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_FilterCalleesScope",
+    "source": "Filter Callees",
+    "translation": "呼び出し先をフィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_FilterCallersScope",
+    "source": "Filter Callers",
+    "translation": "呼び出し元をフィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_FilterScopeTooltip",
+    "source": "Filter scope",
+    "translation": "フィルタの範囲"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_FindInForwardCalls",
+    "source": "Find in Forward Calls",
+    "translation": "フォワードコール内を検索"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_FindInHotSpots",
+    "source": "Find in Hot Spots",
+    "translation": "ホットスポット内を検索"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_FindInReverseCalls",
+    "source": "Find in Reverse Calls",
+    "translation": "リバースコール内を検索"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_HideThreadItem",
+    "source": "Hide This Thread",
+    "translation": "このスレッドを非表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_HideZeroSelfTimeTooltip",
+    "source": "Hide Nodes With Zero Self Time",
+    "translation": "セルフ時間がゼロのノードを非表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_HitsColumnTooltip",
+    "source": "Minimum number of invocations",
+    "translation": "最小呼び出し回数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_InvocationsColumnTooltip",
+    "source": "Number of invocations",
+    "translation": "呼び出し回数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_NameColumnTooltip",
+    "source": "Method name",
+    "translation": "メソッド名"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_SearchCalleesScope",
+    "source": "Search Callees",
+    "translation": "呼び出し先を検索"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_SearchCallersScope",
+    "source": "Search Callers",
+    "translation": "呼び出し元を検索"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_SearchScopeTooltip",
+    "source": "Search scope",
+    "translation": "検索の範囲"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_SelectedColumnTooltip",
+    "source": "Selected for focused (instrumented) profiling",
+    "translation": "フォーカス (インストゥルメンテーション) プロファイリング用に選択済み"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_SelfTimeColumnTooltip",
+    "source": "Time spent in all invocations excluding outgoing calls",
+    "translation": "発信呼び出しを除くすべての呼び出しで費やされた時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_SelfTimeCpuColumnTooltip",
+    "source": "Time spent in all invocations excluding outgoing calls (real CPU time)",
+    "translation": "発信呼び出しを除くすべての呼び出しで費やされた時間 (実際の CPU 時間)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ShowMenu",
+    "source": "Show / Hide",
+    "translation": "表示 / 非表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_ShowThreadItem",
+    "source": "Show Only This Thread",
+    "translation": "このスレッドのみ表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_TotalTimeColumnTooltip",
+    "source": "Time spent in all invocations including outgoing calls",
+    "translation": "発信呼び出しを含むすべての呼び出しで費やされた時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CPUView_TotalTimeCpuColumnTooltip",
+    "source": "Time spent in all invocations including outgoing calls (real CPU time)",
+    "translation": "発信呼び出しを含むすべての呼び出しで費やされた時間 (実際の CPU 時間)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionLivePanel_AllRememberedMsg",
+    "source": "all results remembered",
+    "translation": "すべての結果を保持"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionLivePanel_AreaAccessName",
+    "source": "Collected profiling results.",
+    "translation": "収集されたプロファイリング結果。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionLivePanel_IndividualTimesMsg",
+    "source": "{0} ms.",
+    "translation": "{0} ms。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionLivePanel_InvocationsListedMsg",
+    "source": "<b>{0}</b> invocations listed",
+    "translation": "<b>{0}</b> 件の呼び出しを表示中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionLivePanel_LastRememberedMsg",
+    "source": "last <b>{0}</b> results remembered",
+    "translation": "直近 <b>{0}</b> 件の結果を保持"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionLivePanel_NoResultsRegionMsg",
+    "source": "No results to display yet.\nProbably the program entered the profiled code region, but not yet exited it.",
+    "translation": "表示できる結果はまだありません。\nプログラムはプロファイル対象のコード領域に入りましたが、まだ抜けていない可能性があります。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionLivePanel_NoResultsTerminatedMsg",
+    "source": "No results to display, the target application has terminated.",
+    "translation": "表示できる結果はありません。ターゲットアプリケーションは終了しました。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionLivePanel_PanelName",
+    "source": "Live Code Fragment Results",
+    "translation": "ライブコードフラグメント結果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionLivePanel_SummaryTimesMsg",
+    "source": "{0} ms. total, {1} ms. average, {2} ms. minimum, {3} ms. maximum",
+    "translation": "合計 {0} ms、平均 {1} ms、最小 {2} ms、最大 {3} ms"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionLivePanel_TotalInvocationsMsg",
+    "source": "Total of <b>{0}</b> invocations",
+    "translation": "合計 <b>{0}</b> 回の呼び出し"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionSnapshotPanel_AllRememberedMsg",
+    "source": "all results remembered",
+    "translation": "すべての結果を保持"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionSnapshotPanel_AreaAccessName",
+    "source": "Collected profiling results.",
+    "translation": "収集されたプロファイリング結果。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionSnapshotPanel_IndividualTimesMsg",
+    "source": "{0} ms.",
+    "translation": "{0} ms。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionSnapshotPanel_InvocationsListedMsg",
+    "source": "<b>{0}</b> invocations listed",
+    "translation": "<b>{0}</b> 件の呼び出しを表示中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionSnapshotPanel_LastRememberedMsg",
+    "source": "last <b>{0}</b> results remembered",
+    "translation": "直近 <b>{0}</b> 件の結果を保持"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionSnapshotPanel_NoResultsRegionMsg",
+    "source": "No results to display yet.\nProbably the program entered the profiled code region, but not yet exited it.",
+    "translation": "表示できる結果はまだありません。\nプログラムはプロファイル対象のコード領域に入りましたが、まだ抜けていない可能性があります。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionSnapshotPanel_PanelName",
+    "source": "Code Fragment: {0}",
+    "translation": "コードフラグメント: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionSnapshotPanel_SummaryTimesMsg",
+    "source": "{0} ms. total, {1} ms. average, {2} ms. minimum, {3} ms. maximum",
+    "translation": "合計 {0} ms、平均 {1} ms、最小 {2} ms、最大 {3} ms"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "CodeRegionSnapshotPanel_TotalInvocationsMsg",
+    "source": "Total of <b>{0}</b> invocations",
+    "translation": "合計 <b>{0}</b> 回の呼び出し"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_ClassColumnName",
+    "source": "Hot Spots - Class",
+    "translation": "ホットスポット - クラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_ClassColumnToolTip",
+    "source": "Hot Spots - Classes with largest self time",
+    "translation": "ホットスポット - セルフ時間が最も大きいクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_ClassFilterHint",
+    "source": "Class Name Filter",
+    "translation": "クラス名フィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_FilterItemName",
+    "source": "Filter",
+    "translation": "フィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_InvocationsColumnName",
+    "source": "Invocations",
+    "translation": "呼び出し回数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_InvocationsColumnToolTip",
+    "source": "Number of times the method was called",
+    "translation": "メソッドが呼び出された回数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_MethodColumnName",
+    "source": "Hot Spots - Method",
+    "translation": "ホットスポット - メソッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_MethodColumnToolTip",
+    "source": "Hot Spots - Methods with largest self time",
+    "translation": "ホットスポット - セルフ時間が最も大きいメソッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_MethodFilterHint",
+    "source": "Method Name Filter",
+    "translation": "メソッド名フィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_NoRelevantData",
+    "source": "No relevant data available.",
+    "translation": "関連するデータはありません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_PackageColumnName",
+    "source": "Hot Spots - Package",
+    "translation": "ホットスポット - パッケージ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_PackageColumnToolTip",
+    "source": "Hot Spots - Packages with largest self time",
+    "translation": "ホットスポット - セルフ時間が最も大きいパッケージ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_PackageFilterHint",
+    "source": "Package Name Filter",
+    "translation": "パッケージ名フィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_SamplesColumnName",
+    "source": "Samples",
+    "translation": "サンプル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_SamplesColumnToolTip",
+    "source": "Minimum number of times the method was called",
+    "translation": "メソッドが呼び出された最小回数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_SelfTimeColumnName",
+    "source": "Self Time",
+    "translation": "セルフ時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_SelfTimeColumnToolTip",
+    "source": "Time spent in all invocations on this method (excluding further method calls)",
+    "translation": "このメソッドのすべての呼び出しに費やされた時間(さらなるメソッド呼び出しを除く)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_SelfTimeCpuColumnName",
+    "source": "Self Time (CPU)",
+    "translation": "セルフ時間 (CPU)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_SelfTimeCpuColumnToolTip",
+    "source": "Time spent in all invocations on this method (excluding further method calls) (CPU Timer - estimated real CPU use time)",
+    "translation": "このメソッドのすべての呼び出しに費やされた時間(さらなるメソッド呼び出しを除く) (CPU タイマー - 推定実 CPU 使用時間)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_SelfTimeRelColumnName",
+    "source": "Self Time [%]",
+    "translation": "セルフ時間 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_SelfTimeRelColumnToolTip",
+    "source": "Time spent in all invocations on this method (excluding further method calls) [%]",
+    "translation": "このメソッドのすべての呼び出しに費やされた時間(さらなるメソッド呼び出しを除く) [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_TableAccessName",
+    "source": "Table with collected profiling results.",
+    "translation": "収集されたプロファイリング結果の表。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_TotalTimeColumnName",
+    "source": "Total Time",
+    "translation": "合計時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_TotalTimeColumnToolTip",
+    "source": "Time spent in all invocations on this method (including further method calls)",
+    "translation": "このメソッドのすべての呼び出しに費やされた時間(さらなるメソッド呼び出しを含む)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_TotalTimeCpuColumnName",
+    "source": "Total Time (CPU)",
+    "translation": "合計時間 (CPU)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "FlatProfilePanel_TotalTimeCpuColumnToolTip",
+    "source": "Time spent in all invocations on this method (including further method calls) (CPU Timer - estimated real CPU use time)",
+    "translation": "このメソッドのすべての呼び出しに費やされた時間(さらなるメソッド呼び出しを含む) (CPU タイマー - 推定実 CPU 使用時間)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "LiveFlatProfilePanel_NoResultsString",
+    "source": "No profiling results matching selected criteria available",
+    "translation": "選択した条件に一致するプロファイリング結果はありません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_AddRootMethodPopupItem",
+    "source": "Add to Instrumentation Roots...",
+    "translation": "インストゥルメンテーションルートに追加..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_ClassColumnName",
+    "source": "Back Traces - Class",
+    "translation": "バックトレース - クラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_ClassColumnToolTip",
+    "source": "Back Traces - Reverse method invocation call tree aggregated per class",
+    "translation": "バックトレース - クラスごとに集計された逆メソッド呼び出しコールツリー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_GoToSourcePopupItem",
+    "source": "Go To Source",
+    "translation": "ソースへ移動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_InvocationsColumnName",
+    "source": "Invocations",
+    "translation": "呼び出し回数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_InvocationsColumnToolTip",
+    "source": "Number of times the method was called",
+    "translation": "メソッドが呼び出された回数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_MethodColumnName",
+    "source": "Back Traces - Method",
+    "translation": "バックトレース - メソッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_MethodColumnToolTip",
+    "source": "Back Traces - Reverse method invocation call tree",
+    "translation": "バックトレース - 逆メソッド呼び出しコールツリー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_PackageColumnName",
+    "source": "Back Traces - Package",
+    "translation": "バックトレース - パッケージ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_PackageColumnToolTip",
+    "source": "Back Traces - Reverse method invocation call tree aggregated per package",
+    "translation": "バックトレース - パッケージごとに集計された逆メソッド呼び出しコールツリー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_PanelTitle",
+    "source": "Back Traces for {0}",
+    "translation": "{0} のバックトレース"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_PanelTitleShort",
+    "source": "Back Traces for: {0}",
+    "translation": "バックトレース: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_TimeColumnName",
+    "source": "Total Time",
+    "translation": "合計時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_TimeColumnToolTip",
+    "source": "Time spent in all invocations of the method",
+    "translation": "メソッドのすべての呼び出しに費やされた時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_TimeCpuColumnName",
+    "source": "Total Time (CPU)",
+    "translation": "合計時間 (CPU)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_TimeCpuColumnToolTip",
+    "source": "Time spent in all invocations of the method (CPU Timer - estimated real CPU use time)",
+    "translation": "メソッドのすべての呼び出しに費やされた時間 (CPU タイマー - 推定実 CPU 使用時間)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_TimeRelColumnName",
+    "source": "Total Time [%]",
+    "translation": "合計時間 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_TimeRelColumnToolTip",
+    "source": "Time spent in all invocations of the method [%]",
+    "translation": "メソッドのすべての呼び出しに費やされた時間 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ReverseCallGraphPanel_TreeTableAccessName",
+    "source": "Treetable with collected profiling results.",
+    "translation": "収集されたプロファイリング結果のツリーテーブル。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SnapshotCPUView_AggregationClasses",
+    "source": "Classes",
+    "translation": "クラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SnapshotCPUView_AggregationMethods",
+    "source": "Methods",
+    "translation": "メソッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SnapshotCPUView_AggregationPackages",
+    "source": "Packages",
+    "translation": "パッケージ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SnapshotCPUView_CompareSnapshots",
+    "source": "Compare with another snapshot...",
+    "translation": "別のスナップショットと比較..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SnapshotCPUView_ResetCompareSnapshots",
+    "source": "Reset snapshots comparison",
+    "translation": "スナップショットの比較をリセット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SnapshotCPUView_ToolbarAggregation",
+    "source": "Aggregation:",
+    "translation": "集計:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SnapshotCPUView_ToolbarView",
+    "source": "View:",
+    "translation": "表示:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SnapshotCPUView_ViewForward",
+    "source": "Forward calls",
+    "translation": "順方向呼び出し"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SnapshotCPUView_ViewHotSpots",
+    "source": "Hot spots",
+    "translation": "ホットスポット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SnapshotCPUView_ViewReverse",
+    "source": "Reverse calls",
+    "translation": "逆方向呼び出し"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "StatisticsPanel_ScopeLabelText",
+    "source": "Scope:",
+    "translation": "スコープ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_AddRootMethodPopupItem",
+    "source": "Add to Instrumentation Roots...",
+    "translation": "インストゥルメンテーションルートに追加..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_ClassColumnName",
+    "source": "Subtree - Class",
+    "translation": "サブツリー - クラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_ClassColumnToolTip",
+    "source": "Subtree - Invocation call tree aggregated per class",
+    "translation": "サブツリー - クラスごとに集計された呼び出しコールツリー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_GoToSourcePopupItem",
+    "source": "Go To Source",
+    "translation": "ソースへ移動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_InvocationsColumnName",
+    "source": "Invocations",
+    "translation": "呼び出し回数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_InvocationsColumnToolTip",
+    "source": "Number of times the method was called",
+    "translation": "メソッドが呼び出された回数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_MethodColumnName",
+    "source": "Subtree - Method",
+    "translation": "サブツリー - メソッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_MethodColumnToolTip",
+    "source": "Subtree - Invocation call tree",
+    "translation": "サブツリー - 呼び出しコールツリー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_PackageColumnName",
+    "source": "Subtree - Package",
+    "translation": "サブツリー - パッケージ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_PackageColumnToolTip",
+    "source": "Subtree - Invocation call tree aggregated per package",
+    "translation": "サブツリー - パッケージごとに集計された呼び出しコールツリー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_PanelTitle",
+    "source": "Subtree for: Method={1}; Thread={0}",
+    "translation": "サブツリー: メソッド={1}; スレッド={0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_PanelTitleShort",
+    "source": "Subtree for: {1}[{0}]",
+    "translation": "サブツリー: {1}[{0}]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_TimeColumnName",
+    "source": "Total Time",
+    "translation": "合計時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_TimeColumnToolTip",
+    "source": "Time spent in all invocations of the method",
+    "translation": "メソッドのすべての呼び出しに費やされた時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_TimeCpuColumnName",
+    "source": "Total Time (CPU)",
+    "translation": "合計時間 (CPU)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_TimeCpuColumnToolTip",
+    "source": "Time spent in all invocations of the method (CPU Timer - estimated real CPU use time)",
+    "translation": "メソッドのすべての呼び出しに費やされた時間 (CPU タイマー - 推定実 CPU 使用時間)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_TimeRelColumnName",
+    "source": "Total Time [%]",
+    "translation": "合計時間 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_TimeRelColumnToolTip",
+    "source": "Time spent in all invocations of the method [%]",
+    "translation": "メソッドのすべての呼び出しに費やされた時間 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "SubtreeCallGraphPanel_TreeTableAccessName",
+    "source": "Treetable with collected profiling results.",
+    "translation": "収集されたプロファイリング結果のツリーテーブル。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ThreadsSelector_AllThreads",
+    "source": "Show all threads",
+    "translation": "すべてのスレッドを表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ThreadsSelector_AllThreadsToolTip",
+    "source": "Show results for all threads",
+    "translation": "すべてのスレッドの結果を表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ThreadsSelector_ColumnSelected",
+    "source": "Selected",
+    "translation": "選択済み"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ThreadsSelector_ColumnSelectedToolTip",
+    "source": "Selected for displaying",
+    "translation": "表示対象として選択済み"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ThreadsSelector_ColumnThread",
+    "source": "Thread",
+    "translation": "スレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ThreadsSelector_ColumnThreadToolTip",
+    "source": "Thread name",
+    "translation": "スレッド名"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ThreadsSelector_FilterThreads",
+    "source": "Filter threads",
+    "translation": "スレッドをフィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ThreadsSelector_MergeThreads",
+    "source": "Merge selected threads",
+    "translation": "選択したスレッドをマージ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ThreadsSelector_MergeThreadsToolTip",
+    "source": "Merge results for selected threads",
+    "translation": "選択したスレッドの結果をマージ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ThreadsSelector_MergeThreadsToolTipDisabled",
+    "source": "Merge results for selected threads (disabled for all threads)",
+    "translation": "選択したスレッドの結果をマージ (すべてのスレッドでは無効)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ThreadsSelector_NoThreads",
+    "source": "No threads available",
+    "translation": "利用可能なスレッドはありません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ThreadsSelector_SelectThreads",
+    "source": "Select threads:",
+    "translation": "スレッドを選択:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ThreadsSelector_SelectedThreads",
+    "source": "Select threads ({0} selected)",
+    "translation": "スレッドを選択 ({0} 個選択済み)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/cpu/Bundle.properties",
+    "key": "ThreadsSelector_SelectedThreadsAll",
+    "source": "Select threads (all selected)",
+    "translation": "スレッドを選択 (すべて選択済み)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/graphs/Bundle.properties",
+    "key": "GraphPanel_MaxValueString",
+    "source": "Max {0}",
+    "translation": "最大 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/graphs/Bundle.properties",
+    "key": "GraphPanel_NoDataTooltip",
+    "source": "<No Data>",
+    "translation": "<データなし>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/graphs/Bundle.properties",
+    "key": "GraphsUI_AllocBytes",
+    "source": "Allocated Bytes",
+    "translation": "割り当て済みバイト数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/graphs/Bundle.properties",
+    "key": "GraphsUI_AllocObjects",
+    "source": "Allocated Objects",
+    "translation": "割り当て済みオブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/graphs/Bundle.properties",
+    "key": "GraphsUI_CpuGcCaption",
+    "source": "CPU and GC",
+    "translation": "CPU と GC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/graphs/Bundle.properties",
+    "key": "GraphsUI_CpuTime",
+    "source": "CPU Time",
+    "translation": "CPU 時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/graphs/Bundle.properties",
+    "key": "GraphsUI_GarbageCollectionCaption",
+    "source": "Garbage Collection",
+    "translation": "ガベージ・コレクション"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/graphs/Bundle.properties",
+    "key": "GraphsUI_GcIntervals",
+    "source": "GC Intervals",
+    "translation": "GC 間隔"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/graphs/Bundle.properties",
+    "key": "GraphsUI_GcTime",
+    "source": "GC Time",
+    "translation": "GC 時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/graphs/Bundle.properties",
+    "key": "GraphsUI_HeapSize",
+    "source": "Heap Size",
+    "translation": "ヒープサイズ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/graphs/Bundle.properties",
+    "key": "GraphsUI_LiveBytes",
+    "source": "Live Bytes",
+    "translation": "ライブバイト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/graphs/Bundle.properties",
+    "key": "GraphsUI_LiveObjects",
+    "source": "Live Objects",
+    "translation": "ライブオブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/graphs/Bundle.properties",
+    "key": "GraphsUI_LoadedClasses",
+    "source": "Loaded Classes",
+    "translation": "ロード済みクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/graphs/Bundle.properties",
+    "key": "GraphsUI_MemoryCaption",
+    "source": "Memory",
+    "translation": "メモリー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/graphs/Bundle.properties",
+    "key": "GraphsUI_SurvGen",
+    "source": "Surviving Generations",
+    "translation": "存続世代"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/graphs/Bundle.properties",
+    "key": "GraphsUI_Threads",
+    "source": "Threads",
+    "translation": "スレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/graphs/Bundle.properties",
+    "key": "GraphsUI_ThreadsClassesCaption",
+    "source": "Threads and Classes",
+    "translation": "スレッドとクラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/graphs/Bundle.properties",
+    "key": "GraphsUI_UsedHeap",
+    "source": "Used Heap",
+    "translation": "使用済みヒープ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ActionGoToSource",
+    "source": "Go to Source",
+    "translation": "ソースへ移動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ActionProfileClass",
+    "source": "Profile Class",
+    "translation": "クラスをプロファイリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ActionProfileMethod",
+    "source": "Profile Method",
+    "translation": "メソッドをプロファイリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ActionViewSqlQuery",
+    "source": "View SQL Query",
+    "translation": "SQL クエリーを表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_CallableStatement",
+    "source": "callable",
+    "translation": "callable"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_CollapseAllItem",
+    "source": "Collapse All",
+    "translation": "すべて折り畳む"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_CollapseChildrenItem",
+    "source": "Collapse Children",
+    "translation": "子を折り畳む"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ColumnAverage",
+    "source": "Average Time",
+    "translation": "平均時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ColumnAverageToolTip",
+    "source": "Average time per invocation",
+    "translation": "呼び出しごとの平均時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ColumnCommands",
+    "source": "Command Type",
+    "translation": "コマンド型"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ColumnCommandsToolTip",
+    "source": "SQL Command Type",
+    "translation": "SQL コマンド型"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ColumnName",
+    "source": "SQL Query",
+    "translation": "SQL クエリー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ColumnStatements",
+    "source": "Statement Type",
+    "translation": "文型"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ColumnStatementsToolTip",
+    "source": "SQL Statement Type",
+    "translation": "SQL 文型"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ColumnTables",
+    "source": "Tables",
+    "translation": "表"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ColumnTablesToolTip",
+    "source": "Database Tables",
+    "translation": "データベース表"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ColumnToolTip",
+    "source": "SQL query and calling methods",
+    "translation": "SQL クエリーと呼び出しメソッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ExpandMenu",
+    "source": "Expand / Collapse",
+    "translation": "展開 / 折り畳み"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ExpandPlainItem",
+    "source": "Expand Plain Path",
+    "translation": "プレーン・パスを展開"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ExpandTopmostItem",
+    "source": "Expand Topmost Path",
+    "translation": "最上位パスを展開"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ExportLbl",
+    "source": "Export {0}",
+    "translation": "{0} をエクスポート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ExportQueries",
+    "source": "SQL Queries",
+    "translation": "SQL クエリー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_ExportTooltip",
+    "source": "Export data to file or image",
+    "translation": "データをファイルまたはイメージにエクスポート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_InvocationsColumnName",
+    "source": "Invocations",
+    "translation": "呼び出し回数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_InvocationsColumnToolTip",
+    "source": "Number of times the SQL query was invoked",
+    "translation": "SQL クエリーが呼び出された回数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_OtherCommand",
+    "source": "other command",
+    "translation": "その他のコマンド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_PreparedStatement",
+    "source": "prepared",
+    "translation": "prepared"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_RegularStatement",
+    "source": "regular",
+    "translation": "regular"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_SearchCallersScope",
+    "source": "Search Invoking Methods",
+    "translation": "呼び出し元メソッドを検索"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_SearchQueriesScope",
+    "source": "Search SQL Queries",
+    "translation": "SQL クエリーを検索"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_SearchScopeTooltip",
+    "source": "Search scope",
+    "translation": "検索スコープ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_TimeColumnName",
+    "source": "Total Time",
+    "translation": "合計時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "JDBCView_TimeColumnToolTip",
+    "source": "Time spent in all invocations of the SQL query",
+    "translation": "SQL クエリーのすべての呼び出しで費やされた時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "SQLFilterPanel_CommandsDropdown",
+    "source": "Commands",
+    "translation": "コマンド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "SQLFilterPanel_CommandsNotAvailable",
+    "source": "No commands available",
+    "translation": "使用可能なコマンドはありません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "SQLFilterPanel_CommandsTooltip",
+    "source": "Filter SQL queries by used commands",
+    "translation": "使用されているコマンドで SQL クエリーをフィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "SQLFilterPanel_FilterButton",
+    "source": "Filter",
+    "translation": "フィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "SQLFilterPanel_FilterTooltip",
+    "source": "Filter SQL queries by substring ({0})",
+    "translation": "部分文字列 ({0}) で SQL クエリーをフィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "SQLFilterPanel_QueriesCaption",
+    "source": "Queries:",
+    "translation": "クエリー:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "SQLFilterPanel_StatementCallable",
+    "source": "Callable",
+    "translation": "Callable"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "SQLFilterPanel_StatementPrepared",
+    "source": "Prepared",
+    "translation": "Prepared"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "SQLFilterPanel_StatementRegular",
+    "source": "Regular",
+    "translation": "Regular"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "SQLFilterPanel_StatementsDropdown",
+    "source": "Statements",
+    "translation": "文"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "SQLFilterPanel_StatementsTooltip",
+    "source": "Filter SQL queries by statement types",
+    "translation": "文型で SQL クエリーをフィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "SQLFilterPanel_TablesDropdown",
+    "source": "Tables",
+    "translation": "表"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "SQLFilterPanel_TablesNotAvailable",
+    "source": "No tables available",
+    "translation": "使用可能な表はありません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "SQLFilterPanel_TablesTooltip",
+    "source": "Filter SQL queries by referenced tables",
+    "translation": "参照されている表で SQL クエリーをフィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "SQLFormatter_DatabasePing",
+    "source": "Database ping",
+    "translation": "データベース ping"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "SnapshotJDBCView_CompareSnapshots",
+    "source": "Compare with another snapshot...",
+    "translation": "別のスナップショットと比較..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "SnapshotJDBCView_ResetCompareSnapshots",
+    "source": "Reset snapshots comparison",
+    "translation": "スナップショットの比較をリセット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "TablesSelector_ActSelectAll",
+    "source": "Select All",
+    "translation": "すべて選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "TablesSelector_ActUnselectAll",
+    "source": "Unselect All",
+    "translation": "すべて選択解除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "TablesSelector_ColumnSelected",
+    "source": "Selected",
+    "translation": "選択済み"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "TablesSelector_ColumnSelectedToolTip",
+    "source": "Selected for displaying",
+    "translation": "表示対象として選択済み"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "TablesSelector_ColumnTable",
+    "source": "Table",
+    "translation": "表"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "TablesSelector_ColumnTableToolTip",
+    "source": "Table name",
+    "translation": "表名"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "TablesSelector_FilterTables",
+    "source": "Filter tables",
+    "translation": "表をフィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/jdbc/Bundle.properties",
+    "key": "TablesSelector_SelectTables",
+    "source": "Select tables:",
+    "translation": "表を選択:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/locks/Bundle.properties",
+    "key": "LockContentionPanel_DisplayMode",
+    "source": "View by:",
+    "translation": "表示方法:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/locks/Bundle.properties",
+    "key": "LockContentionPanel_EnableLocksMonitoring",
+    "source": "Lock contention monitoring is currently disabled. Press the button to enable it:",
+    "translation": "ロック競合の監視は現在無効です。有効にするにはボタンを押してください:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/locks/Bundle.properties",
+    "key": "LockContentionPanel_EnableLocksMonitoringToolTip",
+    "source": "Press to enable lock contention monitoring for this profiling session.",
+    "translation": "このプロファイリング・セッションのロック競合の監視を有効にするには押してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/locks/Bundle.properties",
+    "key": "LockContentionPanel_LocksThreadsColumnName",
+    "source": "Locks and Threads",
+    "translation": "ロックとスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/locks/Bundle.properties",
+    "key": "LockContentionPanel_LocksThreadsColumnToolTip",
+    "source": "Locks and Threads",
+    "translation": "ロックとスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/locks/Bundle.properties",
+    "key": "LockContentionPanel_ModeMonitors",
+    "source": "Monitors",
+    "translation": "モニター"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/locks/Bundle.properties",
+    "key": "LockContentionPanel_ModeThreads",
+    "source": "Threads",
+    "translation": "スレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/locks/Bundle.properties",
+    "key": "LockContentionPanel_NoProfiling",
+    "source": "No profiling session currently in progress.",
+    "translation": "現在進行中のプロファイリングセッションはありません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/locks/Bundle.properties",
+    "key": "LockContentionPanel_SearchMonitorsScope",
+    "source": "Search Monitors",
+    "translation": "モニターを検索"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/locks/Bundle.properties",
+    "key": "LockContentionPanel_SearchScopeTooltip",
+    "source": "Search scope",
+    "translation": "検索範囲"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/locks/Bundle.properties",
+    "key": "LockContentionPanel_SearchThreadsScope",
+    "source": "Search Threads",
+    "translation": "スレッドを検索"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/locks/Bundle.properties",
+    "key": "LockContentionPanel_TimeColumnName",
+    "source": "Time [%]",
+    "translation": "時間 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/locks/Bundle.properties",
+    "key": "LockContentionPanel_TimeColumnToolTip",
+    "source": "Waiting Time [%]",
+    "translation": "待機時間 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/locks/Bundle.properties",
+    "key": "LockContentionPanel_TimeRelColumnName",
+    "source": "Time",
+    "translation": "時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/locks/Bundle.properties",
+    "key": "LockContentionPanel_TimeRelColumnToolTip",
+    "source": "Waiting time",
+    "translation": "待機時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/locks/Bundle.properties",
+    "key": "LockContentionPanel_WaitsColumnName",
+    "source": "Waits",
+    "translation": "待機回数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/locks/Bundle.properties",
+    "key": "LockContentionPanel_WaitsColumnToolTip",
+    "source": "Waits count",
+    "translation": "待機回数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "AllocResultsPanel_BytesColumnName",
+    "source": "Bytes Allocated",
+    "translation": "割り当てバイト数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "AllocResultsPanel_BytesColumnToolTip",
+    "source": "Memory size in bytes occupied by instances of this class",
+    "translation": "このクラスのインスタンスが占有するメモリサイズ (バイト)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "AllocResultsPanel_BytesRelColumnName",
+    "source": "Bytes Allocated [%]",
+    "translation": "割り当てバイト数 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "AllocResultsPanel_BytesRelColumnToolTip",
+    "source": "Memory size in bytes occupied by instances of this class [%]",
+    "translation": "このクラスのインスタンスが占有するメモリサイズ (バイト) [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "AllocResultsPanel_ClassColumnName",
+    "source": "Class Name - Allocated Objects",
+    "translation": "クラス名 - 割り当てオブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "AllocResultsPanel_ClassColumnToolTip",
+    "source": "Class Name - Allocated Objects",
+    "translation": "クラス名 - 割り当てオブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "AllocResultsPanel_FilterMenuItemName",
+    "source": "Filter",
+    "translation": "フィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "AllocResultsPanel_GoSourcePopupItemName",
+    "source": "Go To Source",
+    "translation": "ソースへ移動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "AllocResultsPanel_LiveShowStackTracesPopupItemName",
+    "source": "Take Snapshot and Show Allocation Stack Traces",
+    "translation": "スナップショットを取得して割り当てスタックトレースを表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "AllocResultsPanel_ObjectsColumnName",
+    "source": "Objects Allocated",
+    "translation": "割り当てオブジェクト数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "AllocResultsPanel_ObjectsColumnToolTip",
+    "source": "Number of instances of this class",
+    "translation": "このクラスのインスタンス数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "AllocResultsPanel_ShowStackTracesPopupItemName",
+    "source": "Show Allocation Stack Traces",
+    "translation": "割り当てスタックトレースを表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "AllocResultsPanel_TableAccessName",
+    "source": "Table with collected profiling results.",
+    "translation": "収集したプロファイリング結果の表。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LiveLivenessResultsPanel_GoSourcePopupItemName",
+    "source": "Go To Source",
+    "translation": "ソースへ移動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LiveLivenessResultsPanel_StopBelowLinePopupItemName",
+    "source": "Stop Profiling Classes below this Line",
+    "translation": "この行より下のクラスのプロファイリングを停止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LiveLivenessResultsPanel_StopBelowLineSpecPopupItemName",
+    "source": "Stop profiling classes below class {0}",
+    "translation": "クラス {0} より下のクラスのプロファイリングを停止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LiveLivenessResultsPanel_StopClassPopupItemName",
+    "source": "Stop Profiling this Class",
+    "translation": "このクラスのプロファイリングを停止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LiveLivenessResultsPanel_StopClassSpecPopupItemName",
+    "source": "Stop profiling class {0}",
+    "translation": "クラス {0} のプロファイリングを停止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LiveResultsPanel_LogClassHistory",
+    "source": "Log Class History",
+    "translation": "クラス履歴を記録"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LiveReverseMemCallGraphPanel_NoStacksMsg",
+    "source": "No stack traces are available",
+    "translation": "利用可能なスタックトレースはありません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LiveReverseMemCallGraphPanel_TreeTableAccessName",
+    "source": "Treetable with collected profiling results.",
+    "translation": "収集したプロファイリング結果のツリーテーブル。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LivenessResultsPanel_AllocObjectsColumnName",
+    "source": "Allocated Objects",
+    "translation": "割り当てオブジェクト数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LivenessResultsPanel_AllocObjectsColumnToolTip",
+    "source": "Number of all instances of this class created since the Application start or last Results reset, allocated from this method",
+    "translation": "アプリケーション起動時または最後の結果リセット以降に作成され、このメソッドから割り当てられたこのクラスの全インスタンス数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LivenessResultsPanel_AvgAgeColumnName",
+    "source": "Avg. Age",
+    "translation": "平均世代数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LivenessResultsPanel_AvgAgeColumnToolTip",
+    "source": "Average Age in generations of live instances of this class",
+    "translation": "このクラスのライブインスタンスの平均世代数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LivenessResultsPanel_ClassColumnName",
+    "source": "Class Name - Live Allocated Objects",
+    "translation": "クラス名 - ライブ割り当てオブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LivenessResultsPanel_ClassColumnToolTip",
+    "source": "Class Name - Live Allocated Objects",
+    "translation": "クラス名 - ライブ割り当てオブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LivenessResultsPanel_FilterMenuItemName",
+    "source": "Filter",
+    "translation": "フィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LivenessResultsPanel_LiveBytesColumnName",
+    "source": "Live Bytes",
+    "translation": "ライブバイト数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LivenessResultsPanel_LiveBytesColumnToolTip",
+    "source": "Memory size in bytes currently occupied by live instances of this class",
+    "translation": "このクラスのライブインスタンスが現在占有するメモリサイズ (バイト)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LivenessResultsPanel_LiveBytesRelColumnName",
+    "source": "Live Bytes [%]",
+    "translation": "ライブバイト数 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LivenessResultsPanel_LiveBytesRelColumnToolTip",
+    "source": "Memory size in bytes currently occupied by live instances of this class [%]",
+    "translation": "このクラスのライブインスタンスが現在占有するメモリサイズ (バイト) [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LivenessResultsPanel_LiveObjectsColumnName",
+    "source": "Live Objects",
+    "translation": "ライブオブジェクト数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LivenessResultsPanel_LiveObjectsColumnToolTip",
+    "source": "Number of current live instances of this class",
+    "translation": "このクラスの現在のライブインスタンス数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LivenessResultsPanel_SurvGenColumnName",
+    "source": "Generations",
+    "translation": "世代数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LivenessResultsPanel_SurvGenColumnToolTip",
+    "source": "Number of different generations (garbage collections survived) of live instances of this class",
+    "translation": "このクラスのライブインスタンスの異なる世代数 (ガベージコレクションを生き延びた回数)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LivenessResultsPanel_TableAccessName",
+    "source": "Table with collected profiling results.",
+    "translation": "収集したプロファイリング結果の表。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LivenessResultsPanel_TotalAllocObjectsColumnName",
+    "source": "Total Alloc. Obj.",
+    "translation": "合計割り当てオブジェクト数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "LivenessResultsPanel_TotalAllocObjectsColumnToolTip",
+    "source": "Total number of allocated instances of this class",
+    "translation": "このクラスの割り当てインスタンス総数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryResUserActionsHandler_CannotShowPrimitiveSrcMsg",
+    "source": "Cannot show source for primitive array.",
+    "translation": "プリミティブ配列のソースは表示できません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryResUserActionsHandler_CannotShowReflectionSrcMsg",
+    "source": "Cannot show source for objects allocated by reflection.",
+    "translation": "リフレクションで割り当てられたオブジェクトのソースは表示できません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryResultsPanel_ClassNameFilterHint",
+    "source": "Class Name Filter",
+    "translation": "クラス名フィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryResultsPanel_MethodNameFilterHint",
+    "source": "Method Name Filter",
+    "translation": "メソッド名フィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ActionGoToSource",
+    "source": "Go to Source",
+    "translation": "ソースへ移動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ActionProfileClass",
+    "source": "Profile Class",
+    "translation": "クラスをプロファイリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ActionProfileMethod",
+    "source": "Profile Method",
+    "translation": "メソッドをプロファイリング"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_AllocCountColumnTooltip",
+    "source": "Number of all allocated instances",
+    "translation": "全割り当てインスタンス数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_AllocSizeColumnTooltip",
+    "source": "Size of all allocated instances",
+    "translation": "全割り当てインスタンスのサイズ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_AvgAgeColumnTooltip",
+    "source": "Average age in generations of live instances",
+    "translation": "ライブインスタンスの平均世代数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_CollapseAllItem",
+    "source": "Collapse All",
+    "translation": "すべて折りたたむ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_CollapseChildrenItem",
+    "source": "Collapse Children",
+    "translation": "子を折りたたむ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ColumnAllocatedBytes",
+    "source": "Allocated Bytes",
+    "translation": "割り当てバイト数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ColumnAllocatedObjects",
+    "source": "Allocated Objects",
+    "translation": "割り当てオブジェクト数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ColumnAvgAge",
+    "source": "Avg. Age",
+    "translation": "平均世代数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ColumnGenerations",
+    "source": "Generations",
+    "translation": "世代数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ColumnLiveBytes",
+    "source": "Live Bytes",
+    "translation": "ライブバイト数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ColumnLiveObjects",
+    "source": "Live Objects",
+    "translation": "ライブオブジェクト数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ColumnName",
+    "source": "Name",
+    "translation": "名前"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ColumnSelected",
+    "source": "Selected",
+    "translation": "選択済み"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ColumnTotalAllocatedObjects",
+    "source": "Total Alloc. Obj.",
+    "translation": "合計割り当てオブジェクト数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ExpandMenu",
+    "source": "Expand / Collapse",
+    "translation": "展開 / 折りたたみ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ExpandPlainItem",
+    "source": "Expand Plain Path",
+    "translation": "プレーンパスを展開"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ExpandTopmostItem",
+    "source": "Expand Topmost Path",
+    "translation": "最上位パスを展開"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ExportAllocated",
+    "source": "Allocated Objects",
+    "translation": "割り当てオブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ExportAllocatedLive",
+    "source": "Allocated and Live Objects",
+    "translation": "割り当てオブジェクトとライブオブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ExportLive",
+    "source": "Live Objects",
+    "translation": "ライブオブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ExportObjects",
+    "source": "Export Objects",
+    "translation": "オブジェクトをエクスポート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_ExportTooltip",
+    "source": "Export data to file or image",
+    "translation": "データをファイルまたは画像にエクスポート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_FilterAllocationsScope",
+    "source": "Filter Allocations",
+    "translation": "割り当てをフィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_FilterClassesScope",
+    "source": "Filter Classes",
+    "translation": "クラスをフィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_FilterScopeTooltip",
+    "source": "Filter scope",
+    "translation": "フィルタのスコープ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_GenerationsColumnTooltip",
+    "source": "Number of generations (garbage collections survived) of live instances",
+    "translation": "ライブインスタンスの世代数 (ガベージコレクションを経過した回数)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_LiveCountColumnTooltip",
+    "source": "Number of live instances",
+    "translation": "ライブインスタンス数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_LiveSizeColumnTooltip",
+    "source": "Size of live instances",
+    "translation": "ライブインスタンスのサイズ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_NameColumnTooltip",
+    "source": "Class name",
+    "translation": "クラス名"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_SearchAllocationsScope",
+    "source": "Search Allocations",
+    "translation": "割り当てを検索"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_SearchClassesScope",
+    "source": "Search Classes",
+    "translation": "クラスを検索"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_SearchScopeTooltip",
+    "source": "Search scope",
+    "translation": "検索スコープ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_SelectedColumnTooltip",
+    "source": "Selected for focused (instrumented) profiling",
+    "translation": "フォーカス (インストゥルメンテーション) プロファイリング用に選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "MemoryView_TotalAllocCountColumnTooltip",
+    "source": "Total number of all allocated instances",
+    "translation": "割り当てられた全インスタンスの総数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_AllocObjectsColumnName",
+    "source": "Allocated Objects",
+    "translation": "割り当てオブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_AllocObjectsColumnToolTip",
+    "source": "Number of all instances of this class created since the Application start or last Results reset, allocated from this method",
+    "translation": "アプリケーション起動時または最後の結果リセット以降にこのメソッドから割り当てられた、このクラスの全インスタンス数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_AvgAgeColumnName",
+    "source": "Avg. Age",
+    "translation": "平均世代"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_AvgAgeColumnToolTip",
+    "source": "Average Age in generations of live instances of this class allocated from this method",
+    "translation": "このメソッドから割り当てられたこのクラスのライブインスタンスの平均世代数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_BytesAllocColumnName",
+    "source": "Bytes Allocated",
+    "translation": "割り当てバイト数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_BytesAllocColumnToolTip",
+    "source": "Memory size in bytes of instances of this class allocated from this method",
+    "translation": "このメソッドから割り当てられたこのクラスのインスタンスのメモリサイズ (バイト)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_BytesAllocRelColumnName",
+    "source": "Bytes Allocated [%]",
+    "translation": "割り当てバイト数 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_BytesAllocRelColumnToolTip",
+    "source": "Memory size in bytes of instances of this class allocated from this method",
+    "translation": "このメソッドから割り当てられたこのクラスのインスタンスのメモリサイズ (バイト)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_GoSourcePopupItem",
+    "source": "Go To Source",
+    "translation": "ソースへ移動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_LiveBytesColumnName",
+    "source": "Live Bytes",
+    "translation": "ライブバイト数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_LiveBytesColumnToolTip",
+    "source": "Memory size in bytes currently occupied by live instances of this class allocated from this method",
+    "translation": "このメソッドから割り当てられ現在ライブであるこのクラスのインスタンスが占めるメモリサイズ (バイト)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_LiveBytesRelColumnName",
+    "source": "Live Bytes [%]",
+    "translation": "ライブバイト数 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_LiveBytesRelColumnToolTip",
+    "source": "Memory size in bytes currently occupied by live instances of this class allocated from this method [%]",
+    "translation": "このメソッドから割り当てられ現在ライブであるこのクラスのインスタンスが占めるメモリサイズ (バイト) [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_LiveObjectsColumnName",
+    "source": "Live Objects",
+    "translation": "ライブオブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_LiveObjectsColumnToolTip",
+    "source": "Number of current live instances of this class allocated from this method",
+    "translation": "このメソッドから割り当てられたこのクラスの現在のライブインスタンス数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_MethodColumnName",
+    "source": "Method Name - Allocation Call Tree",
+    "translation": "メソッド名 - 割り当て呼び出しツリー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_MethodColumnToolTip",
+    "source": "Method Name - Reverse allocation stack trace containing methods calls that lead to the object allocation",
+    "translation": "メソッド名 - オブジェクトの割り当てに至るメソッド呼び出しを含む逆割り当てスタックトレース"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_ObjectsAllocColumnName",
+    "source": "Objects Allocated",
+    "translation": "割り当てオブジェクト数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_ObjectsAllocColumnToolTip",
+    "source": "Number of instances of this class allocated from this method",
+    "translation": "このメソッドから割り当てられたこのクラスのインスタンス数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_SurvGenColumnName",
+    "source": "Generations",
+    "translation": "世代"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "ReverseMemCallGraphPanel_SurvGenColumnToolTip",
+    "source": "Number of different generations (garbage collections survived) of live instances of this class allocated from this method",
+    "translation": "このメソッドから割り当てられたこのクラスのライブインスタンスの異なる世代数 (ガベージコレクションを経過した回数)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SampledResultsPanel_BytesColumnName",
+    "source": "Live Bytes",
+    "translation": "ライブバイト数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SampledResultsPanel_BytesColumnToolTip",
+    "source": "Memory size in bytes occupied by live instances of this class",
+    "translation": "このクラスのライブインスタンスが占めるメモリサイズ (バイト)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SampledResultsPanel_BytesRelColumnName",
+    "source": "Live Bytes [%]",
+    "translation": "ライブバイト数 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SampledResultsPanel_BytesRelColumnToolTip",
+    "source": "Memory size in bytes occupied by live instances of this class [%]",
+    "translation": "このクラスのライブインスタンスが占めるメモリサイズ (バイト) [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SampledResultsPanel_ClassColumnName",
+    "source": "Class Name - Live Objects",
+    "translation": "クラス名 - ライブオブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SampledResultsPanel_ClassColumnToolTip",
+    "source": "Class Name - Live Objects",
+    "translation": "クラス名 - ライブオブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SampledResultsPanel_FilterMenuItemName",
+    "source": "Filter",
+    "translation": "フィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SampledResultsPanel_GoSourcePopupItemName",
+    "source": "Go To Source",
+    "translation": "ソースへ移動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SampledResultsPanel_ObjectsColumnName",
+    "source": "Live Objects",
+    "translation": "ライブオブジェクト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SampledResultsPanel_ObjectsColumnToolTip",
+    "source": "Number of live instances of this class",
+    "translation": "このクラスのライブインスタンス数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SampledResultsPanel_TableAccessName",
+    "source": "Table with collected profiling results.",
+    "translation": "収集したプロファイリング結果の表。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SnapshotLivenessResultsPanel_GoSourcePopupItem",
+    "source": "Go To Source",
+    "translation": "ソースへ移動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SnapshotLivenessResultsPanel_StackTracesPopupItem",
+    "source": "Show Allocations Stack Traces",
+    "translation": "割り当てスタックトレースを表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SnapshotMemoryView_AggregationClasses",
+    "source": "Classes",
+    "translation": "クラス"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SnapshotMemoryView_AggregationPackages",
+    "source": "Packages",
+    "translation": "パッケージ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SnapshotMemoryView_CompareSnapshots",
+    "source": "Compare with another snapshot...",
+    "translation": "別のスナップショットと比較..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SnapshotMemoryView_ResetCompareSnapshots",
+    "source": "Reset snapshots comparison",
+    "translation": "スナップショットの比較をリセット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SnapshotMemoryView_ToolbarAggregation",
+    "source": "Aggregation:",
+    "translation": "集約:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SnapshotReverseMemCallGraphPanel_ExportAddedColumnName",
+    "source": "Parent Node",
+    "translation": "親ノード"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SnapshotReverseMemCallGraphPanel_NoStackTracesMsg",
+    "source": "Please select an item in Memory Results tab and choose \"Show Allocation Stack Traces\" in its context menu to show allocation stack traces. ",
+    "translation": "メモリ結果タブで項目を選択し、そのコンテキストメニューから「割り当てスタックトレースを表示」を選択すると、割り当てスタックトレースが表示されます。 "
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/memory/Bundle.properties",
+    "key": "SnapshotReverseMemCallGraphPanel_TreeTableAccessName",
+    "source": "Treetable with collected profiling results.",
+    "translation": "収集したプロファイリング結果のツリーテーブル。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/results/Bundle.properties",
+    "key": "PackageColorer_FiltersJavaEe",
+    "source": "Java EE",
+    "translation": "Java EE"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/results/Bundle.properties",
+    "key": "PackageColorer_FiltersJavaSe",
+    "source": "Java SE",
+    "translation": "Java SE"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/results/Bundle.properties",
+    "key": "PackageColorer_FiltersJpa",
+    "source": "JPA",
+    "translation": "JPA"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/results/Bundle.properties",
+    "key": "PackageColorer_FiltersReflection",
+    "source": "Java Reflection",
+    "translation": "Java リフレクション"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/results/Bundle.properties",
+    "key": "PackageColorer_FiltersServers",
+    "source": "Java EE Servers",
+    "translation": "Java EE サーバー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "ExportUtils_ButtonExport",
+    "source": "Export",
+    "translation": "エクスポート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "ExportUtils_CsvFile",
+    "source": "CSV File",
+    "translation": "CSV ファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "ExportUtils_HtmlFile",
+    "source": "HTML File",
+    "translation": "HTML ファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "ExportUtils_MsgCannotOverwriteSource",
+    "source": "Cannot overwrite source file.",
+    "translation": "ソースファイルには上書きできません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "ExportUtils_MsgExportImageFailed",
+    "source": "Failed to export image:",
+    "translation": "画像のエクスポートに失敗しました:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "ExportUtils_MsgExportSnapshotFailed",
+    "source": "Failed to export snapshot:",
+    "translation": "スナップショットのエクスポートに失敗しました:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "ExportUtils_MsgNoData",
+    "source": "No data to export.",
+    "translation": "エクスポートするデータがありません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "ExportUtils_MsgOverwriteFile",
+    "source": "Overwrite existing file?",
+    "translation": "既存のファイルに上書きしますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "ExportUtils_NpsFile",
+    "source": "Profiler Snapshot File",
+    "translation": "プロファイラスナップショットファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "ExportUtils_PngFile",
+    "source": "PNG Image",
+    "translation": "PNG 画像"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "ExportUtils_TitleOverwriteFile",
+    "source": "Overwrite Existing File",
+    "translation": "既存のファイルに上書き"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "ExportUtils_XmlFile",
+    "source": "XML File",
+    "translation": "XML ファイル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "FilterUtils_ActionFilter",
+    "source": "Filter",
+    "translation": "フィルタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "FilterUtils_BtnCloseTooltip",
+    "source": "Close Filter sidebar ({0})",
+    "translation": "フィルタサイドバーを閉じる ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "FilterUtils_BtnFilterTooltip",
+    "source": "Filter results ({0})",
+    "translation": "結果をフィルタ ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "FilterUtils_BtnMatchCaseTooltip",
+    "source": "Match case",
+    "translation": "大文字と小文字を区別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "FilterUtils_FilterContains",
+    "source": "Contains",
+    "translation": "含む"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "FilterUtils_FilterNotContains",
+    "source": "Does Not Contain",
+    "translation": "含まない"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "FilterUtils_FilterRegexp",
+    "source": "Regular Expression",
+    "translation": "正規表現"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "FilterUtils_FilterType",
+    "source": "Filter type: {0}",
+    "translation": "フィルタタイプ: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "FilterUtils_InsertFilter",
+    "source": "Insert Defined Filter",
+    "translation": "定義済みフィルタを挿入"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "FilterUtils_MsgInvalidRegexp",
+    "source": "Entered regular expression is invalid:\n{0}",
+    "translation": "入力された正規表現は無効です:\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "FilterUtils_SidebarCaption",
+    "source": "Filter:",
+    "translation": "フィルタ:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "ProfilerTable_CopyColumnItem",
+    "source": "Copy {0}",
+    "translation": "{0}をコピー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "ProfilerTable_CopyMenu",
+    "source": "Copy",
+    "translation": "コピー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "ProfilerTable_CopyRowItem",
+    "source": "Copy Row",
+    "translation": "行をコピー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "ProfilerTable_ShowHideColumns",
+    "source": "Show or hide columns",
+    "translation": "列の表示/非表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "SearchUtils_ActionFind",
+    "source": "Find",
+    "translation": "検索"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "SearchUtils_BtnCloseTooltip",
+    "source": "Close Find sidebar ({0})",
+    "translation": "検索サイドバーを閉じる ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "SearchUtils_BtnMatchCaseTooltip",
+    "source": "Match case",
+    "translation": "大文字と小文字を区別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "SearchUtils_BtnNext",
+    "source": "Next",
+    "translation": "次へ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "SearchUtils_BtnNextTooltip",
+    "source": "Find next occurence ({0})",
+    "translation": "次の一致箇所を検索 ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "SearchUtils_BtnPrevious",
+    "source": "Previous",
+    "translation": "前へ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "SearchUtils_BtnPreviousTooltip",
+    "source": "Find previous occurence ({0})",
+    "translation": "前の一致箇所を検索 ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "SearchUtils_MsgNoData",
+    "source": "No data to search.",
+    "translation": "検索するデータがありません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "SearchUtils_MsgNotFound",
+    "source": "Searched string not found.",
+    "translation": "検索文字列が見つかりませんでした。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "SearchUtils_SidebarCaption",
+    "source": "Find:",
+    "translation": "検索:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "TextArea_Copy",
+    "source": "Copy",
+    "translation": "コピー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "TextArea_Cut",
+    "source": "Cut",
+    "translation": "切り取り"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "TextArea_DefaultSize",
+    "source": "Default Size",
+    "translation": "デフォルトのサイズ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "TextArea_Delete",
+    "source": "Delete",
+    "translation": "削除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "TextArea_HorizMinus",
+    "source": "Shrink Horizontally",
+    "translation": "水平方向に縮小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "TextArea_HorizPlus",
+    "source": "Extend Horizontally",
+    "translation": "水平方向に拡大"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "TextArea_Paste",
+    "source": "Paste",
+    "translation": "貼り付け"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "TextArea_Resize",
+    "source": "Resize",
+    "translation": "サイズ変更"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "TextArea_SelectAll",
+    "source": "Select All",
+    "translation": "すべて選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "TextArea_VertMinus",
+    "source": "Shrink Vertically",
+    "translation": "垂直方向に縮小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/swing/Bundle.properties",
+    "key": "TextArea_VertPlus",
+    "source": "Extend Vertically",
+    "translation": "垂直方向に拡大"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "ACT_ScaleToFit",
+    "source": "Scale to fit",
+    "translation": "全体を表示"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "ACT_SelectThread",
+    "source": "Select thread",
+    "translation": "スレッドを選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "ACT_UnselectThread",
+    "source": "Unselect thread",
+    "translation": "スレッドの選択を解除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "ACT_ZoomIn",
+    "source": "Zoom in",
+    "translation": "拡大"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "ACT_ZoomOut",
+    "source": "Zoom out",
+    "translation": "縮小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "COL_Name",
+    "source": "Name",
+    "translation": "名前"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "COL_Selected",
+    "source": "Selected",
+    "translation": "選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "COL_Timeline",
+    "source": "Timeline",
+    "translation": "タイムライン"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "COL_Total",
+    "source": "Total",
+    "translation": "合計"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "DESC_Monitor",
+    "source": "Time spent in Monitor state",
+    "translation": "モニターロック待ち状態の時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "DESC_Name",
+    "source": "Thread name",
+    "translation": "スレッド名"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "DESC_Park",
+    "source": "Time spent in Park state",
+    "translation": "パーク中状態の時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "DESC_Running",
+    "source": "Time spent in Running state",
+    "translation": "実行中状態の時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "DESC_Selected",
+    "source": "Thread selection",
+    "translation": "スレッドの選択"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "DESC_Sleeping",
+    "source": "Time spent in Sleeping state",
+    "translation": "スリープ中状態の時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "DESC_ThreadsDisabled",
+    "source": "Press to enable threads monitoring for this profiling session.",
+    "translation": "このプロファイリングセッションのスレッド監視を有効にするには押してください。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "DESC_Timeline",
+    "source": "Thread states timeline",
+    "translation": "スレッド状態のタイムライン"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "DESC_Total",
+    "source": "Total thread time",
+    "translation": "スレッドの合計時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "DESC_Wait",
+    "source": "Time spent in Wait state",
+    "translation": "待機中状態の時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "LBL_View",
+    "source": "View:",
+    "translation": "表示:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "MSG_NoProfiling",
+    "source": "No profiling session currently in progress.",
+    "translation": "現在進行中のプロファイリングセッションはありません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "MSG_ThreadsDisabled",
+    "source": "Threads monitoring is currently disabled. Press the button to enable it:",
+    "translation": "スレッド監視は現在無効です。有効にするにはボタンを押してください:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "OPT_AllThreads",
+    "source": "All threads",
+    "translation": "すべてのスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "OPT_FinishedThreads",
+    "source": "Finished threads",
+    "translation": "終了したスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "OPT_LiveThreads",
+    "source": "Live threads",
+    "translation": "ライブスレッド"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "TimelineRenderer_ThreadStateFinished",
+    "source": "finished",
+    "translation": "終了"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "TimelineRenderer_ThreadStateMonitor",
+    "source": "monitor",
+    "translation": "モニターロック待ち"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "TimelineRenderer_ThreadStatePark",
+    "source": "park",
+    "translation": "パーク中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "TimelineRenderer_ThreadStateRunning",
+    "source": "running",
+    "translation": "実行中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "TimelineRenderer_ThreadStateSleeping",
+    "source": "sleeping",
+    "translation": "スリープ中"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/ui/threads/Bundle.properties",
+    "key": "TimelineRenderer_ThreadStateWait",
+    "source": "wait",
+    "translation": "待機中"
+  }
+]

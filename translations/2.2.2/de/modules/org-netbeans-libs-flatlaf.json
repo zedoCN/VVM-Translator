@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/libs/flatlaf/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Libraries",
+    "translation": "Bibliotheken"
+  },
+  {
+    "bundle": "org/netbeans/libs/flatlaf/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Includes the Flatlaf Look and Feel library.",
+    "translation": "Enthält die Flatlaf-Look-and-Feel-Bibliothek."
+  },
+  {
+    "bundle": "org/netbeans/libs/flatlaf/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Flatlaf",
+    "translation": "Flatlaf"
+  },
+  {
+    "bundle": "org/netbeans/libs/flatlaf/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Bundles the Flatlaf Look and Feel library.",
+    "translation": "Bündelt die Flatlaf-Look-and-Feel-Bibliothek."
+  }
+]

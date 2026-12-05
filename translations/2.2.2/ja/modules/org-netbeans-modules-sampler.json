@@ -1,0 +1,20 @@
+[
+  {
+    "bundle": "org/netbeans/modules/sampler/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Sampler",
+    "translation": "サンプラー"
+  },
+  {
+    "bundle": "org/netbeans/modules/sampler/Bundle.properties",
+    "key": "Save_Progress",
+    "source": "Saving snapshot",
+    "translation": "スナップショットを保存中"
+  },
+  {
+    "bundle": "org/netbeans/modules/sampler/Bundle.properties",
+    "key": "SelfSamplerAction_SavedFile",
+    "source": "Snapshot was saved to {0}",
+    "translation": "スナップショットを {0} に保存しました"
+  }
+]

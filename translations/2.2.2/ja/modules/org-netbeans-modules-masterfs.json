@@ -1,0 +1,152 @@
+[
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotCreateData",
+    "source": "Cannot create file {0} in folder {1}.",
+    "translation": "フォルダ {1} にファイル {0} を作成できません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotCreateExistingData",
+    "source": "Cannot create file {0} in folder {1}. This file already exists.",
+    "translation": "フォルダ {1} にファイル {0} を作成できません。このファイルはすでに存在します。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotCreateExistingFolder",
+    "source": "Cannot create folder {0} in folder {1}. This folder already exists.",
+    "translation": "フォルダ {1} にフォルダ {0} を作成できません。このフォルダはすでに存在します。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotCreateFolder",
+    "source": "Cannot create folder {0} in folder {1}.",
+    "translation": "フォルダ {1} にフォルダ {0} を作成できません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotDelete",
+    "source": "Cannot delete file {0} in {1}.",
+    "translation": "{1} 内のファイル {0} を削除できません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotDeleteRoot",
+    "source": "Cannot delete root of filesystem {0}.",
+    "translation": "ファイルシステム {0} のルートを削除できません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotGetExclusiveAccess",
+    "source": "Cannot get exclusive access to {0} (probably opened for reading).",
+    "translation": "{0} への排他的アクセスを取得できません (おそらく読み取り用に開かれています)。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotGetSharedAccess",
+    "source": "Cannot get shared access to {0} (probably opened for writing).",
+    "translation": "{0} への共有アクセスを取得できません (おそらく書き込み用に開かれています)。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotLock",
+    "source": "Cannot lock read-only file {0}.",
+    "translation": "読み取り専用ファイル {0} をロックできません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotLockRoot",
+    "source": "Root cannot be locked.",
+    "translation": "ルートはロックできません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotRead",
+    "source": "Cannot read file {0} in {1}.",
+    "translation": "{1} 内のファイル {0} を読み取れません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotRename",
+    "source": "Cannot rename file {0} in {1} to {2}.",
+    "translation": "{1} 内のファイル {0} の名前を {2} に変更できません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_CannotRenameRoot",
+    "source": "Cannot rename root of filesystem {0}.",
+    "translation": "ファイルシステム {0} のルートの名前を変更できません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/Bundle.properties",
+    "key": "EXC_InvalidLock",
+    "source": "Invalid lock [{0}] for file {1}.",
+    "translation": "ファイル {1} のロック [{0}] が無効です。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/fileobjects/Bundle.properties",
+    "key": "EXC_FileAlreadyLocked",
+    "source": "File {0} is already locked.",
+    "translation": "ファイル {0} はすでにロックされています。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/fileobjects/Bundle.properties",
+    "key": "EXC_FileLockAlreadyExists",
+    "source": "File {0} is already locked (lock {1} exists).",
+    "translation": "ファイル {0} はすでにロックされています (ロック {1} が存在します)。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/fileobjects/Bundle.properties",
+    "key": "EXC_INVALID_FILE",
+    "source": "File {0} is not valid",
+    "translation": "ファイル {0} は有効ではありません"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/filebasedfs/fileobjects/Bundle.properties",
+    "key": "FileObj.readOnlyFile",
+    "source": "File {0} cannot be written to because it is read-only.",
+    "translation": "ファイル {0} は読み取り専用のため書き込めません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/resources/Bundle.properties",
+    "key": "EXC_CannotDeleteRoot",
+    "source": "Cannot delete root of filesystem {0}.",
+    "translation": "ファイルシステム {0} のルートを削除できません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/resources/Bundle.properties",
+    "key": "EXC_CannotRename",
+    "source": "Cannot rename file {0} in {1} to {2}.",
+    "translation": "{1} 内のファイル {0} の名前を {2} に変更できません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/resources/Bundle.properties",
+    "key": "EXC_CannotRenameRoot",
+    "source": "Cannot rename root of filesystem {0}.",
+    "translation": "ファイルシステム {0} のルートの名前を変更できません。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Creates mounts for disk roots and then splices in other filesystems such as VCS mounts, providing a single wrapper FileSystem for them all.",
+    "translation": "ディスクルートのマウントを作成し、VCS マウントなどの他のファイルシステムを組み込んで、それらすべてに対する単一のラッパー FileSystem を提供します。"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Master Filesystem",
+    "translation": "マスターファイルシステム"
+  },
+  {
+    "bundle": "org/netbeans/modules/masterfs/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Merges multiple filesystem providers into a single logical tree.",
+    "translation": "複数のファイルシステムプロバイダーを単一の論理ツリーにマージします。"
+  }
+]

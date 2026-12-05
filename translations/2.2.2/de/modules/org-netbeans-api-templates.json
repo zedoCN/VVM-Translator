@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provides API to create files based on templates. Supports scripting in templates and allows to plug in code that handles file creation, or supplies project or environment data for template creation.",
+    "translation": "Stellt eine API zum Erstellen von Dateien auf Basis von Vorlagen bereit. Unterstützt Skripting in Vorlagen und ermöglicht das Einbinden von Code, der die Dateierstellung übernimmt oder Projekt- bzw. Umgebungsdaten für die Vorlagenerstellung liefert."
+  },
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "File Templates",
+    "translation": "Dateivorlagen"
+  },
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Supports file creation based on templates",
+    "translation": "Unterstützt die Dateierstellung auf Basis von Vorlagen"
+  }
+]

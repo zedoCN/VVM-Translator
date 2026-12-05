@@ -1,0 +1,200 @@
+[
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "FeatureUpdateUnitImpl_ContainedModule",
+    "source": "<p><font size=\"-1\"><b>Module installed:</b> <br/> {0}</font></p>",
+    "translation": "<p><font size=\"-1\"><b>Installiertes Modul:</b> <br/> {0}</font></p>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "FeatureUpdateUnitImpl_ContainedModules",
+    "source": "<p><font size=\"-1\"><b>Modules installed:</b> <br/> {0}</font></p>",
+    "translation": "<p><font size=\"-1\"><b>Installierte Module:</b> <br/> {0}</font></p>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "FeatureUpdateUnitImpl_MissingModule",
+    "source": "<p><font size=\"-1\"><b>Module not yet installed:</b> <br/> {0}</font></p>",
+    "translation": "<p><font size=\"-1\"><b>Noch nicht installiertes Modul:</b> <br/> {0}</font></p>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "FeatureUpdateUnitImpl_MissingModules",
+    "source": "<p><font size=\"-1\"><b>Modules not yet installed:</b> <br/> {0}</font></p>",
+    "translation": "<p><font size=\"-1\"><b>Noch nicht installierte Module:</b> <br/> {0}</font></p>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "FeatureUpdateUnitImpl_UpdatableModule",
+    "source": "<p><font size=\"-1\"><b>New module offered by the plugin:</b> <br/> {0}</font></p>",
+    "translation": "<p><font size=\"-1\"><b>Neues vom Plugin angebotenes Modul:</b> <br/> {0}</font></p>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "FeatureUpdateUnitImpl_UpdatableModules",
+    "source": "<p><font size=\"-1\"><b>New modules offered by the plugin:</b> <br/> {0}</font></p>",
+    "translation": "<p><font size=\"-1\"><b>Neue vom Plugin angebotene Module:</b> <br/> {0}</font></p>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "InstallSupportImpl_Download_Estabilish",
+    "source": "Establishing a connection ...",
+    "translation": "Verbindung wird hergestellt ..."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "InstallSupportImpl_Download_Unavailable",
+    "source": "Cannot access {0}",
+    "translation": "Zugriff auf {0} nicht möglich"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "InstallSupportImpl_NullSource",
+    "source": "Source URL for module \"{0}\" is null, most likely \"distribution\" attribute is set to the empty string in the UC catalog.\nSee also http://www.netbeans.org/issues/show_bug.cgi?id=153799 for more details.",
+    "translation": "Quell-URL für Modul \"{0}\" ist null, höchstwahrscheinlich ist das Attribut \"distribution\" im UC-Katalog auf die leere Zeichenkette gesetzt.\nSiehe auch http://www.netbeans.org/issues/show_bug.cgi?id=153799 für weitere Details."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "InstallSupportImpl_TurnOnTimeout",
+    "source": "timeout of loading {0}",
+    "translation": "Zeitlimit beim Laden von {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "InstallSupportImpl_Validate_CorruptedNBM",
+    "source": "Cannot read NBM {0}",
+    "translation": "NBM {0} kann nicht gelesen werden"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "InstallSupportImpl_Validate_MissingUnpack200",
+    "source": "NBM {0} needs unpack200 to process following entries: {1}",
+    "translation": "NBM {0} benötigt unpack200, um folgende Einträge zu verarbeiten: {1}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "OperationSupportImpl_Custom_Install",
+    "source": "Installing {0}",
+    "translation": "{0} wird installiert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "OperationSupportImpl_Custom_Uninstall",
+    "source": "Uninstalling {0}",
+    "translation": "{0} wird deinstalliert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "UpdateElementImpl_Feature_CategoryName",
+    "source": "Features",
+    "translation": "Funktionen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "UpdateUnitFactory_Bridges_Category",
+    "source": "Bridges",
+    "translation": "Brücken"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "UpdateUnitFactory_Libraries_Category",
+    "source": "Libraries",
+    "translation": "Bibliotheken"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "UpdateUnitFactory_Unsorted_Category",
+    "source": "Uncategorized",
+    "translation": "Nicht kategorisiert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "UpdateUnitProviderImpl_FormatCheckingForUpdates",
+    "source": "Checking for updates in {0}...",
+    "translation": "Suche nach Aktualisierungen in {0}..."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/Bundle.properties",
+    "key": "broad_category",
+    "source": "Libraries, Bridges, Uncategorized",
+    "translation": "Bibliotheken, Brücken, Nicht kategorisiert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "The AutoUpdate feature provides several services: download and install available updates of installed modules, search and install new modules from subscribed Update Centers, view and manage the modules.",
+    "translation": "Die AutoUpdate-Funktion bietet mehrere Dienste: Herunterladen und Installieren verfügbarer Aktualisierungen installierter Module, Suchen und Installieren neuer Module aus abonnierten Update-Centern, Anzeigen und Verwalten der Module."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Auto Update Services",
+    "translation": "Auto-Update-Dienste"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/services/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Support for searching for module updates on Update Center and for downloading and installing modules",
+    "translation": "Unterstützung für die Suche nach Modulaktualisierungen im Update-Center sowie für das Herunterladen und Installieren von Modulen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/updateprovider/Bundle.properties",
+    "key": "ArtificialFeaturesProvider_Bridges_Category",
+    "source": "Bridges",
+    "translation": "Brücken"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/updateprovider/Bundle.properties",
+    "key": "ArtificialFeaturesProvider_Features_Category",
+    "source": "Features",
+    "translation": "Funktionen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/updateprovider/Bundle.properties",
+    "key": "ArtificialFeaturesProvider_Libraries_Category",
+    "source": "Libraries",
+    "translation": "Bibliotheken"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/updateprovider/Bundle.properties",
+    "key": "ArtificialFeaturesProvider_Unsorted_Category",
+    "source": "Uncategorized",
+    "translation": "Nicht kategorisiert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/updateprovider/Bundle.properties",
+    "key": "AvailableTab_SourceCategory_Tooltip_BETA",
+    "source": "Beta Plugin",
+    "translation": "Beta-Plugin"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/updateprovider/Bundle.properties",
+    "key": "AvailableTab_SourceCategory_Tooltip_COMMUNITY",
+    "source": "Community Contributed Plugin",
+    "translation": "Von der Community beigesteuertes Plugin"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/updateprovider/Bundle.properties",
+    "key": "AvailableTab_SourceCategory_Tooltip_STANDARD",
+    "source": "Certified Plugin",
+    "translation": "Zertifiziertes Plugin"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/updateprovider/Bundle.properties",
+    "key": "CTL_CatalogUpdatesProviderFactory_DefaultName",
+    "source": "Default Update Center",
+    "translation": "Standard-Update-Center"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/updateprovider/Bundle.properties",
+    "key": "NetworkAccess_Timeout",
+    "source": "Timeout while opening connection to {0}",
+    "translation": "Zeitüberschreitung beim Öffnen der Verbindung zu {0}"
+  }
+]

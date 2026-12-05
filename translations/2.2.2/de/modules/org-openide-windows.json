@@ -1,0 +1,50 @@
+[
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "EXC_CannotAssign",
+    "source": "Cannot assign component to EMPTY",
+    "translation": "Komponente kann nicht EMPTY zugewiesen werden"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "EXC_UnknownOperation",
+    "source": "Unknown close operation",
+    "translation": "Unbekannter Schließvorgang"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "None",
+    "source": "None",
+    "translation": "Keine"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Provides OS and MDI/SDI neutral abstraction API over concept of components that are displayed to the user.",
+    "translation": "Stellt eine betriebssystem- und MDI/SDI-neutrale Abstraktions-API über das Konzept der dem Benutzer angezeigten Komponenten bereit."
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Window System API",
+    "translation": "Window-System-API"
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "API for managing components on a screen.",
+    "translation": "API zum Verwalten von Komponenten auf dem Bildschirm."
+  },
+  {
+    "bundle": "org/openide/windows/Bundle.properties",
+    "key": "UI_ACTION_KEY_PRESS",
+    "source": "Invoking {2} implemented as {3} with {0}",
+    "translation": "Aufruf von {2} implementiert als {3} mit {0}"
+  }
+]

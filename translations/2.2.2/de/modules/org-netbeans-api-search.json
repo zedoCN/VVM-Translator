@@ -1,0 +1,1334 @@
+[
+  {
+    "bundle": "org/netbeans/api/search/Bundle.properties",
+    "key": "LBL_MatchType_Basic_Wildcards",
+    "source": "Basic Wildcards",
+    "translation": "Einfache Platzhalter"
+  },
+  {
+    "bundle": "org/netbeans/api/search/Bundle.properties",
+    "key": "LBL_MatchType_Literal",
+    "source": "Literal",
+    "translation": "Wörtlich"
+  },
+  {
+    "bundle": "org/netbeans/api/search/Bundle.properties",
+    "key": "LBL_MatchType_Regular_Expression",
+    "source": "Regular Expression",
+    "translation": "Regulärer Ausdruck"
+  },
+  {
+    "bundle": "org/netbeans/api/search/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/api/search/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Search API",
+    "translation": "Such-API"
+  },
+  {
+    "bundle": "org/netbeans/api/search/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "API for controlling search in projects and for implementing custom search providers",
+    "translation": "API zur Steuerung der Suche in Projekten und zur Implementierung benutzerdefinierter Suchanbieter"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSD_ResultTree",
+    "source": "List of found files, optionally with occurences of a given string",
+    "translation": "Liste gefundener Dateien, optional mit Vorkommen einer bestimmten Zeichenfolge"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSD_ResultViewTopComponent",
+    "source": "Window displaying search results",
+    "translation": "Fenster mit Suchergebnissen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSD_ShowContext",
+    "source": "Toggles display of the matching string's context",
+    "translation": "Schaltet die Anzeige des Kontexts der übereinstimmenden Zeichenfolge um"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSN_HorizontalScrollbar",
+    "source": "Horizontal scrollbar",
+    "translation": "Horizontaler Bildlaufbalken"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSN_ResultTree",
+    "source": "List of found files",
+    "translation": "Liste gefundener Dateien"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSN_ResultViewTopComponent",
+    "source": "Search Results",
+    "translation": "Suchergebnisse"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSN_Tabs",
+    "source": "Each tab contains different search criterion",
+    "translation": "Jede Registerkarte enthält ein anderes Suchkriterium"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACSN_VerticalScrollbar",
+    "source": "Vertical scrollbar",
+    "translation": "Vertikaler Bildlaufbalken"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_DIALOG_DESC",
+    "source": "Dialog for searching by criteria",
+    "translation": "Dialog zum Suchen nach Kriterien"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_SearchPanel",
+    "source": "Panel which shows all enabled search types for user allowing to select appropriate criteria for new search.",
+    "translation": "Bereich, der alle aktivierten Suchtypen für den Benutzer anzeigt und die Auswahl geeigneter Kriterien für eine neue Suche ermöglicht."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_TEXT_BUTTON_CUSTOMIZE",
+    "source": "Displays a Find dialog which allows to modify the search criteria",
+    "translation": "Zeigt einen Suchen-Dialog an, der das Ändern der Suchkriterien ermöglicht"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_TEXT_BUTTON_FILL",
+    "source": "Displays links to all found occurences of the pattern to the Output Window",
+    "translation": "Zeigt Links zu allen gefundenen Vorkommen des Musters im Ausgabefenster an"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_TEXT_BUTTON_NEW_TAB",
+    "source": "Open search results in new tab rather than reuse previous tab",
+    "translation": "Suchergebnisse in einer neuen Registerkarte öffnen, anstatt die vorherige Registerkarte wiederzuverwenden"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_TEXT_BUTTON_REPLACE",
+    "source": "Performs replace of all matches selected with a checked check-box",
+    "translation": "Ersetzt alle Übereinstimmungen, die mit einem aktivierten Kontrollkästchen ausgewählt wurden"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_TEXT_BUTTON_SEARCH_CONTINUE",
+    "source": "Find occurances and select what to replace",
+    "translation": "Vorkommen finden und auswählen, was ersetzt werden soll"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "ACS_TEXT_BUTTON_STOP",
+    "source": "Stops searching and displays files found so far",
+    "translation": "Stoppt die Suche und zeigt die bisher gefundenen Dateien an"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.btnBrowse.text",
+    "source": "&Browse...",
+    "translation": "Durchsuchen(&B)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.btnEditIgnoreList.text",
+    "source": "edit",
+    "translation": "bearbeiten"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.btnTestFileNamePattern.text",
+    "source": "test",
+    "translation": "testen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.btnTestTextToFind.text",
+    "source": "test",
+    "translation": "testen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.btnTestTextToFind.tooltip",
+    "source": "Open window for testing of regular expressions",
+    "translation": "Fenster zum Testen regulärer Ausdrücke öffnen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cbox.Replacement.AccessibleDescription",
+    "source": "Text to replace found matches with.",
+    "translation": "Text, durch den gefundene Übereinstimmungen ersetzt werden."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cboxFileNamePattern.allFiles",
+    "source": "(all files)",
+    "translation": "(alle Dateien)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cboxFileNamePattern.example",
+    "source": "(Example: *.java, FZP??.jsp)",
+    "translation": "(Beispiel: *.java, FZP??.jsp)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cboxFileNamePattern.example.re",
+    "source": "(Example: {0}test{0}.*{0}TestBug\\d+\\.java$)",
+    "translation": "(Beispiel: {0}test{0}.*{0}TestBug\\d+\\.java$)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cboxTextToFind.info",
+    "source": "(* = any string, ? = any character, \\ = escape for * ?)",
+    "translation": "(* = beliebige Zeichenfolge, ? = beliebiges Zeichen, \\ = Escape für * ?)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cboxTextToFind.info.literal",
+    "source": "(The text will be used literally)",
+    "translation": "(Der Text wird wörtlich verwendet)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.cboxTextToFind.info.re",
+    "source": "(Use java.util.regex.Pattern syntax)",
+    "translation": "(Syntax von java.util.regex.Pattern verwenden)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkArchives.text",
+    "source": "Search i&n Archives",
+    "translation": "In Archiven suchen (&n)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkCaseSensitive.AccessibleDescription",
+    "source": "Whether the fulltext search should be case-sensitive.",
+    "translation": "Ob die Volltextsuche die Groß-/Kleinschreibung beachten soll."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkCaseSensitive.text",
+    "source": "&Match Case",
+    "translation": "Groß-/Kleinschreibung beachten (&M)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkFileNameRegex.text",
+    "source": "File Path Regular E&xpression",
+    "translation": "Regulärer Ausdruck für Dateipfad (&x)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkFileNameRegex.tooltip",
+    "source": "Use regular expression for the file path",
+    "translation": "Regulären Ausdruck für den Dateipfad verwenden"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkGenerated.text",
+    "source": "Search in &Generated Sources",
+    "translation": "In &generierten Quellen suchen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkPreserveCase.AccessibleDescription",
+    "source": "Preserve case according to found instance of word.",
+    "translation": "Groß-/Kleinschreibung entsprechend dem gefundenen Vorkommen des Worts beibehalten."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkPreserveCase.text",
+    "source": "Preser&ve Case when Replacing",
+    "translation": "Schreibweise beim Ersetzen beibehalten (&v)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkUseIgnoreList.text",
+    "source": "Use &Ignore List",
+    "translation": "&Ignorierliste verwenden"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkWholeWords.AccessibleDescription",
+    "source": "If checked, matches not having word boundaries on both ends will be ignored.",
+    "translation": "Wenn aktiviert, werden Übereinstimmungen ohne Wortgrenzen an beiden Enden ignoriert."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.chkWholeWords.text",
+    "source": "&Whole Words",
+    "translation": "Ganze Wörter (&W)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.lblFileNamePattern.text",
+    "source": "File Name &Patterns:",
+    "translation": "Dateinamenmuster(&P):"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.lblReplacement.text",
+    "source": "&Replace With:",
+    "translation": "E&rsetzen durch:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.lblScope.text",
+    "source": "&Scope:",
+    "translation": "&Suchbereich:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.lblTextToFind.text",
+    "source": "Containing &Text:",
+    "translation": "Enthält &Text:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.tabText",
+    "source": "Default Search",
+    "translation": "Standardsuche"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.textToFindType.AccessibleDescription",
+    "source": "Choose whether you want to use the Text to Find value as literal text, text with basic wildcards, or regular expression.",
+    "translation": "Wählen Sie, ob der Wert für 'Text suchen' als wörtlicher Text, Text mit einfachen Platzhaltern oder regulärer Ausdruck verwendet werden soll."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.textToFindType.label.text",
+    "source": "M&atch:",
+    "translation": "&Abgleichen:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.txtErrorFileName",
+    "source": "File Name Patterns field contains invalid regular expression",
+    "translation": "Das Feld 'Dateinamenmuster' enthält einen ungültigen regulären Ausdruck"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.txtErrorMissingCriteria",
+    "source": "Please specify text to find or file name pattern.",
+    "translation": "Bitte geben Sie den zu suchenden Text oder ein Dateinamenmuster an."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.txtErrorReplacePattern",
+    "source": "Replace With field contains invalid expression",
+    "translation": "Das Feld „Ersetzen durch“ enthält einen ungültigen Ausdruck"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.txtErrorTextPattern",
+    "source": "Containing Text field contains invalid regular expression",
+    "translation": "Das Feld „Enthält Text“ enthält einen ungültigen regulären Ausdruck"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.txtInfoMultiline",
+    "source": "Resize Window for multi-line search (SHIFT+ENTER for line breaks).",
+    "translation": "Fenster für mehrzeilige Suche vergrößern (UMSCHALT+EINGABE für Zeilenumbrüche)."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchForm.txtInfoNoWildcards",
+    "source": "File Name Pattern contains no wildcards. It may be a mistake.",
+    "translation": "Das Dateinamenmuster enthält keine Platzhalter. Dies könnte ein Fehler sein."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.detailsCount",
+    "source": "Matches",
+    "translation": "Treffer"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.detailsCount.desc",
+    "source": "Number of matches in the file",
+    "translation": "Anzahl der Treffer in der Datei"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.lastModified",
+    "source": "Modified",
+    "translation": "Geändert"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.lastModified.desc",
+    "source": "Time of the last file modification",
+    "translation": "Zeitpunkt der letzten Dateiänderung"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.nodes",
+    "source": "File",
+    "translation": "Datei"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.path",
+    "source": "Path",
+    "translation": "Pfad"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.path.desc",
+    "source": "Full file path",
+    "translation": "Vollständiger Dateipfad"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.size",
+    "source": "Size",
+    "translation": "Größe"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "BasicSearchResultsPanel.outline.size.desc",
+    "source": "Size of the file",
+    "translation": "Größe der Datei"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "HINT_SHOW_EXPLORER",
+    "source": "Show node in Explorer",
+    "translation": "Knoten im Explorer anzeigen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.btnBrowse.text",
+    "source": "Add &Folder...",
+    "translation": "Ordner hinzu&fügen..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.btnClose.text",
+    "source": "&Close",
+    "translation": "S&chließen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.btnDelete.text",
+    "source": "&Delete",
+    "translation": "Löschen(&D)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.btnEdit.text",
+    "source": "&Edit",
+    "translation": "B&earbeiten"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.btnPattern.text",
+    "source": "Add Path &Pattern...",
+    "translation": "&Pfadmuster hinzufügen..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.item.type",
+    "source": "Type",
+    "translation": "Typ"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.item.value",
+    "source": "Value",
+    "translation": "Wert"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.title",
+    "source": "List of Ignored Folders and Path Patterns",
+    "translation": "Liste der ignorierten Ordner und Pfadmuster"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.type.file",
+    "source": "File",
+    "translation": "Datei"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.type.folder",
+    "source": "Folder",
+    "translation": "Ordner"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.type.invalid",
+    "source": "Invalid",
+    "translation": "Ungültig"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.type.pattern",
+    "source": "Simple Pattern",
+    "translation": "Einfaches Muster"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "IgnoreListPanel.type.regexp",
+    "source": "Regular Expression",
+    "translation": "Regulärer Ausdruck"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "Inv_status_Err_became_dir",
+    "source": "File {0} is a directory now",
+    "translation": "Datei {0} ist jetzt ein Verzeichnis"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "Inv_status_Err_cannot_read",
+    "source": "File {0} cannot be read",
+    "translation": "Datei {0} kann nicht gelesen werden"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "Inv_status_Err_changed",
+    "source": "File {0} has changed since the start of the search",
+    "translation": "Datei {0} hat sich seit Beginn der Suche geändert"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "Inv_status_Err_deleted",
+    "source": "File {0} has been deleted",
+    "translation": "Datei {0} wurde gelöscht"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "Inv_status_Err_too_big",
+    "source": "File {0} is too big",
+    "translation": "Datei {0} ist zu groß"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_Action_FindInProjects",
+    "source": "Find in Pro&jects...",
+    "translation": "In Pro&jekten suchen..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_Action_ReplaceInProjects",
+    "source": "Repla&ce in Projects...",
+    "translation": "In Projekten ersetzen(&C)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_CloseAll",
+    "source": "Close All Tabs",
+    "translation": "Alle Tabs schließen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_CloseAllButCurrent",
+    "source": "Close Other Tabs",
+    "translation": "Andere Tabs schließen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_CloseWindow",
+    "source": "Close Tab",
+    "translation": "Tab schließen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ContextView_ApplyAll",
+    "source": "Apply to all big files",
+    "translation": "Auf alle großen Dateien anwenden"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ContextView_Show",
+    "source": "Show",
+    "translation": "Anzeigen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ContextView_Skip",
+    "source": "Do Not Show",
+    "translation": "Nicht anzeigen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_CopyFilePathAction",
+    "source": "Copy File Path",
+    "translation": "Dateipfad kopieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_EditAction",
+    "source": "Edit",
+    "translation": "Bearbeiten"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_FindInProjects",
+    "source": "Find in Projects",
+    "translation": "In Projekten suchen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_GotoDetailAction",
+    "source": "Go to Detail",
+    "translation": "Zum Detail wechseln"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_InvalidFile",
+    "source": "removed",
+    "translation": "entfernt"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_LineEnding",
+    "source": "Line endin&g: ",
+    "translation": "Zeilenendezeichen(&G): "
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_LineEnding.accName",
+    "source": "Line ending sequence",
+    "translation": "Zeilenende-Sequenz"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_LineEnding.tooltip",
+    "source": "Line ending sequence that is used in the text pane",
+    "translation": "Im Textbereich verwendete Zeilenende-Sequenz"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_MacOld",
+    "source": "\\r: Old Mac",
+    "translation": "\\r: Altes Mac"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_OpenFileScope",
+    "source": "Open {0,choice,0#Documents|1#Document|1<Documents} ({0,choice,0#0 files|1#1 file|1<{0,number,integer} files})",
+    "translation": "{0,choice,0#Dokumente|1#Dokument|1<Dokumente} öffnen ({0,choice,0#0 Dateien|1#1 Datei|1<{0,number,integer} Dateien})"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_OptionsPanelTitle",
+    "source": "Options",
+    "translation": "Optionen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ReplaceInProjects",
+    "source": "Replace in Projects",
+    "translation": "In Projekten ersetzen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_Replacing",
+    "source": "Replacing...",
+    "translation": "Wird ersetzt..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_Rerun",
+    "source": "Rescan",
+    "translation": "Erneut scannen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ScopeBrowseFileChooserApprove",
+    "source": "Select",
+    "translation": "Auswählen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ScopeBrowseFileChooserTitle",
+    "source": "Select files and folders for search",
+    "translation": "Dateien und Ordner für die Suche auswählen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ScopeBrowseName",
+    "source": "Browse...",
+    "translation": "Durchsuchen..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ScopeLastName",
+    "source": "Last",
+    "translation": "Letzte"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_ScopePanelTitle",
+    "source": "Scope",
+    "translation": "Bereich"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_Unix",
+    "source": "\\n: Unix (Linux, Mac)",
+    "translation": "\\n: Unix (Linux, Mac)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "LBL_Windows",
+    "source": "\\r\\n: Windows",
+    "translation": "\\r\\n: Windows"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_CannotShowTextDetai",
+    "source": "The text match cannot be shown.",
+    "translation": "Die Textübereinstimmung kann nicht angezeigt werden."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_Cannot_display_the_node",
+    "source": "Cannot display the corresponding node.",
+    "translation": "Der entsprechende Knoten kann nicht angezeigt werden."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_Cannot_start_search__replacing",
+    "source": "Cannot start a new search because the previous replace task has not finished yet.",
+    "translation": "Eine neue Suche kann nicht gestartet werden, da der vorherige Ersetzungsvorgang noch nicht abgeschlossen ist."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_ContextView_fileTooBig",
+    "source": "File is too big",
+    "translation": "Datei ist zu groß"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_ContextView_showBigFile",
+    "source": "File {0} is quite big ({1} kB).\nShowing it can cause memory and performance problems.\nDo you want to show content of this file?",
+    "translation": "Datei {0} ist recht groß ({1} kB).\nDas Anzeigen kann zu Speicher- und Leistungsproblemen führen.\nMöchten Sie den Inhalt dieser Datei anzeigen?"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_FileDoesNotExist",
+    "source": "File {0} does not exist.",
+    "translation": "Datei {0} existiert nicht."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_IssuesFound_Rescan_",
+    "source": "Some issues were found before the replace operation was started. Rescan files?",
+    "translation": "Vor dem Start des Ersetzungsvorgangs wurden einige Probleme gefunden. Dateien erneut scannen?"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_Issues_found_during_precheck",
+    "source": "The following issues were found before replacing started:",
+    "translation": "Vor dem Start des Ersetzens wurden die folgenden Probleme gefunden:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_Issues_found_during_replace",
+    "source": "The following issues were encountered while replacing:",
+    "translation": "Während des Ersetzens sind die folgenden Probleme aufgetreten:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_PatternSansboxTimout",
+    "source": "Pattern Matching took too long and was cancelled.",
+    "translation": "Der Musterabgleich hat zu lange gedauert und wurde abgebrochen."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_Success",
+    "source": "Replace over files completed",
+    "translation": "Ersetzen über Dateien abgeschlossen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_TextTooLong",
+    "source": "The text cannot be pasted into search field. Limit is {0} characters.",
+    "translation": "Der Text kann nicht in das Suchfeld eingefügt werden. Das Limit beträgt {0} Zeichen."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MSG_cannot_access_file_already_locked",
+    "source": "Cannot access file {0} - it is currently being accessed by another action.",
+    "translation": "Auf Datei {0} kann nicht zugegriffen werden - sie wird derzeit von einer anderen Aktion verwendet."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MsgMultipleFilesSelected",
+    "source": "Multiple items selected",
+    "translation": "Mehrere Elemente ausgewählt"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "MsgNoFileSelected",
+    "source": "No file selected",
+    "translation": "Keine Datei ausgewählt"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "PathPatternSandbox.browseButton.text",
+    "source": "&Browse",
+    "translation": "Durchsuchen(&B)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "PathPatternSandbox.textPane.text.default",
+    "source": "You can put any paths and file names to check the pattern above. Matches will be highlighted.",
+    "translation": "Sie können beliebige Pfade und Dateinamen eingeben, um das Muster oben zu prüfen. Übereinstimmungen werden hervorgehoben."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "PathPatternSandbox.title",
+    "source": "File Path Pattern",
+    "translation": "Dateipfadmuster"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "PatternSandbox.btnApply.text",
+    "source": "&Apply",
+    "translation": "&Anwenden"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "PatternSandbox.btnCancel.text",
+    "source": "&Cancel",
+    "translation": "Abbre&chen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jButton1.text",
+    "source": "Browse...",
+    "translation": "Durchsuchen..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jLabel1.text",
+    "source": "Root file/dir:",
+    "translation": "Wurzeldatei/-verzeichnis:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jLabel2.text",
+    "source": "Regexp:",
+    "translation": "Regexp:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jLabel3.text",
+    "source": "Matcher:",
+    "translation": "Matcher:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jLabel4.text",
+    "source": "Time:",
+    "translation": "Zeit:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jLabel5.text",
+    "source": "Matches:",
+    "translation": "Treffer:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.jLabel6.text",
+    "source": "Current:",
+    "translation": "Aktuell:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.regexpTextField.text",
+    "source": "private",
+    "translation": "private"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "SearchPerformanceComparator.runButton.text",
+    "source": "Run",
+    "translation": "Ausführen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_ACTION_SEARCH_RESULTS",
+    "source": "&Search Results",
+    "translation": "&Suchergebnisse"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_APPLY",
+    "source": " &Use This Criterion for Search",
+    "translation": " Dieses Kriteri&um für die Suche verwenden"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_CANCEL",
+    "source": "&Close",
+    "translation": "S&chließen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_CUSTOMIZE",
+    "source": "Modify Criteria",
+    "translation": "Kriterien ändern"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_EXPAND",
+    "source": "Expand/Collapse all nodes in the tree",
+    "translation": "Alle Knoten in der Struktur erweitern/reduzieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_FILL",
+    "source": "Show All Details",
+    "translation": "Alle Details anzeigen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_FLAT_VIEW",
+    "source": "Show results as list of files",
+    "translation": "Ergebnisse als Dateiliste anzeigen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_HELP",
+    "source": "&Help",
+    "translation": "&Hilfe"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_NEW_TAB",
+    "source": "Open In New Tab",
+    "translation": "In neuem Tab öffnen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_NEXT_MATCH",
+    "source": "Go to the next matching string - Ctrl+Period",
+    "translation": "Zur nächsten übereinstimmenden Zeichenkette springen - Strg+Period"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_PREV_MATCH",
+    "source": "Go to the previous matching string - Ctrl+Comma",
+    "translation": "Zur vorherigen übereinstimmenden Zeichenkette springen - Strg+Komma"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_REPLACE",
+    "source": "{0,choice,0#No matches selected|1#&Replace one match|1<&Replace {0} matches}",
+    "translation": "{0,choice,0#Kein Treffer ausgewählt|1#Einen Treffer ersetzen(&R)|1<{0} Treffer ersetzen(&R)}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_REPLACE_INVALID",
+    "source": "Some of selected matches are outdated",
+    "translation": "Einige der ausgewählten Treffer sind veraltet"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_SEARCH",
+    "source": "&Find",
+    "translation": "Suchen(&F)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_SEARCH_CONTINUE",
+    "source": "C&ontinue",
+    "translation": "F&ortsetzen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_SHOW",
+    "source": "&Show in Filesystems",
+    "translation": "In Datei&systemen anzeigen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_SHOW_TOOLTIP",
+    "source": "Locates and highlights the file in Explorer.",
+    "translation": "Sucht die Datei im Explorer und hebt sie hervor."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_STOP",
+    "source": "Stop Search",
+    "translation": "Suche stoppen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_BUTTON_TREE_VIEW",
+    "source": "Show results as directory tree",
+    "translation": "Ergebnisse als Verzeichnisbaum anzeigen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_CLEANING_RESULT",
+    "source": "Cleaning the previous results...",
+    "translation": "Vorherige Ergebnisse werden bereinigt..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_FULL1",
+    "source": "[{1} at line {2}, column {3}]  {0}",
+    "translation": "[{1} in Zeile {2}, Spalte {3}]  {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_FULL2",
+    "source": "[{1} line {2}]  {0}",
+    "translation": "[{1} Zeile {2}]  {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_NAME1",
+    "source": "position {0}:{1}",
+    "translation": "Position {0}:{1}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_NAME2",
+    "source": "line {0}",
+    "translation": "Zeile {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_NAME3",
+    "source": "column {0}",
+    "translation": "Spalte {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_SHORT1",
+    "source": "line {0}, column {1}",
+    "translation": "Zeile {0}, Spalte {1}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_DETAIL_FMT_SHORT2",
+    "source": "line {0}",
+    "translation": "Zeile {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_FINISHING_PREV_SEARCH",
+    "source": "Finishing the previous search...",
+    "translation": "Vorherige Suche wird abgeschlossen..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_FINISHING_REPLACE",
+    "source": "Finishing the replace operation...",
+    "translation": "Ersetzen wird abgeschlossen..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_INFO_ERROR_ENCODING",
+    "source": "Failed to decode using charset {0}.",
+    "translation": "Dekodierung mit Zeichensatz {0} fehlgeschlagen."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_INFO_ERROR_MATCHING",
+    "source": "{0} could not be read: {1}",
+    "translation": "{0} konnte nicht gelesen werden: {1}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_INFO_LIMIT_REACHED",
+    "source": "Too many warnings. Displaying first 100.",
+    "translation": "Zu viele Warnungen. Es werden die ersten 100 angezeigt."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_INFO_REPLACE_FINISHED",
+    "source": "{0} {0,choice,0#matches|1#match|1<matches} replaced",
+    "translation": "{0} {0,choice,0#Treffer|1#Treffer|1<Treffer} ersetzt"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_INFO_TITLE",
+    "source": "Warnings and Errors",
+    "translation": "Warnungen und Fehler"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_INFO_WARNING_UNSAVED",
+    "source": "Unsaved changes detected",
+    "translation": "Nicht gespeicherte Änderungen erkannt"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_LABEL_PATH",
+    "source": "P&ath:",
+    "translation": "Pf&ad:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_LABEL_POSITION",
+    "source": "P&osition within the file:",
+    "translation": "P&osition innerhalb der Datei:"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_LABEL_RE",
+    "source": "Regular Expression",
+    "translation": "Regulärer Ausdruck"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_LABEL_RemoveFromSearchActionName",
+    "source": "Remove From Search",
+    "translation": "Aus Suche entfernen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_FOUND_X_NODES",
+    "source": "Found {0} {0,choice,1#matching file|1<matching files}.",
+    "translation": "{0} {0,choice,1#passende Datei|1<passende Dateien} gefunden."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_FOUND_X_NODES_FULLTEXT",
+    "source": "Found {1} {1,choice,1#match|1<matches} of <b>{2}</b> in {0} {0,choice,1#file|1<files}.",
+    "translation": "{1} {1,choice,1#Treffer|1<Treffer} von <b>{2}</b> in {0} {0,choice,1#Datei|1<Dateien} gefunden."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_FOUND_X_NODES_LIMIT",
+    "source": "Found {1} {1,choice,1#match|1<matches} in {0} {0,choice,1#file|1<files} so far.",
+    "translation": "Bisher {1} {1,choice,1#Treffer|1<Treffer} in {0} {0,choice,1#Datei|1<Dateien} gefunden."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_FOUND_X_NODES_REPLACE",
+    "source": "Found {1} {1,choice,1#match|1<matches} of <b>{2}</b> in {0} {0,choice,1#file|1<files}. To be replaced with <b>{3}</b>.",
+    "translation": "{1} {1,choice,1#Treffer|1<Treffer} von <b>{2}</b> in {0} {0,choice,1#Datei|1<Dateien} gefunden. Soll durch <b>{3}</b> ersetzt werden."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_LIMIT_REACHED_FILES_COUNT",
+    "source": "The search was stopped because the limit for number of matching files ({0,number}) was reached.",
+    "translation": "Die Suche wurde beendet, da das Limit für die Anzahl passender Dateien ({0,number}) erreicht wurde."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_LIMIT_REACHED_MATCHES_COUNT",
+    "source": "The search was stopped because the limit for number of matching occurences ({0,number}) was reached or exceeded.",
+    "translation": "Die Suche wurde beendet, da das Limit für die Anzahl passender Vorkommen ({0,number}) erreicht oder überschritten wurde."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_NOT_ENOUGH_MEMORY",
+    "source": "The search was stopped. Not enough memory for checking file {0} ({1} kB)",
+    "translation": "Die Suche wurde beendet. Nicht genügend Speicher zum Prüfen der Datei {0} ({1} kB)"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_MSG_NO_NODE_FOUND",
+    "source": "No matching files were found.",
+    "translation": "Es wurden keine passenden Dateien gefunden."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_NUM_MATCHES_IN_NODE",
+    "source": "({0} {0,choice,1#match|1<matches})",
+    "translation": "({0} {0,choice,1#Treffer|1<Treffer})"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_PREPARE_SEARCH___",
+    "source": "Preparing data for searching...",
+    "translation": "Daten für die Suche werden vorbereitet..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_PRINTING_DETAILS",
+    "source": "Printing details of the previous results...",
+    "translation": "Details der vorherigen Ergebnisse werden ausgegeben..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_SEARCHING___",
+    "source": "Searching...",
+    "translation": "Suche läuft..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_Search_in_filesystems",
+    "source": "Find in Projects",
+    "translation": "In Projekten suchen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_TASK_CANCELLED",
+    "source": "Search cancelled",
+    "translation": "Suche abgebrochen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_TITLE_CUSTOMIZE",
+    "source": "Find",
+    "translation": "Suchen"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TEXT_WAITING_FOR_PREVIOUS",
+    "source": "Waiting for previous searches...",
+    "translation": "Warten auf vorherige Suchen..."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TITLE_SEARCH_RESULTS",
+    "source": "Search Results",
+    "translation": "Suchergebnisse"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TOOLTIP_SEARCH_RESULTS",
+    "source": "Search Results",
+    "translation": "Suchergebnisse"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TOOLTIP_ShowContext",
+    "source": "Show/hide context area",
+    "translation": "Kontextbereich ein-/ausblenden"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TTL_ContextView_showBigFile",
+    "source": "Show Big File?",
+    "translation": "Große Datei anzeigen?"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TTL_FileDoesNotExist",
+    "source": "File Error",
+    "translation": "Dateifehler"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_FILE_SIZE_B",
+    "source": "{0} B",
+    "translation": "{0} B"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_FILE_SIZE_GB",
+    "source": "{0} GB",
+    "translation": "{0} GB"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_FILE_SIZE_KB",
+    "source": "{0} KB",
+    "translation": "{0} KB"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_FILE_SIZE_MB",
+    "source": "{0} MB",
+    "translation": "{0} MB"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_LAST_MODIFIED_OLD",
+    "source": "{0,date,medium} {0,time,short}",
+    "translation": "{0,date,medium} {0,time,short}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_LAST_MODIFIED_RECENT",
+    "source": "{0} min ago",
+    "translation": "Vor {0} Min."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_LAST_MODIFIED_TODAY",
+    "source": "Today {0,time,short}",
+    "translation": "Heute {0,time,short}"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_RootSearchedNodes",
+    "source": "Found {0} {0,choice,1#matching file|1<matching files} [searching...]",
+    "translation": "{0} {0,choice,1#passende Datei|1<passende Dateien} gefunden [Suche läuft...]"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TXT_RootSearchedNodesFulltext",
+    "source": "Found {1} {1,choice,0#matches|1#match|1<matches} in {0} {0,choice,1#file|1<files} [searching...]",
+    "translation": "{1} {1,choice,0#Treffer|1#Treffer|1<Treffer} in {0} {0,choice,1#Datei|1<Dateien} gefunden [Suche läuft...]"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TextPatternSandbox.textPane.text.default",
+    "source": "You can put any text here to check the pattern above. Matches will be highlighted.",
+    "translation": "Sie können hier beliebigen Text eingeben, um das obige Muster zu prüfen. Treffer werden hervorgehoben."
+  },
+  {
+    "bundle": "org/netbeans/modules/search/Bundle.properties",
+    "key": "TextPatternSandbox.title",
+    "source": "Text Pattern",
+    "translation": "Textmuster"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "HideResultAction.displayName",
+    "source": "Hide",
+    "translation": "Ausblenden"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "MoreAction.name",
+    "source": "More",
+    "translation": "Mehr"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "RefreshAction.name",
+    "source": "Refresh",
+    "translation": "Aktualisieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "SelectIn.Favorites",
+    "source": "Favorites",
+    "translation": "Favoriten"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "SelectIn.Files",
+    "source": "Files",
+    "translation": "Dateien"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "SelectIn.Projects",
+    "source": "Projects",
+    "translation": "Projekte"
+  },
+  {
+    "bundle": "org/netbeans/modules/search/ui/Bundle.properties",
+    "key": "SelectInAction.name",
+    "source": "Select In",
+    "translation": "Auswählen in"
+  }
+]

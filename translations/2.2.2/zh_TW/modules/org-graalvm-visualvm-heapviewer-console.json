@@ -1,0 +1,332 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-HeapViewer-Console",
+    "translation": "VisualVM-HeapViewer-Console"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "CustomRQueries_LoadFailed",
+    "source": "Failed to load saved R scripts.",
+    "translation": "無法載入已儲存的 R 腳本。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "CustomRQueries_SaveFailed",
+    "source": "Failed to save R scripts.",
+    "translation": "無法儲存 R 腳本。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_CancelAction",
+    "source": "Cancel",
+    "translation": "取消"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_CancelActionTooltip",
+    "source": "Cancel R script execution",
+    "translation": "取消 R 腳本執行"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_CannotResolveClassMsg",
+    "source": "Cannot resolve class",
+    "translation": "無法解析類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_CannotResolveInstanceMsg",
+    "source": "Cannot resolve instance",
+    "translation": "無法解析執行個體"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_Description",
+    "source": "R Console",
+    "translation": "R 主控台"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_EditAction",
+    "source": "Edit Scripts",
+    "translation": "編輯指令碼"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_EditActionTooltip",
+    "source": "Edit Custom R scripts",
+    "translation": "編輯自訂 R 指令碼"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_ExecutingProgress",
+    "source": "Executing...",
+    "translation": "執行中..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_LoadAction",
+    "source": "Load Script",
+    "translation": "載入指令碼"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_LoadActionTooltip",
+    "source": "Load R script",
+    "translation": "載入 R 指令碼"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_Name",
+    "source": "R Console",
+    "translation": "R 主控台"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_NoSaveOnCloseBtn",
+    "source": "Close Without Saving",
+    "translation": "關閉而不儲存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_NothingExecuted",
+    "source": "<no script executed yet>",
+    "translation": "<尚未執行任何指令碼>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_RQuery",
+    "source": "R Query:",
+    "translation": "R 查詢："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_ResultsLimit",
+    "source": "Results Limit:",
+    "translation": "結果上限："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_RunAction",
+    "source": "Run",
+    "translation": "執行"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_RunActionTooltip",
+    "source": "Execute R script - Crtl+R",
+    "translation": "執行 R 指令碼 - Ctrl+R"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_SaveAction",
+    "source": "Save Script",
+    "translation": "儲存指令碼"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_SaveActionTooltip",
+    "source": "Save R script",
+    "translation": "儲存 R 指令碼"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_SaveOnClosingCaption",
+    "source": "R Script Not Saved",
+    "translation": "R 指令碼未儲存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RConsoleView_SaveOnClosingMsg",
+    "source": "<html><b>The R script has been modified.</b><br><br>Save it before closing the heap viewer?</html>",
+    "translation": "<html><b>R 指令碼已修改。</b><br><br>要在關閉堆積檢視器前儲存嗎？</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_CurrentScriptFlag",
+    "source": "[current]",
+    "translation": "[目前]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_InvalidScript",
+    "source": "Invalid R script file.",
+    "translation": "無效的 R 指令碼檔案。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_LoadExternalCaption",
+    "source": "Load External R Script",
+    "translation": "載入外部 R 指令碼"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_LoadFailed",
+    "source": "Failed to load R script.",
+    "translation": "無法載入 R 指令碼。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_LoadingProgress",
+    "source": "Loading Saved R scripts...",
+    "translation": "正在載入已儲存的 R 指令碼..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupDeleteAllCustom",
+    "source": "Delete All Custom Scripts",
+    "translation": "刪除所有自訂指令碼"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupDeleteCustom",
+    "source": "Delete",
+    "translation": "刪除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupEditCustom",
+    "source": "Edit Properties",
+    "translation": "編輯屬性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupLoadCustomScript",
+    "source": "Load Custom Script:",
+    "translation": "載入自訂指令碼："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupLoadExternalScript",
+    "source": "Load External Script:",
+    "translation": "載入外部指令碼："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupLoadFromFile",
+    "source": "Load From File...",
+    "translation": "從檔案載入..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupLoadPredefinedScript",
+    "source": "Load Predefined Script:",
+    "translation": "載入預先定義的指令碼："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupLoadSampleScript",
+    "source": "Load Sample Script:",
+    "translation": "載入範例指令碼："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupLoadingScripts",
+    "source": "Loading Saved R scripts...",
+    "translation": "正在載入已儲存的 R 指令碼..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupNoCustom",
+    "source": "<no custom scripts>",
+    "translation": "<沒有自訂指令碼>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupNoSaved",
+    "source": "<no saved scripts>",
+    "translation": "<沒有已儲存的指令碼>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupSaveCustomScript",
+    "source": "Save Custom Script:",
+    "translation": "儲存自訂指令碼："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupSaveExternalScript",
+    "source": "Save External Script:",
+    "translation": "儲存外部指令碼："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupSaveFile",
+    "source": "Save To New File...",
+    "translation": "儲存至新檔案..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_PopupSaveNew",
+    "source": "Save As New...",
+    "translation": "另存為新檔..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_RFileFilter",
+    "source": "R Script Files ({0})",
+    "translation": "R 指令碼檔案 ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_SaveExternalCaption",
+    "source": "Save External R Script",
+    "translation": "儲存外部 R 指令碼"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueries_SaveFailed",
+    "source": "Failed to save R script.",
+    "translation": "無法儲存 R 指令碼。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_CloseButtonText",
+    "source": "Close",
+    "translation": "關閉"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_DefaultQueryName",
+    "source": "Custom Script",
+    "translation": "自訂指令碼"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_DescriptionLabelText",
+    "source": "&Description (optional):",
+    "translation": "說明 (&D) (選填)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_EditQueryCaption",
+    "source": "Edit Custom R Script Properties",
+    "translation": "編輯自訂 R 指令碼屬性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_NameLabelText",
+    "source": "&Name:",
+    "translation": "名稱 (&N)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_OkButtonText",
+    "source": "OK",
+    "translation": "確定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapviewer/console/r/Bundle.properties",
+    "key": "RQueryCustomizer_SaveQueryCaption",
+    "source": "Save Custom R Script",
+    "translation": "儲存自訂 R 指令碼"
+  }
+]

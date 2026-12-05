@@ -1,0 +1,302 @@
+[
+  {
+    "bundle": "net/java/dev/tda/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "Werkzeuge"
+  },
+  {
+    "bundle": "net/java/dev/tda/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "VisualVM TDA Library Component, needed by TDA Module",
+    "translation": "VisualVM TDA-Bibliothekskomponente, wird vom TDA-Modul benötigt"
+  },
+  {
+    "bundle": "net/java/dev/tda/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-TDA-Library-Component",
+    "translation": "VisualVM-TDA-Library-Component"
+  },
+  {
+    "bundle": "net/java/dev/tda/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "TDALibraryComponent",
+    "translation": "TDALibraryComponent"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "cancel.button",
+    "source": "Cancel",
+    "translation": "Abbrechen"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "customcategory.add.button",
+    "source": "< Add",
+    "translation": "< Hinzufügen"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "customcategory.availfilter.label",
+    "source": "Available Filters",
+    "translation": "Verfügbare Filter"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "customcategory.catfilter.label",
+    "source": "Category Filters",
+    "translation": "Kategoriefilter"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "customcategory.name.label",
+    "source": "Name",
+    "translation": "Name"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "customcategory.remove.button",
+    "source": "Remove >",
+    "translation": "Entfernen >"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.close",
+    "source": "Close...",
+    "translation": "Schließen..."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.close.description",
+    "source": "Close currently selected dump file.",
+    "translation": "Aktuell ausgewählte Dump-Datei schließen."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.closeall",
+    "source": "Close all...",
+    "translation": "Alle schließen..."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.closeall.description",
+    "source": "Close all open dump files.",
+    "translation": "Alle geöffneten Dump-Dateien schließen."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.exit",
+    "source": "Exit TDA",
+    "translation": "TDA beenden"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.exit.description",
+    "source": "Exit TDA.",
+    "translation": "TDA beenden."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.getfromclipboard",
+    "source": "Get Logfile from clipboard",
+    "translation": "Protokolldatei aus Zwischenablage übernehmen"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.getfromclipboard.description",
+    "source": "Fetch a logfile with dumps from clipboard",
+    "translation": "Protokolldatei mit Dumps aus der Zwischenablage übernehmen"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.menu",
+    "source": "File",
+    "translation": "Datei"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.menu.description",
+    "source": "File Menu",
+    "translation": "Dateimenü"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.open",
+    "source": "Open...",
+    "translation": "Öffnen..."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.open.description",
+    "source": "Open Log File with dumps.",
+    "translation": "Protokolldatei mit Dumps öffnen."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.opensession",
+    "source": "Open Session...",
+    "translation": "Sitzung öffnen..."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.opensession.description",
+    "source": "Open a stored session of logfiles.",
+    "translation": "Eine gespeicherte Sitzung von Protokolldateien öffnen."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.preferences",
+    "source": "Preferences",
+    "translation": "Einstellungen"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.preferences.description",
+    "source": "Set Preferences.",
+    "translation": "Einstellungen festlegen."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.recentfiles",
+    "source": "Open recent file",
+    "translation": "Zuletzt verwendete Datei öffnen"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.recentfiles.description",
+    "source": "Open recent file.",
+    "translation": "Zuletzt verwendete Datei öffnen."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.recentsessions",
+    "source": "Open recent session",
+    "translation": "Zuletzt verwendete Sitzung öffnen"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.recentsessions.description",
+    "source": "Open recent session.",
+    "translation": "Zuletzt verwendete Sitzung öffnen."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.savesession",
+    "source": "Save Session...",
+    "translation": "Sitzung speichern..."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.savesession.description",
+    "source": "Save the current session of loaded log files.",
+    "translation": "Die aktuelle Sitzung geladener Protokolldateien speichern."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "help.contents",
+    "source": "Contents",
+    "translation": "Inhalt"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "help.contents.description",
+    "source": "Help Contents",
+    "translation": "Hilfeinhalt"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "help.menu",
+    "source": "Help",
+    "translation": "Hilfe"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "help.menu.description",
+    "source": "Help Menu",
+    "translation": "Hilfemenü"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "ok.button",
+    "source": "Ok",
+    "translation": "OK"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "tools.filters",
+    "source": "Filters",
+    "translation": "Filter"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "tools.filters.description",
+    "source": "Thread Filters.",
+    "translation": "Thread-Filter."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "tools.longrunning",
+    "source": "Find long running threads...",
+    "translation": "Lang laufende Threads suchen..."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "tools.longrunning.description",
+    "source": "Find long running threads.",
+    "translation": "Lang laufende Threads suchen."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "tools.menu",
+    "source": "Tools",
+    "translation": "Werkzeuge"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "tools.menu.description",
+    "source": "Tools Menu",
+    "translation": "Werkzeugmenü"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.collapse",
+    "source": "Collapse all Dump nodes",
+    "translation": "Alle Dump-Knoten zuklappen"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.collapse.description",
+    "source": "Collapse all Dump nodes.",
+    "translation": "Alle Dump-Knoten zuklappen."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.expand",
+    "source": "Expand all Dump nodes",
+    "translation": "Alle Dump-Knoten aufklappen"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.expand.description",
+    "source": "Expand all Dump nodes.",
+    "translation": "Alle Dump-Knoten aufklappen."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.menu",
+    "source": "View",
+    "translation": "Ansicht"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.menu.description",
+    "source": "View Menu",
+    "translation": "Ansichtsmenü"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.showtoolbar",
+    "source": "Show Toolbar",
+    "translation": "Symbolleiste anzeigen"
+  }
+]

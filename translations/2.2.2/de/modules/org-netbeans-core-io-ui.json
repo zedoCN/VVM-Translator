@@ -1,0 +1,38 @@
+[
+  {
+    "bundle": "org/netbeans/core/io/ui/Bundle.properties",
+    "key": "IOWindow",
+    "source": "&Output",
+    "translation": "Ausgabe(&O)"
+  },
+  {
+    "bundle": "org/netbeans/core/io/ui/Bundle.properties",
+    "key": "LBL_Close",
+    "source": "Close Tab",
+    "translation": "Tab schließen"
+  },
+  {
+    "bundle": "org/netbeans/core/io/ui/Bundle.properties",
+    "key": "LBL_CloseAll",
+    "source": "Close All Tabs",
+    "translation": "Alle Tabs schließen"
+  },
+  {
+    "bundle": "org/netbeans/core/io/ui/Bundle.properties",
+    "key": "LBL_CloseOthers",
+    "source": "Close Other Tabs",
+    "translation": "Andere Tabs schließen"
+  },
+  {
+    "bundle": "org/netbeans/core/io/ui/Bundle.properties",
+    "key": "LBL_IO_WINDOW",
+    "source": "Output",
+    "translation": "Ausgabe"
+  },
+  {
+    "bundle": "org/netbeans/core/io/ui/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "I/O UI",
+    "translation": "E/A-Oberfläche"
+  }
+]

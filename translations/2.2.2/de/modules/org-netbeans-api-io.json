@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/api/io/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/api/io/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "API classes for creating output panes (e.g. tabs in output window) and for writing data into them.\nSPI for custom implementations of output window.",
+    "translation": "API-Klassen zum Erstellen von Ausgabebereichen (z. B. Registerkarten im Ausgabefenster) und zum Schreiben von Daten in diese.\nSPI für benutzerdefinierte Implementierungen des Ausgabefensters."
+  },
+  {
+    "bundle": "org/netbeans/api/io/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "I/O API and SPI",
+    "translation": "E/A-API und -SPI"
+  },
+  {
+    "bundle": "org/netbeans/api/io/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "APIs and SPIs related to displaying output.",
+    "translation": "APIs und SPIs im Zusammenhang mit der Anzeige von Ausgaben."
+  }
+]

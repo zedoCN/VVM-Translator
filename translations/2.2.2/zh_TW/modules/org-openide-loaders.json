@@ -1,0 +1,902 @@
+[
+  {
+    "bundle": "org/netbeans/modules/openide/loaders/Bundle.properties",
+    "key": "ASK_OnClosing",
+    "source": "ask",
+    "translation": "詢問"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/loaders/Bundle.properties",
+    "key": "ASK_OnSaving",
+    "source": "ask",
+    "translation": "詢問"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/loaders/Bundle.properties",
+    "key": "MSG_FileReadOnlyChanging",
+    "source": "File {0} was changed to read-only!",
+    "translation": "檔案 {0} 已變更為唯讀！"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/loaders/Bundle.properties",
+    "key": "MSG_FileReadOnlyClosing",
+    "source": "File {0} was changed to read-only! All changes will be discarded.",
+    "translation": "檔案 {0} 已變更為唯讀！所有變更都會被捨棄。"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/loaders/Bundle.properties",
+    "key": "MSG_FileReadOnlySaving",
+    "source": "File {0} was changed to read-only! Can not save it.",
+    "translation": "檔案 {0} 已變更為唯讀！無法儲存。"
+  },
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This module binds the Datasystems API with Scripting API. As a result it is possible to use any scripting and templating language to generate templates.",
+    "translation": "此模組將 Datasystems API 與 Scripting API 繫結在一起。因此，可以使用任何指令碼與範本語言來產生範本。"
+  },
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Advanced Templating",
+    "translation": "進階範本"
+  },
+  {
+    "bundle": "org/netbeans/modules/templates/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Advanced Templating not only for Datasystems",
+    "translation": "不僅適用於 Datasystems 的進階範本"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "ACT_FileSystemAction",
+    "source": "Filesystem Action",
+    "translation": "檔案系統動作"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_EmptyMenu",
+    "source": "Empty",
+    "translation": "空白"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_NewFolder",
+    "source": "Folder",
+    "translation": "資料夾"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_NewFolderName",
+    "source": "&Name:",
+    "translation": "名稱(&N)："
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_NewFolderTitle",
+    "source": "Create New Folder",
+    "translation": "建立新資料夾"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_NewFolderValue",
+    "source": "NewFolder",
+    "translation": "NewFolder"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_NewObjectName",
+    "source": "&Name:",
+    "translation": "名稱(&N)："
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_ObjectOpen",
+    "source": "Opening {0} ...",
+    "translation": "正在開啟 {0} ..."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_SaveAsAction",
+    "source": "Sa&ve As...",
+    "translation": "另存新檔(&V)..."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_SaveAsTemplate",
+    "source": "&Select the category in which the new template will appear:",
+    "translation": "選擇要放置新範本的類別(&S)："
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_SaveAsTemplate_TemplatesRoot",
+    "source": "Templates",
+    "translation": "範本"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_SettingsFile",
+    "source": "Settings Files",
+    "translation": "設定檔"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_Source",
+    "source": "Source",
+    "translation": "原始碼"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_TemplateTitle",
+    "source": "New Wizard",
+    "translation": "新增精靈"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "CTL_TemplateTitle2",
+    "source": "New Wizard - {0}",
+    "translation": "新增精靈 - {0}"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "ERROR_extension",
+    "source": "Cannot change extension. File is modified.",
+    "translation": "無法變更副檔名。檔案已修改。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "ERR_NoFilesystem",
+    "source": "No enabled filesystem. Make sure that you have at least one filesystem that is not read-only and is not hidden.",
+    "translation": "沒有已啟用的檔案系統。請確定您至少有一個非唯讀且非隱藏的檔案系統。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_CannotCopySubfolder",
+    "source": "Cannot copy {0}: The destination folder is a subfolder of the source folder.",
+    "translation": "無法複製 {0}：目的地資料夾是來源資料夾的子資料夾。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_CannotCopyTheSame",
+    "source": "Cannot copy {0}: The destination folder is the same as the source folder.",
+    "translation": "無法複製 {0}：目的地資料夾與來源資料夾相同。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_CannotDelete2",
+    "source": "Cannot delete file {0}.",
+    "translation": "無法刪除檔案 {0}。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_CannotSaveBean",
+    "source": "There are problems with saving the {0} bean.",
+    "translation": "儲存 {0} bean 時發生問題。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_FIND_4_INVALID",
+    "source": "The file {0} seems no longer valid!",
+    "translation": "檔案 {0} 似乎已不再有效！"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_NO_LONGER_VALID",
+    "source": "Copied file {0} is no longer valid!",
+    "translation": "複製的檔案 {0} 已不再有效！"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_ReorderFailed",
+    "source": "Cannot save new ordering.",
+    "translation": "無法儲存新的排序。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_SharedAccess",
+    "source": "Shared access",
+    "translation": "共用存取"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_TemplateFailed",
+    "source": "Creation of the object from template failed.",
+    "translation": "從範本建立物件失敗。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_WrongName",
+    "source": "Cannot create folder; {0} is not a valid name.",
+    "translation": "無法建立資料夾；{0} 不是有效的名稱。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_folder_delete_failed",
+    "source": "Could not remove source folder while moving.",
+    "translation": "移動時無法移除來源資料夾。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "EXC_missing_actions_in_loader",
+    "source": "The popup menu for objects of type {0} could not be restored; using default settings.",
+    "translation": "無法還原類型為 {0} 之物件的快顯功能表；將使用預設設定。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_CannotCopyDo",
+    "source": "Warning: Object {0} cannot be copied.",
+    "translation": "警告：無法複製物件 {0}。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_CannotMoveDo",
+    "source": "Warning: Object {0} cannot be moved.",
+    "translation": "警告：無法移動物件 {0}。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_DefaultNewObject",
+    "source": "<default>",
+    "translation": "<預設>"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_DefaultNewObjectName",
+    "source": "<default name>",
+    "translation": "<預設名稱>"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_TemplateDefaultRootFolderName",
+    "source": "<top folder> [{0}]",
+    "translation": "<最上層資料夾> [{0}]"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_brokenShadowName",
+    "source": "{0} (Broken Link)",
+    "translation": "{0} (損毀的連結)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "FMT_shadowHint",
+    "source": "Link to {3}",
+    "translation": "連結至 {3}"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_DefaultDataObject",
+    "source": "Unrecognized File",
+    "translation": "無法辨識的檔案"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_SaveAll",
+    "source": "Save all files (if the Compile on Save feature is on, this will also compile/build your files)",
+    "translation": "儲存所有檔案 (若開啟「儲存時編譯」功能，也會一併編譯/建置您的檔案)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_ShadowOriginalFileSystem",
+    "source": "Name of the filesystem of the original object.",
+    "translation": "原始物件之檔案系統的名稱。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_ShadowOriginalName",
+    "source": "Name of the object this link refers to.",
+    "translation": "此連結所參照之物件的名稱。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_brokenShadowFileSystem",
+    "source": "Broken Link Filesystem",
+    "translation": "損毀的連結檔案系統"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_brokenShadowOriginalName",
+    "source": "Broken Link",
+    "translation": "損毀的連結"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_extension",
+    "source": "Primary file extension.",
+    "translation": "主要副檔名。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_files",
+    "source": "A list of files represented by this object.",
+    "translation": "此物件所代表的檔案清單。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_instance_class",
+    "source": "Java class name of the object being represented.",
+    "translation": "所代表之物件的 Java 類別名稱。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_lastModified",
+    "source": "When this file was last modified. (Only applies to the first file listed in All Files.)",
+    "translation": "此檔案上次修改的時間。(僅適用於「所有檔案」中列出的第一個檔案。)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_name",
+    "source": "Name of this object.",
+    "translation": "此物件的名稱。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_size",
+    "source": "Length of this file in bytes. (Only applies to the first file listed in All Files.)",
+    "translation": "此檔案的長度 (以位元組為單位)。(僅適用於「所有檔案」中列出的第一個檔案。)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_sort",
+    "source": "Determines how objects in the package should be sorted.",
+    "translation": "決定套件中物件的排序方式。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_sorting",
+    "source": "Sorting and ordering settings.",
+    "translation": "排序與排列設定。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "HINT_template",
+    "source": "If True, this object is a template (can make instances of itself).",
+    "translation": "若為 True，此物件即為範本 (可產生自身的執行個體)。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "Instantiate",
+    "source": "Instantiate",
+    "translation": "產生執行個體"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_EditorName",
+    "source": "{0,choice,0#{1} [r/o]|1#{1} *|2#{1} [r/o] *|3#{1}}",
+    "translation": "{0,choice,0#{1} [唯讀]|1#{1} *|2#{1} [唯讀] *|3#{1}}"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_NewObjectPanelName",
+    "source": "New Object Name",
+    "translation": "新物件名稱"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_Refresh",
+    "source": "Refresh Folder",
+    "translation": "重新整理資料夾"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_SelectTemplateBorder",
+    "source": "&Select a Template:",
+    "translation": "選擇範本(&S)："
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_TargetLocationDescription",
+    "source": "Please select a folder for the newly created object or enter the folder name below:",
+    "translation": "請為新建立的物件選取資料夾，或在下方輸入資料夾名稱："
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_TargetLocationPanelName",
+    "source": "Target Location",
+    "translation": "目標位置"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_TemplateChooserPanelName",
+    "source": "Choose Template",
+    "translation": "選擇範本"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LAB_TemplateDescriptionBorder",
+    "source": "&Template Description:",
+    "translation": "&Template Description:"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_BrokenSettings",
+    "source": "<Unrecognized setting>",
+    "translation": "<無法辨識的設定>"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_Copying",
+    "source": "Copying {0}",
+    "translation": "正在複製 {0}"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_DOcopy",
+    "source": "Data Object Copy Flavor",
+    "translation": "資料物件複製風味"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_DOcut",
+    "source": "Data Object Cut Flavor",
+    "translation": "資料物件剪下風味"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_Deleting",
+    "source": "Deleting {0}",
+    "translation": "正在刪除 {0}"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_Moving",
+    "source": "Moving {0}",
+    "translation": "正在移動 {0}"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_PasteToParent",
+    "source": " (to parent)",
+    "translation": " (到上層)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_SaveAsTitle",
+    "source": "Save As",
+    "translation": "另存新檔"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_default_loader_display_name",
+    "source": "Unrecognized Objects",
+    "translation": "未識別的物件"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_folder_loader_display_name",
+    "source": "Folders",
+    "translation": "資料夾"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_instance_loader_display_name",
+    "source": "Action Instances",
+    "translation": "動作執行個體"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_loader_display_name",
+    "source": "Loader",
+    "translation": "載入器"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_separator_instance",
+    "source": "(separator)",
+    "translation": "(分隔線)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_settingsNodeName",
+    "source": "Settings",
+    "translation": "設定"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "LBL_shadow_loader_display_name",
+    "source": "Links",
+    "translation": "連結"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_BinaryFileQuestion",
+    "source": "This file appears to contain binary data. Are you sure you want to open it in the text editor?",
+    "translation": "此檔案似乎包含二進位資料。您確定要在文字編輯器中開啟它嗎？"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_BinaryFileWarning",
+    "source": "Binary File Detected",
+    "translation": "偵測到二進位檔案"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_CannotCreateTargetFolder",
+    "source": "Cannot create the target folder.",
+    "translation": "無法建立目標資料夾。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_EncodingProblem",
+    "source": "The file {1} cannot be safely opened with encoding {0}. Do you want to continue opening it?",
+    "translation": "無法以編碼 {0} 安全地開啟檔案 {1}。您要繼續開啟嗎？"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_FMT_FileExists",
+    "source": "File {0} already exists in folder {1}.",
+    "translation": "檔案 {0} 已存在於資料夾 {1} 中。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_FMT_FolderExists",
+    "source": "Folder {0} already exists in folder {1}.",
+    "translation": "資料夾 {0} 已存在於資料夾 {1} 中。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_InitDescription",
+    "source": "Initializing description...",
+    "translation": "正在初始化說明..."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_MarkModified",
+    "source": "Locking {0}",
+    "translation": "正在鎖定 {0}"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_MarkModifiedCancel",
+    "source": "Locking of {0} has been cancelled",
+    "translation": "已取消鎖定 {0}"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_NoDescription",
+    "source": "No description",
+    "translation": "沒有說明"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_NotValidName",
+    "source": "Cannot give {0} an empty name.",
+    "translation": "無法將 {0} 命名為空名稱。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_ObjectIsTooBig",
+    "source": "The file {1} seems to be too large ({2,choice,0#{2}b|1024#{3} Kb|1100000#{4} Mb|1100000000#{5} Gb}) to safely open. \nOpening the file could cause OutOfMemoryError, which would make the IDE unusable. Do you really want to open it?",
+    "translation": "檔案 {1} 似乎過大 ({2,choice,0#{2}b|1024#{3} Kb|1100000#{4} Mb|1100000000#{5} Gb})，無法安全開啟。\n開啟該檔案可能會導致 OutOfMemoryError，使 IDE 無法使用。您確定要開啟它嗎？"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_SaveAsFailed",
+    "source": "There were some problems while saving {0}\nCause: {1}",
+    "translation": "儲存 {0} 時發生一些問題\n原因：{1}"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_SaveAs_OverwriteQuestion",
+    "source": "Are you sure you want to overwrite {0}?",
+    "translation": "您確定要覆寫 {0} 嗎？"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_SaveAs_OverwriteQuestion_Title",
+    "source": "Save As",
+    "translation": "另存新檔"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_SaveAs_SameFileSelected",
+    "source": "Please, select a different file name.",
+    "translation": "請選擇不同的檔案名稱。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_SaveAs_SameFileSelected_Title",
+    "source": "Save As",
+    "translation": "另存新檔"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_SaveFile",
+    "source": "File {0} is modified. Save it ?",
+    "translation": "檔案 {0} 已修改。要儲存嗎？"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_file_already_exist",
+    "source": "The file {0} already exists.",
+    "translation": "檔案 {0} 已存在。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_fs_is_readonly",
+    "source": "The target filesystem is read-only.",
+    "translation": "目標檔案系統為唯讀。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_fs_or_folder_does_not_exist",
+    "source": "The target filesystem or folder does not exist.",
+    "translation": "目標檔案系統或資料夾不存在。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "MSG_renameError",
+    "source": "This object cannot be renamed from {0} to {1}.",
+    "translation": "無法將此物件從 {0} 重新命名為 {1}。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "NewTemplate",
+    "source": "&New",
+    "translation": "新增(&N)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "NewTemplateAction",
+    "source": "All Templates...",
+    "translation": "所有範本..."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "The Datasystems API is a layer atop the Filesystems API which recognizes and groups data objects and gives them particular semantics. Once a part of the general Open APIs, it is now split into an independent module.",
+    "translation": "Datasystems API 是 Filesystems API 之上的一層，可辨識並群組資料物件，並賦予其特定語意。它曾是通用 Open API 的一部分，現已拆分為獨立模組。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Datasystems API",
+    "translation": "Datasystems API"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "NetBeans Open API for manipulating data objects.",
+    "translation": "用於操作資料物件的 NetBeans Open API。"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_ShadowOriginalFileSystem",
+    "source": "Original Filesystem Name",
+    "translation": "原始檔案系統名稱"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_ShadowOriginalName",
+    "source": "Original Name",
+    "translation": "原始名稱"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_XmlError",
+    "source": "Error (recoverable)",
+    "translation": "錯誤 (可復原)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_XmlFatalError",
+    "source": "Fatal Error",
+    "translation": "嚴重錯誤"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_XmlLoader_Name",
+    "source": "XML Configuration Files",
+    "translation": "XML 組態檔"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_XmlWarning",
+    "source": "Warning",
+    "translation": "警告"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_brokenShadowFileSystem",
+    "source": "Broken Link Filesystem",
+    "translation": "中斷的連結檔案系統"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_brokenShadowOriginalName",
+    "source": "Broken Link",
+    "translation": "中斷的連結"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_extension",
+    "source": "Extension",
+    "translation": "副檔名"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_files",
+    "source": "All Files",
+    "translation": "所有檔案"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_instance_class",
+    "source": "Class Name",
+    "translation": "類別名稱"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_lastModified",
+    "source": "Modification Time",
+    "translation": "修改時間"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_name",
+    "source": "Name",
+    "translation": "名稱"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_size",
+    "source": "File Size",
+    "translation": "檔案大小"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_sort",
+    "source": "Sort Mode",
+    "translation": "排序模式"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_sorting",
+    "source": "Sorting",
+    "translation": "排序"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PROP_template",
+    "source": "Template",
+    "translation": "範本"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PT_copy",
+    "source": "&Copy",
+    "translation": "複製(&C)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PT_instance",
+    "source": "&Default instance",
+    "translation": "預設執行個體(&D)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PT_instantiate",
+    "source": "&Instantiate",
+    "translation": "具現化(&I)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PT_move",
+    "source": "&Move",
+    "translation": "移動(&M)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PT_serialize",
+    "source": "&Serialize",
+    "translation": "序列化(&S)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "PT_shadow",
+    "source": "Create &Link",
+    "translation": "建立連結(&L)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "SaveAll",
+    "source": "Save &All",
+    "translation": "全部儲存(&A)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "SaveAsTemplate",
+    "source": "Save As Template...",
+    "translation": "另存為範本..."
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "SerializeBean_Text",
+    "source": "&Name of file to serialize the instance to",
+    "translation": "要將執行個體序列化至的檔案名稱(&N)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "SerializeBean_Title",
+    "source": "Instance Serialization",
+    "translation": "執行個體序列化"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "TIP_editor_modified",
+    "source": " (modified)",
+    "translation": " (已修改)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "TIP_editor_ro",
+    "source": " (read-only)",
+    "translation": " (唯讀)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "Title_SaveAsTemplate",
+    "source": "Save As Template",
+    "translation": "另存為範本"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_class",
+    "source": "By Class",
+    "translation": "依類別"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_extensions",
+    "source": "By Extension",
+    "translation": "依副檔名"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_folder_names",
+    "source": "By Name (Packages First)",
+    "translation": "依名稱 (套件優先)"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_last_modified",
+    "source": "By Modification Time",
+    "translation": "依修改時間"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_names",
+    "source": "By Name",
+    "translation": "依名稱"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_natural",
+    "source": "Naturally By Name",
+    "translation": "依名稱自然排序"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_none",
+    "source": "Unsorted",
+    "translation": "不排序"
+  },
+  {
+    "bundle": "org/openide/loaders/Bundle.properties",
+    "key": "VALUE_sort_size",
+    "source": "By File Size",
+    "translation": "依檔案大小"
+  }
+]

@@ -1,0 +1,230 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ACSD_AcceptButton",
+    "source": "Click to accept license and continue",
+    "translation": "按一下以接受授權並繼續"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ACSD_EditorPane",
+    "source": "Please read the following license agreement carefully. If you accept all terms of the agreement, click I Accept to start VisualVM. You must accept the agreement to start VisualVM.",
+    "translation": "請仔細閱讀下列授權合約。如果您接受所有條款，請按一下「我接受」以啟動 VisualVM。您必須接受合約才能啟動 VisualVM。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ACSD_LicenseDlg",
+    "source": "License Agreement",
+    "translation": "授權合約"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ACSD_RejectButton",
+    "source": "Click to reject license and exit ",
+    "translation": "按一下以拒絕授權並結束 "
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ACSN_AcceptButton",
+    "source": "Accept Button",
+    "translation": "接受按鈕"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ACSN_EditorPane",
+    "source": "License Text",
+    "translation": "授權文字"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ACSN_LicenseDlg",
+    "source": "License Dialog",
+    "translation": "授權對話方塊"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ACSN_LicensePanel",
+    "source": "License Panel",
+    "translation": "授權面板"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ACSN_RejectButton",
+    "source": "Reject Button",
+    "translation": "拒絕按鈕"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ImportPanel_CustomDirCaption",
+    "source": "Select Custom Settings Directory To Import",
+    "translation": "選取要匯入的自訂設定目錄"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ImportPanel_ImportButton",
+    "source": "Import",
+    "translation": "匯入"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ImportPanel_ImportButtonTooltip",
+    "source": "Import selected settings directory",
+    "translation": "匯入選取的設定目錄"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ImportPanel_ImportFailed",
+    "source": "Failed to import selected settings:",
+    "translation": "無法匯入所選設定："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ImportPanel_Msg1",
+    "source": "<nobr><b>Existing VisualVM settings are available on this system.</b></nobr><br><br><nobr>Select the settings directory to import:</nobr>",
+    "translation": "<nobr><b>此系統上有現存的 VisualVM 設定。</b></nobr><br><br><nobr>選取要匯入的設定目錄：</nobr>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ImportPanel_Msg2",
+    "source": "<nobr>Click <b>Import</b> to start VisualVM with the imported settings.</nobr><br><nobr>Click <b>Skip</b> to start VisualVM with the default settings.</nobr>",
+    "translation": "<nobr>按一下 <b>匯入</b> 使用匯入的設定啟動 VisualVM。</nobr><br><nobr>按一下 <b>略過</b> 使用預設設定啟動 VisualVM。</nobr>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ImportPanel_OpenButton",
+    "source": "Open",
+    "translation": "開啟"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ImportPanel_OpenButtonTooltip",
+    "source": "Open selected directory",
+    "translation": "開啟所選目錄"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ImportPanel_OptionLatestRelease",
+    "source": "(latest release)",
+    "translation": "(最新版本)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ImportPanel_OptionRecentlyUsed",
+    "source": "(recently used)",
+    "translation": "(最近使用)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ImportPanel_OptionSelectCustom",
+    "source": "select custom...",
+    "translation": "選取自訂..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ImportPanel_OptionSelectCustom2",
+    "source": "({0} and newer)",
+    "translation": "({0} 及更新版本)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ImportPanel_OptionSelectCustomTooltip",
+    "source": "Select custom settings directory after clicking the Import button",
+    "translation": "按一下匯入按鈕後選取自訂設定目錄"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ImportPanel_ProgressText",
+    "source": "Importing settings...",
+    "translation": "正在匯入設定..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ImportPanel_SettingsFilter",
+    "source": "VisualVM Settings Directory",
+    "translation": "VisualVM 設定目錄"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ImportPanel_SkipButton",
+    "source": "Skip",
+    "translation": "略過"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "ImportSettings_Caption",
+    "source": "Import Settings",
+    "translation": "匯入設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "MSG_LicenseDlgLabelBottom",
+    "source": "If you accept all terms of the agreement, click I Accept to start VisualVM. You must accept the agreement to start VisualVM.",
+    "translation": "如果您接受協議的所有條款，請按一下我接受以啟動 VisualVM。您必須接受協議才能啟動 VisualVM。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "MSG_LicenseDlgLabelTop",
+    "source": "Please read the following license agreement carefully.",
+    "translation": "請仔細閱讀下列授權協議。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "MSG_LicenseDlgTitle",
+    "source": "VisualVM License Agreement",
+    "translation": "VisualVM 授權協議"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "MSG_LicenseNoButton",
+    "source": "E&xit",
+    "translation": "結束(&X)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "MSG_LicenseYesButton",
+    "source": "I &Accept",
+    "translation": "我接受(&A)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Startup",
+    "translation": "VisualVM-Startup"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "VisualVM startup Module",
+    "translation": "VisualVM 啟動模組"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "VisualVMStartup_ErrorStartupCaption",
+    "source": "Error Starting VisualVM",
+    "translation": "啟動 VisualVM 時發生錯誤"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "VisualVMStartup_IncorrectVersionMsg",
+    "source": "<html><br><b>You are running VisualVM using an unsupported Java version: {0}.</b><br><br>Please use JDK 8 to JDK 26 to run VisualVM. For information<br>about requirements and setup visit https://visualvm.github.io.<br><br><hr><i>Java: {1}<br>JVM: {2}<br>Location: {3}</i><br><br></html>",
+    "translation": "<html><br><b>您正在使用不受支援的 Java 版本執行 VisualVM：{0}。</b><br><br>請使用 JDK 8 至 JDK 26 執行 VisualVM。如需<br>需求和設定的相關資訊，請造訪 https://visualvm.github.io。<br><br><hr><i>Java: {1}<br>JVM: {2}<br>位置: {3}</i><br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "VisualVMStartup_JreMsg",
+    "source": "<html><br><b>You are running VisualVM using Java Runtime Environment (JRE).</b><br><br>Please use Java Development Kit (JDK) to run VisualVM. For information<br>about requirements and setup visit https://visualvm.github.io.<br><br><hr><i>Java: {0}<br>JVM: {1}<br>Location: {2}</i><br><br></html>",
+    "translation": "<html><br><b>您正在使用 Java Runtime Environment (JRE) 執行 VisualVM。</b><br><br>請使用 Java Development Kit (JDK) 執行 VisualVM。如需<br>需求和設定的相關資訊，請造訪 https://visualvm.github.io。<br><br><hr><i>Java: {0}<br>JVM: {1}<br>位置: {2}</i><br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/startup/Bundle.properties",
+    "key": "VisualVMStartup_OpenJ9Msg",
+    "source": "<html><br><b>You are running VisualVM using Eclipse OpenJ9.</b><br><br>Please use HotSpot based JDK to run VisualVM. You can still monitor OpenJ9 via JMX.<br>For information about requirements and setup visit https://visualvm.github.io.<br><br><hr><i>Java: {0}<br>JVM: {1}<br>Location: {2}</i><br><br></html>",
+    "translation": "<html><br><b>您正在使用 Eclipse OpenJ9 執行 VisualVM。</b><br><br>請使用以 HotSpot 為基礎的 JDK 執行 VisualVM。您仍可透過 JMX 監控 OpenJ9。<br>如需需求和設定的相關資訊，請造訪 https://visualvm.github.io。<br><br><hr><i>Java: {0}<br>JVM: {1}<br>位置: {2}</i><br><br></html>"
+  }
+]

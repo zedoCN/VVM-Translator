@@ -1,0 +1,44 @@
+[
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "MSG_FMT_ObjectForKey",
+    "source": "object for key {0} was not found",
+    "translation": "未找到键 {0} 对应的对象"
+  },
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "MSG_TooManyArguments",
+    "source": "too many arguments",
+    "translation": "参数过多"
+  },
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "MSG_UnmatchedBraces",
+    "source": "unmatched braces in the pattern at position",
+    "translation": "模式中位置处的大括号不匹配"
+  },
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础架构"
+  },
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Various helper methods and basic concept definitions including lookup, parallel execution and branding support.",
+    "translation": "各种辅助方法以及基本概念定义，包括查找、并行执行和品牌支持。"
+  },
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Base Utilities API",
+    "translation": "基础工具 API"
+  },
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Base Utilities API.",
+    "translation": "基础工具 API。"
+  }
+]

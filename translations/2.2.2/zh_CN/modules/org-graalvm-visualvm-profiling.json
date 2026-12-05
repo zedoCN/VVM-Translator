@@ -1,0 +1,488 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/profiling/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础架构"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Profiling",
+    "translation": "VisualVM-性能分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "BTN_Edit",
+    "source": "Edit...",
+    "translation": "编辑..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "BTN_Save",
+    "source": "Save...",
+    "translation": "保存..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "CAPTION_DeletedRestart",
+    "source": "Calibration Data Reset",
+    "translation": "校准数据重置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "CAPTION_Presets",
+    "source": "Presets",
+    "translation": "预设"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "HINT_Define_roots",
+    "source": "<define classes to be profiled>",
+    "translation": "<定义要分析的类>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Cpu_settings",
+    "source": "CPU settings",
+    "translation": "CPU 设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Custom",
+    "source": "Custom",
+    "translation": "自定义"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Memory_settings",
+    "source": "Memory settings",
+    "translation": "内存设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Optional_class",
+    "source": "[Optional Main Class or Display Name]",
+    "translation": "[可选主类或显示名称]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Preselect_for",
+    "source": "Preselect &For:",
+    "translation": "预选目标(&F)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Preset",
+    "source": "Preset:",
+    "translation": "预设："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Preset_name",
+    "source": "Preset &Name:",
+    "translation": "预设名称(&N)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profile_Allocations",
+    "source": "&Profile object allocations",
+    "translation": "对对象分配进行性能分析(&P)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profile_AllocationsGC",
+    "source": "Pr&ofile object allocations and GC",
+    "translation": "对对象分配和 GC 进行性能分析(&O)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profile_Excl",
+    "source": "&Exclude outgoing calls:",
+    "translation": "排除外部调用(&E)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profile_Excl_S",
+    "source": "&Do not profile classes:",
+    "translation": "不对以下类进行性能分析(&D)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profile_Incl",
+    "source": "&Include outgoing calls:",
+    "translation": "包含外部调用(&I)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profile_Incl_S",
+    "source": "&Profile only classes:",
+    "translation": "仅对以下类进行性能分析(&P)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profiler_cpu",
+    "source": "Profiler CPU",
+    "translation": "性能分析器 CPU"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profiler_jdbc",
+    "source": "Profiler JDBC",
+    "translation": "性能分析器 JDBC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Profiler_memory",
+    "source": "Profiler Memory",
+    "translation": "性能分析器内存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Query_Filter",
+    "source": "&Profile SQL queries containing text:",
+    "translation": "对包含以下文本的 SQL 查询进行性能分析(&P)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Query_Hint",
+    "source": "Leave the filter empty to profile all SQL queries",
+    "translation": "将过滤器留空以对所有 SQL 查询进行性能分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Record_Stacktraces",
+    "source": "R&ecord allocations stack traces",
+    "translation": "记录分配堆栈跟踪(&E)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Refresh_rate",
+    "source": "R&esults refresh:",
+    "translation": "结果刷新(&E)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Restore_Defaults",
+    "source": "Restore Defaults",
+    "translation": "恢复默认值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Root_Classes",
+    "source": "&Profile classes:",
+    "translation": "对以下类进行性能分析(&P)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Run_GC",
+    "source": "Run GC when getting results",
+    "translation": "获取结果时运行 GC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Sampler_cpu",
+    "source": "Sampler CPU",
+    "translation": "采样器 CPU"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Sampler_memory",
+    "source": "Sampler Memory",
+    "translation": "采样器内存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Sampling_rate",
+    "source": "&Sampling frequency:",
+    "translation": "采样频率(&S)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Sampling_refresh",
+    "source": "&Sampling and refresh rate:",
+    "translation": "采样和刷新率(&S)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Settings",
+    "source": "Settings",
+    "translation": "设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Track_Every1",
+    "source": "Tr&ack every",
+    "translation": "跟踪每(&A)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_Track_Every2",
+    "source": "object allocations",
+    "translation": "个对象分配"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "LBL_units_ms",
+    "source": "ms.",
+    "translation": "毫秒。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "MSG_Default",
+    "source": "Default",
+    "translation": "默认"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "MSG_DeletedRestart",
+    "source": "<html><b>Restart VisualVM?</b><br><br>Calibration data successfully reset. Do you want to restart<br>VisualVM now to perform a new calibration?</html>",
+    "translation": "<html><b>重启 VisualVM？</b><br><br>校准数据已成功重置。是否立即重启<br>VisualVM 以执行新的校准？</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "MSG_No_presets",
+    "source": "<No Presets Defined>",
+    "translation": "<未定义预设>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "MSG_Preset",
+    "source": "Preset",
+    "translation": "预设"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "OptionsCategory_Name_Profiling",
+    "source": "Profiling",
+    "translation": "性能分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerJDBCPanel_BTN_QuerySize",
+    "source": "Maximum JDBC query size:",
+    "translation": "最大 JDBC 查询大小："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerJDBCPanel_TOOLTIP_QuerySize",
+    "source": "Maximum JDBC query size (can be set from {0} to {1})",
+    "translation": "最大 JDBC 查询大小（可设置为 {0} 到 {1}）"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_BTN_Limit_alloc",
+    "source": "Limit allocations depth:",
+    "translation": "限制分配深度："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_BTN_Track_live",
+    "source": "Track only live objects",
+    "translation": "仅跟踪活动对象"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_LBL_No_alloc",
+    "source": "(no allocation calls)",
+    "translation": "（无分配调用）"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_LBL_unlimited",
+    "source": "unlimited",
+    "translation": "无限制"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_TOOLTIP_Filter",
+    "source": "<html>Profile these classes:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br><br>Special cases:<br><br><code>&nbsp;char[]&nbsp;&nbsp;</code>primitive array<br><code>&nbsp;*&nbsp;or&nbsp;**&nbsp;</code>all classes<br><code>&nbsp;[]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>(on a separate line) include arrays matching the filter<br></html>",
+    "translation": "<html>分析这些类：<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>包及子包中的所有类<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>包中的所有类<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>单个类<br><br>特殊情况：<br><br><code>&nbsp;char[]&nbsp;&nbsp;</code>基本类型数组<br><code>&nbsp;*&nbsp;或&nbsp;**&nbsp;</code>所有类<br><code>&nbsp;[]&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>（单独一行）包含匹配筛选条件的数组<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_TOOLTIP_Limit_alloc",
+    "source": "Unselect to collect full depth allocations call tree",
+    "translation": "取消选择以收集完整深度的分配调用树"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_TOOLTIP_Limit_alloc2",
+    "source": "Limit depth of allocations call tree (select 0 for no allocation calls)",
+    "translation": "限制分配调用树的深度（选择 0 表示无分配调用）"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "ProfilerMemoryPanel_TOOLTIP_Track_live",
+    "source": "Unselect to profile all created objects (including those already released from the heap)",
+    "translation": "取消勾选后，将对所有创建过的对象进行性能分析，包括已从堆中释放的对象"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Allocations",
+    "source": "Only object allocations are recorded",
+    "translation": "仅记录对象分配"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Allocations_GC",
+    "source": "Whole lifecycle of allocated objects is recorded",
+    "translation": "记录已分配对象的整个生命周期"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Create_preset",
+    "source": "Create new preset",
+    "translation": "创建新预设"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Defined_presets",
+    "source": "Defined presets",
+    "translation": "已定义的预设"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Delete_preset",
+    "source": "Delete selected preset",
+    "translation": "删除所选预设"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Exclusive_Filter",
+    "source": "Do not profile outgoing calls of the defined classes or packages",
+    "translation": "不对已定义类或包的外发调用进行性能分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Exclusive_Filter_S",
+    "source": "Do not profile methods of the defined classes or packages",
+    "translation": "不对已定义类或包的方法进行性能分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Inclusive_Filter",
+    "source": "Profile only outgoing calls of the defined classes or packages",
+    "translation": "仅对已定义类或包的外发调用进行性能分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Inclusive_Filter_S",
+    "source": "Profile only methods of the defined classes or packages",
+    "translation": "仅对已定义类或包的方法进行性能分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Instrumentation_Filter",
+    "source": "<html>Include/exclude profiling outgoing calls from these classes or packages:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br><br>Special case:<br><br><code>&nbsp;&lt;empty&gt; or * or **</code>&nbsp;&nbsp;include all classes<br></html>",
+    "translation": "<html>包含/排除这些类或包的外发调用性能分析：<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>包及子包中的所有类<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>包中的所有类<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>单个类<br><br>特殊情况：<br><br><code>&nbsp;&lt;empty&gt; or * or **</code>&nbsp;&nbsp;包含所有类<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Instrumentation_Filter_S",
+    "source": "<html>Profile/do not profile methods of these classes or packages:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br><br>Special case:<br><br><code>&nbsp;&lt;empty&gt; or * or **</code>&nbsp;&nbsp;include all classes<br></html>",
+    "translation": "<html>对这些类或包的方法进行性能分析/不进行性能分析：<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>包及子包中的所有类<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>包中的所有类<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>单个类<br><br>特殊情况：<br><br><code>&nbsp;&lt;empty&gt; or * or **</code>&nbsp;&nbsp;包含所有类<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Manage_presets",
+    "source": "Create or manage presets",
+    "translation": "创建或管理预设"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Query_Filter",
+    "source": "<html>Limit profiled SQL queries based on the text filter (contains).<br><br>Empty filter profiles all SQL queries.</html>",
+    "translation": "<html>根据文本过滤器（包含）限制性能分析的 SQL 查询。<br><br>过滤器为空时对所有 SQL 查询进行性能分析。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Refresh_rate",
+    "source": "Results refresh rate [ms]",
+    "translation": "结果刷新率 [毫秒]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Root_Classes",
+    "source": "<html>Profile methods of these classes or packages:<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package and subpackages<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>all classes in package<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>single class<br><br>Special case:<br><br><code>&nbsp;* or **</code>&nbsp;&nbsp;include all classes<br></html>",
+    "translation": "<html>对这些类或包的方法进行性能分析：<br><br><code>&nbsp;org.mypackage.**&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>包及子包中的所有类<br><code>&nbsp;org.mypackage.*&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</code>包中的所有类<br><code>&nbsp;org.mypackage.MyClass&nbsp;&nbsp;</code>单个类<br><br>特殊情况：<br><br><code>&nbsp;* or **</code>&nbsp;&nbsp;包含所有类<br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Sampling_rate",
+    "source": "Sampling frequency [ms]",
+    "translation": "采样频率 [毫秒]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Sampling_refresh",
+    "source": "Sampling frequency and results refresh rate [ms]",
+    "translation": "采样频率和结果刷新率 [毫秒]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Stack_Traces",
+    "source": "Information about methods allocating the objects is collected",
+    "translation": "收集分配对象的方法的相关信息"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_Track_Every",
+    "source": "Only every n-th object is tracked to reduce profiling overhead. Total number of allocated objects is not affected.",
+    "translation": "仅跟踪每第 n 个对象以减少性能分析开销。分配的对象总数不受影响。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_preset_down",
+    "source": "Move selected preset down",
+    "translation": "将所选预设下移"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/presets/Bundle.properties",
+    "key": "TOOLTIP_preset_up",
+    "source": "Move selected preset up",
+    "translation": "将所选预设上移"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "DESCR_ProfilerSnapshot",
+    "source": "Profiler snapshot.",
+    "translation": "性能分析器快照。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "DESCR_Profiler_Snapshot",
+    "source": "Profiler Snapshot",
+    "translation": "性能分析器快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "MSG_Opening_Profiler_Snapshot",
+    "source": "Opening Profiler Snapshot...",
+    "translation": "正在打开性能分析器快照..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "MSG_Opening_snapshot_failed",
+    "source": "Opening snapshot failed.",
+    "translation": "打开快照失败。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "MSG_Profiler_Snapshots",
+    "source": "Profiler Snapshots",
+    "translation": "性能分析器快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "MSG_Save_Profiler_Snapshot_As",
+    "source": "Save Profiler Snapshot As",
+    "translation": "将性能分析器快照另存为"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiling/snapshot/Bundle.properties",
+    "key": "MSG_SnapshotLoadFailedMsg",
+    "source": "Error while loading snapshot: {0}",
+    "translation": "加载快照时出错：{0}"
+  }
+]

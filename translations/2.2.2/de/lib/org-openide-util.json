@@ -1,0 +1,44 @@
+[
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "MSG_FMT_ObjectForKey",
+    "source": "object for key {0} was not found",
+    "translation": "Objekt für Schlüssel {0} wurde nicht gefunden"
+  },
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "MSG_TooManyArguments",
+    "source": "too many arguments",
+    "translation": "zu viele Argumente"
+  },
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "MSG_UnmatchedBraces",
+    "source": "unmatched braces in the pattern at position",
+    "translation": "unpassende geschweifte Klammern im Muster an Position"
+  },
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Various helper methods and basic concept definitions including lookup, parallel execution and branding support.",
+    "translation": "Verschiedene Hilfsmethoden und grundlegende Konzeptdefinitionen, einschließlich Lookup, paralleler Ausführung und Branding-Unterstützung."
+  },
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Base Utilities API",
+    "translation": "Basis-Utilities-API"
+  },
+  {
+    "bundle": "org/openide/util/base/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Base Utilities API.",
+    "translation": "Basis-Utilities-API."
+  }
+]

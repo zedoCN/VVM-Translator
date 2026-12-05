@@ -1,0 +1,290 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "效能剖析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Java Profiler (Snapshots Tracer)",
+    "translation": "Java 效能剖析器 (快照追蹤器)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ACTION_IdeSnapshot_dialog",
+    "source": "Load IDE Snapshot",
+    "translation": "載入 IDE 快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ACTION_IdeSnapshot_filter",
+    "source": "IDE Snapshots",
+    "translation": "IDE 快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ACTION_IdeSnapshot_name",
+    "source": "L&oad IDE Snapshot...",
+    "translation": "載入 IDE 快照(&O)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_ActionDescr",
+    "source": "Export IDE snapshot...",
+    "translation": "匯出 IDE 快照..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_ActionName",
+    "source": "Export IDE snapshot...",
+    "translation": "匯出 IDE 快照..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_CannotReplaceMsg",
+    "source": "File {0} cannot be replaced.\nCheck file permissions.",
+    "translation": "無法取代檔案 {0}。\n請檢查檔案權限。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_ExportButtonText",
+    "source": "Export",
+    "translation": "匯出"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_ExportFailedMsg",
+    "source": "Exporting snapshot failed:",
+    "translation": "匯出快照失敗："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_ExportToItselfMsg",
+    "source": "Exporting the snapshot to itself.",
+    "translation": "將快照匯出至其本身。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_FileChooserCaption",
+    "source": "Select File or Directory",
+    "translation": "選取檔案或目錄"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_NpssFileFilter",
+    "source": "IDE Snapshots (*{0})",
+    "translation": "IDE 快照 (*{0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_OverwriteFileCaption",
+    "source": "Overwrite Existing File",
+    "translation": "覆寫現有檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_OverwriteFileMsg",
+    "source": "File {0} already exists.\nDo you want to replace it?",
+    "translation": "檔案 {0} 已存在。\n是否要取代它？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "ExportSnapshotAction_ProgressMsg",
+    "source": "Exporting snapshot...",
+    "translation": "正在匯出快照..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_EntireSnapshot",
+    "source": "entire snapshot",
+    "translation": "整個快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_FindMethod",
+    "source": "Select Intervals",
+    "translation": "選取區間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_None",
+    "source": "<none>",
+    "translation": "<無>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_ProfileClass",
+    "source": "Profile Class",
+    "translation": "剖析類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_ProfileMethod",
+    "source": "Profile Method",
+    "translation": "剖析方法"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_SelectingIntervals",
+    "source": "Selecting method intervals...",
+    "translation": "正在選取方法區間..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_Selection",
+    "source": "Selection:",
+    "translation": "選取範圍："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_SingleSample",
+    "source": "sample #{0}",
+    "translation": "樣本 #{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_TwoSamples",
+    "source": "samples #{0} to #{1}",
+    "translation": "樣本 #{0} 至 #{1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "LBL_TwoTimes",
+    "source": "{0} to {1}",
+    "translation": "{0} 至 {1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "MSG_LoadingSnapshot",
+    "source": "Loading snapshot...",
+    "translation": "正在載入快照..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "MSG_ProcessingSelection",
+    "source": "Processing selection...",
+    "translation": "正在處理選取範圍..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "MSG_SnapshotLoadFailedMsg",
+    "source": "Error while loading snapshot {0}:\n{1}",
+    "translation": "載入快照 {0} 時發生錯誤：\n{1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "NpssResolver",
+    "source": "Npss Files",
+    "translation": "Npss 檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tracer",
+    "translation": "追蹤器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Tracer-Framework module is a framework and graphical user interface for visual tracing of applications or other data sources using Tracer probes.\n<BR>\n<BR>\nNote: the public API of this module is not stable, incompatible changes may happen at any time!",
+    "translation": "Tracer-Framework 模組是使用 Tracer 探針對應用程式或其他資料來源進行視覺化追蹤的架構與圖形化使用者介面。\n<BR>\n<BR>\n注意：此模組的公開 API 並不穩定，隨時可能發生不相容的變更！"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Tracer-Framework",
+    "translation": "Tracer-Framework"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Tracer framework and GUI",
+    "translation": "Tracer 架構與 GUI"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "TOOLTIP_ClearMarks",
+    "source": "Clear marks",
+    "translation": "清除標記"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "TOOLTIP_SelectAll",
+    "source": "Select all",
+    "translation": "全選"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/Bundle.properties",
+    "key": "Warning_NegativeValue",
+    "source": "<html><b>One or more probes returned negative value.</b><br><br>Currently this is not supported in Tracer,<br>all negative values will be displayed as 0.</html>",
+    "translation": "<html><b>一個或多個探針傳回負值。</b><br><br>Tracer 目前不支援此情況，<br>所有負值都會顯示為 0。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "ACTION_FixedScale_name",
+    "source": "Fixed scale",
+    "translation": "固定比例"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "ACTION_ScaleToFit_name",
+    "source": "Scale to fit",
+    "translation": "縮放至適合大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "ACTION_WheelHScrolls_name",
+    "source": "Mouse wheel scrolls horizontally",
+    "translation": "滑鼠滾輪水平捲動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "ACTION_WheelVScrolls_name",
+    "source": "Mouse wheel scrolls vertically",
+    "translation": "滑鼠滾輪垂直捲動"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "ACTION_WheelZooms_name",
+    "source": "Mouse wheel zooms",
+    "translation": "滑鼠滾輪縮放"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "ACTION_ZoomIn_name",
+    "source": "Zoom in",
+    "translation": "放大"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "ACTION_ZoomOut_name",
+    "source": "Zoom out",
+    "translation": "縮小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "LBL_Probes",
+    "source": "Probes",
+    "translation": "探針"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "TOOLTIP_DecreaseRowsHeight",
+    "source": "Decrease rows height",
+    "translation": "縮小列高"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "TOOLTIP_IncreaseRowsHeight",
+    "source": "Increase rows height",
+    "translation": "增加列高"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/snaptracer/impl/timeline/Bundle.properties",
+    "key": "TOOLTIP_ResetRowsHeight",
+    "source": "Reset rows height",
+    "translation": "重設列高"
+  }
+]

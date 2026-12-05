@@ -1,0 +1,2384 @@
+[
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "ACD_PluginManagerUI",
+    "source": "Plugin Manager for updating, installing and removing plugins",
+    "translation": "Plugin-Manager zum Aktualisieren, Installieren und Entfernen von Plugins"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "ACD_Reload",
+    "source": "Check for Updates",
+    "translation": "Nach Aktualisierungen suchen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "ACD_Search",
+    "source": "Search Plugins",
+    "translation": "Plugins suchen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "ACD_Tabs",
+    "source": "Switch between updates, available, installed and downloaded plugins",
+    "translation": "Zwischen Aktualisierungen, verfügbaren, installierten und heruntergeladenen Plugins wechseln"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "ACD_UnitTable",
+    "source": "List of Plugins",
+    "translation": "Liste der Plugins"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "ACD_UpdateCenterCustomizer",
+    "source": "Update Center Customizer for editing update center name and URL",
+    "translation": "Update-Center-Anpassung zum Bearbeiten von Name und URL des Update-Centers"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "ACD_UpdateCentersTable",
+    "source": "List of Update Centers allowing to activate or deactivate selected Update Center",
+    "translation": "Liste der Update-Center zum Aktivieren oder Deaktivieren des ausgewählten Update-Centers"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "ACN_DetailsPanel",
+    "source": "Plugin's details",
+    "translation": "Details zum Plugin"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "ACN_DetailsPanel_Button",
+    "source": "Invoke {0} action",
+    "translation": "Aktion {0} aufrufen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "ACN_PluginManagerUI",
+    "source": "Plugin Manager",
+    "translation": "Plugin-Manager"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "ACN_Reload",
+    "source": "Check for Updates",
+    "translation": "Nach Aktualisierungen suchen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "ACN_Tabs",
+    "source": "Switch between updates, available, installed and downloaded plugins",
+    "translation": "Zwischen Aktualisierungen, verfügbaren, installierten und heruntergeladenen Plugins wechseln"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "ACN_UnitDetails",
+    "source": "Plugin Details",
+    "translation": "Plugin-Details"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "ACN_UnitTable",
+    "source": "List of Plugins",
+    "translation": "Liste der Plugins"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "ACN_UpdateCenterCustomizer",
+    "source": "Update Center Customizer",
+    "translation": "Update-Center-Anpassung"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "ACN_UpdateCentersTable",
+    "source": "List of Update Centers",
+    "translation": "Liste der Update-Center"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "AvailableTableModel_Columns_Category",
+    "source": "Category",
+    "translation": "Kategorie"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "AvailableTableModel_Columns_Install",
+    "source": "Install",
+    "translation": "Installieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "AvailableTableModel_Columns_Name",
+    "source": "Name",
+    "translation": "Name"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "AvailableTableModel_Source_Category",
+    "source": "Source",
+    "translation": "Quelle"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "CTL_Error",
+    "source": "Network Problem",
+    "translation": "Netzwerkproblem"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "CTL_FileChooser_Title",
+    "source": "Add Plugins",
+    "translation": "Plugins hinzufügen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "CTL_FileFilterDescription",
+    "source": "Plugin distribution files (*.nbm)",
+    "translation": "Plugin-Verteilungsdateien (*.nbm)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "CTL_ModifiedError",
+    "source": "Module Archive Modified",
+    "translation": "Modularchiv geändert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "CTL_OsgiBundleFilterDescription",
+    "source": "OSGi Bundle files (*.jar)",
+    "translation": "OSGi-Bundle-Dateien (*.jar)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "CTL_ShowProxyOptions",
+    "source": "&Proxy Configuration...",
+    "translation": "&Proxy-Konfiguration..."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "CTL_ShowUnpack200Options",
+    "source": "Choose Un&pack200...",
+    "translation": "Un&pack200 auswählen..."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "CTL_ShowUnpack200Title",
+    "source": "Find unpack200 in JDK8, JDK11, JDK 13",
+    "translation": "unpack200 in JDK8, JDK11, JDK 13 finden"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "CTL_Update_custom",
+    "source": "User Default",
+    "translation": "Benutzerstandard"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "CTL_Update_every_2weeks",
+    "source": "Every Two Weeks",
+    "translation": "Alle zwei Wochen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "CTL_Update_every_day",
+    "source": "Every Day",
+    "translation": "Täglich"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "CTL_Update_every_month",
+    "source": "Every Month",
+    "translation": "Monatlich"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "CTL_Update_every_startup",
+    "source": "Every Startup",
+    "translation": "Bei jedem Start"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "CTL_Update_every_week",
+    "source": "Every Week",
+    "translation": "Wöchentlich"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "CTL_Update_never",
+    "source": "Never",
+    "translation": "Nie"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "CTL_Warning",
+    "source": "Warning",
+    "translation": "Warnung"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "CTL_WriteError",
+    "source": "Write Permissions Problem",
+    "translation": "Schreibberechtigungsproblem"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "InstallTab_Active_Tooltip",
+    "source": "Active",
+    "translation": "Aktiv"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "InstallTab_InActive_Tooltip",
+    "source": "Inactive",
+    "translation": "Inaktiv"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "InstallTab_PendingForDeactivate_Tooltip",
+    "source": "Application restart needed to complete deactivation",
+    "translation": "Neustart der Anwendung erforderlich, um die Deaktivierung abzuschließen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "InstallTab_PendingForInstall_Tooltip",
+    "source": "Application restart needed to complete installation",
+    "translation": "Neustart der Anwendung erforderlich, um die Installation abzuschließen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "InstallTab_ReadOnly_Tooltip",
+    "source": "{0} is in read-only mode and cannot be checked",
+    "translation": "{0} ist im schreibgeschützten Modus und kann nicht geprüft werden"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "InstalledTableModel_Columns_Category",
+    "source": "Category",
+    "translation": "Kategorie"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "InstalledTableModel_Columns_Enabled",
+    "source": "Active",
+    "translation": "Aktiv"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "InstalledTableModel_Columns_Installed",
+    "source": "Installed",
+    "translation": "Installiert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "InstalledTableModel_Columns_Name",
+    "source": "Name",
+    "translation": "Name"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "InstalledTableModel_Columns_Uninstall",
+    "source": "Select",
+    "translation": "Auswählen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "InstalledTableModel_State_Disabled",
+    "source": "Off",
+    "translation": "Aus"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "InstalledTableModel_State_Enabled",
+    "source": "On",
+    "translation": "Ein"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "Less_Command_Text",
+    "source": "{0} less ...",
+    "translation": "{0} weniger ..."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "LocalDownloadSupport_BrokenNBM_Exception",
+    "source": "Cannot read NBM {0} because {1}",
+    "translation": "NBM {0} kann nicht gelesen werden, weil {1}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "LocallyDownloadedTableModel_Columns_Install",
+    "source": "Install",
+    "translation": "Installieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "LocallyDownloadedTableModel_Columns_Name",
+    "source": "Name",
+    "translation": "Name"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "LocallyDownloadedTableModel_Columns_Size",
+    "source": "Size",
+    "translation": "Größe"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "LocallyDownloadedTableModel_Columns_Version",
+    "source": "Version",
+    "translation": "Version"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "More_Command_Text",
+    "source": "{0} more ...",
+    "translation": "{0} mehr ..."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "NetworkProblemPanel_taMessage",
+    "source": "Message of Network Problem",
+    "translation": "Meldung des Netzwerkproblems"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "NetworkProblemPanel_taTitle_ACN",
+    "source": "Network Problem",
+    "translation": "Netzwerkproblem"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "NotificationAlreadyPreparedToIntsall",
+    "source": "Plugin {0} is already prepared to update/install.",
+    "translation": "Plugin {0} ist bereits zum Aktualisieren/Installieren vorbereitet."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "NotificationAlreadyPresent",
+    "source": "Plugin \"{0}\" is already added. Do you want to replace with \"{1}\"?",
+    "translation": "Plugin \"{0}\" ist bereits hinzugefügt. Möchten Sie es durch \"{1}\" ersetzen?"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "NotificationAlreadyPresentTitle",
+    "source": "Replace plugin",
+    "translation": "Plugin ersetzen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "NotificationMoreAlreadyInstalled",
+    "source": "Plugins \"{0}\" are already installed.",
+    "translation": "Plugins \"{0}\" sind bereits installiert."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "NotificationOneAlreadyInstalled",
+    "source": "Plugin \"{0}\" is already installed.",
+    "translation": "Plugin \"{0}\" ist bereits installiert."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "PluginManagerUI.bHelp.text",
+    "source": "&Help",
+    "translation": "&Hilfe"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "PluginManagerUI_UnitTab_Available_Title",
+    "source": "Available Plugins",
+    "translation": "Verfügbare Plugins"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "PluginManagerUI_UnitTab_Available_ToolTip",
+    "source": "No plugins are available. Click Check for Updates for newest plugins.",
+    "translation": "Keine Plugins verfügbar. Klicken Sie auf Nach Updates suchen, um die neuesten Plugins zu finden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "PluginManagerUI_UnitTab_Installed_Title",
+    "source": "Installed",
+    "translation": "Installiert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "PluginManagerUI_UnitTab_Local_Title",
+    "source": "Downloaded",
+    "translation": "Heruntergeladen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "PluginManagerUI_UnitTab_Update_Title",
+    "source": "Updates",
+    "translation": "Updates"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "PluginManagerUI_UnitTab_Update_ToolTip",
+    "source": "Your application is up to date!",
+    "translation": "Ihre Anwendung ist auf dem neuesten Stand!"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "ProblemPanel.cbShowAgain.text",
+    "source": "&Don't show this message again",
+    "translation": "&Diese Meldung nicht mehr anzeigen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab.AddButton.text",
+    "source": "&Add",
+    "translation": "Hinzufügen(&A)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab.EditButton.text",
+    "source": "&Edit",
+    "translation": "B&earbeiten"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab.RemoveButton.text",
+    "source": "&Remove",
+    "translation": "Entfe&rnen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab.addButton.text",
+    "source": "&New",
+    "translation": "&Neu"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab.bProxy.text",
+    "source": "&Proxy Settings",
+    "translation": "&Proxy-Einstellungen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab.bRemove.message",
+    "source": "Are you sure you want to remove following update center: \"{0}\"? ",
+    "translation": "Sind Sie sicher, dass Sie folgendes Update-Center entfernen möchten: \"{0}\"? "
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab.cbSharedInstall.NoSharedMessage",
+    "source": "No shared directories found.",
+    "translation": "Keine freigegebenen Verzeichnisse gefunden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab.cbSharedInstall.NoSharedTitle",
+    "source": "No install directory",
+    "translation": "Kein Installationsverzeichnis"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab.cbSharedInstall.ReadOnlyMessage",
+    "source": "You don't have permission to install plugin(s) into the shared directory:\n{0}\nTo perform installation into the shared directory, you should run the application as a user with administrative privilege.",
+    "translation": "Sie haben keine Berechtigung, Plugins in das freigegebene Verzeichnis zu installieren:\n{0}\nUm die Installation in das freigegebene Verzeichnis durchzuführen, sollten Sie die Anwendung als Benutzer mit Administratorrechten ausführen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab.cbSharedInstall.ReadOnlyTitle",
+    "source": "Write Permission",
+    "translation": "Schreibberechtigung"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab.lCheckPeriod.text",
+    "source": "&Check Interval:",
+    "translation": "Prüfintervall(&C):"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab.lConnection.text",
+    "source": "Automatically Check for Updates",
+    "translation": "Automatisch nach Updates suchen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab.lGeneral.text",
+    "source": "Advanced",
+    "translation": "Erweitert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab.lLocation.text",
+    "source": "Plugin &Install Location:",
+    "translation": "Plugin-&Installationsort:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab.lUpdateCenters.text",
+    "source": "Configuration of &Update Centers:",
+    "translation": "Konfiguration der &Update-Center:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab_NewProviderName",
+    "source": "New Provider",
+    "translation": "Neuer Anbieter"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab_UpdateUnitProvider_Description",
+    "source": "Description:",
+    "translation": "Beschreibung:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab_UpdateUnitProvider_URL",
+    "source": "URL:",
+    "translation": "URL:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTab_displayName",
+    "source": "Settings",
+    "translation": "Einstellungen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTable_ActiveColumn",
+    "source": "Active",
+    "translation": "Aktiv"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTable_NameColumn",
+    "source": "Name",
+    "translation": "Name"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "SettingsTable_URLColumn",
+    "source": "URL",
+    "translation": "URL"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitDetails_New_Internal_Update_Mark",
+    "source": "new!",
+    "translation": "neu!"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitDetails_Plugin_Author",
+    "source": "Author: ",
+    "translation": "Autor: "
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitDetails_Plugin_AvailableVersion",
+    "source": "Available version: ",
+    "translation": "Verfügbare Version: "
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitDetails_Plugin_CodeName",
+    "source": "Code name: ",
+    "translation": "Codename: "
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitDetails_Plugin_Collecting_Dependencies",
+    "source": "Collecting dependencies...",
+    "translation": "Abhängigkeiten werden ermittelt..."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitDetails_Plugin_Date",
+    "source": "Date: ",
+    "translation": "Datum: "
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitDetails_Plugin_Description",
+    "source": "Plugin Description",
+    "translation": "Plugin-Beschreibung"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitDetails_Plugin_Homepage",
+    "source": "Homepage: ",
+    "translation": "Homepage: "
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitDetails_Plugin_InstalledVersion",
+    "source": "Installed version: ",
+    "translation": "Installierte Version: "
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitDetails_Plugin_Notification",
+    "source": "Important note",
+    "translation": "Wichtiger Hinweis"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitDetails_Plugin_Source",
+    "source": "Source: ",
+    "translation": "Quelle: "
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitDetails_Plugin_Version",
+    "source": "Version: ",
+    "translation": "Version: "
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab.detailView.text",
+    "source": "Sho&w details",
+    "translation": "Details anzeigen(&W)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_ActivateAction",
+    "source": "&Activate",
+    "translation": "&Aktivieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_ActivateCategoryAction",
+    "source": "Activate Category",
+    "translation": "Kategorie aktivieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_ActivateRowAction",
+    "source": "&Activate",
+    "translation": "&Aktivieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_CheckAction",
+    "source": "Check",
+    "translation": "Prüfen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_CheckAllAction",
+    "source": "Check All",
+    "translation": "Alle prüfen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_CheckCategoryAction",
+    "source": "Check Category",
+    "translation": "Kategorie prüfen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_DeactivateAction",
+    "source": "&Deactivate",
+    "translation": "&Deaktivieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_DeactivateCategoryAction",
+    "source": "Deactivate Category",
+    "translation": "Kategorie deaktivieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_DeactivateRowAction",
+    "source": "&Deactivate",
+    "translation": "&Deaktivieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_InitAndCheckingForUpdates",
+    "source": "Initializing the list of plugins... ",
+    "translation": "Plugin-Liste wird initialisiert... "
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_InstallRowAction",
+    "source": "&Install",
+    "translation": "&Installieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_LessAction",
+    "source": "Show Fewer Plugins",
+    "translation": "Weniger Plugins anzeigen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_LocalUpdateRowAction",
+    "source": "&Install",
+    "translation": "&Installieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_MoreAction",
+    "source": "Show More Plugins",
+    "translation": "Mehr Plugins anzeigen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_OperationName_Text_AVAILABLE",
+    "source": "Install",
+    "translation": "Installieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_OperationName_Text_INSTALLED",
+    "source": "Uninstall",
+    "translation": "Deinstallieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_OperationName_Text_LOCAL",
+    "source": "Install",
+    "translation": "Installieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_OperationName_Text_UPDATE",
+    "source": "Update",
+    "translation": "Aktualisieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_PrepareReloadAction",
+    "source": "Please wait a while reloading catalog",
+    "translation": "Bitte warten Sie, während der Katalog neu geladen wird"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_ReloadAction",
+    "source": "Check &for Newest",
+    "translation": "Nach neuesten suchen(&F)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_ReloadActionUpdates",
+    "source": "Check &for Updates",
+    "translation": "Nach Updates suchen(&F)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_ReloadTime",
+    "source": "Last Check: {0}",
+    "translation": "Letzte Prüfung: {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_ReloadTime_Never",
+    "source": "never",
+    "translation": "nie"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_RemoveLocallyDownloadedAction",
+    "source": "&Remove",
+    "translation": "Entfe&rnen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_TooltipCheckBox_AVAILABLE",
+    "source": "Check plugin {0}",
+    "translation": "Plugin {0} prüfen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_TooltipCheckBox_INSTALLED",
+    "source": "Check plugin {0}",
+    "translation": "Plugin {0} prüfen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_TooltipCheckBox_LOCAL",
+    "source": "Check plugin {0}",
+    "translation": "Plugin {0} prüfen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_TooltipCheckBox_UPDATE",
+    "source": "Check plugin {0}",
+    "translation": "Plugin {0} prüfen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_Tooltip_AddAction_LOCAL",
+    "source": "Add the locally downloaded plugins",
+    "translation": "Lokal heruntergeladene Plugins hinzufügen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_Tooltip_RefreshAction",
+    "source": "Check for Updates",
+    "translation": "Nach Updates suchen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_Tooltip_RemoveAction_LOCAL",
+    "source": "Remove plugin from the list",
+    "translation": "Plugin aus der Liste entfernen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_UncheckAllAction",
+    "source": "Uncheck All",
+    "translation": "Alle abwählen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_UncheckCategoryAction",
+    "source": "Uncheck Category",
+    "translation": "Kategorie abwählen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_UninstallRowAction",
+    "source": "U&ninstall",
+    "translation": "Dei&nstallieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_UpdateRowAction",
+    "source": "&Update",
+    "translation": "Akt&ualisieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_bAddLocallyDownloads_ACD",
+    "source": "Add Plugins to use the file browser to add any plugins that you downloaded to your local system",
+    "translation": "Plugins hinzufügen: Verwenden Sie den Dateibrowser, um Plugins hinzuzufügen, die Sie auf Ihr lokales System heruntergeladen haben"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_bAddLocallyDownloads_ACN",
+    "source": "Add Plugins",
+    "translation": "Plugins hinzufügen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_bAddLocallyDownloads_Name",
+    "source": "&Add Plugins...",
+    "translation": "Plugins hinzufügen(&A)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_bClose_Text",
+    "source": "&Close",
+    "translation": "S&chließen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_bTabAction_Name_AVAILABLE",
+    "source": "&Install",
+    "translation": "&Installieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_bTabAction_Name_INSTALLED",
+    "source": "U&ninstall",
+    "translation": "Dei&nstallieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_bTabAction_Name_LOCAL",
+    "source": "&Install",
+    "translation": "&Installieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_bTabAction_Name_UPDATE",
+    "source": "&Update",
+    "translation": "Akt&ualisieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_lHowManySelected_Many_Text",
+    "source": "{0} plugins selected",
+    "translation": "{0} Plugins ausgewählt"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_lHowManySelected_Single_Text",
+    "source": "{0} plugin selected",
+    "translation": "{0} Plugin ausgewählt"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UnitTab_lWarning_Text",
+    "source": "{0} operation will require restart of the application",
+    "translation": "{0} Vorgang erfordert einen Neustart der Anwendung"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "Unit_InternalUpdates_Title",
+    "source": "Internal Updates",
+    "translation": "Interne Updates"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "Unit_InternalUpdates_Version",
+    "source": "(Internal Updates)",
+    "translation": "(Interne Updates)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateTableModel_Columns_Available",
+    "source": "Available",
+    "translation": "Verfügbar"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateTableModel_Columns_Category",
+    "source": "Category",
+    "translation": "Kategorie"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateTableModel_Columns_Installed",
+    "source": "Installed",
+    "translation": "Installiert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateTableModel_Columns_Name",
+    "source": "Name",
+    "translation": "Name"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateTableModel_Columns_Size",
+    "source": "Size",
+    "translation": "Größe"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateTableModel_Columns_Update",
+    "source": "Update",
+    "translation": "Update"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateUnitProviderPanel.cbActive.adesc",
+    "source": "Check for updates automatically",
+    "translation": "Automatisch nach Updates suchen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateUnitProviderPanel.cbActive.text",
+    "source": "&Check for updates automatically",
+    "translation": "Automatisch nach Updates suchen (&C)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateUnitProviderPanel.cbTrusted.text",
+    "source": "&Trust update center fully and allow automatic installations",
+    "translation": "Update-Center vollständig vertrauen und automatische Installationen zulassen (&T)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateUnitProviderPanel.error.name.dup",
+    "source": "Update Center with the same name already exist",
+    "translation": "Ein Update-Center mit demselben Namen existiert bereits"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateUnitProviderPanel.error.name.short",
+    "source": "Update Center name is not specified",
+    "translation": "Update-Center-Name ist nicht angegeben"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateUnitProviderPanel.error.name.toolong",
+    "source": "Update Center name is too long",
+    "translation": "Update-Center-Name ist zu lang"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateUnitProviderPanel.error.url.invalid",
+    "source": "Update Center URL is invalid",
+    "translation": "Update-Center-URL ist ungültig"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateUnitProviderPanel.error.url.short",
+    "source": "Update Center URL is not specified",
+    "translation": "Update-Center-URL ist nicht angegeben"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateUnitProviderPanel.lName.adesc",
+    "source": "Name",
+    "translation": "Name"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateUnitProviderPanel.lName.text",
+    "source": "&Name:",
+    "translation": "&Name:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateUnitProviderPanel.lURL.adesc",
+    "source": "URL",
+    "translation": "URL"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateUnitProviderPanel.lURL.text",
+    "source": "&URL:",
+    "translation": "&URL:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateUnitProviderPanel_OK",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "UpdateUnitProviderPanel_displayName",
+    "source": "Update Center Customizer",
+    "translation": "Update-Center anpassen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "Utilities_Bridges_Category",
+    "source": "Bridges",
+    "translation": "Brücken"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "Utilities_CheckingForUpdates",
+    "source": "Checking for updates",
+    "translation": "Suche nach Updates"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "Utilities_DownloadSize_B",
+    "source": "B",
+    "translation": "B"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "Utilities_DownloadSize_GB",
+    "source": "GB",
+    "translation": "GB"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "Utilities_DownloadSize_MB",
+    "source": "MB",
+    "translation": "MB"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "Utilities_DownloadSize_kB",
+    "source": "kB",
+    "translation": "kB"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "Utilities_Libraries_Category",
+    "source": "Libraries",
+    "translation": "Bibliotheken"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "Utilities_NetworkProblem_Cancel",
+    "source": "Cancel",
+    "translation": "Abbrechen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "Utilities_NetworkProblem_Continue",
+    "source": "&Try again",
+    "translation": "Erneut versuchen (&T)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "Utilities_NetworkProblem_Skip",
+    "source": "&Skip",
+    "translation": "Überspringen (&S)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "Utilities_NetworkProblem_Text",
+    "source": "Unable to connect to the {0} because of {1}",
+    "translation": "Verbindung zu {0} wegen {1} nicht möglich"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "Utilities_Unsorted_Category",
+    "source": "Uncategorized",
+    "translation": "Nicht kategorisiert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "active_handle",
+    "source": "Activating modules",
+    "translation": "Module werden aktiviert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "active_handle_single",
+    "source": "Activating {0}",
+    "translation": "{0} wird aktiviert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "cbLocation_InstallDefault",
+    "source": "Default",
+    "translation": "Standard"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "cbLocation_InstallGlobal",
+    "source": "Force install into shared directories",
+    "translation": "Installation in gemeinsam genutzte Verzeichnisse erzwingen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "cbLocation_InstallLocal",
+    "source": "Force install into user directory",
+    "translation": "Installation in Benutzerverzeichnis erzwingen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "install_taMessage_ErrorText",
+    "source": "The validation of downloaded plugins cannot be completed, cause: {0}",
+    "translation": "Die Validierung der heruntergeladenen Plugins kann nicht abgeschlossen werden, Ursache: {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "install_taTitle_Text",
+    "source": "Cannot complete the validation of downloaded plugins",
+    "translation": "Validierung der heruntergeladenen Plugins kann nicht abgeschlossen werden"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "lSearch1.text",
+    "source": "&Search:",
+    "translation": "&Suchen:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "modified_taMessage_ErrorText",
+    "source": "The installation of download plugins cannot be completed, cause: {0}",
+    "translation": "Die Installation der heruntergeladenen Plugins kann nicht abgeschlossen werden, Ursache: {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "modified_taTitle_Text",
+    "source": "Module {0} has been modified and cannot be installed.",
+    "translation": "Modul {0} wurde geändert und kann nicht installiert werden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "networkproblem_header",
+    "source": "Unable to connect  to the NetBeans plugin portal",
+    "translation": "Verbindung zum NetBeans-Plugin-Portal nicht möglich"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "networkproblem_message",
+    "source": "Check your proxy settings or try again later. The server may be unavailable at the moment. You may also want to make sure that your firewall is not blocking network traffic.",
+    "translation": "Überprüfen Sie Ihre Proxy-Einstellungen oder versuchen Sie es später erneut. Der Server ist möglicherweise momentan nicht verfügbar. Stellen Sie außerdem sicher, dass Ihre Firewall den Netzwerkverkehr nicht blockiert."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "nodownload_header",
+    "source": "Modules have not been downloaded",
+    "translation": "Module wurden nicht heruntergeladen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "nodownload_header_single",
+    "source": "\"{0}\" module has not been downloaded",
+    "translation": "Modul \"{0}\" wurde nicht heruntergeladen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "nodownload_message",
+    "source": "You can try to download modules again",
+    "translation": "Sie können erneut versuchen, die Module herunterzuladen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "nodownload_message_single",
+    "source": "You can try to download \"{0}\" module again",
+    "translation": "Sie können erneut versuchen, das Modul \"{0}\" herunterzuladen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "proxy_button",
+    "source": "&Proxy Settings...",
+    "translation": "Proxy-Einstellungen... (&P)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "proxy_taMessage_ErrorText",
+    "source": "Not all of the plugins have been successfully downloaded. The server may be unavailable at the moment. Try again later.",
+    "translation": "Nicht alle Plugins wurden erfolgreich heruntergeladen. Der Server ist möglicherweise momentan nicht verfügbar. Versuchen Sie es später erneut."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "proxy_taMessage_WarningText",
+    "source": "Check your proxy settings or try again later. The server may be unavailable at the moment. \n\nYou may also want to make sure that your firewall is not blocking network traffic.",
+    "translation": "Überprüfen Sie Ihre Proxy-Einstellungen oder versuchen Sie es später erneut. Der Server ist möglicherweise momentan nicht verfügbar. \n\nStellen Sie außerdem sicher, dass Ihre Firewall den Netzwerkverkehr nicht blockiert."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "proxy_taMessage_WarningTextWithReload",
+    "source": "Check your proxy settings or try again later. The server may be unavailable at the moment. \n\nYou may also want to make sure that your firewall is not blocking network traffic. \n\nYour cache may be out of date. Please click Check for Updates to refresh content.",
+    "translation": "Überprüfen Sie Ihre Proxy-Einstellungen oder versuchen Sie es später erneut. Der Server ist möglicherweise momentan nicht verfügbar. \n\nStellen Sie außerdem sicher, dass Ihre Firewall den Netzwerkverkehr nicht blockiert. \n\nIhr Cache ist möglicherweise veraltet. Klicken Sie auf Nach Updates suchen, um den Inhalt zu aktualisieren."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "proxy_taTitle_Text",
+    "source": "Unable to connect to the Update Center",
+    "translation": "Verbindung zum Update-Center nicht möglich"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "resolve_title",
+    "source": "Resolve Reference Problem",
+    "translation": "Referenzproblem beheben"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "resolve_title_single",
+    "source": "Resolve \"{0}\" Reference Problem",
+    "translation": "Referenzproblem von \"{0}\" beheben"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "searching_handle",
+    "source": "Searching for modules on NetBeans plugin portal...",
+    "translation": "Suche nach Modulen im NetBeans-Plugin-Portal..."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "searching_handle_single",
+    "source": "Searching for \"{0}\" module on NetBeans plugin portal...",
+    "translation": "Suche nach Modul \"{0}\" im NetBeans-Plugin-Portal..."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "tryagain_button",
+    "source": "Try &Again",
+    "translation": "Erneut versuchen (&A)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "unit_already_installed",
+    "source": "Plugin {0} is already installed.",
+    "translation": "Plugin {0} ist bereits installiert."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "write_taMessage_WarningText",
+    "source": "To perform installation into the installation directory, you should run the application as a user with administrative privilege, i.e. <i>Run as administrator</i> on Windows platform or run as <i>sudo</i> command on Unix-like systems.",
+    "translation": "Um die Installation im Installationsverzeichnis durchzuführen, sollten Sie die Anwendung als Benutzer mit Administratorrechten ausführen, d.h. <i>Als Administrator ausführen</i> unter Windows oder als <i>sudo</i>-Befehl unter Unix-ähnlichen Systemen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle.properties",
+    "key": "write_taTitle_Text",
+    "source": "You don''t have permission to install plugin <b>{0}</b> into the installation directory.",
+    "translation": "Sie haben keine Berechtigung, das Plugin <b>{0}</b> im Installationsverzeichnis zu installieren."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/actions/Bundle.properties",
+    "key": "AutoupdateCheckScheduler_InstallInProgress",
+    "source": "Please wait, another install task in progress...",
+    "translation": "Bitte warten, eine andere Installationsaufgabe läuft..."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/actions/Bundle.properties",
+    "key": "AutoupdateCheckScheduler_UpdateFound_Hint",
+    "source": "Click here to make your application up to date.",
+    "translation": "Klicken Sie hier, um Ihre Anwendung zu aktualisieren."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/actions/Bundle.properties",
+    "key": "AutoupdateCheckScheduler_UpdateFound_ToolTip",
+    "source": "{0} update found.",
+    "translation": "{0} Update gefunden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/actions/Bundle.properties",
+    "key": "AutoupdateCheckScheduler_UpdatesFound_ToolTip",
+    "source": "{0} updates found.",
+    "translation": "{0} Updates gefunden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/actions/Bundle.properties",
+    "key": "CTL_CheckForUpdatesAction",
+    "source": "Check for &Updates",
+    "translation": "Nach Updates suchen (&U)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/actions/Bundle.properties",
+    "key": "PluginManagerAction_Name",
+    "source": "Plu&gins",
+    "translation": "Plugins (&g)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/actions/Bundle.properties",
+    "key": "PluginManager_CloseButton_Name",
+    "source": "&Close",
+    "translation": "Schließen (&C)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/actions/Bundle.properties",
+    "key": "PluginManager_Panel_Name",
+    "source": "Plugins",
+    "translation": "Plugins"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "The UI allows to browse the installation and contents of registered Update Centers, to download updates or new modules and to automatically install modules.",
+    "translation": "Die Benutzeroberfläche ermöglicht das Durchsuchen der Installation und der Inhalte registrierter Update-Center, das Herunterladen von Updates oder neuen Modulen und das automatische Installieren von Modulen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Auto Update UI",
+    "translation": "Auto-Update-UI"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Supplies UI of Auto Update Services",
+    "translation": "Stellt die Benutzeroberfläche der Auto-Update-Dienste bereit"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Done",
+    "source": "Done.",
+    "translation": "Fertig."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Header_InstallDone_Content",
+    "source": "Click Next to continue installing the remaining selected plugins using the plugin installer.",
+    "translation": "Klicken Sie auf Weiter, um die verbleibenden ausgewählten Plugins mit dem Plugin-Installer zu installieren."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Header_InstallDone_Head",
+    "source": "Installation completed successfully",
+    "translation": "Installation erfolgreich abgeschlossen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Header_InstallFail_Content",
+    "source": "Click Cancel to quit the plugin installer.",
+    "translation": "Klicken Sie auf Abbrechen, um den Plugin-Installer zu beenden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Header_InstallFail_Head",
+    "source": "Installation failed.",
+    "translation": "Installation fehlgeschlagen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Header_Install_Content",
+    "source": "Please wait until the installer completes the installation.",
+    "translation": "Bitte warten Sie, bis der Installer die Installation abgeschlossen hat."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Header_Install_Head",
+    "source": "Install",
+    "translation": "Installieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Header_Install_Restart_Content",
+    "source": "Restart application to finish plugin installation.",
+    "translation": "Starten Sie die Anwendung neu, um die Plugin-Installation abzuschließen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Header_Install_Restart_Head",
+    "source": "Restart application to complete installation",
+    "translation": "Anwendung neu starten, um die Installation abzuschließen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Header_UninstallDone_Content",
+    "source": "Click Next to continue uninstalling the remaining selected plugins.",
+    "translation": "Klicken Sie auf Weiter, um die Deinstallation der verbleibenden ausgewählten Plugins fortzusetzen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Header_UninstallDone_Head",
+    "source": "Uninstallation completed successfully",
+    "translation": "Deinstallation erfolgreich abgeschlossen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Header_UninstallFail_Content",
+    "source": "Click Cancel to quit the plugin installer.",
+    "translation": "Klicken Sie auf Abbrechen, um den Plugin-Installer zu beenden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Header_UninstallFail_Head",
+    "source": "Installation failed",
+    "translation": "Installation fehlgeschlagen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Header_Uninstall_Content",
+    "source": "Please wait until the installer finishes uninstalling the selected plugins.",
+    "translation": "Bitte warten, bis der Installer das Deinstallieren der ausgewählten Plugins abgeschlossen hat."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Header_Uninstall_Head",
+    "source": "Uninstallation",
+    "translation": "Deinstallation"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Header_Uninstall_Restart_Content",
+    "source": "Restart application to finish plugin uninstallation.",
+    "translation": "Starten Sie die Anwendung neu, um die Plugin-Deinstallation abzuschließen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Header_Uninstall_Restart_Head",
+    "source": "Restart application to complete uninstallation",
+    "translation": "Anwendung neu starten, um die Deinstallation abzuschließen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_InstallDone_Text",
+    "source": "The Plugin Installer has successfully finished the installation.",
+    "translation": "Der Plugin-Installer hat die Installation erfolgreich abgeschlossen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_InstallFail_Text",
+    "source": "Installation of {0} failed.",
+    "translation": "Installation von {0} fehlgeschlagen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Install_InstallingPlugins",
+    "source": "Installing plugins using the plugin's installer...",
+    "translation": "Plugins werden mit dem Plugin-Installer installiert..."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Install_RestartNeeded",
+    "source": "Restart the application to complete the installation.",
+    "translation": "Starten Sie die Anwendung neu, um die Installation abzuschließen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_UninstallDone_Text",
+    "source": "The Plugin Installer has successfully finished the uninstallation.",
+    "translation": "Der Plugin-Installer hat die Deinstallation erfolgreich abgeschlossen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_UninstallFail_Text",
+    "source": "Uninstallation of {0} failed.",
+    "translation": "Deinstallation von {0} fehlgeschlagen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Uninstall_RestartNeeded",
+    "source": "Restart the application to complete the uninstallation.",
+    "translation": "Starten Sie die Anwendung neu, um die Deinstallation abzuschließen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "CustomHandleStep_Uninstall_UninstallingPlugins",
+    "source": "Uninstalling plugins using the plugin's installer...",
+    "translation": "Plugins werden mit dem Plugin-Installer deinstalliert..."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "DependenciesResolutionStep_Table_Title",
+    "source": "The following plugins will also be installed because one or more of the plugins you are about to install depend on them:",
+    "translation": "Die folgenden Plugins werden ebenfalls installiert, da ein oder mehrere der Plugins, die Sie installieren möchten, von ihnen abhängen:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_Done",
+    "source": "Done.",
+    "translation": "Fertig."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_DownloadProblem",
+    "source": "There were some problems while storing {0}.\nCause: {1}",
+    "translation": "Beim Speichern von {0} sind Probleme aufgetreten.\nUrsache: {1}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_DownloadProblem_SomePlugins",
+    "source": "selected plugins",
+    "translation": "ausgewählte Plugins"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_Download_DownloadingPlugins",
+    "source": "Downloading plugins...",
+    "translation": "Plugins werden heruntergeladen..."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_Header_Download_Content",
+    "source": "Please wait until the installer downloads the requested plugins.",
+    "translation": "Bitte warten, bis der Installer die angeforderten Plugins heruntergeladen hat."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_Header_Download_Head",
+    "source": "Download",
+    "translation": "Herunterladen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_Header_InstallDone_Content",
+    "source": "Click Finish to quit the installer.",
+    "translation": "Klicken Sie auf Fertig stellen, um den Installer zu beenden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_Header_InstallDone_Head",
+    "source": "Installation completed successfully",
+    "translation": "Installation erfolgreich abgeschlossen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_Header_InstallUnsuccessful_Content",
+    "source": "Click Finish to quit the installer and try to restart application.",
+    "translation": "Klicken Sie auf Fertig stellen, um den Installer zu beenden und zu versuchen, die Anwendung neu zu starten."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_Header_InstallUnsuccessful_Head",
+    "source": "Installation completed unsuccessfully",
+    "translation": "Installation nicht erfolgreich abgeschlossen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_Header_Install_Content",
+    "source": "Please wait until the installer completes the installation.",
+    "translation": "Bitte warten, bis der Installer die Installation abgeschlossen hat."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_Header_Install_Head",
+    "source": "Install",
+    "translation": "Installieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_Header_Restart_Content",
+    "source": "Restart application to finish plugin installation.",
+    "translation": "Starten Sie die Anwendung neu, um die Plugin-Installation abzuschließen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_Header_Restart_Head",
+    "source": "Restart application to complete installation",
+    "translation": "Anwendung neu starten, um die Installation abzuschließen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_Header_Verify_Content",
+    "source": "Please wait until the installer validates the downloaded plugins.",
+    "translation": "Bitte warten, bis der Installer die heruntergeladenen Plugins überprüft hat."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_Header_Verify_Head",
+    "source": "Validate",
+    "translation": "Überprüfen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_InstallDone_Text",
+    "source": "The Plugin Installer has successfully installed the following plugins:",
+    "translation": "Der Plugin-Installer hat die folgenden Plugins erfolgreich installiert:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_InstallUnsuccessful_Text",
+    "source": "The Plugin Installer found problem {0} while install the following plugins:",
+    "translation": "Der Plugin-Installer hat bei der Installation der folgenden Plugins das Problem {0} festgestellt:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_Install_InstallingPlugins",
+    "source": "Installing plugins...",
+    "translation": "Plugins werden installiert..."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_NetworkProblem_Continue",
+    "source": "&Try again",
+    "translation": "Erneu&t versuchen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_NetworkProblem_Text",
+    "source": "Networking problem in {0}",
+    "translation": "Netzwerkproblem in {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_Unsuccessful",
+    "source": "Installation is completed but some problem found: {0}.",
+    "translation": "Die Installation ist abgeschlossen, aber es wurden Probleme festgestellt: {0}."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallStep_Validate_ValidatingPlugins",
+    "source": "Validating plugins...",
+    "translation": "Plugins werden überprüft..."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallSupport_InBackground_NetworkError",
+    "source": "Unable to connect to the Update Center.",
+    "translation": "Verbindung zum Update-Center nicht möglich."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallSupport_InBackground_NetworkError_Details",
+    "source": "details",
+    "translation": "Details"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallSupport_RestartNeeded",
+    "source": "Restart the application to complete the installation.",
+    "translation": "Starten Sie die Anwendung neu, um die Installation abzuschließen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallUnitWizardModel_Buttons_Close",
+    "source": "&Finish",
+    "translation": "&Fertig stellen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallUnitWizardModel_Buttons_Install",
+    "source": "&Install",
+    "translation": "&Installieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallUnitWizardModel_Buttons_Next",
+    "source": "Next",
+    "translation": "Weiter"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallUnitWizardModel_Buttons_RestartLater",
+    "source": "Restart &Later",
+    "translation": "Später neu starten(&L)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallUnitWizardModel_Buttons_RestartNow",
+    "source": "&Restart Now",
+    "translation": "Jetzt neu sta&rten"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallUnitWizardModel_Buttons_Update",
+    "source": "&Update",
+    "translation": "Akt&ualisieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "InstallUnitWizard_Title",
+    "source": "Plugin Installer",
+    "translation": "Plugin-Installer"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "LazyOperationDescriptionStep_FindUpdates_Title",
+    "source": "<b>Checking for updates.</b><br>Please wait while the installer checks for available updates.",
+    "translation": "<b>Suche nach Updates.</b><br>Bitte warten, während der Installer nach verfügbaren Updates sucht."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "LazyOperationDescriptionStep_NoUpdates",
+    "source": "There are no updates available.",
+    "translation": "Es sind keine Updates verfügbar."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "LazyOperationDescriptionStep_NoUpdatesWithProblems",
+    "source": "Check your network connection, verify that your proxy settings<br>are configured correctly, or try again later.",
+    "translation": "Überprüfen Sie Ihre Netzwerkverbindung, stellen Sie sicher, dass Ihre Proxy-Einstellungen<br>korrekt konfiguriert sind, oder versuchen Sie es später erneut."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "LazyOperationDescriptionStep_NoUpdatesWithProblems_Title",
+    "source": "<h3>Checking for updates failed.</h3>",
+    "translation": "<h3>Suche nach Updates fehlgeschlagen.</h3>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "LazyOperationDescriptionStep_NoUpdates_Title",
+    "source": "<h3>Your application is up to date!</h3>",
+    "translation": "<h3>Ihre Anwendung ist auf dem neuesten Stand!</h3>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "LazyOperationDescriptionStep_Notifications_Title",
+    "source": "<h3>Notifications</h3>",
+    "translation": "<h3>Benachrichtigungen</h3>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "LicenseApprovalPanel.cbAccept.text",
+    "source": "I &accept the terms in all of the license agreements.",
+    "translation": "Ich &akzeptiere die Bedingungen aller Lizenzvereinbarungen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "LicenseApprovalPanel.lbPlugins.text",
+    "source": "Plugins:",
+    "translation": "Plugins:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "LicenseApprovalPanel_Header_Content",
+    "source": "Please read all of the following license agreements carefully.",
+    "translation": "Bitte lesen Sie alle folgenden Lizenzvereinbarungen sorgfältig durch."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "LicenseApprovalPanel_Header_Head",
+    "source": "License Agreement",
+    "translation": "Lizenzvereinbarung"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "LicenseApprovalPanel_taTitle_Text",
+    "source": "In order to continue with the installation, you need to agree with all of the license agreements associated with the particular plugins.\n\n",
+    "translation": "Um mit der Installation fortzufahren, müssen Sie allen Lizenzvereinbarungen der jeweiligen Plugins zustimmen.\n\n"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "LicenseApprovalPanel_tpLicense_Head",
+    "source": "{0} License Agreement",
+    "translation": "Lizenzvereinbarung für {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStepActivate_Table_Title",
+    "source": "The following plugins will be activated:",
+    "translation": "Die folgenden Plugins werden aktiviert:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_AffectedPlugin",
+    "source": "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{0}<br>",
+    "translation": "&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{0}<br>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_AffectedPluginByBrokenDep",
+    "source": "The following plugins are affected:<br>",
+    "translation": "Die folgenden Plugins sind betroffen:<br>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_AffectedPluginByBrokenDepOnce",
+    "source": "The following plugin is affected:<br>",
+    "translation": "Das folgende Plugin ist betroffen:<br>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_BrokenJavaDepInit",
+    "source": "<h3>Some plugins require the Java platform in version {0}</h3>{1}<br><br>",
+    "translation": "<h3>Einige Plugins erfordern die Java-Plattform in Version {0}</h3>{1}<br><br>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_BrokenModuleDep",
+    "source": "The plugin {0} would also need to be installed.",
+    "translation": "Das Plugin {0} müsste ebenfalls installiert werden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_BrokenModuleDepInit",
+    "source": "<h3>Some plugins require plugin {0} to be installed.</h3>{1}<br><br>",
+    "translation": "<h3>Einige Plugins erfordern die Installation des Plugins {0}.</h3>{1}<br><br>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_BrokenModuleImplDep",
+    "source": "The plugin {0} is requested in implementation version {1}.",
+    "translation": "Das Plugin {0} wird in Implementierungsversion {1} angefordert."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_BrokenModuleNameDep",
+    "source": "The plugin named {0} is needed and not found.",
+    "translation": "Das Plugin mit dem Namen {0} wird benötigt und wurde nicht gefunden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_BrokenModuleOnlyVersionDep",
+    "source": "The plugin {0} is requested in version {1}.",
+    "translation": "Das Plugin {0} wird in Version {1} angefordert."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_BrokenModuleReleaseVersionDep",
+    "source": "The plugin {0} is requested in version >= {1} (release version {2}) but only {3} (of release version different from {2}) was found.",
+    "translation": "Das Plugin {0} wird in Version >= {1} (Release-Version {2}) angefordert, aber es wurde nur {3} (mit einer von {2} abweichenden Release-Version) gefunden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_BrokenModuleVersionDep",
+    "source": "The plugin {0} is requested in version >= {1} but only {2} was found.",
+    "translation": "Das Plugin {0} wird in Version >= {1} angefordert, aber es wurde nur {2} gefunden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_BrokenPackageDepInit",
+    "source": "<h3>Some plugins require JDK</h3>Some of the selected plugins require the JDK in order to function. Currently, NetBeans IDE appears to be running with the JRE instead of the full JDK.<br><br>To use these plugins, start IDE with the <code>--jdkhome</code> command line option set to the location of a JDK installation. See <a href=\"http://wiki.netbeans.org/FaqRunningOnJre\">http://wiki.netbeans.org/FaqRunningOnJre</a> for more information.<br><br>",
+    "translation": "<h3>Einige Plugins erfordern das JDK</h3>Einige der ausgewählten Plugins benötigen das JDK, um zu funktionieren. Derzeit scheint NetBeans IDE mit der JRE statt mit dem vollständigen JDK zu laufen.<br><br>Um diese Plugins zu verwenden, starten Sie die IDE mit der Kommandozeilenoption <code>--jdkhome</code>, die auf den Installationsort eines JDK gesetzt ist. Weitere Informationen finden Sie unter <a href=\"http://wiki.netbeans.org/FaqRunningOnJre\">http://wiki.netbeans.org/FaqRunningOnJre</a>.<br><br>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_BrokenPendingModuleDepInit",
+    "source": "<h3>Some plugins are waiting for application restart to resolve following problems:</h3>{1}<br>",
+    "translation": "<h3>Einige Plugins warten auf einen Neustart der Anwendung, um folgende Probleme zu beheben:</h3>{1}<br>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_BrokenRequireDepInit",
+    "source": "<h3>Some plugins require capability {0}</h3>{1}<br><br>",
+    "translation": "<h3>Einige Plugins erfordern die Fähigkeit {0}</h3>{1}<br><br>"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_BrokenRequiresDep",
+    "source": "No plugin providing the capability {0} could be found.",
+    "translation": "Es konnte kein Plugin gefunden werden, das die Fähigkeit {0} bereitstellt."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_CustomHandled_Head",
+    "source": "{0} plugins use native installer:",
+    "translation": "{0} Plugins verwenden einen nativen Installer:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_HeaderActivate_Content",
+    "source": "The selected plugins will be activated.",
+    "translation": "Die ausgewählten Plugins werden aktiviert."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_HeaderActivate_Head",
+    "source": "Welcome to the Plugin Installer",
+    "translation": "Willkommen beim Plugin-Installer"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_HeaderDeativate_Content",
+    "source": "The selected plugins will be deactivated.",
+    "translation": "Die ausgewählten Plugins werden deaktiviert."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_HeaderDeativate_Head",
+    "source": "Welcome to the Plugin Installer",
+    "translation": "Willkommen beim Plugin-Installer"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_HeaderUninstall_Content",
+    "source": "The selected plugins will be uninstalled. The selected plugins will be removed from the disk.",
+    "translation": "Die ausgewählten Plugins werden deinstalliert. Die ausgewählten Plugins werden von der Festplatte entfernt."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_HeaderUninstall_Head",
+    "source": "Welcome to the Plugin Installer",
+    "translation": "Willkommen beim Plugin-Installer"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_Header_Content",
+    "source": "The installer will download, verify and then install the selected plugins.",
+    "translation": "Der Installer wird die ausgewählten Plugins herunterladen, überprüfen und anschließend installieren."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_Header_Head",
+    "source": "Welcome to the Plugin Installer",
+    "translation": "Willkommen beim Plugin-Installer"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_NoteCachesNotBuilt",
+    "source": "<br><hr><br><b>Note:</b> Missing modules may be published on Update Centers. Please run \"<b>Check for Newest</b>\" from the \"<b>Available Plugins</b>\" tab.",
+    "translation": "<br><hr><br><b>Hinweis:</b> Fehlende Module werden möglicherweise in Update-Centern veröffentlicht. Bitte führen Sie \"<b>Nach neuesten suchen</b>\" auf der Registerkarte \"<b>Verfügbare Plugins</b>\" aus."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_PluginBrokesJavaDependency",
+    "source": "The Java platform version {0} was requested but only {1} is running.",
+    "translation": "Die Java-Plattformversion {0} wurde angefordert, aber es läuft nur {1}."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_TableDeativate_Title",
+    "source": "The following plugins will be deactivated:",
+    "translation": "Die folgenden Plugins werden deaktiviert:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_TableInstall_Title",
+    "source": "The following plugins will be installed:",
+    "translation": "Die folgenden Plugins werden installiert:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_TableUninstall_Title",
+    "source": "The following plugins will be uninstalled:",
+    "translation": "Die folgenden Plugins werden deinstalliert:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationDescriptionStep_TableUpdate_Title",
+    "source": "The following plugins will be updated:",
+    "translation": "Die folgenden Plugins werden aktualisiert:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationPanel.cbRunInBackground.text",
+    "source": "&Run In Background",
+    "translation": "Im Hinte&rgrund ausführen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "OperationWizardModel_MoreBrokenPlugins",
+    "source": "<br>Some plugins not installed to avoid potential installation problems.",
+    "translation": "<br>Einige Plugins wurden nicht installiert, um mögliche Installationsprobleme zu vermeiden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "PanelBodyContainer_ACD",
+    "source": "NetBeans Installer Wizard",
+    "translation": "NetBeans Installationsassistent"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "PanelBodyContainer_ACN",
+    "source": "NetBeans Installer Wizard",
+    "translation": "NetBeans Installationsassistent"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "PanelBodyContainer_PleaseWait",
+    "source": "Please wait until the installer discovers plugins dependencies.",
+    "translation": "Bitte warten Sie, bis der Installer die Plugin-Abhängigkeiten ermittelt."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "PanelBodyContainer_PleaseWaitForLicense",
+    "source": "Please wait until the installer prepares licenses.",
+    "translation": "Bitte warten Sie, bis der Installer die Lizenzen vorbereitet."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "PanelBodyContainer_ProgressLine",
+    "source": "Initializing the list of updates... ",
+    "translation": "Liste der Aktualisierungen wird initialisiert... "
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "RestartNeeded_Details",
+    "source": "Click the balloon to restart your application now",
+    "translation": "Klicken Sie auf die Sprechblase, um Ihre Anwendung jetzt neu zu starten"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallDependenciesResolutionStep_Table_Title",
+    "source": "The following plugins need to be deactivated because they require one or more of the plugins you are about to deactivate:",
+    "translation": "Die folgenden Plugins müssen deaktiviert werden, da sie eines oder mehrere der Plugins benötigen, die Sie gerade deaktivieren möchten:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_ActivateDone_Text",
+    "source": "The Plugin Installer has successfully activated the following plugins:",
+    "translation": "Der Plugin-Installer hat die folgenden Plugins erfolgreich aktiviert:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_ActivateFailed_Text",
+    "source": "Activation failed: {0}",
+    "translation": "Aktivierung fehlgeschlagen: {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_ActivateLater_Text",
+    "source": "The Plugin Installer has successfully activated the following plugins:",
+    "translation": "Der Plugin-Installer hat die folgenden Plugins erfolgreich aktiviert:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Activate_Header_Restart_Content",
+    "source": "Restart application to finish plugin activation.",
+    "translation": "Starten Sie die Anwendung neu, um die Plugin-Aktivierung abzuschließen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Activate_Header_Restart_Head",
+    "source": "Restart application to complete activation",
+    "translation": "Anwendung neu starten, um die Aktivierung abzuschließen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_DeactivateDone_Text",
+    "source": "The Plugin Installer has successfully deactivated the following plugins:",
+    "translation": "Der Plugin-Installer hat die folgenden Plugins erfolgreich deaktiviert:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_DeactivateFailed_Text",
+    "source": "Deactivation failed: {0}",
+    "translation": "Deaktivierung fehlgeschlagen: {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_DeactivateLater_Text",
+    "source": "The Plugin Installer has successfully deactivated the following plugins:",
+    "translation": "Der Plugin-Installer hat die folgenden Plugins erfolgreich deaktiviert:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Done",
+    "source": "Done.",
+    "translation": "Fertig."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Failed",
+    "source": "Failed. {0}",
+    "translation": "Fehlgeschlagen. {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_ActivateDone_Content",
+    "source": "Click Finish to quit the plugin installer.",
+    "translation": "Klicken Sie auf Fertig stellen, um den Plugin-Installer zu beenden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_ActivateDone_Head",
+    "source": "Activation completed successfully",
+    "translation": "Aktivierung erfolgreich abgeschlossen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_ActivateFailed_Content",
+    "source": "Click Cancel to quit the plugin installer.",
+    "translation": "Klicken Sie auf Abbrechen, um den Plugin-Installer zu beenden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_ActivateFailed_Head",
+    "source": "Activation failed",
+    "translation": "Aktivierung fehlgeschlagen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_Activate_Content",
+    "source": "Please wait until the installer finishes activating all the selected plugins.",
+    "translation": "Bitte warten Sie, bis der Installer alle ausgewählten Plugins aktiviert hat."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_Activate_Head",
+    "source": "Activation",
+    "translation": "Aktivierung"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_DeactivateDone_Content",
+    "source": "Click Finish to quit the plugin installer.",
+    "translation": "Klicken Sie auf Fertig stellen, um den Plugin-Installer zu beenden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_DeactivateDone_Head",
+    "source": "Deactivation completed successfully",
+    "translation": "Deaktivierung erfolgreich abgeschlossen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_DeactivateFailed_Content",
+    "source": "Click Cancel to quit the plugin installer.",
+    "translation": "Klicken Sie auf Abbrechen, um den Plugin-Installer zu beenden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_DeactivateFailed_Head",
+    "source": "Deactivation failed",
+    "translation": "Deaktivierung fehlgeschlagen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_Deactivate_Content",
+    "source": "Please wait until the installer finishes deactivating all the selected plugins.",
+    "translation": "Bitte warten Sie, bis der Installer alle ausgewählten Plugins deaktiviert hat."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_Deactivate_Head",
+    "source": "Deactivation",
+    "translation": "Deaktivierung"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_Restart_Content",
+    "source": "Restart application to finish plugin deactivation.",
+    "translation": "Starten Sie die Anwendung neu, um die Plugin-Deaktivierung abzuschließen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_Restart_Head",
+    "source": "Restart application to complete deactivation",
+    "translation": "Anwendung neu starten, um die Deaktivierung abzuschließen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_UninstallDone_Content",
+    "source": "Click Finish to quit the plugin installer.",
+    "translation": "Klicken Sie auf Fertig stellen, um den Plugin-Installer zu beenden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_UninstallDone_Head",
+    "source": "Uninstallation completed successfully",
+    "translation": "Deinstallation erfolgreich abgeschlossen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_UninstallFailed_Content",
+    "source": "Click Cancel to quit the plugin installer.",
+    "translation": "Klicken Sie auf Abbrechen, um den Plugin-Installer zu beenden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_UninstallFailed_Head",
+    "source": "Uninstallation failed",
+    "translation": "Deinstallation fehlgeschlagen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_Uninstall_Content",
+    "source": "Please wait until the installer uninstalls all the selected plugins.",
+    "translation": "Bitte warten Sie, bis der Installer alle ausgewählten Plugins deinstalliert hat."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_Header_Uninstall_Head",
+    "source": "Uninstallation",
+    "translation": "Deinstallation"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_NullSupport_InvalidElements",
+    "source": "Found invalid element(s) {0} for that operation.",
+    "translation": "Ungültige Elemente für diesen Vorgang gefunden: {0}."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_NullSupport_NullElements",
+    "source": "Not found any elements for that operation.",
+    "translation": "Keine Elemente für diesen Vorgang gefunden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_ProgressName_Activate",
+    "source": "Activating plugins",
+    "translation": "Plugins werden aktiviert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_ProgressName_Deactivate",
+    "source": "Deactivating plugins",
+    "translation": "Plugins werden deaktiviert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_ProgressName_Uninstall",
+    "source": "Uninstalling plugins",
+    "translation": "Plugins werden deinstalliert"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_UninstallDone_Text",
+    "source": "The Plugin Installer has successfully uninstalled the following plugins:",
+    "translation": "Der Plugin-Installer hat die folgenden Plugins erfolgreich deinstalliert:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_UninstallFailed_Text",
+    "source": "Uninstallation failed: {0}",
+    "translation": "Deinstallation fehlgeschlagen: {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallStep_UninstallLater_Text",
+    "source": "The Plugin Installer has successfully uninstalled the following plugins:",
+    "translation": "Der Plugin-Installer hat die folgenden Plugins erfolgreich deinstalliert:"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallSupport_RestartNeeded",
+    "source": "Restart the application to complete the deactivation.",
+    "translation": "Starten Sie die Anwendung neu, um die Deaktivierung abzuschließen."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallUnitWizardModel_Buttons_TurnOff",
+    "source": "&Deactivate",
+    "translation": "&Deaktivieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallUnitWizardModel_Buttons_TurnOn",
+    "source": "&Activate",
+    "translation": "&Aktivieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallUnitWizardModel_Buttons_Uninstall",
+    "source": "&Uninstall",
+    "translation": "Deinstallieren(&U)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "UninstallUnitWizard_Title",
+    "source": "Plugin Installer",
+    "translation": "Plugin-Installer"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "ValidationWarningPanel.taError.text",
+    "source": "Error: There were plugins, that were modified or damaged, Installation can't continue.",
+    "translation": "Fehler: Es gab Plugins, die geändert oder beschädigt wurden. Die Installation kann nicht fortgesetzt werden."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "ValidationWarningPanel_ContinueButton",
+    "source": "&Continue",
+    "translation": "Fortsetzen(&C)"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "ValidationWarningPanel_ShowDetailsButton",
+    "source": "&Show details",
+    "translation": "Detail&s anzeigen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "ValidationWarningPanel_Title",
+    "source": "Validation Warning",
+    "translation": "Validierungswarnung"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "ValidationWarningPanel_VerifyCertificate_Title",
+    "source": "Verify Certificate",
+    "translation": "Zertifikat überprüfen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "ValidationWarningPanel_taHead_NotTrustedTextPl",
+    "source": "{0} plugins out of {1} require your attention and confirmation before installing.",
+    "translation": "{0} von {1} Plugins erfordern Ihre Aufmerksamkeit und Bestätigung vor der Installation."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "ValidationWarningPanel_taHead_NotTrustedTextSg",
+    "source": "{0} plugin out of {1} requires your attention and confirmation before installing.",
+    "translation": "{0} von {1} Plugin erfordert Ihre Aufmerksamkeit und Bestätigung vor der Installation."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "ValidationWarningPanel_taWarning_Text",
+    "source": "Warning: Installing untrusted plugins is potentially insecure. Use unsigned or untrusted plugins at your own risk.",
+    "translation": "Warnung: Die Installation nicht vertrauenswürdiger Plugins kann unsicher sein. Verwenden Sie nicht signierte oder nicht vertrauenswürdige Plugins auf eigenes Risiko."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "ValidationWarningPanel_taWarning_Text_ACD",
+    "source": "Warning: Installing untrusted plugins is potentially insecure. Use unsigned or untrusted plugins at your own risk.",
+    "translation": "Warnung: Die Installation nicht vertrauenswürdiger Plugins kann unsicher sein. Verwenden Sie nicht signierte oder nicht vertrauenswürdige Plugins auf eigenes Risiko."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "ValidationWarningPanel_taWarning_Text_ACN",
+    "source": "Warning",
+    "translation": "Warnung"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "ValidationWarningPanel_tpPlugins_ACN",
+    "source": "Unverified Plugins",
+    "translation": "Nicht verifizierte Plugins"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "cancel",
+    "source": "Cancel",
+    "translation": "Abbrechen"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "inBackground_WritePermission",
+    "source": "You don''t have permission to install plugin {0} into the installation directory.",
+    "translation": "Sie haben keine Berechtigung, das Plugin {0} im Installationsverzeichnis zu installieren."
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "inBackground_WritePermission_Details",
+    "source": "details",
+    "translation": "Details"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/wizards/Bundle.properties",
+    "key": "install",
+    "source": "Install anyway",
+    "translation": "Trotzdem installieren"
+  },
+  {
+    "bundle": "org/netbeans/modules/autoupdate/ui/Bundle_visualvm.properties",
+    "key": "searching_handle_single",
+    "source": "Searching for \"{0}\" module on VisualVM Plugins Center...",
+    "translation": "Suche nach Modul \"{0}\" im VisualVM Plugins Center..."
+  }
+]

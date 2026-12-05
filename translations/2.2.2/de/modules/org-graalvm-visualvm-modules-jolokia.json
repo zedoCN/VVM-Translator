@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/jolokia/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Libraries",
+    "translation": "Bibliotheken"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jolokia/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Jolokia is a JMX-HTTP bridge giving an alternative to JSR-160 connectors. It is an agent based approach with support for many platforms. In addition to basic JMX operations it enhances JMX remoting with unique features like bulk requests and fine grained security policies.",
+    "translation": "Jolokia ist eine JMX-HTTP-Brücke, die eine Alternative zu JSR-160-Konnektoren bietet. Es handelt sich um einen agentenbasierten Ansatz mit Unterstützung für viele Plattformen. Zusätzlich zu grundlegenden JMX-Operationen erweitert es JMX-Remoting um einzigartige Funktionen wie Massenanfragen und fein abgestufte Sicherheitsrichtlinien."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jolokia/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Jolokia",
+    "translation": "Jolokia"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/jolokia/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Jolokia is remote JMX with JSON over HTTP",
+    "translation": "Jolokia ist remote JMX mit JSON über HTTP"
+  }
+]

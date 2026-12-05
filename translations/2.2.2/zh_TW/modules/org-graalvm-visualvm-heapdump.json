@@ -1,0 +1,140 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/Bundle.properties",
+    "key": "DESCR_HeapDump",
+    "source": "Heap dump.",
+    "translation": "堆積傾印。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/Bundle.properties",
+    "key": "LBL_Save_Heap_Dump_As",
+    "source": "Save Heap Dump As",
+    "translation": "另存堆積傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-HeapDump",
+    "translation": "VisualVM-HeapDump"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "Argument_ShortDescr",
+    "source": "take heap dump of the provided process",
+    "translation": "對提供的處理程序建立堆積傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "CAPTION_Remote_heap_dump",
+    "source": "Remote Heap Dump",
+    "translation": "遠端堆積傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "DESCR_Heap_Dump_on_OOME",
+    "source": "Control whether to dump heap when an OOME occurs",
+    "translation": "控制發生 OOME 時是否傾印堆積"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "LBL_Creating_Heap_Dump",
+    "source": "Creating Heap Dump...",
+    "translation": "正在建立堆積傾印..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "LBL_Heap_Dump",
+    "source": "Heap Dump",
+    "translation": "堆積傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "LBL_Heap_Dump_on_OOME",
+    "source": "Heap Dump on &OOME",
+    "translation": "發生 &OOME 時傾印堆積"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "LBL_Heap_Dumps",
+    "source": "Heap Dumps",
+    "translation": "堆積傾印"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "LBL_Loading_Heap_Dump",
+    "source": "Loading heap dump...",
+    "translation": "正在載入堆積傾印..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "LBL_Loading_Heap_Dump_failed",
+    "source": "Loading Heap Dump failed.",
+    "translation": "載入堆積傾印失敗。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "LBL_Loading_Heap_Dump_failed2",
+    "source": "Loading failed: {0}",
+    "translation": "載入失敗：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "MSG_Cannot_take_heap_dump",
+    "source": "Cannot take heap dump for ",
+    "translation": "無法為下列應用程式建立堆積傾印 "
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "MSG_Dump_failed",
+    "source": "Failed to take remote heap dump for this application.",
+    "translation": "無法為此應用程式建立遠端堆積傾印。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "MSG_Dump_ok",
+    "source": "Heap dump has been created and saved on the remote system:\n{0}\n\nMove the file to the local system and use File | Load... action to open it.",
+    "translation": "已建立堆積傾印並儲存於遠端系統：\n{0}\n\n請將檔案移至本機系統，然後使用 [檔案 | 載入...] 動作開啟。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "MSG_Dump_save_failed",
+    "source": "Failed to create remote heap dump and save it:\n{0}",
+    "translation": "無法建立遠端堆積傾印並儲存：\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "MSG_Heap_Dump",
+    "source": "&Heap Dump",
+    "translation": "堆積傾印(&H)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "MSG_NO_APP_PID",
+    "source": "Cannot find application with pid {0}.",
+    "translation": "找不到 pid 為 {0} 的應用程式。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "MSG_Opening_Heap_Dump",
+    "source": "Opening Heap Dump...",
+    "translation": "正在開啟堆積傾印..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "MSG_Opening_Heap_Dump_failed",
+    "source": "Opening heap dump failed.",
+    "translation": "開啟堆積傾印失敗。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/heapdump/impl/Bundle.properties",
+    "key": "MSG_Remote_heap_dump",
+    "source": "&Heap dump file to be created on the remote system:",
+    "translation": "要在遠端系統建立的堆積傾印檔案(&H)："
+  }
+]

@@ -1,0 +1,260 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "ACT_DeselectAll",
+    "source": "&Deselect All",
+    "translation": "取消全選(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "ACT_SelectAll",
+    "source": "&Select All",
+    "translation": "全選(&S)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "BTN_Browse1",
+    "source": "&Browse...",
+    "translation": "瀏覽(&B)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "BTN_Browse2",
+    "source": "B&rowse...",
+    "translation": "瀏覽(&R)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "BTN_Customize1",
+    "source": "C&ustomize...",
+    "translation": "自訂(&U)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "BTN_Customize2",
+    "source": "Cust&omize...",
+    "translation": "自訂(&O)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "BTN_LoadFromFile",
+    "source": "&Load From File...",
+    "translation": "從檔案載入(&L)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "BTN_SaveToFile",
+    "source": "&Save To File...",
+    "translation": "儲存至檔案(&S)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "CAP_SelectCipherSuites",
+    "source": "Select Cipher Suites To Enable",
+    "translation": "選取要啟用的加密套件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "CAP_SelectKeyStore",
+    "source": "Select Key Store File",
+    "translation": "選取金鑰儲存庫檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "CAP_SelectProtocols",
+    "source": "Select Protocols To Enable",
+    "translation": "選取要啟用的通訊協定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "CAP_SelectTrustStore",
+    "source": "Select Trust Store File",
+    "translation": "選取信任儲存庫檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "CHK_CipherSuites",
+    "source": "&Cipher suites:",
+    "translation": "加密套件(&C)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "CHK_KeyStore",
+    "source": "&Key store:",
+    "translation": "金鑰儲存庫(&K)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "CHK_Protocols",
+    "source": "&Protocols:",
+    "translation": "通訊協定(&P)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "CHK_RestartVisualVM",
+    "source": "Restart &VisualVM after clicking the OK button",
+    "translation": "按下確定按鈕後重新啟動 VisualVM(&V)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "CHK_TrustStore",
+    "source": "&Trust store:",
+    "translation": "信任儲存庫(&T)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "COL_CipherSuites",
+    "source": "Cipher Suites",
+    "translation": "加密套件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "COL_Enabled",
+    "source": "Enabled",
+    "translation": "已啟用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "COL_Protocols",
+    "source": "Protocols",
+    "translation": "通訊協定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "HINT_SelectCipherSuites",
+    "source": "Select the &cipher suites to enable:",
+    "translation": "選取要啟用的加密套件(&C)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "HINT_SelectProtocols",
+    "source": "Select the &protocols to enable:",
+    "translation": "選取要啟用的通訊協定(&P)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "LBL_Password1",
+    "source": "P&assword:",
+    "translation": "密碼(&A)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "LBL_Password2",
+    "source": "Pass&word:",
+    "translation": "密碼(&W)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "LBL_Type1",
+    "source": "T&ype:",
+    "translation": "類型(&Y)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "LBL_Type2",
+    "source": "Typ&e:",
+    "translation": "類型(&E)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "MSG_AlreadyDefined",
+    "source": "Properties already defined using the command line options on VisualVM startup. Remove the command line options to enable the GUI settings.",
+    "translation": "屬性已透過 VisualVM 啟動時的命令列選項定義。請移除命令列選項以啟用圖形化設定。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "MSG_FailedLoadFromFile",
+    "source": "Failed to load security settings",
+    "translation": "無法載入安全性設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "MSG_FailedSaveToFile",
+    "source": "Failed to save security settings",
+    "translation": "無法儲存安全性設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "MSG_LoadFromFile",
+    "source": "Load Security Settings From File",
+    "translation": "從檔案載入安全性設定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "MSG_RestartVisualVM",
+    "source": "VisualVM needs to be restarted for the changes to take effect.",
+    "translation": "需要重新啟動 VisualVM 才能使變更生效。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "MSG_SaveToFile",
+    "source": "Save Security Settings To File",
+    "translation": "將安全性設定儲存至檔案"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "MSG_ValueOf",
+    "source": "Value of {0}",
+    "translation": "{0} 的值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "OPT_Default",
+    "source": "Default",
+    "translation": "預設"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Security",
+    "translation": "安全性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This plugin provides a GUI for setting the standard system properties controlling SSL/TLS connections in VisualVM. Setting the properties using the plugin is equivalent to providing the properties on the command line. However, the properties provided on the command line take precedence and if set the GUI editing is disabled.\n<BR>\n<BR>\nCurrently the plugin supports editing these system properties:\n<BR>\n<UL>\n<LI><CODE>javax.net.ssl.keyStore</CODE></LI>\n<LI><CODE>javax.net.ssl.keyStoreType</CODE></LI>\n<LI><CODE>javax.net.ssl.keyStorePassword</CODE></LI>\n<LI><CODE>javax.net.ssl.trustStore</CODE></LI>\n<LI><CODE>javax.net.ssl.trustStoreType</CODE></LI>\n<LI><CODE>javax.net.ssl.trustStorePassword</CODE></LI>\n<LI><CODE>javax.rmi.ssl.client.enabledCipherSuites</CODE></LI>\n<LI><CODE>javax.rmi.ssl.client.enabledProtocols</CODE></LI>\n</UL>",
+    "translation": "此外掛程式提供圖形化介面，用於設定控制 VisualVM 中 SSL/TLS 連線的標準系統屬性。使用外掛程式設定屬性等同於在命令列提供屬性。不過，命令列提供的屬性優先，若已設定，圖形化編輯功能便會停用。\n<BR>\n<BR>\n此外掛程式目前支援編輯下列系統屬性：\n<BR>\n<UL>\n<LI><CODE>javax.net.ssl.keyStore</CODE></LI>\n<LI><CODE>javax.net.ssl.keyStoreType</CODE></LI>\n<LI><CODE>javax.net.ssl.keyStorePassword</CODE></LI>\n<LI><CODE>javax.net.ssl.trustStore</CODE></LI>\n<LI><CODE>javax.net.ssl.trustStoreType</CODE></LI>\n<LI><CODE>javax.net.ssl.trustStorePassword</CODE></LI>\n<LI><CODE>javax.rmi.ssl.client.enabledCipherSuites</CODE></LI>\n<LI><CODE>javax.rmi.ssl.client.enabledProtocols</CODE></LI>\n</UL>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Security",
+    "translation": "VisualVM-Security"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Options category for customizing SSL certificates, protocols and cipher suites",
+    "translation": "用於自訂 SSL 憑證、通訊協定及加密套件的選項類別"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "OptionsCategory_Name_Security",
+    "source": "Security",
+    "translation": "安全性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "OptionsCategory_Title_Security",
+    "source": "Security",
+    "translation": "安全性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "SEP_Certificates",
+    "source": "Certificates",
+    "translation": "憑證"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "SEP_ExportImport",
+    "source": "Export / Import",
+    "translation": "匯出 / 匯入"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/security/Bundle.properties",
+    "key": "SEP_Protocols",
+    "source": "Protocols",
+    "translation": "通訊協定"
+  }
+]

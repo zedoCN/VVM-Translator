@@ -1,0 +1,134 @@
+[
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "AbstractQuickSearchComboBar.command.toolTipText",
+    "source": "Quick Search in the system {0}",
+    "translation": "Schnellsuche im System {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "CTL_QuickSearchAction",
+    "source": "Quick Search",
+    "translation": "Schnellsuche"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "LBL_AllCategories",
+    "source": "All Categories",
+    "translation": "Alle Kategorien"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "LBL_NoCategory",
+    "source": "Deselect All",
+    "translation": "Alle abwählen"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "LBL_TooltipCommandPrefix",
+    "source": "<i>Start your term with <b>{0} + &lt;Space&gt;</b> to search in this category.</i>",
+    "translation": "<i>Beginnen Sie Ihren Begriff mit <b>{0} + &lt;Leertaste&gt;</b>, um in dieser Kategorie zu suchen.</i>"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "MSG_DiscoverabilityHint",
+    "source": "Search",
+    "translation": "Suchen"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "MSG_DiscoverabilityHint2",
+    "source": "Search in {0}",
+    "translation": "In {0} suchen"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "MSG_INVALID_SEARCH_TEST",
+    "source": "Search text is too long.",
+    "translation": "Der Suchtext ist zu lang."
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "MSG_RightClickDisablesOthers",
+    "source": "Right-click to de-select all other categories",
+    "translation": "Rechtsklick, um alle anderen Kategorien abzuwählen"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "MSG_RightClickEnablesAllOthers",
+    "source": "Right-click to select all categories excluding this one",
+    "translation": "Rechtsklick, um alle Kategorien außer dieser auszuwählen"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "QuickSearchComboBar.jLabel2.toolTipText",
+    "source": "Click or press Shift+F10 for Category selection",
+    "translation": "Klicken Sie oder drücken Sie Umschalt+F10 für die Kategorieauswahl"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "QuickSearchPopup.hintLabel.text",
+    "source": "{0}; Press {1} for All Enabled Categories",
+    "translation": "{0}; Drücken Sie {1} für alle aktivierten Kategorien"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "QuickSearchPopup.noResultsLabel.text",
+    "source": "( No Results )",
+    "translation": "( Keine Ergebnisse )"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/Bundle.properties",
+    "key": "QuickSearchPopup.searchingLabel.text",
+    "source": "Searching ...",
+    "translation": "Suche läuft ..."
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/recent/Bundle.properties",
+    "key": "LBL_SearchingRecentResult",
+    "source": "Searching for a Quick Search Item",
+    "translation": "Suche nach einem Schnellsuche-Eintrag"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/recent/Bundle.properties",
+    "key": "MSG_RecentResultNotFound",
+    "source": "Recent Quick Search Item was not found.",
+    "translation": "Der letzte Schnellsuche-Eintrag wurde nicht gefunden."
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/recent/Bundle.properties",
+    "key": "RecentSearches.clear",
+    "source": "(Clear recent searches)",
+    "translation": "(Letzte Suchen löschen)"
+  },
+  {
+    "bundle": "org/netbeans/modules/quicksearch/web/Bundle.properties",
+    "key": "Err_CannotDisplayURL",
+    "source": "Cannot display URL: {0}",
+    "translation": "URL kann nicht angezeigt werden: {0}"
+  },
+  {
+    "bundle": "org/netbeans/spi/quicksearch/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/spi/quicksearch/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Quick Search API",
+    "translation": "Schnellsuche-API"
+  },
+  {
+    "bundle": "org/netbeans/spi/quicksearch/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Infrastructure for quick search in menu items, actions, files etc.",
+    "translation": "Infrastruktur für die Schnellsuche in Menüeinträgen, Aktionen, Dateien usw."
+  },
+  {
+    "bundle": "org/netbeans/spi/quicksearch/Bundle.properties",
+    "key": "QuickSearch/Recent",
+    "source": "Recent Searches",
+    "translation": "Letzte Suchen"
+  }
+]

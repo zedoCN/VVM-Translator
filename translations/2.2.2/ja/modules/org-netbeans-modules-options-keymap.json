@@ -1,0 +1,770 @@
+[
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Actions",
+    "source": "Actions",
+    "translation": "アクション"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Add_Shortcut",
+    "source": "Add",
+    "translation": "追加"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Clear",
+    "source": "Clear the shortcut field",
+    "translation": "ショートカットフィールドをクリア"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Delete",
+    "source": "Delete",
+    "translation": "削除"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Duplicate",
+    "source": "Duplicate",
+    "translation": "複製"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Profiles",
+    "source": "Profiles",
+    "translation": "プロファイル"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Remove_Shortcut",
+    "source": "Remove",
+    "translation": "削除"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Restore",
+    "source": "Restore",
+    "translation": "復元"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Shortcut",
+    "source": "Shortcut field",
+    "translation": "ショートカットフィールド"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Shortcuts",
+    "source": "Shortcuts",
+    "translation": "ショートカット"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_ShortcutsDialog",
+    "source": "Enter new shortcut",
+    "translation": "新しいショートカットを入力"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Show_Actions",
+    "source": "Actions",
+    "translation": "アクション"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Show_Shortcuts",
+    "source": "Shortcuts",
+    "translation": "ショートカット"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AD_Tab",
+    "source": "Insert Tab character",
+    "translation": "タブ文字を挿入"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Actions",
+    "source": "Actions",
+    "translation": "アクション"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Add_Shortcut",
+    "source": "Add",
+    "translation": "追加"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Clear",
+    "source": "Clear shortcut button",
+    "translation": "ショートカットをクリアボタン"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Delete",
+    "source": "Delete",
+    "translation": "削除"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Duplicate",
+    "source": "Duplicate",
+    "translation": "複製"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Profiles",
+    "source": "Profiles",
+    "translation": "プロファイル"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Remove_Shortcut",
+    "source": "Remove",
+    "translation": "削除"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Restore",
+    "source": "Restore",
+    "translation": "復元"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Shortcut",
+    "source": "Shortcut field",
+    "translation": "ショートカットフィールド"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Shortcuts",
+    "source": "Shortcuts",
+    "translation": "ショートカット"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_ShortcutsDialog",
+    "source": "Enter new shortcut",
+    "translation": "新しいショートカットを入力"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Show_Actions",
+    "source": "Actions",
+    "translation": "アクション"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Show_Shortcuts",
+    "source": "Shortcuts",
+    "translation": "ショートカット"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "AN_Tab",
+    "source": "Insert Tab character button",
+    "translation": "タブ文字を挿入ボタン"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ActionsColumnName",
+    "source": "Actions",
+    "translation": "アクション"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Add_Alternative",
+    "source": "Add Alternative",
+    "translation": "代替を追加"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Add_Shortcut_Dialog",
+    "source": "Add Shortcut",
+    "translation": "ショートカットを追加"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Alternative_Shortcut",
+    "source": "(alternative shortcut)",
+    "translation": "(代替ショートカット)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Actions",
+    "source": "Actio&ns:",
+    "translation": "アクション(&N):"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Add_Shortcut",
+    "source": "A&dd ...",
+    "translation": "追加(&D) ..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Clear",
+    "source": "&Clear",
+    "translation": "クリア(&C)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Create_New_Profile_Message",
+    "source": "Profile &Name:",
+    "translation": "プロファイル名(&N):"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Create_New_Profile_Title",
+    "source": "Create New Profile Dialog",
+    "translation": "新規プロファイルの作成ダイアログ"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Delete",
+    "source": "Dele&te",
+    "translation": "削除(&T)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Duplicate",
+    "source": "&Manage Profiles...",
+    "translation": "プロファイルの管理(&M)..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Duplicate_Profile_Name",
+    "source": "Profile with such name already exists.\n Choose different name, please.",
+    "translation": "同じ名前のプロファイルがすでに存在します。\n別の名前を選択してください。"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Export_Editor_Shortcuts_Action",
+    "source": "Export Editor Shortcuts to XML",
+    "translation": "エディタのショートカットを XML にエクスポート"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Export_IDE_Actions_Action",
+    "source": "Export IDE Actions to XML",
+    "translation": "IDE のアクションを XML にエクスポート"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Export_IDE_Shortcuts_Action",
+    "source": "Export IDE Shortcuts to XML",
+    "translation": "IDE のショートカットを XML にエクスポート"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Export_Shortcuts_to_HTML_Action",
+    "source": "Export Shortcuts to HTML",
+    "translation": "ショートカットを HTML にエクスポート"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Files",
+    "source": "Files",
+    "translation": "ファイル"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Keymap_Name",
+    "source": "&Profile:",
+    "translation": "プロファイル(&P):"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Keymap_Options",
+    "source": "&Keymap",
+    "translation": "キーマップ(&K)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Keymap_Options_Description",
+    "source": "Keymap",
+    "translation": "キーマップ"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Keymap_Options_Title",
+    "source": "Keymap",
+    "translation": "キーマップ"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Manage_Keymap_Profiles",
+    "source": "Manage Keymap Profiles",
+    "translation": "キーマッププロファイルの管理"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Other",
+    "source": "Other",
+    "translation": "その他"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Remove_Shortcut",
+    "source": "Remo&ve",
+    "translation": "削除(&V)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Restore",
+    "source": "&Restore",
+    "translation": "復元(&R)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Shortcuts",
+    "source": "&Shortcuts:",
+    "translation": "ショートカット(&S):"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Show_Actions",
+    "source": "Actio&ns",
+    "translation": "アクション(&N)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Show_Shortcuts",
+    "source": "&Shortcuts",
+    "translation": "ショートカット(&S)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CTL_Tab",
+    "source": "&Tab",
+    "translation": "タブ(&T)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "CategoryColumnName",
+    "source": "Category",
+    "translation": "カテゴリ"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Clear",
+    "source": "Clear",
+    "translation": "クリア"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Conflicting_Shortcut_Dialog",
+    "source": "Conflicting Shortcut Dialog",
+    "translation": "競合するショートカットのダイアログ"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Edit",
+    "source": "Edit...",
+    "translation": "編集..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Export.failed.title",
+    "source": "Export Keymap Profile",
+    "translation": "キーマッププロファイルのエクスポート"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Export.io.error",
+    "source": "Error writing file: {0}",
+    "translation": "ファイルの書き込みエラー: {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Import.failed.title",
+    "source": "Import Keymap Profile",
+    "translation": "キーマッププロファイルのインポート"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Import.failed.unknown.id",
+    "source": "Some actions were not found and their bidnings were not imported, see log for details",
+    "translation": "一部のアクションが見つからず、その割り当てはインポートされませんでした。詳細はログを参照してください"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Import.invalid.file",
+    "source": "Invalid file format",
+    "translation": "無効なファイル形式です"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Import.io.error",
+    "source": "Error reading file: {0}",
+    "translation": "ファイルの読み取りエラー: {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "KEYMAP_SET_PROFILE",
+    "source": "Switching keymap profile from {1} to {0}",
+    "translation": "キーマッププロファイルを {1} から {0} に切り替えています"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "KW_KeymapOptions",
+    "source": "Keymap Options,Keyboard Shortcuts,Keybindings,Keys,Profile",
+    "translation": "キーマップオプション,キーボードショートカット,キーバインド,キー,プロファイル"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "KeymapPanel.actionProgress.string",
+    "source": "Please wait while actions load",
+    "translation": "アクションを読み込んでいます。しばらくお待ちください"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "KeymapPanel.btnPrintAsHTML.text",
+    "source": "Show &as HTML",
+    "translation": "HTML で表示(&A)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "KeymapPanel.btnPrintAsHTML.toolTipText",
+    "source": "Generate a printable HTML-file for the current keymap-profile and open it in the HTML-Browser.",
+    "translation": "現在のキーマッププロファイルの印刷可能な HTML ファイルを生成し、HTML ブラウザで開きます。"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "KeymapPanel.searchField.AccessibleContext.accessibleDescription",
+    "source": "Field used to narrow list of shortcuts",
+    "translation": "ショートカットの一覧を絞り込むためのフィールド"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "KeymapPanel.searchLabel.text",
+    "source": "&Search:",
+    "translation": "検索(&S):"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "KeymapPanel.searchSCLabel.text",
+    "source": "Search in Sho&rtcuts:",
+    "translation": "ショートカット内を検索(&R):"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "KeymapPanel.waitLabel.text",
+    "source": "Please wait while actions are collected",
+    "translation": "アクションを収集しています。しばらくお待ちください"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Keymaps",
+    "source": "&Keymaps",
+    "translation": "キーマップ(&K)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Keymaps.Options.Export.Category.displayName",
+    "source": "Keymaps",
+    "translation": "キーマップ"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Keymaps.Options.Export.Profiles.displayName",
+    "source": "Keymap Profiles",
+    "translation": "キーマッププロファイル"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "LOG_QUICKSEARCH_ACTION",
+    "source": "Quick Search: Invoking {1} action, class {0}",
+    "translation": "クイック検索: {1} アクションを呼び出しています、クラス {0}"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "MSG_ActionFailure",
+    "source": "{0} action can not be invoked through Quick Search...",
+    "translation": "{0} アクションはクイック検索から呼び出せません..."
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "No_Free_Shortcut",
+    "source": "No recommended free shortcut with prefix \"{0}\"",
+    "translation": "接頭辞 \"{0}\" を持つ推奨の空きショートカットはありません"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Keymap Options",
+    "translation": "キーマップオプション"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Override_All",
+    "source": "<html>Following Action(s): <br>{0} conflict with this restore. Do you wish to override all?",
+    "translation": "<html>次のアクション: <br>{0} がこの復元と競合します。すべてを上書きしますか?"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Override_Shortcut",
+    "source": "<html>Following Action(s): <ul>{0}</ul> conflict with the new assignment. Do you wish to remove the old ones ?",
+    "translation": "<html>次のアクション: <ul>{0}</ul> が新しい割り当てと競合します。古いものを削除しますか?"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Override_Shortcut2",
+    "source": "<html>Following Action(s): <ul>{0}</ul> may conflict with the new assignment. Do you wish to remove the old ones ? <p/><p/><i>Note: \"<b>No</b>\" preserves old assignments and adds the new one, \"<b>Cancel</b>\" discards the change</i>.</html>",
+    "translation": "<html>次のアクション: <ul>{0}</ul> が新しい割り当てと競合する可能性があります。古いものを削除しますか? <p/><p/><i>注: \"<b>いいえ</b>\" は古い割り当てを保持して新しいものを追加し、\"<b>キャンセル</b>\" は変更を破棄します</i>。</html>"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.AccessibleContext.accessibleDescription",
+    "source": "Profiles Panel",
+    "translation": "プロファイルパネル"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.AccessibleContext.accessibleName",
+    "source": "ProfilesPanel",
+    "translation": "プロファイルパネル"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.deleteButton.AccessibleContext.accessibleDescription",
+    "source": "Deletes selected custom profile",
+    "translation": "選択したカスタムプロファイルを削除します"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.deleteButton.text",
+    "source": "De&lete",
+    "translation": "削除(&L)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.duplicateButton.AccessibleContext.accessibleDescription",
+    "source": "Duplicates existing profile",
+    "translation": "既存のプロファイルを複製します"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.duplicateButton.text",
+    "source": "&Duplicate",
+    "translation": "複製(&D)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.exportButton.AccessibleContext.accessibleDescription",
+    "source": "Exports current profile",
+    "translation": "現在のプロファイルをエクスポートします"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.exportButton.text",
+    "source": "&Export",
+    "translation": "エクスポート(&E)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.importButton.AccessibleContext.accessibleDescription",
+    "source": "Imports profile from external file",
+    "translation": "外部ファイルからプロファイルをインポートします"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.importButton.text",
+    "source": "&Import",
+    "translation": "インポート(&I)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.jScrollPane1.AccessibleContext.accessibleDescription",
+    "source": "Scroll pane for profiles",
+    "translation": "プロファイルのスクロールペイン"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.jScrollPane1.AccessibleContext.accessibleName",
+    "source": "Profiles scroll pane",
+    "translation": "プロファイルのスクロールペイン"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.profilesList.AccessibleContext.accessibleDescription",
+    "source": "List of keymap profiles",
+    "translation": "キーマッププロファイルのリスト"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.profilesList.AccessibleContext.accessibleName",
+    "source": "ProfilesList",
+    "translation": "ProfilesList"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.restoreButton.AccessibleContext.accessibleDescription",
+    "source": "Restores stored defaults",
+    "translation": "保存されているデフォルトに戻します"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ProfilesPanel.restoreButton.text",
+    "source": "&Restore Defaults",
+    "translation": "デフォルトに戻す(&R)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "QuickSearch/Actions",
+    "source": "Actions",
+    "translation": "アクション"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Reset_to_Default",
+    "source": "Reset to Default",
+    "translation": "デフォルトに戻す"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ScopeColumnName",
+    "source": "Scope",
+    "translation": "スコープ"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Shortcut",
+    "source": "&Shortcut:",
+    "translation": "ショートカット(&S):"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "ShortcutColumnName",
+    "source": "Shortcut",
+    "translation": "ショートカット"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Shortcut_Conflict",
+    "source": "<html>Shortcut already assigned to {0} action. If you proceed the shortcut will be reassigned.",
+    "translation": "<html>ショートカットはすでに {0} アクションに割り当てられています。続行するとショートカットは再割り当てされます。"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Show_Actions",
+    "source": "Actio&ns",
+    "translation": "アクション(&N)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "Show_Shortcuts",
+    "source": "&Shortcuts",
+    "translation": "ショートカット(&S)"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.jButton1.text",
+    "source": "jButton1",
+    "translation": "jButton1"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.jButton10.text",
+    "source": "jButton10",
+    "translation": "jButton10"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.jButton15.text",
+    "source": "jButton15",
+    "translation": "jButton15"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.jButton2.text",
+    "source": "jButton2",
+    "translation": "jButton2"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.jButton3.text",
+    "source": "jButton3",
+    "translation": "jButton3"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.jButton4.text",
+    "source": "jButton4",
+    "translation": "jButton4"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.jButton5.text",
+    "source": "jButton5",
+    "translation": "jButton5"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.jButton6.text",
+    "source": "jButton6",
+    "translation": "jButton6"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.jButton7.text",
+    "source": "jButton7",
+    "translation": "jButton7"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.mouseButton4.text",
+    "source": "Mouse 4",
+    "translation": "マウス 4"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.mouseButton5.text",
+    "source": "Mouse 5",
+    "translation": "マウス 5"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.mouseButton6.text",
+    "source": "Mouse 6",
+    "translation": "マウス 6"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.mouseButton7.text",
+    "source": "Mouse 7",
+    "translation": "マウス 7"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.mouseButton8.text",
+    "source": "Mouse 8",
+    "translation": "マウス 8"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.mouseButton9.text",
+    "source": "Mouse 9",
+    "translation": "マウス 9"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.wheelDownButton.text_1",
+    "source": "Wheel Down",
+    "translation": "ホイール下"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "SpecialkeyPanel.wheelUpButton.text_1",
+    "source": "Wheel Up",
+    "translation": "ホイール上"
+  },
+  {
+    "bundle": "org/netbeans/modules/options/keymap/Bundle.properties",
+    "key": "View_By",
+    "source": "&View By",
+    "translation": "表示方法(&V)"
+  }
+]

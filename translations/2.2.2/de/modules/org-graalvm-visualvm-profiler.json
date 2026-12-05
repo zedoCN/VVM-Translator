@@ -1,0 +1,596 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "BTN_Browse",
+    "source": "&Browse",
+    "translation": "Durchsuchen(&B)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "BTN_ManageCalibration",
+    "source": "&Manage",
+    "translation": "Verwalten(&M)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "BTN_Ok",
+    "source": "OK",
+    "translation": "OK"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "CAPTION_Calibration",
+    "source": "VisualVM Calibration",
+    "translation": "VisualVM-Kalibrierung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "CAP_Calibrate_java",
+    "source": "Calibrate Java",
+    "translation": "Java kalibrieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "CAP_SectionName",
+    "source": "Profiler Calibration",
+    "translation": "Profiler-Kalibrierung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "CAP_Select_java_binary",
+    "source": "Select Java Binary",
+    "translation": "Java-Binary auswählen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "CAP_Warning",
+    "source": "Warning",
+    "translation": "Warnung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "DESCR_Profile",
+    "source": "Profile",
+    "translation": "Profilieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "DESCR_Profiler_Snapshot",
+    "source": "Profiler Snapshot",
+    "translation": "Profiler-Momentaufnahme"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "HINT_RunCalibrationAction",
+    "source": "Manage Calibration Data",
+    "translation": "Kalibrierungsdaten verwalten"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "JDBCLivePanel_SqlQueryCaption",
+    "source": "SQL Query Viewer",
+    "translation": "SQL-Abfrage-Viewer"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "JDBCLivePanel_SqlQueryLabel",
+    "source": "SQL Query:",
+    "translation": "SQL-Abfrage:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Calibrate",
+    "source": "&Calibrate",
+    "translation": "Kalibrieren(&C)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Cpu",
+    "source": "CPU",
+    "translation": "CPU"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Cpu_settings",
+    "source": "CPU settings",
+    "translation": "CPU-Einstellungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_JDBC",
+    "source": "JDBC",
+    "translation": "JDBC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_JDBC_settings",
+    "source": "JDBC settings",
+    "translation": "JDBC-Einstellungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_JavaPlatform",
+    "source": "Java Platform",
+    "translation": "Java-Plattform"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_JavaPlatforms",
+    "source": "Java &Platforms...",
+    "translation": "Java-&Plattformen..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_JavaPlatformsForProfiling",
+    "source": "&Java platforms supported for profiling:",
+    "translation": "Für die Profilierung unterstützte &Java-Plattformen:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Java_file_filter",
+    "source": "Java Binary ({0})",
+    "translation": "Java-Binary ({0})"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_LastCalibrated",
+    "source": "Last Calibrated",
+    "translation": "Zuletzt kalibriert"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Locks",
+    "source": "Locks",
+    "translation": "Sperren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Locks_settings",
+    "source": "Locks settings",
+    "translation": "Sperren-Einstellungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_ManageCalibration",
+    "source": "Manage calibration data:",
+    "translation": "Kalibrierungsdaten verwalten:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Memory",
+    "source": "Memory",
+    "translation": "Arbeitsspeicher"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Memory_settings",
+    "source": "Memory settings",
+    "translation": "Arbeitsspeicher-Einstellungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_NotCalibrated",
+    "source": "Not calibrated",
+    "translation": "Nicht kalibriert"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Profile",
+    "source": "Profile:",
+    "translation": "Profil:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Profiler",
+    "source": "Profiler",
+    "translation": "Profiler"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Profiling_results",
+    "source": "Profiling results",
+    "translation": "Profiling-Ergebnisse"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Sample",
+    "source": "Sample:",
+    "translation": "Stichprobe:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Settings",
+    "source": "Settings",
+    "translation": "Einstellungen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Snapshot",
+    "source": "Snapshot",
+    "translation": "Momentaufnahme"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Status",
+    "source": "Status:",
+    "translation": "Status:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LBL_Stop",
+    "source": "Stop",
+    "translation": "Beenden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LocksFeatureUI_aggregationByMonitors",
+    "source": "Monitors",
+    "translation": "Monitore"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LocksFeatureUI_aggregationByThreads",
+    "source": "Threads",
+    "translation": "Threads"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LocksFeatureUI_aggregationHint",
+    "source": "Results aggregation",
+    "translation": "Ergebnisaggregation"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "LocksFeatureUI_show",
+    "source": "View by:",
+    "translation": "Anzeigen nach:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Calibration",
+    "source": "<html><b>Calibration will be performed.</b><br><br>Profiler will perform initial JDK calibration. Please make sure that other applications<br>are not placing a noticeable load on your machine at this time and click the OK button.<br><br></html>",
+    "translation": "<html><b>Die Kalibrierung wird durchgeführt.</b><br><br>Der Profiler führt eine initiale JDK-Kalibrierung durch. Bitte stellen Sie sicher, dass andere Anwendungen<br>Ihren Rechner derzeit nicht merklich belasten, und klicken Sie auf OK.<br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_CalibrationFailed",
+    "source": "Calibration failed.\nPlease check your setup and run the calibration again.",
+    "translation": "Kalibrierung fehlgeschlagen.\nBitte überprüfen Sie Ihre Einrichtung und führen Sie die Kalibrierung erneut aus."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_CalibrationOnAttach",
+    "source": "Profiling session is currently in progress\nDo you want to detach from the target application and perform the calibration?",
+    "translation": "Die Profiling-Sitzung läuft derzeit.\nMöchten Sie die Verbindung zur Zielanwendung trennen und die Kalibrierung durchführen?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_CalibrationOnProfile",
+    "source": "Profiling session is currently in progress.\nDo you want to stop the current session and perform the calibration?",
+    "translation": "Die Profiling-Sitzung läuft derzeit.\nMöchten Sie die aktuelle Sitzung beenden und die Kalibrierung durchführen?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Calibration_required_arch",
+    "source": "The profiler will calibrate the Java platform to be used for profiling.<br>Please select {0} {1} binary:",
+    "translation": "Der Profiler kalibriert die für die Profilierung zu verwendende Java-Plattform.<br>Bitte wählen Sie das {0}-{1}-Binary aus:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Calibration_required_noarch",
+    "source": "The profiler will calibrate the Java platform to be used for profiling.<br>Please select {0} binary:",
+    "translation": "Der Profiler kalibriert die für die Profilierung zu verwendende Java-Plattform.<br>Bitte wählen Sie das {0}-Binary aus:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Class_Sharing",
+    "source": "<b>WARNING!</b> Class sharing is enabled for this JVM. This can cause problems when profiling the application and eventually may crash it. Please see the VisualVM Troubleshooting Guide for more information and steps to fix the problem: {0}.",
+    "translation": "<b>WARNUNG!</b> Class Sharing ist für diese JVM aktiviert. Dies kann beim Profilieren der Anwendung Probleme verursachen und sie eventuell zum Absturz bringen. Weitere Informationen und Schritte zur Behebung finden Sie im VisualVM-Troubleshooting-Leitfaden: {0}."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Class_Sharing_Link",
+    "source": "<a href=\"https://visualvm.github.io/troubleshooting.html#xshare\">https://visualvm.github.io/troubleshooting.html#xshare</a>",
+    "translation": "<a href=\"https://visualvm.github.io/troubleshooting.html#xshare\">https://visualvm.github.io/troubleshooting.html#xshare</a>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Class_Sharing_Nolink",
+    "source": "<nobr>https://visualvm.github.io/troubleshooting.html#xshare</nobr>",
+    "translation": "<nobr>https://visualvm.github.io/troubleshooting.html#xshare</nobr>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Exclude_Java_Core_Classes",
+    "source": "Exclude Java Core Classes",
+    "translation": "Java-Core-Klassen ausschließen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Incorrect_CPU_settings",
+    "source": "Provided CPU settings are invalid.",
+    "translation": "Die angegebenen CPU-Einstellungen sind ungültig."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Incorrect_Memory_settings",
+    "source": "Provided Memory settings are invalid.",
+    "translation": "Die angegebenen Arbeitsspeicher-Einstellungen sind ungültig."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Incorrect_java_binary_arch",
+    "source": "Selected binary is not {0} {1}.",
+    "translation": "Das ausgewählte Binary ist nicht {0} {1}."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Incorrect_java_binary_noarch",
+    "source": "Selected binary is not {0}.",
+    "translation": "Das ausgewählte Binary ist nicht {0}."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Profile",
+    "source": "&Profile",
+    "translation": "&Profilieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Profiler_Snapshot",
+    "source": "Prof&iler Snapshot",
+    "translation": "Prof&iler-Momentaufnahme"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_Profiling_results",
+    "source": "Profiling results",
+    "translation": "Profiling-Ergebnisse"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_StartedTooSoon",
+    "source": "<html><b>Profiled application started too soon.</b><br><br>Please terminate the profiled application and<br>restart it after closing this dialog.</html>",
+    "translation": "<html><b>Die profilierte Anwendung wurde zu früh gestartet.</b><br><br>Bitte beenden Sie die profilierte Anwendung und<br>starten Sie sie neu, nachdem Sie diesen Dialog geschlossen haben.</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_application_terminated",
+    "source": "application terminated",
+    "translation": "Anwendung beendet"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_calibration",
+    "source": "<html><br><b>Profiler calibration will be performed.</b><br><br>The profiler will perform initial calibration of the target Java platform.<br>You can manage the calibration data using {0} | Profiling.</html>",
+    "translation": "<html><br><b>Die Profiler-Kalibrierung wird durchgeführt.</b><br><br>Der Profiler führt eine initiale Kalibrierung der Ziel-Java-Plattform durch.<br>Sie können die Kalibrierungsdaten unter {0} | Profiling verwalten.</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_calibration_progress",
+    "source": "calibration in progress...",
+    "translation": "Kalibrierung läuft..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_in_progress",
+    "source": "</a> in progress</nobr>",
+    "translation": "</a> läuft</nobr>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_inactive",
+    "source": "profiling inactive",
+    "translation": "Profiling inaktiv"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_of",
+    "source": "<nobr>profiling of <a href='#'>",
+    "translation": "<nobr>Profiling von <a href='#'>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_paused",
+    "source": "profiling paused",
+    "translation": "Profilierung pausiert"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_running_classes_1",
+    "source": "profiling running ({0} classes instrumented)",
+    "translation": "Profilierung läuft ({0} Klassen instrumentiert)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_running_classes_2",
+    "source": "profiling running ({0} classes instrumented, tracking each 2nd object)",
+    "translation": "Profilierung läuft ({0} Klassen instrumentiert, jedes 2. Objekt verfolgt)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_running_classes_3",
+    "source": "profiling running ({0} classes instrumented, tracking each 3rd object)",
+    "translation": "Profilierung läuft ({0} Klassen instrumentiert, jedes 3. Objekt verfolgt)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_running_classes_N",
+    "source": "profiling running ({0} classes instrumented, tracking each {1}th object)",
+    "translation": "Profilierung läuft ({0} Klassen instrumentiert, jedes {1}. Objekt verfolgt)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_running_methods",
+    "source": "profiling running ({0} methods instrumented)",
+    "translation": "Profilierung läuft ({0} Methoden instrumentiert)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_started",
+    "source": "profiling started",
+    "translation": "Profilierung gestartet"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_profiling_stopped",
+    "source": "profiling stopped",
+    "translation": "Profilierung beendet"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MSG_refreshing",
+    "source": "refreshing...",
+    "translation": "Aktualisieren..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_liveResults",
+    "source": "Results:",
+    "translation": "Ergebnisse:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_pauseResults",
+    "source": "Pause live results",
+    "translation": "Live-Ergebnisse pausieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_profilingData",
+    "source": "Collected data:",
+    "translation": "Gesammelte Daten:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_resultsMode",
+    "source": "Results mode",
+    "translation": "Ergebnismodus"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_selectedMethods",
+    "source": "Selected methods",
+    "translation": "Ausgewählte Methoden"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_showAbsolute",
+    "source": "Show absolute values",
+    "translation": "Absolute Werte anzeigen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_showDeltas",
+    "source": "Show delta values",
+    "translation": "Delta-Werte anzeigen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_snapshot",
+    "source": "Snapshot",
+    "translation": "Momentaufnahme"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_updateResults",
+    "source": "Update live results",
+    "translation": "Live-Ergebnisse aktualisieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_view",
+    "source": "View:",
+    "translation": "Ansicht:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_viewForward",
+    "source": "Forward calls",
+    "translation": "Aufrufe vorwärts"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_viewHotSpots",
+    "source": "Hot spots",
+    "translation": "Hotspots"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "MethodsFeatureUI_viewReverse",
+    "source": "Reverse calls",
+    "translation": "Aufrufe rückwärts"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "ObjectsFeatureUI_liveResults",
+    "source": "Results:",
+    "translation": "Ergebnisse:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "ObjectsFeatureUI_pauseResults",
+    "source": "Pause live results",
+    "translation": "Live-Ergebnisse pausieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "ObjectsFeatureUI_profilingData",
+    "source": "Collected data:",
+    "translation": "Gesammelte Daten:"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "ObjectsFeatureUI_showAbsolute",
+    "source": "Show absolute values",
+    "translation": "Absolute Werte anzeigen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "ObjectsFeatureUI_showDeltas",
+    "source": "Show delta values",
+    "translation": "Delta-Werte anzeigen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "ObjectsFeatureUI_snapshot",
+    "source": "Snapshot",
+    "translation": "Momentaufnahme"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "ObjectsFeatureUI_updateResults",
+    "source": "Update live results",
+    "translation": "Live-Ergebnisse aktualisieren"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Profiler",
+    "translation": "VisualVM-Profiler"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "STR_Externally_started_app",
+    "source": "externally started application",
+    "translation": "extern gestartete Anwendung"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "STR_Java_arch_name",
+    "source": "{0}bit",
+    "translation": "{0} Bit"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/profiler/Bundle.properties",
+    "key": "STR_Java_platform_name",
+    "source": "Java {0}",
+    "translation": "Java {0}"
+  }
+]

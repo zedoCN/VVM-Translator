@@ -1,0 +1,746 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_10_min",
+    "source": "10 min",
+    "translation": "10 分"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_12_hours",
+    "source": "12 hours",
+    "translation": "12 時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_1_day",
+    "source": " 1 day",
+    "translation": " 1 日"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_1_hour",
+    "source": " 1 hour",
+    "translation": " 1 時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_1_min",
+    "source": " 1 min",
+    "translation": " 1 分"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_1_month",
+    "source": " 1 month",
+    "translation": " 1 か月"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_1_year",
+    "source": " 1 year",
+    "translation": " 1 年"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_2_hours",
+    "source": " 2 hours",
+    "translation": " 2 時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_30_min",
+    "source": "30 min",
+    "translation": "30 分"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_3_hours",
+    "source": " 3 hours",
+    "translation": " 3 時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_3_months",
+    "source": " 3 months",
+    "translation": " 3 か月"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_5_min",
+    "source": " 5 min",
+    "translation": " 5 分"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_6_hours",
+    "source": " 6 hours",
+    "translation": " 6 時間"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_6_months",
+    "source": " 6 months",
+    "translation": " 6 か月"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_7_days",
+    "source": " 7 days",
+    "translation": " 7 日"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_ACTION",
+    "source": "ACTION",
+    "translation": "ACTION"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_ACTION_INFO",
+    "source": "ACTION_INFO",
+    "translation": "ACTION_INFO"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_All",
+    "source": "All",
+    "translation": "すべて"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Attribute",
+    "source": "Attribute",
+    "translation": "属性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_AttributeValue",
+    "source": "Attribute value",
+    "translation": "属性値"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_AttributeValues",
+    "source": "Attribute values",
+    "translation": "属性値"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Attributes",
+    "source": "Attributes",
+    "translation": "属性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_BorderedComponent.moreOrLessButton.toolTip",
+    "source": "Toggle to show more or less information",
+    "translation": "情報の表示/非表示を切り替えます"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Chart",
+    "source": "Chart",
+    "translation": "チャート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_ClassName",
+    "source": "ClassName",
+    "translation": "ClassName"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_ConnectionNotEstablished",
+    "source": "Data not available because JMX connection to the JMX agent could not be established.",
+    "translation": "JMX エージェントへの JMX 接続を確立できなかったため、データは利用できません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Constructor",
+    "source": "Constructor",
+    "translation": "コンストラクタ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_CurrentValue",
+    "source": "Current value: {0}",
+    "translation": "現在の値: {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Description",
+    "source": "Description",
+    "translation": "説明"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Descriptor",
+    "source": "Descriptor",
+    "translation": "記述子"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Details",
+    "source": "Details",
+    "translation": "詳細"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_DimensionIsNotSupported",
+    "source": "Dimension is not supported",
+    "translation": "次元はサポートされていません"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_DiscardChart",
+    "source": "Discard chart",
+    "translation": "チャートを破棄"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_DoubleClickToExpandCollapse",
+    "source": "Double click to expand/collapse",
+    "translation": "ダブルクリックして展開/折りたたみ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_DoubleClickToVisualize",
+    "source": "Double click to visualize",
+    "translation": "ダブルクリックして可視化"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_DurationDaysHoursMinutes",
+    "source": "{0,choice,1#{0,number,integer} day |1.0<{0,number,integer} days }{1,choice,0<{1,number,integer} hours |1#{1,number,integer} hour |1<{1,number,integer} hours }{2,choice,0<{2,number,integer} minutes|1#{2,number,integer} minute|1.0<{2,number,integer} minutes}",
+    "translation": "{0,choice,1#{0,number,integer} 日 |1.0<{0,number,integer} 日 }{1,choice,0<{1,number,integer} 時間 |1#{1,number,integer} 時間 |1<{1,number,integer} 時間 }{2,choice,0<{2,number,integer} 分|1#{2,number,integer} 分|1.0<{2,number,integer} 分}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_DurationHoursMinutes",
+    "source": "{0,choice,1#{0,number,integer} hour |1<{0,number,integer} hours }{1,choice,0<{1,number,integer} minutes|1#{1,number,integer} minute|1.0<{1,number,integer} minutes}",
+    "translation": "{0,choice,1#{0,number,integer} 時間 |1<{0,number,integer} 時間 }{1,choice,0<{1,number,integer} 分|1#{1,number,integer} 分|1.0<{1,number,integer} 分}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_DurationMinutes",
+    "source": "{0,choice,1#{0,number,integer} minute|1.0<{0,number,integer} minutes}",
+    "translation": "{0,choice,1#{0,number,integer} 分|1.0<{0,number,integer} 分}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_DurationSeconds",
+    "source": "{0} seconds",
+    "translation": "{0} 秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_EmptyArray",
+    "source": "Empty array",
+    "translation": "空の配列"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Error",
+    "source": "Error",
+    "translation": "エラー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Event",
+    "source": "Event",
+    "translation": "イベント"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_FileChooser.fileExists.cancelOption",
+    "source": "Cancel",
+    "translation": "キャンセル"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_FileChooser.fileExists.message",
+    "source": "<html><center>File already exists:<br>{0}<br>Do you want to replace it?",
+    "translation": "<html><center>ファイルはすでに存在します:<br>{0}<br>置き換えますか?"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_FileChooser.fileExists.okOption",
+    "source": "Replace",
+    "translation": "置き換え"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_FileChooser.fileExists.title",
+    "source": "File Exists",
+    "translation": "ファイルが存在します"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_FileChooser.saveFailed.message",
+    "source": "<html><center>Save to file failed:<br>{0}<br>{1}",
+    "translation": "<html><center>ファイルへの保存に失敗しました:<br>{0}<br>{1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_FileChooser.saveFailed.title",
+    "source": "Save Failed",
+    "translation": "保存失敗"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_FileChooser.savedFile",
+    "source": "<html>Saved to file:<br>{0}<br>({1} bytes)",
+    "translation": "<html>ファイルに保存しました:<br>{0}<br>({1} バイト)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_INFO",
+    "source": "INFO",
+    "translation": "INFO"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Impact",
+    "source": "Impact",
+    "translation": "影響"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Info",
+    "source": "Info",
+    "translation": "情報"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Is",
+    "source": "Is",
+    "translation": "Is"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MBeanAttributeInfo",
+    "source": "MBeanAttributeInfo",
+    "translation": "MBeanAttributeInfo"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MBeanInfo",
+    "source": "MBeanInfo",
+    "translation": "MBeanInfo"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MBeanNotificationInfo",
+    "source": "MBeanNotificationInfo",
+    "translation": "MBeanNotificationInfo"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MBeanOperationInfo",
+    "source": "MBeanOperationInfo",
+    "translation": "MBeanOperationInfo"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MBeans",
+    "source": "MBeans",
+    "translation": "MBeans"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MBeansBrowser",
+    "source": "MBeans Browser",
+    "translation": "MBeans ブラウザ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MBeansTab.clearNotificationsButton",
+    "source": "Clear",
+    "translation": "クリア"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MBeansTab.clearNotificationsButton.toolTip",
+    "source": "Clear notifications",
+    "translation": "通知をクリア"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MBeansTab.compositeNavigationMultiple",
+    "source": "Composite Navigation {0}/{1}",
+    "translation": "複合ナビゲーション {0}/{1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MBeansTab.compositeNavigationSingle",
+    "source": "Composite Navigation",
+    "translation": "複合ナビゲーション"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MBeansTab.refreshAttributesButton",
+    "source": "Refresh",
+    "translation": "更新"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MBeansTab.refreshAttributesButton.toolTip",
+    "source": "Refresh attributes",
+    "translation": "属性を更新"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MBeansTab.subscribeNotificationsButton",
+    "source": "Subscribe",
+    "translation": "サブスクライブ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MBeansTab.subscribeNotificationsButton.toolTip",
+    "source": "Start listening for notifications",
+    "translation": "通知の待機を開始"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MBeansTab.tabularNavigationMultiple",
+    "source": "Tabular Navigation {0}/{1}",
+    "translation": "表形式ナビゲーション {0}/{1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MBeansTab.tabularNavigationSingle",
+    "source": "Tabular Navigation",
+    "translation": "表形式ナビゲーション"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MBeansTab.unsubscribeNotificationsButton",
+    "source": "Unsubscribe",
+    "translation": "サブスクライブ解除"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MBeansTab.unsubscribeNotificationsButton.toolTip",
+    "source": "Stop listening for notifications",
+    "translation": "通知の待機を停止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Message",
+    "source": "Message",
+    "translation": "メッセージ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Metadata",
+    "source": "Metadata",
+    "translation": "メタデータ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_MethodSuccessfullyInvoked",
+    "source": "Method successfully invoked",
+    "translation": "メソッドが正常に呼び出されました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Name",
+    "source": "Name",
+    "translation": "名前"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_NotifTypes",
+    "source": "NotifTypes",
+    "translation": "通知タイプ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Notification",
+    "source": "Notification",
+    "translation": "通知"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_NotificationBuffer",
+    "source": "Notification buffer",
+    "translation": "通知バッファー"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Notifications",
+    "source": "Notifications",
+    "translation": "通知"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_ObjectName",
+    "source": "ObjectName",
+    "translation": "ObjectName"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Operation",
+    "source": "Operation",
+    "translation": "オペレーション"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_OperationInvocation",
+    "source": "Operation invocation",
+    "translation": "オペレーションの呼び出し"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_OperationReturnValue",
+    "source": "Operation return value",
+    "translation": "オペレーションの戻り値"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Operations",
+    "source": "Operations",
+    "translation": "オペレーション"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Parameter",
+    "source": "Parameter",
+    "translation": "パラメータ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Plotter.accessibleName",
+    "source": "Chart",
+    "translation": "チャート"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Plotter.accessibleName.noData",
+    "source": "No data plotted.",
+    "translation": "プロットされたデータはありません。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Plotter.saveAsMenuItem",
+    "source": "Save data as...",
+    "translation": "データを名前を付けて保存..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Plotter.timeRangeMenu",
+    "source": "Time Range",
+    "translation": "時間範囲"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_ProblemAddingListener",
+    "source": "Problem adding listener",
+    "translation": "リスナーの追加中に問題が発生しました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_ProblemDisplayingMBean",
+    "source": "Problem displaying MBean",
+    "translation": "MBean の表示中に問題が発生しました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_ProblemInvoking",
+    "source": "Problem invoking",
+    "translation": "呼び出し中に問題が発生しました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_ProblemRemovingListener",
+    "source": "Problem removing listener",
+    "translation": "リスナーの削除中に問題が発生しました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_ProblemSettingAttribute",
+    "source": "Problem setting attribute",
+    "translation": "属性の設定中に問題が発生しました"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Readable",
+    "source": "Readable",
+    "translation": "読取り可能"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_ReturnType",
+    "source": "ReturnType",
+    "translation": "ReturnType"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_SeqNum",
+    "source": "SeqNum",
+    "translation": "SeqNum"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_SizeBytes",
+    "source": "{0,number,integer} bytes",
+    "translation": "{0,number,integer} バイト"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_SizeGb",
+    "source": "{0} Gb",
+    "translation": "{0} Gb"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_SizeKb",
+    "source": "{0} Kb",
+    "translation": "{0} Kb"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_SizeMb",
+    "source": "{0} Mb",
+    "translation": "{0} Mb"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Source",
+    "source": "Source",
+    "translation": "ソース"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_TimeStamp",
+    "source": "TimeStamp",
+    "translation": "TimeStamp"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Type",
+    "source": "Type",
+    "translation": "タイプ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_UNKNOWN",
+    "source": "UNKNOWN",
+    "translation": "UNKNOWN"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Unavailable",
+    "source": "Unavailable",
+    "translation": "使用不可"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_UserData",
+    "source": "UserData",
+    "translation": "UserData"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Value",
+    "source": "Value",
+    "translation": "値"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_Writable",
+    "source": "Writable",
+    "translation": "書込み可能"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_expand",
+    "source": "expand",
+    "translation": "展開"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_kbytes",
+    "source": "{0} kbytes",
+    "translation": "{0} kbytes"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_plot",
+    "source": "plot",
+    "translation": "プロット"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "LBL_visualize",
+    "source": "visualize",
+    "translation": "可視化"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "ツール"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "The MBeans plugin integrates JConsole's MBeans tab functionality into VisualVM.",
+    "translation": "MBeans プラグインは、JConsole の MBeans タブ機能を VisualVM に統合します。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-MBeans",
+    "translation": "VisualVM-MBeans"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "MBeans",
+    "translation": "MBeans"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/options/Bundle.properties",
+    "key": "LBL_MBeansBrowser",
+    "source": "MBeans Browser",
+    "translation": "MBeans ブラウザ"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/options/Bundle.properties",
+    "key": "LBL_Ordered_Key_Property_List",
+    "source": "&Ordered key property list:",
+    "translation": "順序付けられたキープロパティーリスト(&O):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/options/Bundle.properties",
+    "key": "LBL_Plotters",
+    "source": "&Plotters polling period:",
+    "translation": "プロッタのポーリング間隔(&P):"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/options/Bundle.properties",
+    "key": "LBL_Sec",
+    "source": "sec.",
+    "translation": "秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/options/Bundle.properties",
+    "key": "MSG_CommaSeparatedListOfKeys",
+    "source": "Comma-separated list of keys",
+    "translation": "カンマ区切りのキー一覧"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/options/Bundle.properties",
+    "key": "OptionsCategory_Name_MBeans",
+    "source": "MBeans",
+    "translation": "MBeans"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/modules/mbeans/options/Bundle.properties",
+    "key": "OptionsCategory_Title_MBeans",
+    "source": "MBeans Settings",
+    "translation": "MBeans 設定"
+  }
+]

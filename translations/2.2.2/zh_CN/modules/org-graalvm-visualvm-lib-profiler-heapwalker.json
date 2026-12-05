@@ -1,0 +1,512 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_BasicExportActionDescr",
+    "source": "Export to...",
+    "translation": "导出到..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_BasicExportActionName",
+    "source": "Export to...",
+    "translation": "导出到..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_CannotWriteFileMsg",
+    "source": "Failed to export File. Reason: {0}.",
+    "translation": "导出文件失败。原因：{0}。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_ExportDialogBINFilter",
+    "source": "Binary File (*.bin)",
+    "translation": "二进制文件 (*.bin)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_ExportDialogButton",
+    "source": "Export",
+    "translation": "导出"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_ExportDialogCSVFilter",
+    "source": "CSV File (*.csv)",
+    "translation": "CSV 文件 (*.csv)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_ExportDialogTXTFilter",
+    "source": "Text File (*.txt)",
+    "translation": "文本文件 (*.txt)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_ExportDialogTitle",
+    "source": "Select File or Directory",
+    "translation": "选择文件或目录"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_ExportingViewMsg",
+    "source": "Exporting...",
+    "translation": "正在导出..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_IOException_Exporting_Msg",
+    "source": "<html>IOException occurred during export, see IDE log for details</html>",
+    "translation": "<html>导出过程中发生 IOException，请查看 IDE 日志了解详情</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_NoViewMsg",
+    "source": "No view to export.",
+    "translation": "没有可导出的视图。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_OomeExportingMsg",
+    "source": "<html><b>Not enough memory to save the file.</b><br><br>To avoid this error please increase the -Xmx value<br>in the etc/visualvm.conf file in VisualVM directory.</html>",
+    "translation": "<html><b>内存不足，无法保存文件。</b><br><br>要避免此错误，请增加 -Xmx 值<br>在 VisualVM 目录的 etc/visualvm.conf 文件中。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_OverwriteFileCaption",
+    "source": "Overwrite Existing File",
+    "translation": "覆盖现有文件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/api/Bundle.properties",
+    "key": "ExportAction_OverwriteFileMsg",
+    "source": "<html><b>File {0} already exists.</b><br><br>Do you want to replace it?</html>",
+    "translation": "<html><b>文件 {0} 已存在。</b><br><br>是否要替换它？</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/basic/Bundle.properties",
+    "key": "ArrayDetailsProvider_ItemsNumberString",
+    "source": "{0} items",
+    "translation": "{0} 项"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/basic/Bundle.properties",
+    "key": "ArrayDetailsProvider_OneItemString",
+    "source": "1 item",
+    "translation": "1 项"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/basic/Bundle.properties",
+    "key": "ArrayValueView_All",
+    "source": "Show All",
+    "translation": "显示全部"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/basic/Bundle.properties",
+    "key": "ArrayValueView_Items",
+    "source": "Array items:",
+    "translation": "数组项："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/basic/Bundle.properties",
+    "key": "ArrayValueView_OutOfMemory",
+    "source": "Out of memory - value too long.",
+    "translation": "内存不足 - 值过长。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/basic/Bundle.properties",
+    "key": "ArrayValueView_Save",
+    "source": "Save to File",
+    "translation": "保存到文件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/basic/Bundle.properties",
+    "key": "ArrayValueView_Truncated",
+    "source": "... <truncated>",
+    "translation": "... <已截断>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/basic/Bundle.properties",
+    "key": "ArrayValueView_Value",
+    "source": "Value:",
+    "translation": "值："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/Bundle.properties",
+    "key": "UtilDetailsProvider_ItemsNumberString",
+    "source": "{0} elements",
+    "translation": "{0} 个元素"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/Bundle.properties",
+    "key": "UtilDetailsProvider_OneItemString",
+    "source": "1 element",
+    "translation": "1 个元素"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageDetailProvider_Action_Export",
+    "source": "Export image",
+    "translation": "导出图像"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageDetailProvider_Action_Show",
+    "source": "Open in window",
+    "translation": "在窗口中打开"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageDetailProvider_Dimension",
+    "source": "Dimension: {0}x{1}",
+    "translation": "尺寸：{0}x{1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageDetailProvider_ImageDescr",
+    "source": "{0}x{1}",
+    "translation": "{0}x{1}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageDetailProvider_ImageDescrColors",
+    "source": "size={0}x{1}, {2} colors",
+    "translation": "尺寸={0}x{1}，{2} 种颜色"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageDetailProvider_NotSupported",
+    "source": "Unsupported image",
+    "translation": "不支持的图像"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageDetailProvider_Toolbar",
+    "source": "Export toolbar",
+    "translation": "导出工具栏"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageDetailProvider_Zoom",
+    "source": "Zoom: 1/{0}",
+    "translation": "缩放：1/{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageExportAction_Failed",
+    "source": "<html>Failed to export File.<br>Reason: {0}</html>",
+    "translation": "<html>导出文件失败。<br>原因：{0}</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageExportAction_InvalidLoc",
+    "source": "Invalid location for file.",
+    "translation": "文件位置无效。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageExportAction_Ok",
+    "source": "Export",
+    "translation": "导出"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageExportAction_OverwriteFileCaption",
+    "source": "Overwrite Existing File",
+    "translation": "覆盖现有文件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageExportAction_OverwriteFileMsg",
+    "source": "<html><b>File {0} already exists.</b><br><br>Do you want to replace it?</html>",
+    "translation": "<html><b>文件 {0} 已存在。</b><br><br>是否要替换它？</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageExportAction_PNG",
+    "source": "Portable Network Graphics (*.png)",
+    "translation": "便携式网络图形 (*.png)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageExportAction_Title",
+    "source": "Export Image",
+    "translation": "导出图像"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/image/Bundle.properties",
+    "key": "ImageExportAction_WrongFormat",
+    "source": "File type {0} is not supported.",
+    "translation": "不支持文件类型 {0}。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/ui/Bundle.properties",
+    "key": "ComponentDetailsProvider_InvisibleComponentPrefix",
+    "source": "[invisible]",
+    "translation": "[不可见]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/ui/Bundle.properties",
+    "key": "ComponentDetailsProvider_NewWindow",
+    "source": "Analyze in new window",
+    "translation": "在新窗口中分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/ui/Bundle.properties",
+    "key": "FontView_Preview",
+    "source": "ABCabc123",
+    "translation": "ABCabc123"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/jdk/ui/Bundle.properties",
+    "key": "Utils_NoDetails",
+    "source": "<No details>",
+    "translation": "<无详细信息>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/details/spi/Bundle.properties",
+    "key": "BrowserUtils_Loading",
+    "source": "<loading content...>",
+    "translation": "<正在加载内容...>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/Bundle.properties",
+    "key": "FMT_DistEntry",
+    "source": "{0} objects ({1}B):\n",
+    "translation": "{0} 个对象 ({1}B)：\n"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/Bundle.properties",
+    "key": "FMT_HistogramSum",
+    "source": "Total instance count: {0}, size: {1}<br>",
+    "translation": "实例总数：{0}，大小：{1}<br>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/Bundle.properties",
+    "key": "LBL_UnknownClass",
+    "source": "unknown class",
+    "translation": "未知类"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "FMT_CHM_Record",
+    "source": "{0}: {1} {2,number} entries are allocated to {3,choice,1#'<b>one bucket</b>'|2#{3,number,integer} buckets}",
+    "translation": "{0}: {1} {2,number} 个条目被分配到 {3,choice,1#'<b>一个桶</b>'|2#{3,number,integer} 个桶}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "FMT_DupStr_Result",
+    "source": "<b>Total waste: {0}B</b>, distributed by domain source:<br>",
+    "translation": "<b>总浪费：{0}B</b>，按域来源分布：<br>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "FMT_OverStr_Result",
+    "source": "<b>Wasted {0}B</b> on overallocated Strings<br>",
+    "translation": "<b>在超额分配的 String 上浪费了 {0}B</b><br>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "FMT_TMB_Result",
+    "source": "There are {0} Boolean instances wasting {1}B<br>",
+    "translation": "有 {0} 个 Boolean 实例浪费了 {1}B<br>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "FMT_TMB_ResultOK",
+    "source": "There are not more than two Boolean instances: OK",
+    "translation": "Boolean 实例不超过两个：正常"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "FMT_WWHM_Entry",
+    "source": "{0}: {1} is wrong: key {2} is reachable from value {3}<br>",
+    "translation": "{0}：{1} 有误：键 {2} 可从值 {3} 到达<br>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_CHM_Desc",
+    "source": "HashMaps populated by entries with poorly distributed hashcode",
+    "translation": "由哈希码分布不良的条目填充的 HashMap"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_CHM_LongDesc",
+    "source": "<html><body>This rule checks for (<code>Weak</code>)<code>HashMap</code>s that have bad distribution of entries among allocated buckets,like in the illustration: <br><img src='res/wrongmap.png'><br> This can be caused by bad implementation of <code>hashcode()</code> or <code>equals()</code> methods of the objects used as map keys</body></html>",
+    "translation": "<html><body>此规则检查 (<code>Weak</code>)<code>HashMap</code> 是否在已分配的桶之间条目分布不良，如插图所示：<br><img src='res/wrongmap.png'><br>这可能是由于用作映射键的对象的 <code>hashcode()</code> 或 <code>equals()</code> 方法实现不当所致</body></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_CHM_Name",
+    "source": "Collapsed (Weak)HashMaps",
+    "translation": "塌缩的 (Weak)HashMap"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_ClassName",
+    "source": "Class name:",
+    "translation": "类名："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_DS_Desc",
+    "source": "Computes deep size of all instances of given class",
+    "translation": "计算给定类所有实例的深堆大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_DS_LongDesc",
+    "source": "<html><body>Computes reachable (deep) size of all instances of given class.</body></html>",
+    "translation": "<html><body>计算给定类所有实例的可达（深堆）大小。</body></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_DS_Name",
+    "source": "Reachable size",
+    "translation": "可达大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_DS_ResHeader",
+    "source": "<h2>Reachable size (all instances of {0})</h2>",
+    "translation": "<h2>可达大小（{0} 的所有实例）</h2>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_DupStr_Desc",
+    "source": "Find String duplicates and measure their cost",
+    "translation": "查找 String 重复项并衡量其开销"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_DupStr_LongDesc",
+    "source": "<html><body>Computes total memory wasted by duplicated <code>String</code>s and tries to identify their referrers.</body></html>",
+    "translation": "<html><body>计算重复 <code>String</code> 浪费的总内存，并尝试识别其引用者。</body></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_DupStr_Name",
+    "source": "Duplicated Strings",
+    "translation": "重复的 String"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_HMH_Desc",
+    "source": "Scans all HashMap instances and prints statistics of their usage",
+    "translation": "扫描所有 HashMap 实例并输出其使用情况统计"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_HMH_LongDesc",
+    "source": "<html><body>Computes memory used by <code>HashMap</code> structures and <code>String</code>s referenced from the <code>HashMap</code>s.</body></html>",
+    "translation": "<html><body>计算 <code>HashMap</code> 结构以及从 <code>HashMap</code> 引用的 <code>String</code> 所占用的内存。</body></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_HMH_Name",
+    "source": "HashMap histograms",
+    "translation": "HashMap 直方图"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_OverStr_Desc",
+    "source": "Covers long living results of String.substring(), computes amount of wasted memory",
+    "translation": "涵盖 String.substring() 的长期存活结果，计算浪费的内存量"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_OverStr_LongDesc",
+    "source": "<html><body>Computes overhead of <code>String</code>s that have their backing <code>char[]</code> larger than necessary (for example result of <code>String.substring()</code>).</body></html>",
+    "translation": "<html><body>计算底层 <code>char[]</code> 大于必要大小的 <code>String</code> 的开销（例如 <code>String.substring()</code> 的结果）。</body></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_OverStr_Name",
+    "source": "Overallocated Strings",
+    "translation": "超额分配的 String"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_RSBC_Desc",
+    "source": "Prints histogram of retained set held by every class",
+    "translation": "输出每个类所持有保留集的直方图"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_RSBC_LongDesc",
+    "source": "<html><body><b>Warning!</b><br><br>This rule takes a long time to compute and can use a big amout of memory on large heaps!</body></html>",
+    "translation": "<html><body><b>警告！</b><br><br>此规则计算耗时较长，并且在大型堆上可能占用大量内存！</body></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_RSBC_Name",
+    "source": "Retained sets by class histograms",
+    "translation": "按类直方图的保留集"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_RSBI_Desc",
+    "source": "Prints histogram of retained set held by instances of class",
+    "translation": "输出该类实例所持有保留集的直方图"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_RSBI_LongDesc",
+    "source": "<html><body>Computes retained set for each instance of given class.</body></html>",
+    "translation": "<html><body>计算给定类每个实例的保留集。</body></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_RSBI_Name",
+    "source": "Histograms of retained sets",
+    "translation": "保留集直方图"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_TMB_Desc",
+    "source": "Checks instances of Boolean other than Boolean.TRUE and Boolean.FALSE",
+    "translation": "检查除 Boolean.TRUE 和 Boolean.FALSE 之外的 Boolean 实例"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_TMB_LongDesc",
+    "source": "<html><body>Checks if there are more than two instances of <code>Boolean</code> on the heap (only <code>Boolean.TRUE</code> and <code>Boolean.FALSE</code> are necessary).</body></html>",
+    "translation": "<html><body>检查堆中是否存在多于两个的 <code>Boolean</code> 实例（只有 <code>Boolean.TRUE</code> 和 <code>Boolean.FALSE</code> 是必需的）。</body></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_TMB_Name",
+    "source": "Too many Booleans",
+    "translation": "过多的 Boolean 实例"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_WWHM_Desc",
+    "source": "WeakHashMap with values strong referencing the keys",
+    "translation": "值强引用键的 WeakHashMap"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_WWHM_LongDesc",
+    "source": "<html><body>Identifies improperly used <code>WeakHashMap</code>s where a value strongly references its key.</body></html>",
+    "translation": "<html><body>识别使用不当的 <code>WeakHashMap</code>，其中值强引用了其键。</body></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalk/memorylint/rules/Bundle.properties",
+    "key": "LBL_WWHM_Name",
+    "source": "Leaking WeakHashMap",
+    "translation": "泄漏的 WeakHashMap"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalker/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Profiling",
+    "translation": "性能分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/lib/profiler/heapwalker/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Java Profiler (HeapWalker)",
+    "translation": "Java 性能分析器 (HeapWalker)"
+  }
+]

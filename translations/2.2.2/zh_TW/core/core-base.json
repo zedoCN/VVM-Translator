@@ -1,0 +1,38 @@
+[
+  {
+    "bundle": "org/netbeans/core/startup/base/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/base/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Startup Base",
+    "translation": "啟動基礎"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/base/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "NetBeans startup commons",
+    "translation": "NetBeans 啟動共用元件"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/layers/Bundle.properties",
+    "key": "CTL_SystemFileSystem",
+    "source": "Default System",
+    "translation": "預設系統"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/layers/Bundle.properties",
+    "key": "INSTANCE_FILES",
+    "source": "Instance Files",
+    "translation": "執行個體檔案"
+  },
+  {
+    "bundle": "org/netbeans/core/startup/layers/Bundle.properties",
+    "key": "LOG_FILE_EVENT",
+    "source": "File event {0}, file {1}",
+    "translation": "檔案事件 {0}，檔案 {1}"
+  }
+]

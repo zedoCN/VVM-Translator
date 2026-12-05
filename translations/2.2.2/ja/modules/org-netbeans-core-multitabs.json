@@ -1,0 +1,164 @@
+[
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "Hint_DocumentList",
+    "source": "Show opened documents list",
+    "translation": "開いているドキュメントの一覧を表示"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "Hint_MaximizeRestore",
+    "source": "Maximize/restore window",
+    "translation": "ウィンドウを最大化/復元"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "Hint_ScrollLeft",
+    "source": "Scroll documents left",
+    "translation": "ドキュメントを左へスクロール"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "Hint_ScrollRight",
+    "source": "Scroll documents right",
+    "translation": "ドキュメントを右へスクロール"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "インフラストラクチャ"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Supports alternate document tab placement (left/right/bottom), allows multiple rows of tabs etc.",
+    "translation": "代替のドキュメントタブ配置 (左/右/下) をサポートし、複数行のタブなどを可能にします。"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Multi-tabs",
+    "translation": "マルチタブ"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Document tab enhancements",
+    "translation": "ドキュメントタブの拡張機能"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/impl/Bundle.properties",
+    "key": "BtnClose_Tooltip",
+    "source": "<html>Shift + click to close all documents<br>Alt + click to close other documents",
+    "translation": "<html>Shift + クリックですべてのドキュメントを閉じる<br>Alt + クリックで他のドキュメントを閉じる"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "AdvancedOption_DisplayName_MultiTabs",
+    "source": "Document Tabs",
+    "translation": "ドキュメントタブ"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "AdvancedOption_Keywords_MultiTabs",
+    "source": "Multitabs, Editor, TabControl",
+    "translation": "Multitabs, Editor, TabControl"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkMultiRow.actionCommand",
+    "source": "Multi-ro&w tabs",
+    "translation": "複数行タブ(&W)"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkMultiRow.text",
+    "source": "&Multi-row tabs",
+    "translation": "複数行タブ(&M)"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkProjectColors.actionCommand",
+    "source": "Same back&ground color for files from the same project",
+    "translation": "同じプロジェクトのファイルに同じ背景色を使用(&G)"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkProjectColors.text",
+    "source": "Same background color for files from the same project",
+    "translation": "同じプロジェクトのファイルに同じ背景色を使用"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkShowFolderName.text",
+    "source": "Show parent folder name in tab title",
+    "translation": "タブタイトルに親フォルダ名を表示"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkShowFullPath.text",
+    "source": "Show full file path",
+    "translation": "ファイルの完全パスを表示"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.checkSortDocumentList.text",
+    "source": "Sort opened documents list by project",
+    "translation": "開いているドキュメントの一覧をプロジェクト順に並べ替え"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.jLabel1.text",
+    "source": "Tab placement:",
+    "translation": "タブの位置:"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioPlacementBottom.text",
+    "source": "&Bottom",
+    "translation": "下(&B)"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioPlacementLeft.text",
+    "source": "&Left",
+    "translation": "左(&L)"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioPlacementRight.text",
+    "source": "&Right",
+    "translation": "右(&R)"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioPlacementTop.text",
+    "source": "T&op",
+    "translation": "上(&O)"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioRowCount.text",
+    "source": "Maximum row count:",
+    "translation": "最大行数:"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioRowPerProject.actionCommand",
+    "source": "One row per pro&ject",
+    "translation": "プロジェクトごとに 1 行(&J)"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "InnerTabsPanel.radioRowPerProject.text",
+    "source": "One row per project",
+    "translation": "プロジェクトごとに 1 行"
+  },
+  {
+    "bundle": "org/netbeans/core/multitabs/prefs/Bundle.properties",
+    "key": "KW_WindowOptions",
+    "source": "Window Options,Appearance, Editor tab placement, Multi-row tabs, Window dragging, Floating Windows, Look and Feel",
+    "translation": "ウィンドウオプション,外観, エディタタブの位置, 複数行タブ, ウィンドウのドラッグ, フローティングウィンドウ, ルックアンドフィール"
+  }
+]

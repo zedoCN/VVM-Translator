@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/nashorn/jdk15/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Libraries",
+    "translation": "库"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/nashorn/jdk15/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Nashorn is an Open Source JavaScript (ECMAScript 5.1 and some 6 features) engine for the JVM.",
+    "translation": "Nashorn 是一个用于 JVM 的开源 JavaScript（ECMAScript 5.1 及部分 6 特性）引擎。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/nashorn/jdk15/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Nashorn for JDK 15+",
+    "translation": "适用于 JDK 15+ 的 Nashorn"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/nashorn/jdk15/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Nashorn is JavaScript engine for the JVM.",
+    "translation": "Nashorn 是用于 JVM 的 JavaScript 引擎。"
+  }
+]

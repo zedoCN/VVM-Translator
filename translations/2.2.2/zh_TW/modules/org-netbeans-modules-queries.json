@@ -1,0 +1,26 @@
+[
+  {
+    "bundle": "org/netbeans/modules/queries/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/netbeans/modules/queries/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Hosts queries which are not particularly domain-specific. Permits different modules to obtain information about files in a flexible way.",
+    "translation": "裝載並非特別針對特定領域的查詢。允許不同模組以靈活的方式取得檔案相關資訊。"
+  },
+  {
+    "bundle": "org/netbeans/modules/queries/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "General Queries API",
+    "translation": "一般查詢 API"
+  },
+  {
+    "bundle": "org/netbeans/modules/queries/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Acts as a general communication channel between modules.",
+    "translation": "作為模組間的一般通訊通道。"
+  }
+]

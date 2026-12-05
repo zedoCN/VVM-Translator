@@ -1,0 +1,158 @@
+[
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "CTL_EditorsAction",
+    "source": "&Editors",
+    "translation": "&Editoren"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "CTL_EmptyViewName",
+    "source": "Empty",
+    "translation": "Leer"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "CTL_SplitAction",
+    "source": "&Split",
+    "translation": "Teilen(&S)"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "CTL_SplitDocumentAction",
+    "source": "&Split Document",
+    "translation": "Dokument teilen(&S)"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "ERR_EmptyView",
+    "source": "Cannot find registrations for mime type \"{0}\".  Consider usage of @MultiViewElement.Registration!",
+    "translation": "Keine Registrierungen für MIME-Typ \"{0}\" gefunden. Erwägen Sie die Verwendung von @MultiViewElement.Registration!"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "EditorsAction.source",
+    "source": "&Source",
+    "translation": "Quelltext(&S)"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "GetLeftEditorAction.name",
+    "source": "Editors - Iterate left",
+    "translation": "Editoren - Nach links wechseln"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "GetRightEditorAction.name",
+    "source": "Editors - Iterate right",
+    "translation": "Editoren - Nach rechts wechseln"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "Hint_SplitView",
+    "source": "Drag me to split this window horizontally or vertically.",
+    "translation": "Ziehen Sie mich, um dieses Fenster horizontal oder vertikal zu teilen."
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "LBL_ClearAllSplitsDialogMessage",
+    "source": "Do you really want to clear the split?",
+    "translation": "Möchten Sie die Teilung wirklich aufheben?"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "LBL_ClearAllSplitsDialogTitle",
+    "source": "Clear Split",
+    "translation": "Teilung aufheben"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "LBL_ClearSplitAction",
+    "source": "&Clear",
+    "translation": "Aufheben(&C)"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "LBL_SplitDocumentActionHorizontal",
+    "source": "&Horizontally",
+    "translation": "&Horizontal"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "LBL_SplitDocumentActionVertical",
+    "source": "&Vertically",
+    "translation": "&Vertikal"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "LBL_ValueClearSplit",
+    "source": "clearSplit",
+    "translation": "clearSplit"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "LBL_ValueSplitHorizontal",
+    "source": "Split horizontally",
+    "translation": "Horizontal teilen"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "LBL_ValueSplitVertical",
+    "source": "Split vertically",
+    "translation": "Vertikal teilen"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/Bundle.properties",
+    "key": "TabButton.tool_tip",
+    "source": "{0} View",
+    "translation": "{0}-Ansicht"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "Infrastruktur"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "MultiView Windows framework and APIs",
+    "translation": "MultiView-Windows-Framework und APIs"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "MultiView Windows",
+    "translation": "MultiView Windows"
+  },
+  {
+    "bundle": "org/netbeans/core/multiview/resources/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "MultiView Windows framework and APIs",
+    "translation": "MultiView-Windows-Framework und APIs"
+  },
+  {
+    "bundle": "org/netbeans/core/spi/multiview/Bundle.properties",
+    "key": "CTL_Discard",
+    "source": "&Discard",
+    "translation": "Verwerfen (&D)"
+  },
+  {
+    "bundle": "org/netbeans/core/spi/multiview/Bundle.properties",
+    "key": "CTL_Save",
+    "source": "Save",
+    "translation": "Speichern"
+  },
+  {
+    "bundle": "org/netbeans/core/spi/multiview/text/Bundle.properties",
+    "key": "MSG_SaveModified",
+    "source": "File {0} is modified. Save?",
+    "translation": "Datei {0} wurde geändert. Speichern?"
+  },
+  {
+    "bundle": "org/netbeans/core/spi/multiview/text/Bundle.properties",
+    "key": "MSG_SaveModified_no_name",
+    "source": "File is modified. Save?",
+    "translation": "Datei wurde geändert. Speichern?"
+  }
+]

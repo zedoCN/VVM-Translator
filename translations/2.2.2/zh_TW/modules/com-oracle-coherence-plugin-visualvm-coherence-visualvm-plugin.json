@@ -1,0 +1,3992 @@
+[
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "BTN_OK",
+    "source": "OK",
+    "translation": "確定"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "BTN_admin",
+    "source": "Cluster Heap Dump",
+    "translation": "叢集堆積傾印"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "BTN_clear_notifications",
+    "source": "Clear Notifications",
+    "translation": "清除通知"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "DESCR_CoherenceClusterProperties",
+    "source": "Properties",
+    "translation": "屬性"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "ERR_Failed_to_run_report",
+    "source": "The report {0} failed to run with exception {1}. Falling back from reporter.",
+    "translation": "報告 {0} 執行失敗，例外狀況為 {1}。將改用備援報告器。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "ERR_Invalid_Cluster_Name",
+    "source": "The provided cluster name is not valid.",
+    "translation": "提供的叢集名稱無效。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "ERR_Invalid_URL",
+    "source": "The provided Management URL is not valid or cannot connect to the URL \"{0}\".\nThe URL must be in the format of\nhttp://<host>:<management-port>/management/coherence/cluster \nOR \nhttp://<admin-host>:<admin-port>/management/coherence/<version>/clusters for Managed Coherence Servers.  \nNote: The version number should be full 5 digits such as 12.2.1.4.0 or can also be the string \"latest\".",
+    "translation": "提供的管理 URL 無效，或無法連線至 URL「{0}」。\nURL 格式必須為\nhttp://<host>:<management-port>/management/coherence/cluster \n或 \nhttp://<admin-host>:<admin-port>/management/coherence/<version>/clusters（適用於受管理的 Coherence 伺服器）。  \n注意：版本號碼應為完整的 5 位數字，例如 12.2.1.4.0，或可使用字串「latest」。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "ERR_cannot_run",
+    "source": "You cannot issue this command against the service {0}",
+    "translation": "您無法對服務 {0} 發出此命令"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "ERR_cannot_run_cache_operation",
+    "source": "Unable to run this operation against the cache {0}",
+    "translation": "無法對快取 {0} 執行此操作"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "ERR_error_invoking",
+    "source": "Error invoking operation {0}",
+    "translation": "叫用操作 {0} 時發生錯誤"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "ERR_error_running_report",
+    "source": "Error running report XML {0} for class {1}. Falling back to old method of getting stats. Error {2}",
+    "translation": "執行類別 {1} 的報告 XML {0} 時發生錯誤。將改用舊方法取得統計資料。錯誤 {2}"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "ERR_instance",
+    "source": "No instance exists for class {0}. Please add to StatsDataType enum.",
+    "translation": "類別 {0} 沒有執行個體存在。請新增至 StatsDataType 列舉。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "ERR_local_member",
+    "source": "Unable to get local member Id: {0}",
+    "translation": "無法取得本機成員 ID：{0}"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_average",
+    "source": "Average",
+    "translation": "平均值"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_average_get_time",
+    "source": "Average Get Time (µs)",
+    "translation": "平均取得時間 (µs)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_average_operation_rates",
+    "source": "Cache Performance - {0} (µs)",
+    "translation": "快取效能 - {0} (µs)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_average_put_time",
+    "source": "Average Put Time (µs)",
+    "translation": "平均放入時間 (µs)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_average_remove_time",
+    "source": "Average Remove Time (µs)",
+    "translation": "平均移除時間 (µs)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_average_request_per_second",
+    "source": "Average Requests/Second for {0}",
+    "translation": "{0} 的平均請求數/秒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_average_request_time",
+    "source": "Average Request Time for {0} (ms)",
+    "translation": "{0} 的平均請求時間 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_backup_space",
+    "source": "Total Backup Space",
+    "translation": "備份空間總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_bandwidth_util",
+    "source": "Bandwidth Utilization (Mbps)",
+    "translation": "頻寬使用率 (Mbps)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_cache_hit_percentage",
+    "source": "Cache Hit Rate - {0}",
+    "translation": "快取命中率 - {0}"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_cluster_memory_details",
+    "source": "Storage Members Heap Overview",
+    "translation": "儲存成員堆積概觀"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_compactions",
+    "source": "Compactions",
+    "translation": "壓實次數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_completed_tasks",
+    "source": "Completed Tasks (All Executors)",
+    "translation": "已完成工作 (所有執行程式)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_completed_tasks_count",
+    "source": "Completed Tasks",
+    "translation": "已完成工作"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_connection_count",
+    "source": "Connection Count",
+    "translation": "連線數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_cpu_load",
+    "source": "Cluster Machines CPU Load",
+    "translation": "叢集機器 CPU 負載"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_current_average",
+    "source": "Current Average",
+    "translation": "目前平均值"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_current_average_persistence",
+    "source": "Current Average (µs)",
+    "translation": "目前平均值 (µs)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_current_bandwidth",
+    "source": "Current Bandwidth",
+    "translation": "目前頻寬"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_current_maximum",
+    "source": "Current Maximum",
+    "translation": "目前最大值"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_current_minimum",
+    "source": "Current Minimum",
+    "translation": "目前最小值"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_exhaustive_compactions",
+    "source": "Exhaustive Compactions",
+    "translation": "完全壓實次數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_flashjournal_compactions",
+    "source": "Flash Journal Compactions (All Nodes)",
+    "translation": "Flash Journal 壓實次數 (所有節點)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_flashjournal_usage_details",
+    "source": "Cluster Flash Journal Space",
+    "translation": "叢集 Flash Journal 空間"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_grpc_messages",
+    "source": "gRPC Message Rates (All Servers)",
+    "translation": "gRPC 訊息速率 (所有伺服器)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_hotcache_meanvalue",
+    "source": "Mean Value",
+    "translation": "平均值"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_hotcache_millis",
+    "source": "Values(ms)",
+    "translation": "數值(ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_hotcache_nanos",
+    "source": "Values(ns)",
+    "translation": "數值(ns)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_hotcache_values",
+    "source": "Values",
+    "translation": "數值"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_load_average",
+    "source": "Cluster Machines Load Average",
+    "translation": "叢集機器平均負載"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_max_bandwidth",
+    "source": "Max Bandwidth",
+    "translation": "最大頻寬"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_maximum",
+    "source": "Maximum",
+    "translation": "最大值"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_mean_values",
+    "source": "gRPC Mean Duration (All Servers) ",
+    "translation": "gRPC 平均持續時間 (所有伺服器) "
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_message_count",
+    "source": "Message Count",
+    "translation": "訊息數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_minimum",
+    "source": "Minimum",
+    "translation": "最小值"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_msg_apply_time_inbound",
+    "source": "Local Processing Delay",
+    "translation": "本機處理延遲"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_msg_apply_time_outbound",
+    "source": "Destination Processing Delay",
+    "translation": "目的地處理延遲"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_msg_network_roundtrip_outbound",
+    "source": "Network Roundtrip Delay",
+    "translation": "網路來回延遲"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_packet_publisher",
+    "source": "Packet Publisher Success Rate",
+    "translation": "封包發佈成功率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_packet_receiver",
+    "source": "Packet Receiver Success Rate",
+    "translation": "封包接收成功率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_persistence_latency",
+    "source": "Latency Average Across all 'active' Services (µs)",
+    "translation": "所有「作用中」服務的平均延遲 (µs)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_proxy_server_stats",
+    "source": "Proxy Server Data Rates (All Proxies)",
+    "translation": "Proxy 伺服器資料速率 (所有 Proxy)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_ramjournal_compactions",
+    "source": "RAM Journal Compactions (All Nodes)",
+    "translation": "RAM Journal 壓實次數 (所有節點)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_ramjournal_memory_details",
+    "source": "Cluster RAM Journal Memory",
+    "translation": "叢集 RAM 日誌記憶體"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_reap_druation",
+    "source": "Last Reap Duration Maximum (ms)",
+    "translation": "上次回收持續時間上限 (毫秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_record_backlog_delay_inbound",
+    "source": "Origin Sending Delay",
+    "translation": "來源傳送延遲"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_record_backlog_delay_outbound",
+    "source": "Local Sending Delay",
+    "translation": "本機傳送延遲"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_rejected_tasks_count",
+    "source": "Rejected Tasks",
+    "translation": "已拒絕的工作"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_replication_percentiles_millis",
+    "source": "Message Replication 90th Percentile Millis (ms)",
+    "translation": "訊息複寫第 90 百分位數毫秒 (毫秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_request_average",
+    "source": "Request Average Duration for {0} (ms)",
+    "translation": "{0} 的要求平均持續時間 (毫秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_requests_over_time",
+    "source": "Request Details for {0}",
+    "translation": "{0} 的要求詳細資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_response_over_time",
+    "source": "Response Details for {0}",
+    "translation": "{0} 的回應詳細資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_service_partitions",
+    "source": "Partition Details for {0}",
+    "translation": "{0} 的分割區詳細資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_session_sizes",
+    "source": "HTTP Session Cache Count",
+    "translation": "HTTP 工作階段快取計數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_task_average",
+    "source": "Task Average Duration for {0} (ms)",
+    "translation": "{0} 的工作平均持續時間 (毫秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_task_backlog",
+    "source": "Task Backlog for {0}",
+    "translation": "{0} 的工作待辦量"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_task_count",
+    "source": "Task Count",
+    "translation": "工作計數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_tasks_in_progress",
+    "source": "Tasks In Progress (All Executors)",
+    "translation": "進行中的工作 (所有執行程式)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_thread_util",
+    "source": "Thread Utilization Percent",
+    "translation": "執行緒使用率百分比"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_thread_util_percent",
+    "source": "Total Thread Util % for {0}",
+    "translation": "{0} 的執行緒使用率總計 %"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_topics_stats",
+    "source": "Topics Publisher Rates (All Members)",
+    "translation": "主題發佈者速率 (所有成員)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_active_space",
+    "source": "Total Active/Backup Space Used",
+    "translation": "已使用的作用中/備份空間總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_cache",
+    "source": "Total Primary Cache Data Memory (MB)",
+    "translation": "主要快取資料記憶體總計 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_cluster_memory",
+    "source": "Total Heap",
+    "translation": "堆積總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_connections",
+    "source": "Total Proxy Server Connections",
+    "translation": "Proxy 伺服器連線總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_flashjournal_space",
+    "source": "Committed Flash",
+    "translation": "已確定的快閃記憶體"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_memory",
+    "source": "Total Memory (MB)",
+    "translation": "記憶體總計 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_overflow_count",
+    "source": "Total Overflow Count",
+    "translation": "溢位計數總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_ramjournal_memory",
+    "source": "Committed RAM",
+    "translation": "已確定的 RAM"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_session_count",
+    "source": "Total Session Count",
+    "translation": "工作階段計數總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_space",
+    "source": "Total Active Space",
+    "translation": "作用中空間總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_total_unconsumed",
+    "source": "Total Unconsumed Topics Messages",
+    "translation": "未取用的主題訊息總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_used_cluster_memory",
+    "source": "Used Heap",
+    "translation": "已使用的堆積"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_used_flashjournal_space",
+    "source": "Used Flash",
+    "translation": "已使用的快閃記憶體"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "GRPH_used_ramjournal_memory",
+    "source": "Used RAM",
+    "translation": "已使用的 RAM"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_15min",
+    "source": "15 Min Rate",
+    "translation": "15 分鐘速率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_1min",
+    "source": "1 Min Rate",
+    "translation": "1 分鐘速率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_5min",
+    "source": "5 Min Rate",
+    "translation": "5 分鐘速率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_Add_Coherence_Cluster",
+    "source": "Add Coherence Cluster",
+    "translation": "新增 Coherence 叢集"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_CacheOperation",
+    "source": "Cachename/Operation",
+    "translation": "快取名稱/作業"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_CoherenceClusterProperties",
+    "source": "Properties",
+    "translation": "內容"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_Coherence_Cluster",
+    "source": "Name",
+    "translation": "名稱"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_Coherence_REST_url",
+    "source": "Management REST URL",
+    "translation": "管理 REST URL"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_Coherence_web",
+    "source": "Coherence*Web",
+    "translation": "Coherence*Web"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_Count",
+    "source": "Count",
+    "translation": "計數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ExecTimePerOp",
+    "source": "Execution Time Per Operation",
+    "translation": "每項作業的執行時間"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ExecTimePerTr",
+    "source": "Execution Time Per Transaction",
+    "translation": "每筆交易的執行時間"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_InvPerOp",
+    "source": "Invocations Per Operation Statistics",
+    "translation": "每項作業的呼叫統計資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_JCache",
+    "source": "JCache",
+    "translation": "JCache"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_LastExecTimePerOp",
+    "source": "Last Execution Time Per Operation Statistics",
+    "translation": "每項作業的上次執行時間統計資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_LastOpRepLag",
+    "source": "Last Operation Replication Lag Statistics",
+    "translation": "上次作業的複寫延遲統計資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_OpPerTr",
+    "source": "Operations Per Transaction Statistics",
+    "translation": "每筆交易的作業統計資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_OpRepLag",
+    "source": "Replication Lag Statistics",
+    "translation": "複寫延遲統計資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_UUID",
+    "source": "UUID",
+    "translation": "UUID"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_active_space",
+    "source": "Active Space Used on disk",
+    "translation": "磁碟上已使用的作用中空間"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_active_space_bytes",
+    "source": "Active Space Used on disk (bytes)",
+    "translation": "磁碟上已使用的作用中空間 (位元組)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_active_space_desc",
+    "source": "Monitors the total disk space usage for active persistence by all partitioned services.",
+    "translation": "監控所有分割服務用於作用中持續性的磁碟空間使用量總計。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_active_space_mb",
+    "source": "Active Space Used on disk (MB)",
+    "translation": "磁碟上已使用的作用中空間 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_all_caches",
+    "source": "All Caches",
+    "translation": "所有快取"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_analyze_log_file",
+    "source": "Analyze Unavailable Time in Logfile",
+    "translation": "分析記錄檔中的無法使用時間"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_application_id",
+    "source": "Application Id",
+    "translation": "應用程式 ID"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_archive_snapshot",
+    "source": "Archive snapshot",
+    "translation": "封存快照"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_archived_snapshots",
+    "source": "Archived Snapshots for service {0}:\n",
+    "translation": "服務 {0} 的已封存快照：\n"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_average_indexing_total_millis",
+    "source": "Average indexing total millis across all members",
+    "translation": "所有成員的平均索引總毫秒數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_average_object_size",
+    "source": "Avg object Size (bytes)",
+    "translation": "平均物件大小 (位元組)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_average_request_per_second",
+    "source": "Average Requests/Second",
+    "translation": "平均請求數/秒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_average_request_time",
+    "source": "Average Request Time (ms)",
+    "translation": "平均請求時間 (毫秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avg_batch",
+    "source": "Avg Batch Size",
+    "translation": "平均批次大小"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avg_partition_size",
+    "source": "Average partition storage size in kilobytes:",
+    "translation": "平均分割區儲存大小 (KB)："
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avg_read",
+    "source": "Avg Read (ms)",
+    "translation": "平均讀取 (毫秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avg_request_per_second",
+    "source": "Avge Req/Sec",
+    "translation": "平均請求數/秒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avg_request_time",
+    "source": "Avge Request Time (ms)",
+    "translation": "平均請求時間 (毫秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avg_storage_size",
+    "source": "Average node storage size in kilobytes:",
+    "translation": "平均節點儲存大小 (KB)："
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avg_write",
+    "source": "Avg Write (ms)",
+    "translation": "平均寫入 (毫秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avge_persistence",
+    "source": "Average Additional Latency (ms)",
+    "translation": "平均額外延遲 (毫秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avge_reap_duration",
+    "source": "Avge Reap Duration",
+    "translation": "平均清理持續時間"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avge_reaped_sessions",
+    "source": "Avge Reaped Sessions",
+    "translation": "平均清理工作階段數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_avge_session_size",
+    "source": "Avge Session Size",
+    "translation": "平均工作階段大小"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_backlog",
+    "source": "Backlog",
+    "translation": "待處理量"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_backup_space",
+    "source": "Backup Space Used on disk",
+    "translation": "磁碟上已使用的備份空間"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_backup_space_desc",
+    "source": "Monitors the total disk space usage for backup persistence by all partitioned services.",
+    "translation": "監控所有分割服務用於備份持續性的總磁碟空間使用量。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_backup_space_mb",
+    "source": "Backup Space Used on disk (MB)",
+    "translation": "磁碟上已使用的備份空間 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_bandwidth_utilization",
+    "source": "Bandwidth Utilization",
+    "translation": "頻寬使用率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache",
+    "source": "Cache",
+    "translation": "快取"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_hits",
+    "source": "Cache Hits",
+    "translation": "快取命中"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_memory_size_desc",
+    "source": "Monitors the total memory usage by all caches across all partitioned services.",
+    "translation": "監控所有分割服務中所有快取的總記憶體使用量。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_misses",
+    "source": "Cache Misses",
+    "translation": "快取未命中"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_operation_completed",
+    "source": "Operation {0} completed",
+    "translation": "操作 {0} 已完成"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_partition_stats",
+    "source": "Cache partition stats",
+    "translation": "快取分割區統計資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_partition_stats_csv",
+    "source": "Cache partition stats - CSV",
+    "translation": "快取分割區統計資料 - CSV"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_partition_stats_json",
+    "source": "Cache partition stats - JSON",
+    "translation": "快取分割區統計資料 - JSON"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_probe",
+    "source": "Coherence Caches - Overall",
+    "translation": "Coherence 快取 - 整體"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_probe_description",
+    "source": "Provides cache based metrics.",
+    "translation": "提供以快取為基礎的度量。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_prunes",
+    "source": "Cache Prunes",
+    "translation": "快取清理次數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_prunes_millis",
+    "source": "Cache Prunes Millis",
+    "translation": "快取清理毫秒數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_size_desc",
+    "source": "Monitors the total number of cache entries in all caches across all partitioned services.",
+    "translation": "監控所有分割服務中所有快取的快取項目總數。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_store_type",
+    "source": "Cache Store Type",
+    "translation": "快取存放區類型"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cache_values",
+    "source": "Cache Values?",
+    "translation": "快取值？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_caches",
+    "source": "Caches",
+    "translation": "快取"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_channel_details",
+    "source": "Channel Details",
+    "translation": "通道詳細資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_channels",
+    "source": "Channels",
+    "translation": "通道"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_choose_option",
+    "source": "Choose Option...",
+    "translation": "選擇選項..."
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_clear",
+    "source": "Clear Cache",
+    "translation": "清除快取"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_clear_confirmation",
+    "source": "Are you sure you want to clear the notifications?",
+    "translation": "確定要清除通知嗎？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_click_for_detail",
+    "source": "Click for more detail...",
+    "translation": "按一下以查看更多詳細資料..."
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_client_process",
+    "source": "Client Process",
+    "translation": "用戶端處理程序"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cluster_heap_dump",
+    "source": "Generate Cluster Heap Dump",
+    "translation": "產生叢集堆積傾印"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cluster_information",
+    "source": "Cluster Information: {0} ({1})",
+    "translation": "叢集資訊：{0} ({1})"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cluster_members",
+    "source": "Cluster Members",
+    "translation": "叢集成員"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cluster_name",
+    "source": "Cluster Name",
+    "translation": "叢集名稱"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cluster_overview",
+    "source": "Cluster Overview",
+    "translation": "叢集概觀"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cluster_probe",
+    "source": "Coherence Cluster Overview",
+    "translation": "Coherence 叢集概觀"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cluster_probe_description",
+    "source": "Provides cluster based metrics.",
+    "translation": "提供以叢集為基礎的度量。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cluster_snapshot",
+    "source": "Cluster Snapshot",
+    "translation": "叢集快照"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_cluster_statusha",
+    "source": "Cluster StatusHA",
+    "translation": "叢集 StatusHA"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_collect_notifications",
+    "source": "Collect Notifications",
+    "translation": "收集通知"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_committed",
+    "source": "Committed",
+    "translation": "已認可"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_compaction_count",
+    "source": "Compaction Count",
+    "translation": "壓縮次數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_compactions",
+    "source": "Compactions",
+    "translation": "壓縮"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_config_cache",
+    "source": "Configuration / Cache",
+    "translation": "組態 / 快取"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirm",
+    "source": "Please confirm overwrite of file ?",
+    "translation": "請確認是否覆寫檔案？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirm_add_clusters",
+    "source": "Are you sure you want to add the following clusters discovered on this host?\n",
+    "translation": "確定要新增在此主機上發現的下列叢集嗎？\n"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirm_cache_operation",
+    "source": "WARNING: This operation will remove the cache contents.\nAre you sure you want to perform operation {0} against cache {1}?",
+    "translation": "警告：此作業將會移除快取內容。\n確定要對快取 {1} 執行作業 {0} 嗎？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirm_disconnect_topic",
+    "source": "Are you sure you want to disconnect all subscribers from topic {0}?",
+    "translation": "確定要中斷主題 {0} 的所有訂閱者嗎？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirm_disconnect_topic_sub_group",
+    "source": "Are you sure you want to disconnect all subscribers from topic {0} and subscriber group {1}?",
+    "translation": "確定要中斷主題 {0} 與訂閱者群組 {1} 的所有訂閱者嗎？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirm_operation",
+    "source": "Please confirm operation",
+    "translation": "請確認作業"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirm_recovery",
+    "source": "Proceeding with recovery despite the dynamic quorum policy objections may lead \nto the partial or full data loss at the corresponding cache service. \nAre you sure you want to force recovery?",
+    "translation": "即使動態仲裁原則有異議仍繼續復原，可能導致對應的快取服務發生部分或\n完整資料遺失。\n確定要強制復原嗎？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirm_snapshot",
+    "source": "Are you sure you want to run operation {0} with snapshot {1}?",
+    "translation": "確定要使用快照 {1} 執行作業 {0} 嗎？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirm_topic",
+    "source": "Are you sure you want to perform operation {0} against subscriber {1}",
+    "translation": "確定要對訂閱者 {1} 執行作業 {0} 嗎"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_confirmation",
+    "source": "Confirmation",
+    "translation": "確認"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_connect_subscriber",
+    "source": "Connect subscriber",
+    "translation": "連線訂閱者"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_connection_count",
+    "source": "Connection Count",
+    "translation": "連線數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_connection_millis",
+    "source": "Connection ms",
+    "translation": "連線毫秒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_connection_time",
+    "source": "Connection Time",
+    "translation": "連線時間"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_copied",
+    "source": "Data has been copied to the Clipboard.",
+    "translation": "資料已複製到剪貼簿。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_copy_html_to_clipboard",
+    "source": "Copy HTML Contents to Clipboard",
+    "translation": "複製 HTML 內容到剪貼簿"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_copy_to_clipboard",
+    "source": "Copy contents to Clipboard",
+    "translation": "複製內容到剪貼簿"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_core_count",
+    "source": "Core Count",
+    "translation": "核心數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_create_snapshot",
+    "source": "Create snapshot",
+    "translation": "建立快照"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_csv_file",
+    "source": "CSV file",
+    "translation": "CSV 檔案"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_current_bandwidth",
+    "source": "Current Throughput (Mbps)",
+    "translation": "目前輸送量 (Mbps)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_current_collector_load_factor",
+    "source": "Current Collector Load Factor",
+    "translation": "目前收集器負載因數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_current_status",
+    "source": "Current status",
+    "translation": "目前狀態"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_current_status_result",
+    "source": "Current status for service {0}:\n   {1}",
+    "translation": "服務 {0} 的目前狀態：\n   {1}"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_data_rec",
+    "source": "Data Rec",
+    "translation": "資料接收"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_data_saved",
+    "source": "Thread Dump has been saved to {0}.",
+    "translation": "執行緒傾印已儲存到 {0}。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_data_sent",
+    "source": "Data Sent",
+    "translation": "資料傳送"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_departure_count",
+    "source": "Monitors the number of cluster members that have left.",
+    "translation": "監控已離開的叢集成員數。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_details",
+    "source": "JMX Details",
+    "translation": "JMX 詳細資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_details_connections",
+    "source": "Connection Details for Proxy Service {0}",
+    "translation": "代理服務 {0} 的連線詳細資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_details_service",
+    "source": "Details for Service {0}",
+    "translation": "服務 {0} 的詳細資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_disable_cert_validation",
+    "source": "Disable SSL Certificate Validation* :",
+    "translation": "停用 SSL 憑證驗證*："
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_disable_mbean_check",
+    "source": "Disable MBean Check* :",
+    "translation": "停用 MBean 檢查*："
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_disconnect_all",
+    "source": "Disconnect all subscribers",
+    "translation": "中斷所有訂閱者"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_disconnect_subscriber",
+    "source": "Disconnect subscriber",
+    "translation": "中斷訂閱者"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_discover_cluster",
+    "source": "Discover Coherence Clusters...",
+    "translation": "探索 Coherence 叢集..."
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_discovering_clusters",
+    "source": "Discovering clusters on host {0}, port {1}...",
+    "translation": "正在探索主機 {0}、連接埠 {1} 上的叢集..."
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_duration",
+    "source": "Duration (ms)",
+    "translation": "持續時間 (毫秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_edition",
+    "source": "Edition",
+    "translation": "版本"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_elastic_data",
+    "source": "Elastic Data",
+    "translation": "彈性資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_elasticdata_probe",
+    "source": "Coherence Elastic Data",
+    "translation": "Coherence 彈性資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_elasticdata_probe_description",
+    "source": "Provides elastic data based metrics.",
+    "translation": "提供彈性資料的相關度量。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_enable_admin_functions",
+    "source": "Enable Cluster Heap Dump* :",
+    "translation": "啟用叢集堆積傾印*："
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_enable_cluster_snapshot",
+    "source": "Enable Cluster Snapshot Tab* :",
+    "translation": "啟用叢集快照標籤*："
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_enable_persistence_list",
+    "source": "Enable Persistence List* :",
+    "translation": "啟用持續性清單*："
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_enable_rest_debug",
+    "source": "Enable REST debug:",
+    "translation": "啟用 REST 偵錯："
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_enable_zoom",
+    "source": "Enable Zoom on Graphs* :",
+    "translation": "啟用圖形縮放*："
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_end_time",
+    "source": "End Time",
+    "translation": "結束時間"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_endangered",
+    "source": "Endangered",
+    "translation": "瀕危"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_enter_channel",
+    "source": "Please enter a channel",
+    "translation": "請輸入通道"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_enter_cluster_port",
+    "source": "Enter cluster port",
+    "translation": "輸入叢集連接埠"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_enter_snapshot",
+    "source": "Enter {0}snapshot name",
+    "translation": "輸入 {0}快照名稱"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_environment_for_node",
+    "source": "Environment for Node",
+    "translation": "節點環境"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_error",
+    "source": "Error",
+    "translation": "錯誤"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_error_description",
+    "source": "Error Description",
+    "translation": "錯誤說明"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_error_discovering",
+    "source": "Error discovering clusters on host {0}:{1}, {2}.",
+    "translation": "探索主機 {0}:{1} 上的叢集時發生錯誤，{2}。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_error_requests",
+    "source": "Error Requests",
+    "translation": "錯誤要求數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_errors",
+    "source": "Errors",
+    "translation": "錯誤"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_evictions",
+    "source": "Total Evictions",
+    "translation": "總驅逐數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_exec_description",
+    "source": "Executor Description",
+    "translation": "執行器說明"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_executor",
+    "source": "Executor Name",
+    "translation": "執行器名稱"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_executor_count",
+    "source": "Executor Count",
+    "translation": "執行器數量"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_executors",
+    "source": "Executors",
+    "translation": "執行器"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_exhaustive_compaction_count",
+    "source": "Exhaustive Compaction Count",
+    "translation": "徹底壓縮次數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_failures",
+    "source": "Failures",
+    "translation": "失敗數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_federation",
+    "source": "Federation",
+    "translation": "聯盟"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_federation_bytes_rec_desc",
+    "source": "Monitors the current bytes received/ second across all federated services and participants.",
+    "translation": "監控所有聯盟服務與參與者目前每秒接收的位元組數。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_federation_bytes_sent_desc",
+    "source": "Monitors the current bytes sent/ second across all federated services and participants.",
+    "translation": "監控所有聯盟服務與參與者目前每秒傳送的位元組數。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_federation_msgs_rec_desc",
+    "source": "Monitors the current msgs received/ second across all federated services and participants.",
+    "translation": "監控所有聯盟服務與參與者目前每秒接收的訊息數。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_federation_msgs_sent_desc",
+    "source": "Monitors the current msgs sent/ second across all federated services and participants.",
+    "translation": "監控所有聯盟服務與參與者目前每秒傳送的訊息數。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_federation_probe",
+    "source": "Coherence Federation",
+    "translation": "Coherence 聯盟"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_federation_probe_description",
+    "source": "Provides federation based metrics.",
+    "translation": "提供以聯盟為基礎的度量。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_file_already_exists",
+    "source": "The file {0} already exists. Are you sure you want to overwrite it?",
+    "translation": "檔案 {0} 已存在。您確定要覆寫嗎？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_file_count",
+    "source": "File Count",
+    "translation": "檔案數量"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_filter",
+    "source": "Filter",
+    "translation": "篩選條件"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_flash",
+    "source": "Flash",
+    "translation": "Flash"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_flash_journal_detail",
+    "source": "Flash Journal Detail",
+    "translation": "Flash 日誌詳細資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_flash_journal_files",
+    "source": "Flash Journal File Usage (Committed)",
+    "translation": "Flash 日誌檔案使用量 (已認可)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_flashjournal_files_desc",
+    "source": "Monitors the used and committed flash journal files.",
+    "translation": "監控已使用與已認可的 Flash 日誌檔案。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_flashjournal_size_desc",
+    "source": "Monitors the committed and used ram journal space.",
+    "translation": "監控已認可與已使用的 RAM 日誌空間。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_force_recovery",
+    "source": "Force Recovery",
+    "translation": "強制復原"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_free_memory",
+    "source": "Free Heap (MB)",
+    "translation": "可用堆積記憶體 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_free_physical_mem",
+    "source": "Free Physical Memory (bytes)",
+    "translation": "可用實體記憶體 (位元組)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_general",
+    "source": "General",
+    "translation": "一般"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_geo_ip",
+    "source": "Geo IP",
+    "translation": "地理位置 IP"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_grpc",
+    "source": "gRPC Proxies",
+    "translation": "gRPC Proxy"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_grpc_version",
+    "source": "gRPC Version:",
+    "translation": "gRPC 版本："
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_grpc_version2",
+    "source": "gRPC Version MBean",
+    "translation": "gRPC 版本 MBean"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_health",
+    "source": "Health",
+    "translation": "健康狀態"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_health_class",
+    "source": "Class Name",
+    "translation": "類別名稱"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_health_name",
+    "source": "Name",
+    "translation": "名稱"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_health_subtype",
+    "source": "Sub-Type",
+    "translation": "子類型"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_heap_dump_completed",
+    "source": "Please check the Coherence log files for locations of the generated heap dumps.",
+    "translation": "請檢查 Coherence 日誌檔，以找出產生的堆積傾印位置。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_heap_dump_confirm",
+    "source": "Please confirm heap dump",
+    "translation": "請確認堆積傾印"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_heap_dump_failed",
+    "source": "Heap dump failed: {0}.",
+    "translation": "堆積傾印失敗：{0}。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_heap_dump_question",
+    "source": "WARNING: This operation will have a performance impact on your running cluster\nand may write large amounts of data to your heap dump location, usually temp directory. \nAre you sure you want to instruct the cluster to perform a head dump across all members?",
+    "translation": "警告：此作業會影響執行中叢集的效能，\n並可能將大量資料寫入您的堆積傾印位置 (通常是暫存目錄)。\n您確定要指示叢集對所有成員執行堆積傾印嗎？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_hit_percentage",
+    "source": "Cache Hit %",
+    "translation": "快取命中 %"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_hit_probability",
+    "source": "Hit Probability",
+    "translation": "命中機率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_hotcache",
+    "source": "HotCache",
+    "translation": "HotCache"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_hotcacheMember",
+    "source": "Member",
+    "translation": "成員"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_http_proxy_servers",
+    "source": "HTTP Servers",
+    "translation": "HTTP 伺服器"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_http_server_type",
+    "source": "Http Server Type",
+    "translation": "Http 伺服器類型"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_idle_threads",
+    "source": "Idle Threads",
+    "translation": "閒置執行緒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_include_name_service",
+    "source": "Include NameService in List?",
+    "translation": "清單中是否包含 NameService？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_incoming_msg_result_menu",
+    "source": "Are you sure you want to retrieve Pending Incoming Messages for {0}?",
+    "translation": "您確定要擷取 {0} 的待處理傳入訊息嗎？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_index_info",
+    "source": "Index Information",
+    "translation": "索引資訊"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_index_memory",
+    "source": "Total Index Memory",
+    "translation": "索引記憶體總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_index_units",
+    "source": "Index Total Units (bytes)",
+    "translation": "索引總單位數 (位元組)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_index_units_bytes",
+    "source": "Index total units across all members (bytes)",
+    "translation": "所有成員的索引總單位數 (位元組)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_index_units_mb",
+    "source": "Index total units across all members (MB)",
+    "translation": "所有成員的索引總單位數 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_indexing_total_millis",
+    "source": "Indexing Total Millis (ms)",
+    "translation": "索引總毫秒數 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_invalid_channel",
+    "source": "Channel must be between 0 and {0}",
+    "translation": "通道必須介於 0 與 {0} 之間"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_invalid_cluster_port",
+    "source": "Invalid cluster port {0}.",
+    "translation": "叢集連接埠 {0} 無效。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ip_port",
+    "source": "IP Address/Port",
+    "translation": "IP 位址/連接埠"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_journal_files",
+    "source": "Journal Files",
+    "translation": "日誌檔"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_journal_files_used",
+    "source": "Journal Files Used",
+    "translation": "已使用的日誌檔"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_key_type",
+    "source": "Key Type",
+    "translation": "索引鍵類型"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_last_reap_max",
+    "source": "Last Reap Duration Max",
+    "translation": "上次回收持續時間最大值"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_license_mode",
+    "source": "License Mode",
+    "translation": "授權模式"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_list_archived_snapshots",
+    "source": "List archived snapshots",
+    "translation": "列出封存的快照"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_list_snapshots",
+    "source": "List snapshots",
+    "translation": "列出快照"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_listener_filter_count",
+    "source": "Filter Listeners",
+    "translation": "篩選條件監聽器"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_listener_key_count",
+    "source": "Key Listeners",
+    "translation": "索引鍵監聽器"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_live",
+    "source": "Live",
+    "translation": "即時"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_load_average",
+    "source": "Load Average",
+    "translation": "平均負載"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_load_average_desc",
+    "source": "Monitors average and maximum load average across all machines.",
+    "translation": "監控所有機器的平均與最大平均負載。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_locks_granted",
+    "source": "Locks Granted",
+    "translation": "已授予的鎖定"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_locks_pending",
+    "source": "Locks Pending",
+    "translation": "待處理的鎖定"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_log_query_times",
+    "source": "Log Query Times:",
+    "translation": "記錄查詢時間："
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_machine_name",
+    "source": "Machine Name",
+    "translation": "機器名稱"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_machines",
+    "source": "Machines",
+    "translation": "機器"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max",
+    "source": "Max value",
+    "translation": "最大值"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_Load_node",
+    "source": "Node ID with the maximum node storage size:",
+    "translation": "節點儲存大小最大的節點 ID："
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_bandwidth",
+    "source": "Maximum Bandwidth (Mbps)",
+    "translation": "最大頻寬 (Mbps)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_committed_bytes",
+    "source": "Max Committed",
+    "translation": "已認可上限"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_file_size",
+    "source": "Max File Size",
+    "translation": "檔案大小上限"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_indexing_total_millis",
+    "source": "Maximum indexing total millis across all members",
+    "translation": "所有成員的索引總毫秒數上限"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_journal_files",
+    "source": "Max Journal Files",
+    "translation": "日誌檔上限"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_latency_across_services",
+    "source": "Max Latency Across Services (ms)",
+    "translation": "所有服務的延遲上限 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_latency_desc",
+    "source": "Monitors the maximum latency across all services running active persistence.",
+    "translation": "監控所有執行作用中持續性之服務的延遲上限。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_memory",
+    "source": "Max Heap (MB)",
+    "translation": "堆積上限 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_partition_size",
+    "source": "Max partition storage size in kilobytes:",
+    "translation": "磁碟分割儲存大小上限 (KB)："
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_persistence",
+    "source": "Maximum Additional Latency (ms)",
+    "translation": "額外延遲上限 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_query_desc",
+    "source": "Max Query Description",
+    "translation": "查詢描述上限"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_query_millis",
+    "source": "Max Query (ms)",
+    "translation": "查詢上限 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_reap_duration",
+    "source": "Maximum Reap Duration (ms)",
+    "translation": "回收持續時間上限 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_max_storage_size",
+    "source": "Max node storage size in kilobytes:",
+    "translation": "節點儲存大小上限 (KB)："
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_mean",
+    "source": "Mean value",
+    "translation": "平均值"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_mean_rate",
+    "source": "Mean Rate",
+    "translation": "平均速率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_member",
+    "source": "Member",
+    "translation": "成員"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_member_departure_count",
+    "source": "Member Departure Count",
+    "translation": "成員離開次數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_members",
+    "source": "Members",
+    "translation": "成員"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_members_desc",
+    "source": "Monitors the number of total cluster members as well as the number of storage-enabled members.",
+    "translation": "監控叢集成員總數以及已啟用儲存的成員數。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_memory_bytes",
+    "source": "Memory Size (bytes)",
+    "translation": "記憶體大小 (位元組)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_memory_heat_map",
+    "source": "Show Memory Heat Map",
+    "translation": "顯示記憶體熱度圖"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_memory_mb",
+    "source": "Memory Size (MB)",
+    "translation": "記憶體大小 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_message",
+    "source": "Message",
+    "translation": "訊息"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_message_duration_max",
+    "source": "Max Msg Duration (ms)",
+    "translation": "訊息持續時間上限 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_message_duration_mean",
+    "source": "Mean Msg Duration (ms)",
+    "translation": "訊息持續時間平均值 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_messages_received",
+    "source": "Messages Received",
+    "translation": "已接收的訊息"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_millis",
+    "source": "millis.",
+    "translation": "毫秒。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_min",
+    "source": "Min value",
+    "translation": "最小值"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_miss_percentage",
+    "source": "Cache Miss %",
+    "translation": "快取未命中 %"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_monitors",
+    "source": "Monitors",
+    "translation": "監控"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_mt_warning",
+    "source": "You have connected to a multi-tenant environment as a WebLogic Administrator.\nAs a result you can see all Domain Partitions. When carrying out any operations, please\nensure that you choose the correct partition for your operation.",
+    "translation": "您已以 WebLogic 管理員身分連線至多租用戶環境。\n因此，您可以看到所有網域磁碟分割。執行任何操作時，請\n確保為您的操作選擇正確的磁碟分割。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_multi",
+    "source": "Please enter the number of thread dumps and seconds between each",
+    "translation": "請輸入執行緒傾印次數以及每次之間的秒數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_must_select_row",
+    "source": "You must select a row",
+    "translation": "您必須選取一列"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_name",
+    "source": "Name",
+    "translation": "名稱"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_no_caches",
+    "source": "No caches are defined or all caches have zero size. Unable to create Heat Map.",
+    "translation": "未定義任何快取，或所有快取的大小皆為零。無法建立熱度圖。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_no_clusters",
+    "source": "No clusters found on host {0}, port {1}.",
+    "translation": "在主機 {0}、連接埠 {1} 上找不到任何叢集。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_no_data",
+    "source": "You have selected a new row, please wait for the data to be refreshed and try viewing the heat map again.",
+    "translation": "您已選取新的一列，請等待資料重新整理後再嘗試檢視熱度圖。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_no_snapshots",
+    "source": "No {0}snapshots exist",
+    "translation": "沒有 {0}快照"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_node_id",
+    "source": "Node Id",
+    "translation": "節點 ID"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_node_not_available",
+    "source": "Node no longer available.",
+    "translation": "節點已不再可用。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_non_opt_avge",
+    "source": "Non Opt Query Avg (ms)",
+    "translation": "非最佳化查詢平均 (毫秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_none_selected",
+    "source": "None selected",
+    "translation": "未選取任何項目"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_notify_populated",
+    "source": "Notify populated",
+    "translation": "通知已填入"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_numberOfOperationsProcessed",
+    "source": "Number Of Operations Processed",
+    "translation": "已處理的操作數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_number_thread_dumps",
+    "source": "Thread Dumps",
+    "translation": "執行緒傾印"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_operation",
+    "source": "Operation",
+    "translation": "操作"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_operation_completed",
+    "source": "Operation against subscriber completed",
+    "translation": "對訂閱者執行的操作已完成"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_operation_not_available",
+    "source": "Operation is not available in this version.",
+    "translation": "此版本不支援該操作。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_operation_ok",
+    "source": "{0} operation succeeded for snapshot {1} for\nservice {2}.",
+    "translation": "快照 {1} 的 {0} 操作成功，\n服務為 {2}。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_operation_result_done",
+    "source": "Executed action {0} on participant {1}",
+    "translation": "已在參與者 {1} 上執行動作 {0}"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_operation_result_menu",
+    "source": "Are you sure you want to execute action {0} on participant {1}?",
+    "translation": "確定要在參與者 {1} 上執行動作 {0} 嗎？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_operation_submitted",
+    "source": "{0} operation submitted for snapshot {1} and service {2}.\nPlease check 'Current status' and wait for the outcome of the operation \nin the 'Notifications' tab or JMX notification.",
+    "translation": "已提交快照 {1} 與服務 {2} 的 {0} 操作。\n請查看「目前狀態」，並在「通知」索引標籤或 JMX 通知中\n等待操作的結果。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_opt_avge",
+    "source": "Optimized Query Avg (ms)",
+    "translation": "最佳化查詢平均 (毫秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_other",
+    "source": "Other / Experimental",
+    "translation": "其他 / 實驗性"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_outgoing_msg_backlog",
+    "source": "Outgoing Msg Backlog",
+    "translation": "待傳送訊息積壓"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_outgoing_msg_result_menu",
+    "source": "Are you sure you want to retrieve Pending Outgoing Messages for {0}?",
+    "translation": "確定要擷取 {0} 的待傳送訊息嗎？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_overflow_cache_name",
+    "source": "Overflow Cache",
+    "translation": "溢位快取"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_overview",
+    "source": "Overview",
+    "translation": "概觀"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_packet_publisher_desc",
+    "source": "Monitors average and minimum packet publisher rates across all members.",
+    "translation": "監控所有成員的平均與最低封包發佈者速率。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_packet_receiver_desc",
+    "source": "Monitors average and minimum packet receiver rates across all members.",
+    "translation": "監控所有成員的平均與最低封包接收者速率。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_page_capacity",
+    "source": "Page Capacity",
+    "translation": "分頁容量"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_participant",
+    "source": "Participant Name",
+    "translation": "參與者名稱"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_partition_stats",
+    "source": "Show Partition Statistics",
+    "translation": "顯示磁碟分割統計資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_partitions",
+    "source": "Partitions",
+    "translation": "磁碟分割"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_partitions_stats_title",
+    "source": "Partition Statistics for {0}:",
+    "translation": "{0} 的磁碟分割統計資料："
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_pause_menu",
+    "source": "Pause",
+    "translation": "暫停"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_pause_refresh",
+    "source": "Pause Refresh",
+    "translation": "暫停重新整理"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_paused",
+    "source": "Paused",
+    "translation": "已暫停"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_pending",
+    "source": "Pending Requests",
+    "translation": "待處理要求"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_percent_free_mem",
+    "source": "Percentage Free Memory",
+    "translation": "可用記憶體百分比"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_persistence",
+    "source": "Persistence",
+    "translation": "持續性"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_persistence_description",
+    "source": "Provides persistence based metrics.",
+    "translation": "提供以持續性為基礎的度量。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_persistence_mode",
+    "source": "Mode",
+    "translation": "模式"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_persistence_probe",
+    "source": "Coherence Persistence",
+    "translation": "Coherence 持續性"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_platform",
+    "source": "Platform",
+    "translation": "平台"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_polled",
+    "source": "Polled",
+    "translation": "已輪詢"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_port",
+    "source": "Port",
+    "translation": "連接埠"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_proxy_connections",
+    "source": "Show connections...",
+    "translation": "顯示連線..."
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_proxy_connections_title",
+    "source": "Proxy Connections for member {0}",
+    "translation": "成員 {0} 的 Proxy 連線"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_proxy_desc",
+    "source": "Monitors the total number of proxy server connections across all proxy servers.",
+    "translation": "監控所有 Proxy 伺服器的 Proxy 伺服器連線總數。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_proxy_outgoing_desc",
+    "source": "Monitors the total outgoing message backlog across all proxy servers.",
+    "translation": "監控所有 Proxy 伺服器的傳出訊息積壓總數。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_proxy_probe",
+    "source": "Coherence Proxy Servers",
+    "translation": "Coherence Proxy 伺服器"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_proxy_probe_description",
+    "source": "Provides proxy server based metrics.",
+    "translation": "提供以 Proxy 伺服器為基礎的度量。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_proxy_servers",
+    "source": "Proxy Servers",
+    "translation": "Proxy 伺服器"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_published",
+    "source": "Published",
+    "translation": "已發佈"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_publisher",
+    "source": "Publisher",
+    "translation": "發佈者"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_publisher_rate",
+    "source": "Publisher Success Rate",
+    "translation": "發佈成功率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_purge_snapshot",
+    "source": "Remove archived snapshot",
+    "translation": "移除封存快照"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_queue_size",
+    "source": "Queue Size",
+    "translation": "佇列大小"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ram",
+    "source": "RAM",
+    "translation": "RAM"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ram_journal_detail",
+    "source": "RAM Journal Detail",
+    "translation": "RAM 日誌詳細資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ram_journal_files",
+    "source": "RAM Journal File Usage (Committed)",
+    "translation": "RAM 日誌檔案用量 (已確定)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ramjournal_files_desc",
+    "source": "Monitors the used and committed ram journal files.",
+    "translation": "監控已使用與已確定的 RAM 日誌檔案。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ramjournal_memory_desc",
+    "source": "Monitors the committed and used ram journal memory.",
+    "translation": "監控已確定與已使用的 RAM 日誌記憶體。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_read_only",
+    "source": "Read Only?",
+    "translation": "唯讀?"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_read_through",
+    "source": "Read Through",
+    "translation": "讀取穿透"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_reads",
+    "source": "Reads",
+    "translation": "讀取"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ready",
+    "source": "Ready",
+    "translation": "就緒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_received",
+    "source": "Received",
+    "translation": "已接收"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_receiver",
+    "source": "Receiver",
+    "translation": "接收者"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_receiver_rate",
+    "source": "Receiver Success Rate",
+    "translation": "接收成功率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_reconnect",
+    "source": "Items marked with (*) take effect when you reconnect to a Coherence cluster.",
+    "translation": "標記 (*) 的項目會在您重新連線至 Coherence 叢集時生效。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_reconnect_Interval",
+    "source": "Reconnect Interval",
+    "translation": "重新連線間隔"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_reconnect_retry",
+    "source": "Reconnect Retry",
+    "translation": "重新連線重試"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_reconnect_timeout",
+    "source": "Reconnect Timeout",
+    "translation": "重新連線逾時"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_reconnect_wait",
+    "source": "Reconnect Wait",
+    "translation": "重新連線等待"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_recover_note",
+    "source": "Note: Please check the statusHA for service {0}\nto identify When this is no longer ENDANGERED after recovery.",
+    "translation": "附註: 請檢查服務 {0} 的 statusHA\nto 判斷復原後何時不再為 ENDANGERED。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_recover_snapshot",
+    "source": "Recover snapshot",
+    "translation": "復原快照"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_recovery_forced",
+    "source": "Recovery has been forced",
+    "translation": "已強制復原"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_refresh_date",
+    "source": "Refresh Date",
+    "translation": "重新整理日期"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_refresh_status",
+    "source": "Refresh Status",
+    "translation": "重新整理狀態"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_refresh_time",
+    "source": "Data Refresh Time:",
+    "translation": "資料重新整理時間:"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_refreshing",
+    "source": "Enabled",
+    "translation": "已啟用"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_remote_address",
+    "source": "Remote Address",
+    "translation": "遠端位址"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_removals",
+    "source": "Total Removals",
+    "translation": "移除總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_remove_snapshot",
+    "source": "Remove snapshot",
+    "translation": "移除快照"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_replicate_all_menu",
+    "source": "Replicate All",
+    "translation": "全部複寫"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_replication_percentile_millis",
+    "source": "Replication Percentile Millis",
+    "translation": "複寫百分位數毫秒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_report_node_environment",
+    "source": "Report Environment",
+    "translation": "報告環境"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_report_node_state",
+    "source": "Generate Thread Dump",
+    "translation": "產生執行緒傾印"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_report_node_state_multi",
+    "source": "Generate Multiple Thread Dumps",
+    "translation": "產生多個執行緒傾印"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_report_sched_dist",
+    "source": "Report Scheduled Distributions",
+    "translation": "報告排程分佈"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_request_average",
+    "source": "Request Avge (ms)",
+    "translation": "平均要求 (毫秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_request_average_duration",
+    "source": "Request Average Duration (ms)",
+    "translation": "要求平均持續時間 (毫秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_request_duration_mean",
+    "source": "Mean Response Duration (ms)",
+    "translation": "平均回應持續時間 (毫秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_request_history",
+    "source": "Requests",
+    "translation": "要求"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_response_history",
+    "source": "Response Codes",
+    "translation": "回應碼"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_responses_sent",
+    "source": "Responses Sent",
+    "translation": "已傳送回應"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_rest",
+    "source": "REST",
+    "translation": "REST"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_rest_request_timeout",
+    "source": "REST Request Timeout:",
+    "translation": "REST 要求逾時:"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_result",
+    "source": "Result",
+    "translation": "結果"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_result_is",
+    "source": "Result: {0}",
+    "translation": "結果: {0}"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_resume_refresh",
+    "source": "Resume Refresh",
+    "translation": "繼續重新整理"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_retain_consumed",
+    "source": "Retain Consumed",
+    "translation": "保留已取用"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_retrieve_heads",
+    "source": "Retrieve heads",
+    "translation": "擷取標頭"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_retrieve_incoming_menu",
+    "source": "Retrieve Pending Incoming Messages",
+    "translation": "擷取待處理的傳入訊息"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_retrieve_outgoing_menu",
+    "source": "Retrieve Pending Outgoing Messages",
+    "translation": "擷取待處理的傳出訊息"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_retrieve_remaining",
+    "source": "Retrieve remaining",
+    "translation": "擷取剩餘"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_retrieve_snapshot",
+    "source": "Retrieve archived snapshot",
+    "translation": "擷取封存快照"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_role",
+    "source": "Role",
+    "translation": "角色"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_safe",
+    "source": "Safe",
+    "translation": "安全"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_save_data_as",
+    "source": "Save data as...",
+    "translation": "將資料另存為..."
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_seconds",
+    "source": "sec.",
+    "translation": "秒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_select_cluster",
+    "source": "Select cluster to manage",
+    "translation": "選取要管理的叢集"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_index",
+    "source": "Selected Cache - Index",
+    "translation": "選取的快取 - 索引"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_listeners",
+    "source": "Selected Cache - Listeners",
+    "translation": "選取的快取 - 監聽器"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_listeners_desc",
+    "source": "Monitors the total key and filter listeners for the currently selected cache for all members.",
+    "translation": "監控所有成員中目前選取快取的索引鍵與篩選條件監聽器總數。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_memory",
+    "source": "Selected Cache - Memory",
+    "translation": "選取的快取 - 記憶體"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_memory_desc",
+    "source": "Monitors the total cache memory and index memory for the currently selected cache for all members.",
+    "translation": "監控所有成員中目前選取快取的快取記憶體與索引記憶體總量。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_probe",
+    "source": "Coherence Caches - Selected",
+    "translation": "Coherence 快取 - 已選取"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_probe_description",
+    "source": "Provides caches based metrics for the currently selected cache.",
+    "translation": "提供目前選取快取的快取相關度量。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_query",
+    "source": "Selected Cache - Queries",
+    "translation": "選取的快取 - 查詢"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_query_desc",
+    "source": "Monitors the max query duration, optimized and non-optimized queries for the currently selected cache for all members.",
+    "translation": "監控所有成員中目前選取快取的最大查詢持續時間、最佳化與非最佳化查詢數。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_size",
+    "source": "Selected Cache - Count",
+    "translation": "選取的快取 - 計數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_cache_size_desc",
+    "source": "Monitors the number of entries for the currently selected cache.",
+    "translation": "監控目前選取快取的項目數。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_config_cache",
+    "source": "Selected Configuration/Cache",
+    "translation": "選取的組態/快取"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service",
+    "source": "Selected Service",
+    "translation": "選取的服務"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_cache",
+    "source": "Selected Service/ Cache",
+    "translation": "選取的服務/快取"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_desc",
+    "source": "Monitors the total number and total idle threads for the currently selected service.",
+    "translation": "監控目前選取服務的執行緒總數與閒置執行緒總數。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_partitions",
+    "source": "Selected Service - Partitions",
+    "translation": "選取的服務 - 磁碟分割"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_partitions_desc",
+    "source": "Monitors the partition information for the currently selected service.",
+    "translation": "監控目前選取服務的磁碟分割資訊。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_probe",
+    "source": "Coherence Services - Selected",
+    "translation": "Coherence 服務 - 已選取"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_probe_description",
+    "source": "Provides service based metrics for the currently selected service.",
+    "translation": "提供目前選取服務的服務相關度量。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_request_avg",
+    "source": "Selected Service - Request Average",
+    "translation": "選取的服務 - 平均要求"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_request_avg_desc",
+    "source": "Monitors the current and maximum request average duration for the currently selected service.",
+    "translation": "監控目前選取服務的目前與最大平均要求持續時間。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_task_avg",
+    "source": "Selected Service - Task Average",
+    "translation": "選取的服務 - 平均工作"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_task_avg_desc",
+    "source": "Monitors the current and maximum task average duration for the currently selected service.",
+    "translation": "監控目前選取服務的目前與最大平均工作持續時間。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_task_backlog",
+    "source": "Selected Service - Task Backlog",
+    "translation": "選取的服務 - 工作待辦量"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_task_backlog_desc",
+    "source": "Monitors the total task backlog for the currently selected service.",
+    "translation": "監控目前選取服務的工作待辦總量。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_thread_count",
+    "source": "Selected Service - Thread Count",
+    "translation": "選取的服務 - 執行緒計數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_topic",
+    "source": "Selected Service/ Topic",
+    "translation": "選取的服務/主題"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_utilization",
+    "source": "Selected Service - Thread Utilization",
+    "translation": "選取的服務 - 執行緒使用率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_selected_service_utilization_desc",
+    "source": "Monitors the total thread utilization for the currently selected service",
+    "translation": "監控目前選取服務的執行緒使用率總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_send_q",
+    "source": "Send Q Size",
+    "translation": "傳送佇列大小"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_send_time_out",
+    "source": "Send Timeout Millis (ms)",
+    "translation": "傳送逾時毫秒 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_sequence",
+    "source": "Sequence",
+    "translation": "序號"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_service_cache_name",
+    "source": "Service / Cache Name",
+    "translation": "服務/快取名稱"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_service_endangered_desc",
+    "source": "Monitors the total number of endangered partitions across all partitioned services.",
+    "translation": "監控所有分割服務中處於危險狀態的磁碟分割總數。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_service_name",
+    "source": "Service Name",
+    "translation": "服務名稱"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_service_partitions",
+    "source": "Partitions",
+    "translation": "磁碟分割"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_service_pending_desc",
+    "source": "Monitors the total number of pending requests across all partitioned services.",
+    "translation": "監控所有分割服務中待處理要求的總數。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_service_probe",
+    "source": "Coherence Services - Overall",
+    "translation": "Coherence 服務 - 整體"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_service_probe_description",
+    "source": "Provides service based metrics.",
+    "translation": "提供服務相關度量。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_service_unbalanced_desc",
+    "source": "Monitors the total number of unbalanced partitions across all partitioned services.",
+    "translation": "監控所有分割服務中不平衡的磁碟分割總數。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_service_vulnerable_desc",
+    "source": "Monitors the total number of vulnerable partitions across all partitioned services.",
+    "translation": "監控所有分割服務中易受影響的磁碟分割總數。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_services",
+    "source": "Services",
+    "translation": "服務"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_session_cache_name",
+    "source": "Session Cache",
+    "translation": "工作階段快取"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_session_timeout",
+    "source": "Session Timeout",
+    "translation": "工作階段逾時"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_session_updates",
+    "source": "Session Updates",
+    "translation": "工作階段更新"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_show_channels",
+    "source": "Show channel details",
+    "translation": "顯示通道詳細資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_show_description",
+    "source": "Show Description",
+    "translation": "顯示說明"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_show_details",
+    "source": "Show details",
+    "translation": "顯示詳細資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_show_help",
+    "source": "Show help...",
+    "translation": "顯示說明..."
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_show_jcache_details",
+    "source": "Show CacheStatistics details",
+    "translation": "顯示 CacheStatistics 詳細資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_show_service_description",
+    "source": "Show Description",
+    "translation": "顯示說明"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_show_service_ownership",
+    "source": "Show Partition Ownership",
+    "translation": "顯示磁碟分割擁有權"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_size",
+    "source": "Count",
+    "translation": "計數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_size_heat_map",
+    "source": "Show Size Heat Map",
+    "translation": "顯示大小熱度圖"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_snapshot_count",
+    "source": "Snapshot Count",
+    "translation": "快照計數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_snapshots",
+    "source": "Snapshots for service {0}:\n",
+    "translation": "服務 {0} 的快照：\n"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_ssl_validation_disabled",
+    "source": "WARNING: SSL Certification validation has been explicitly disabled in Coherence options.",
+    "translation": "警告：Coherence 選項已明確停用 SSL 憑證驗證。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_startTime",
+    "source": "StartTime",
+    "translation": "StartTime"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_start_menu",
+    "source": "Start",
+    "translation": "啟動"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_start_menu_with_no_backlog",
+    "source": "Start with No backlog",
+    "translation": "啟動但不含待處理"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_start_menu_with_sync",
+    "source": "Start with sync",
+    "translation": "啟動並同步"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_start_time",
+    "source": "Start Time",
+    "translation": "啟動時間"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_started",
+    "source": "Started",
+    "translation": "已啟動"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_state",
+    "source": "State",
+    "translation": "狀態"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_state_for_node",
+    "source": "Thread Dump(s) for Node",
+    "translation": "節點的執行緒傾印"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_statistics_enabled",
+    "source": "Statistics Enabled",
+    "translation": "統計已啟用"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_status",
+    "source": "Status",
+    "translation": "狀態"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_status_ha",
+    "source": "StatusHA",
+    "translation": "StatusHA"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_stop_menu",
+    "source": "Stop",
+    "translation": "停止"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_storage_enabled",
+    "source": "Storage Enabled",
+    "translation": "儲存已啟用"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_storage_members_heap_desc",
+    "source": "Monitors allocated and used Heap size for storage members.",
+    "translation": "監控儲存成員配置與使用的堆積大小。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_store_by_value",
+    "source": "Store By Value",
+    "translation": "依值儲存"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_subscriber_group",
+    "source": "Subscriber Group",
+    "translation": "訂閱者群組"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_subscriber_id",
+    "source": "Subscriber Id",
+    "translation": "訂閱者 ID"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_subscribers",
+    "source": "Subscribers",
+    "translation": "訂閱者"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_successful_requests",
+    "source": "Successful Requests",
+    "translation": "成功請求數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_task_active",
+    "source": "Task Active (ms)",
+    "translation": "任務作用中 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_task_average",
+    "source": "Task Avge (ms)",
+    "translation": "任務平均 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_task_average_duration",
+    "source": "Task Average Duration (ms)",
+    "translation": "任務平均持續時間 (ms)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_task_backlog",
+    "source": "Task Backlog",
+    "translation": "任務待處理"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_tasks_completed",
+    "source": "Tasks Completed",
+    "translation": "已完成任務"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_tasks_in_progress",
+    "source": "Tasks In Progress",
+    "translation": "進行中任務"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_tasks_rejected",
+    "source": "Tasks Rejected",
+    "translation": "已拒絕任務"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_thread_dump_completed",
+    "source": "Completed.",
+    "translation": "已完成。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_thread_dump_confirmation",
+    "source": "Please follow the progress in the status bar at the bottom left of VisualVM.",
+    "translation": "請在 VisualVM 左下角的狀態列追蹤進度。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_thread_dump_progress",
+    "source": "Generated thread dump {0} of {1} ({2}% complete)",
+    "translation": "已產生執行緒傾印 {0}/{1}（已完成 {2}%）"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_thread_util",
+    "source": "Thread Util %",
+    "translation": "執行緒使用率 %"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_thread_utilization",
+    "source": "Thread Utilization",
+    "translation": "執行緒使用率"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_threads",
+    "source": "Threads",
+    "translation": "執行緒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_time_between",
+    "source": "Time Between Each (seconds)",
+    "translation": "每次間隔時間 (秒)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_title_memory_heat_map",
+    "source": "Primary Memory Heat Map for All Caches",
+    "translation": "所有快取的主要記憶體熱度圖"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_title_size_heat_map",
+    "source": "Cache Size Heat Map for All Caches",
+    "translation": "所有快取的快取大小熱度圖"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_topic_name",
+    "source": "Service / Topic Name",
+    "translation": "服務／主題名稱"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_topics",
+    "source": "Topics",
+    "translation": "主題"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_active_space",
+    "source": "Total Active Persistence Space Used (MB)",
+    "translation": "已使用的主要持續性空間總計 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_applications",
+    "source": "Total Applications",
+    "translation": "應用程式總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_backup_space",
+    "source": "Total Backyup Persistence Space Used (MB)",
+    "translation": "已使用的備份持續性空間總計 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_bytes_rcv",
+    "source": "Total Bytes Rcv",
+    "translation": "接收位元組總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_bytes_received",
+    "source": "Total Bytes Received",
+    "translation": "接收位元組總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_bytes_received_sec",
+    "source": "Current Bytes Received /sec",
+    "translation": "目前每秒接收位元組"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_bytes_sent",
+    "source": "Total Bytes Sent",
+    "translation": "傳送位元組總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_bytes_sent_sec",
+    "source": "Current Bytes Sent /sec",
+    "translation": "目前每秒傳送位元組"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_cache",
+    "source": "Total Primary Cache Data Memory",
+    "translation": "主要快取資料記憶體總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_caches",
+    "source": "Total Caches",
+    "translation": "快取總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_cluster_memory",
+    "source": "Total Storage Heap (MB)",
+    "translation": "儲存堆積總計 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_cluster_memory_avail",
+    "source": "Total Storage Heap Avail (MB)",
+    "translation": "可用儲存堆積總計 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_cluster_memory_used",
+    "source": "Total Storage Heap Used (MB)",
+    "translation": "已用儲存堆積總計 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_committed_bytes",
+    "source": "Total Committed",
+    "translation": "已提交總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_completed_tasks",
+    "source": "Total Completed Tasks",
+    "translation": "已完成任務總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_connections",
+    "source": "Total Connections",
+    "translation": "連線總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_cores",
+    "source": "Total Cluster Cores",
+    "translation": "叢集核心總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_data",
+    "source": "Total Primary Data Memory (MB)",
+    "translation": "主要資料記憶體總量 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_data_size",
+    "source": "Total Data Size",
+    "translation": "資料大小總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_entries_received",
+    "source": "Total Entries Received",
+    "translation": "接收項目總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_entries_sent",
+    "source": "Total Entries Sent",
+    "translation": "傳送項目總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_error_count",
+    "source": "Total Errors",
+    "translation": "錯誤總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_executors",
+    "source": "Total Executors",
+    "translation": "執行程式總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_gets",
+    "source": "Total Gets",
+    "translation": "取得次數總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_grpc_msg_rec",
+    "source": "Total Messages Received",
+    "translation": "接收訊息總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_grpc_resp_sent",
+    "source": "Total Responses Sent",
+    "translation": "傳送回應總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_grpc_servers",
+    "source": "Total gRPC Proxy Servers",
+    "translation": "gRPC Proxy 伺服器總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_health_checks",
+    "source": "Total Health Checks - All Members",
+    "translation": "健康檢查總數 - 所有成員"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_idle",
+    "source": "Total Idle",
+    "translation": "閒置總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_machines",
+    "source": "Total Machines",
+    "translation": "機器總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_members",
+    "source": "Total Members",
+    "translation": "成員總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_msg_rcv",
+    "source": "Total Msgs Rcv",
+    "translation": "接收訊息總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_msg_received",
+    "source": "Total Msgs Received",
+    "translation": "接收訊息總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_msg_sent",
+    "source": "Total Msgs Sent",
+    "translation": "傳送訊息總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_msg_unacked",
+    "source": "Total Msgs Unacked",
+    "translation": "未確認訊息總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_msgs_received_sec",
+    "source": "Current Msgs Received /sec",
+    "translation": "目前接收訊息數 /秒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_msgs_sent_sec",
+    "source": "Current Msgs Sent /sec",
+    "translation": "目前傳送訊息數 /秒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_physical_mem",
+    "source": "Total Physical Memory (bytes)",
+    "translation": "實體記憶體總量 (位元組)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_proxy_servers",
+    "source": "Total Proxy Servers",
+    "translation": "Proxy 伺服器總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_published_count",
+    "source": "Total Published Messages (All Topics)",
+    "translation": "已發佈訊息總數 (所有主題)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_puts",
+    "source": "Total Puts",
+    "translation": "寫入次數總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_reaped_sessions",
+    "source": "Total Reaped Sessions",
+    "translation": "回收工作階段總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_records_received",
+    "source": "Total Records Received",
+    "translation": "接收記錄總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_records_sent",
+    "source": "Total Records Sent",
+    "translation": "傳送記錄總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_request_count",
+    "source": "Total Requests",
+    "translation": "要求總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_running_tasks",
+    "source": "Total Running Tasks",
+    "translation": "執行中工作總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_storage_members",
+    "source": "Total Storage Members",
+    "translation": "儲存成員總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_threads",
+    "source": "Total Threads",
+    "translation": "執行緒總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_topics",
+    "source": "Total Topics",
+    "translation": "主題總數"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_total_utilization",
+    "source": "Total Utilization",
+    "translation": "使用率總計"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_trailFileName",
+    "source": "Trail File Name",
+    "translation": "追蹤檔案名稱"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_trailFilePos",
+    "source": "Trail File Position",
+    "translation": "追蹤檔案位置"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_transformed",
+    "source": "Transformed?",
+    "translation": "已轉換？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_transformer",
+    "source": "Transformer",
+    "translation": "轉換器"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_truncate",
+    "source": "Truncate Cache",
+    "translation": "截斷快取"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_type",
+    "source": "Type",
+    "translation": "類型"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_unable_to_open",
+    "source": "Unable to open desktop browser.",
+    "translation": "無法開啟桌面瀏覽器。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_unable_to_save",
+    "source": "Unable to save data to file {0}. Error: {1}",
+    "translation": "無法將資料儲存至檔案 {0}。錯誤：{1}"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_unbalanced",
+    "source": "Unbalanced",
+    "translation": "不平衡"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_unicast_address",
+    "source": "Unicast Address",
+    "translation": "單點傳送位址"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_unit_calculator",
+    "source": "Unit Calculator",
+    "translation": "單位計算器"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_used_memory",
+    "source": "Used Heap (MB)",
+    "translation": "已用堆積 (MB)"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_value",
+    "source": "Value",
+    "translation": "值"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_value_type",
+    "source": "Value Type",
+    "translation": "值類型"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_verbose",
+    "source": "Do you want to include verbose partition level output?",
+    "translation": "是否要包含詳細的分割區層級輸出？"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_version",
+    "source": "Version",
+    "translation": "版本"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_view_cache",
+    "source": "View Cache",
+    "translation": "檢視快取"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_vulnerable",
+    "source": "Vulnerable",
+    "translation": "易受攻擊"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_wait",
+    "source": "Duration: {0} seconds",
+    "translation": "持續時間：{0} 秒"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_warning",
+    "source": "Warning",
+    "translation": "警告"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_write_through",
+    "source": "Write Through",
+    "translation": "寫穿"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "LBL_writes",
+    "source": "Writes",
+    "translation": "寫入"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "工具"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "This plug-in provides a GUI to allow developers to view information about a running Coherence Cluster. <br> Once installed, when you connect to a local or remote process running a Coherence MBean server you will see a \"Coherence Tab\" which allows you to view Coherence related information for that cluster. <br><br> Version 1.7.0+ includes support for the VisualVM Tracer framework and includes various Coherence probes, which gather metrics from Coherence and display the data in a timeline. <br> See the documentation on <a href=\"https://github.com/oracle/coherence-visualvm\">GitHub</a> for more information.<br><br> The following tabs are displayed: <ul> <li>Cluster Overview - Displays high-level information about the Coherence cluster including cluster name, version, member count and 'Cluster StatusHA'. Summary graphs show total cluster memory available and used, packet publisher and receiver success rates and load averages for machines running Coherence.</li> <li>Machines - Displays a list of the physical machines that make up the Coherence cluster as well as information about the load averages and available memory on these machines.</li> <li>Members  - Displays the full list of Coherence members/nodes including individual publisher/ receiver success rates, memory and send queue sizes.</li> <li>Services - Displays information about the running services including partition counts and statusHA values. If you select a service, on the next data refresh you will see detailed thread information for each node of the service as well as graphs of that information. </li> <li>Caches   - Displays information about any caches including size, and memory usage information. To get the correct information to be displayed for memory usage, you must be using the binary unit-calculator. If you select a cache, on the next data refresh you will see detailed information about each node hosting that service and cache as well as view caches if any exist.</li> <li>Topics   - Displays information about any active Topics including size, message rates and unconsumed messages.</li> <li>Proxy Servers  - If your cluster is running proxy servers, this tab displays information about the proxy servers and the number of connections across each proxy server and total connections. </li> <li>HTTP Servers  - If your cluster is running proxy servers with HTTP acceptors, this tab displays information about the HTTP servers, the number of connections across each server, total connections and graphs of response codes, errors and requests over time for a selected service. </li> <li>Executors - If your cluster is configured to run the Executor Service, this tab displays information about the number of tasks completed, in-progress and rejected. </li> <li>gRPC Proxies - If your cluster is configured to run gRPC Proxies, this tab displays information regarding the gRPC requests and responses. Note: This currently only works when connected via JMX. </li> <li>Health - If your cluster supports the Health Check API, this tab displays information regarding the status of all health endpoints. </li> <li>Coherence*Web - If your cluster is configured for Coherence*Web, this tab displays information about the number applications deployed, the number of HTTP sessions being stored as well as other information regarding session reaping. (**)</li> <li>Federation - If your cluster is configured with Federated Caching, this tab displays information about each federated service. If you select a service, on the next data refresh you will see detailed outbound/inbound federation traffic information for each node of the service as well as graphs of that information. (**)</li> <li>Persistence - If your cluster is configured with Persistence, this tab displays information about each service configured with Persistence.  Graphs showing active space used and any additional latencies incurred are also showed. </li> <li>Elastic Data - If your cluster is configured with Elastic Data, this tab displays graphs and information about RAM Journal and Flash Journal usage.  You can click on each of the usage bars to show detailed node information. (**)</li><li>JCache - If your cluster is being used to store JCache caches, this tab displays JCache \"Management\" and \"Statistics\" MBean information regarding the configured caches.</li><li>HotCache - If your cluster contains HotCache node(s), then this tab lists the running HotCache instances. If you select an instance, on the next data refresh the console will display statistics and graphs for the operations performed. You may click on tabs and cache-ops to see further fine-grained information. (**)</li></ul> <br> Please see https://docs.oracle.com/en/middleware/standalone/coherence/14.1.1.2206/manage/using-jmx-manage-oracle-coherence.html for more information on enabling JMX on your Coherence cluster. <br><br>Note: This is a developer tool for viewing information about a single cluster at a time. For more time based enterprise monitoring you can enable Coherence metrics and use Grafana Dashboards or use a tool such as Oracle's Enterprise Manager for enterprise level monitoring, management and alerting. <br><br>Note: Items marked with ** will only show when connected to a commercial edition of Coherence where the feature is utilized.",
+    "translation": "此外掛程式提供圖形介面，讓開發人員檢視執行中 Coherence 叢集的相關資訊。<br> 安裝後，當您連線到執行 Coherence MBean 伺服器的本機或遠端處理程序時，您會看到「Coherence 標籤」，可讓您檢視該叢集的 Coherence 相關資訊。<br><br> 1.7.0 版起支援 VisualVM Tracer 架構，並包含各種 Coherence 探測程式，可從 Coherence 收集度量資訊，並將資料顯示在時間軸上。<br> 如需詳細資訊，請參閱 <a href=\"https://github.com/oracle/coherence-visualvm\">GitHub</a> 上的文件。<br><br> 顯示的標籤如下：<ul> <li>叢集概觀 - 顯示 Coherence 叢集的高階資訊，包括叢集名稱、版本、成員數目和「叢集 StatusHA」。摘要圖表顯示叢集可用的記憶體總量與已用量、封包傳送者與接收者的成功率，以及執行 Coherence 之機器的平均負載。</li> <li>機器 - 顯示組成 Coherence 叢集的實體機器清單，以及這些機器的平均負載和可用記憶體資訊。</li> <li>成員 - 顯示 Coherence 成員/節點的完整清單，包括個別的傳送者/接收者成功率、記憶體和傳送佇列大小。</li> <li>服務 - 顯示執行中服務的相關資訊，包括分割區數目和 statusHA 值。如果您選取服務，下次資料重新整理時，您會看到該服務每個節點的詳細執行緒資訊，以及該資訊的圖表。</li> <li>快取 - 顯示任何快取的相關資訊，包括大小和記憶體使用量資訊。若要正確顯示記憶體使用量資訊，您必須使用二進位單位計算器。如果您選取快取，下次資料重新整理時，您會看到裝載該服務和快取的每個節點詳細資訊，以及檢視快取 (若存在)。</li> <li>主題 - 顯示任何使用中主題的相關資訊，包括大小、訊息速率和未取用的訊息。</li> <li>代理伺服器 - 如果您的叢集執行代理伺服器，此標籤會顯示代理伺服器的相關資訊，以及每個代理伺服器的連線數和連線總數。</li> <li>HTTP 伺服器 - 如果您的叢集執行具有 HTTP 接受器的代理伺服器，此標籤會顯示 HTTP 伺服器的相關資訊、每個伺服器的連線數、連線總數，以及所選服務一段時間內的回應碼、錯誤和要求的圖表。</li> <li>執行程式 - 如果您的叢集設定為執行 Executor Service，此標籤會顯示已完成、進行中和已拒絕的工作數目相關資訊。</li> <li>gRPC 代理 - 如果您的叢集設定為執行 gRPC 代理，此標籤會顯示 gRPC 要求和回應的相關資訊。注意：目前僅在透過 JMX 連線時有效。</li> <li>健康狀態 - 如果您的叢集支援 Health Check API，此標籤會顯示所有健康狀態端點的狀態相關資訊。</li> <li>Coherence*Web - 如果您的叢集已設定 Coherence*Web，此標籤會顯示已部署應用程式數目、儲存的 HTTP 工作階段數目，以及其他工作階段回收的相關資訊。(**)</li> <li>聯合 - 如果您的叢集已設定聯合快取，此標籤會顯示每個聯合服務的相關資訊。如果您選取服務，下次資料重新整理時，您會看到該服務每個節點的詳細傳出/傳入聯合流量資訊，以及該資訊的圖表。(**)</li> <li>持續性 - 如果您的叢集已設定持續性，此標籤會顯示每個已設定持續性之服務的相關資訊。也會顯示使用中已用空間及任何額外延遲的圖表。</li> <li>彈性資料 - 如果您的叢集已設定彈性資料，此標籤會顯示 RAM Journal 和 Flash Journal 使用量的圖表與資訊。您可以按一下每個使用量長條來顯示詳細節點資訊。(**)</li><li>JCache - 如果您的叢集用於儲存 JCache 快取，此標籤會顯示已設定快取的 JCache「管理」和「統計資料」MBean 資訊。</li><li>HotCache - 如果您的叢集包含 HotCache 節點，此標籤會列出執行中的 HotCache 執行個體。如果您選取執行個體，下次資料重新整理時，主控台會顯示已執行作業的統計資料和圖表。您可以按一下標籤和快取作業來查看更精細的資訊。(**)</li></ul> <br> 如需在 Coherence 叢集上啟用 JMX 的詳細資訊，請參閱 https://docs.oracle.com/en/middleware/standalone/coherence/14.1.1.2206/manage/using-jmx-manage-oracle-coherence.html。<br><br>注意：這是開發人員工具，一次只能檢視單一叢集的資訊。如需更長時間的企業監控，您可以啟用 Coherence 度量並使用 Grafana 儀表板，或使用 Oracle Enterprise Manager 等工具進行企業級監控、管理和警示。<br><br>注意：標示 ** 的項目僅會在連線到使用該功能的商業版 Coherence 時顯示。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Coherence",
+    "translation": "VisualVM-Coherence"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "A Developer plug-in for providing high level information and statistics about a running Coherence Cluster.",
+    "translation": "開發人員外掛程式，提供執行中 Coherence 叢集的高階資訊和統計資料。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "OptionsCategory_Name_Coherence",
+    "source": "Coherence",
+    "translation": "Coherence"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_cache",
+    "source": "Cache Size and Access Details",
+    "translation": "快取大小和存取詳細資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_details",
+    "source": "Storage and Latency Details",
+    "translation": "儲存和延遲詳細資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_front_cache_detail",
+    "source": "Front Cache Size and Access Details",
+    "translation": "前端快取大小和存取詳細資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_inbound",
+    "source": "Incoming",
+    "translation": "傳入"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_notifications",
+    "source": "Notifications",
+    "translation": "通知"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_outbound",
+    "source": "Outgoing",
+    "translation": "傳出"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_storage",
+    "source": "Cache Storage Details",
+    "translation": "快取儲存詳細資料"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_subscriber_groups",
+    "source": "Subscriber Groups",
+    "translation": "訂閱者群組"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_subscribers",
+    "source": "Subscribers",
+    "translation": "訂閱者"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_topic_members",
+    "source": "Topic Members",
+    "translation": "主題成員"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TAB_view_caches",
+    "source": "View Caches",
+    "translation": "檢視快取"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_Add_Coherence_Cluster",
+    "source": "Add Coherence Cluster",
+    "translation": "新增 Coherence 叢集"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_LBL_analyze_log_file",
+    "source": "Analyzes a Coherence log file that has Partition Events Logging enabled.",
+    "translation": "分析已啟用分割事件記錄的 Coherence 記錄檔。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_admin",
+    "source": "Issue a Heap Dump across all cluster members",
+    "translation": "對所有叢集成員發出堆積傾印"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_backlog_excessive",
+    "source": "Warning: There is a backlog of messages to be sent to remote destination. Pausing sending until this is cleared.",
+    "translation": "警告：有訊息積壓待傳送至遠端目的地。清除前暫停傳送。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_cache_size",
+    "source": "The memory sizes shown here and displayed below are only meaningful if the binary unit-calculator is used for caches.",
+    "translation": "此處及下方顯示的記憶體大小，只有在快取使用二進位單位計算器時才有意義。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_compactions",
+    "source": "Compactions / Exhaustive Compactions",
+    "translation": "壓實 / 完全壓實"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_disable_mbean_check",
+    "source": "Disables the MBean check when connecting to WebLogic Server. This allows the plugin to startup without checking for Cluster MBean.",
+    "translation": "連線到 WebLogic Server 時停用 MBean 檢查。這可讓外掛程式啟動時不檢查叢集 MBean。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_enable_cluster_head_dump",
+    "source": "Enables the cluster heap dump button on the Cluster Overview tab.",
+    "translation": "啟用叢集概觀標籤上的叢集堆積傾印按鈕。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_enable_cluster_snapshot",
+    "source": "Enables experimental cluster snapshot tab.",
+    "translation": "啟用實驗性叢集快照標籤。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_endangered",
+    "source": "Warning: The value of ENDANGERED indicates that abnormal termination of any cluster node that runs this service may cause data loss.",
+    "translation": "警告：ENDANGERED 值表示執行此服務的任何叢集節點若異常終止，可能導致資料遺失。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_fixed_unit_calculator",
+    "source": "Note: Since the FIXED unit-calculator is being used, the values of zero for memory related fields indicates the values are unknown.",
+    "translation": "注意：由於使用 FIXED 單位計算器，記憶體相關欄位的值為零表示值未知。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_grpc_version",
+    "source": "gRPC Version to show metrics for, either 0 or 1.",
+    "translation": "要顯示其度量資訊的 gRPC 版本，可為 0 或 1。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_grpc_version2",
+    "source": "What version of gRPC clients to display metrics for. Change using Coherence options tab.",
+    "translation": "要顯示其度量資訊的 gRPC 用戶端版本。請使用 Coherence 選項標籤變更。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_log_query_times",
+    "source": "Enables logging of query times to the VisualVM logfile when retrieving data.",
+    "translation": "擷取資料時，啟用將查詢時間記錄到 VisualVM 記錄檔。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_machine_safe",
+    "source": "The value of MACHINE-SAFE means that all the cluster nodes running on any given machine could be stopped at once without data loss.",
+    "translation": "MACHINE-SAFE 值表示在任何指定機器上執行的所有叢集節點可同時停止而不會造成資料遺失。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_mem_15",
+    "source": "Warning: This machine has less than 15% free physical memory.",
+    "translation": "警告：此機器的可用實體記憶體低於 15%。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_mem_25",
+    "source": "Warning: This machine has less than 25% free physical memory.",
+    "translation": "警告：此機器的可用實體記憶體低於 25%。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_node_safe",
+    "source": "Warning: The value of NODE-SAFE means that any individual cluster node could be stopped without data loss.",
+    "translation": "警告：NODE-SAFE 的值表示任何個別叢集節點都可以停止而不會造成資料遺失。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_persistence_list",
+    "source": "Enables dropdown list of snapshots rather than having to enter the snapshot when performing snapshot operations.",
+    "translation": "啟用快照下拉式清單，執行快照作業時不必手動輸入快照。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_publisher",
+    "source": "Warning: The publisher success rate is less than 90%. This indicates considerable problems with this node communicating with other nodes. Further analysis of the network health detail should be carried out.",
+    "translation": "警告：發佈者成功率低於 90%。這表示此節點與其他節點通訊有相當大的問題。應進一步分析網路健康狀態詳細資料。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_rack_safe",
+    "source": "The value of RACK-SAFE means that all the cluster nodes running on any given rack could be stopped at once without data loss.",
+    "translation": "RACK-SAFE 的值表示任何指定機架上執行的所有叢集節點都可以一次全部停止而不會造成資料遺失。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_receiver",
+    "source": "Warning: The publisher success rate is less than 95%. Further analysis of the network health detail should be carried out.",
+    "translation": "警告：發佈者成功率低於 95%。應進一步分析網路健康狀態詳細資料。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_refresh",
+    "source": "Pause or Resume refresh for Cluster Snapshot tab only",
+    "translation": "僅暫停或繼續「叢集快照」標籤的重新整理"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_refresh_time",
+    "source": "Time (in seconds) between refreshing data from the cluster. Do not set too low as this could adversely affect performance in large clusters.",
+    "translation": "從叢集重新整理資料的間隔時間 (秒)。請勿設定過低，否則可能對大型叢集的效能造成不良影響。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_rest_debug",
+    "source": "Enables HTTP request debugging when using REST to connect to a cluster.",
+    "translation": "使用 REST 連線至叢集時啟用 HTTP 要求偵錯。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_rest_request_timeout",
+    "source": "The request timeout (in ms) when using REST to connect to a cluster.",
+    "translation": "使用 REST 連線至叢集時的要求逾時 (毫秒)。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_site_safe",
+    "source": "The value of SITE-SAFE means that all the cluster nodes running on any given site could be stopped at once without data loss.",
+    "translation": "SITE-SAFE 的值表示任何指定站台上執行的所有叢集節點都可以一次全部停止而不會造成資料遺失。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_ssl_disable",
+    "source": "If selected, will disable SSL certificate validation. Note: You should only use this option when you are sure of the identify of the target server.",
+    "translation": "若選取，將停用 SSL 憑證驗證。注意：只有在您確定目標伺服器的身分時，才應使用此選項。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_used_maximum",
+    "source": "Used / Maximum",
+    "translation": "已使用 / 上限"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TTIP_zoom_enabled",
+    "source": "Enables additional zoom function for all graphs.",
+    "translation": "為所有圖形啟用額外的縮放功能。"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TXT_Coherence_Data_Source",
+    "source": "Coherence Clusters",
+    "translation": "Coherence 叢集"
+  },
+  {
+    "bundle": "com/oracle/coherence/plugin/visualvm/Bundle.properties",
+    "key": "TXT_Coherence_Data_Source_Description",
+    "source": "Remote Coherence cluster using Management over REST\nURL: {0}",
+    "translation": "使用 Management over REST 的遠端 Coherence 叢集\nURL：{0}"
+  }
+]

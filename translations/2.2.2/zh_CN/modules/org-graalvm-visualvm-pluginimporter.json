@@ -1,0 +1,134 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ClusterUpdateProvider_Description",
+    "source": "Import plugins installed in specified VisualVM",
+    "translation": "导入安装在指定 VisualVM 中的插件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ClusterUpdateProvider_DisplayName",
+    "source": "Import plugin from {0}",
+    "translation": "从 {0} 导入插件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ClusterUpdateProvider_DisplayName_disabled",
+    "source": "Import plugins (disabled)",
+    "translation": "导入插件（已禁用）"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportManager.Progress.Label",
+    "source": "Please wait while importing plugins...",
+    "translation": "请稍候，正在导入插件..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportManager.Progress.Name",
+    "source": "Importing plugins...",
+    "translation": "正在导入插件..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportManager.lBroken.text",
+    "source": "Plugins that are not &compatible with new version of VisualVM and cannot be imported:",
+    "translation": "与新版本 VisualVM 不兼容且无法导入的插件(&C)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportManager.lDesc.text",
+    "source": "Plugins installed in previous version were found on your system at {0}.",
+    "translation": "在您的系统上于 {0} 处发现了旧版本中安装的插件。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportManager.lToImport.text",
+    "source": "&Plugins that have not been updated for the new version of VisualVM and so might be incompatible with it (restart needed):",
+    "translation": "尚未针对新版本 VisualVM 更新、因此可能与其不兼容的插件(&P)（需要重启）："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportManager.lToInstall.text",
+    "source": "Plugins that were found in previous installation and are &available for the new version of VisualVM:",
+    "translation": "在先前安装中找到且新版本 VisualVM 可用的插件(&A)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportNotifier_Install",
+    "source": "Install",
+    "translation": "安装"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportNotifier_Plugin",
+    "source": "Plugin",
+    "translation": "插件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportNotifier_PluginAvailableForImport",
+    "source": "{0} plugins were found in previous installation.",
+    "translation": "在上一次安装中找到 {0} 个插件。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportNotifier_PluginAvailableForImport_Details",
+    "source": "Do you want to import selected plugins from {0}?",
+    "translation": "是否要从 {0} 导入选定的插件？"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportNotifier_bImport",
+    "source": "&Import",
+    "translation": "导入(&I)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportNotifier_bNo",
+    "source": "Do&n't Import",
+    "translation": "不导入(&N)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "ImportNotifier_bRemindLater",
+    "source": "Remind &Later",
+    "translation": "稍后提醒(&L)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "Installer_DialogTitle",
+    "source": "Import Plugins",
+    "translation": "导入插件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础设施"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-Plugin Importer",
+    "translation": "VisualVM-插件导入器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Import plugins installed in specified VisualVM",
+    "translation": "导入指定 VisualVM 中安装的插件"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "PluginImporter.Importing.Plugin",
+    "source": "Importing {0}...",
+    "translation": "正在导入 {0}..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/pluginimporter/Bundle.properties",
+    "key": "PluginImporter.Importing.RestartNeeded",
+    "source": "Restart needed to import plugins. Do you want to restart VisualVM now?",
+    "translation": "需要重启才能导入插件。是否立即重启 VisualVM？"
+  }
+]

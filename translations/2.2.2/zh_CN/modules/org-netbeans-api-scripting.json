@@ -1,0 +1,8 @@
+[
+  {
+    "bundle": "org/netbeans/api/scripting/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Scripting API Wrapper",
+    "translation": "脚本 API 包装器"
+  }
+]

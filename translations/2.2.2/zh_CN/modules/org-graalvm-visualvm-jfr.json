@@ -1,0 +1,1346 @@
+[
+  {
+    "bundle": "org/graalvm/visualvm/jfr/Bundle.properties",
+    "key": "ACT_DisplayName",
+    "source": "&Display Name",
+    "translation": "显示名称(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/Bundle.properties",
+    "key": "ACT_SortCoreDumps",
+    "source": "Sort &JFR Snapshots By",
+    "translation": "JFR 快照排序方式(&J)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/Bundle.properties",
+    "key": "ACT_TimeAdded",
+    "source": "&Time Added",
+    "translation": "添加时间(&T)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/Bundle.properties",
+    "key": "Caption_CommercialFeatures",
+    "source": "Using Commercial Features",
+    "translation": "使用商业功能"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/Bundle.properties",
+    "key": "DESCR_CoreDump",
+    "source": "JDK Flight Recorder Snapshot.",
+    "translation": "JDK Flight Recorder 快照。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/Bundle.properties",
+    "key": "LBL_Save_JFR_As",
+    "source": "Save JFR Snapshot As",
+    "translation": "将 JFR 快照另存为"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/Bundle.properties",
+    "key": "LBL_VM_Coredumps",
+    "source": "JFR Snapshots",
+    "translation": "JFR 快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/Bundle.properties",
+    "key": "Msg_CommercialFeatures",
+    "source": "JFR for this process might require a commercial license\nfor use in production.\n\nTo learn more about commercial features please visit\nhttps://www.oracle.com/technetwork/java/javaseproducts/.\n\n",
+    "translation": "此进程的 JFR 功能若在生产环境中使用，\n可能需要商业许可证。\n\n有关商业功能的更多信息，请访问\nhttps://www.oracle.com/technetwork/java/javaseproducts/。\n\n"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基础设施"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Framework and UI to visualize JFR snapshots in VisualVM.",
+    "translation": "用于在 VisualVM 中可视化 JFR 快照的框架和 UI。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-JFR",
+    "translation": "VisualVM-JFR"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Framework and UI to visualize JFR snapshots in VisualVM",
+    "translation": "用于在 VisualVM 中可视化 JFR 快照的框架和 UI"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "Argument_Dump_ShortDescr",
+    "source": "dump JFR data of the provided process",
+    "translation": "转储所提供进程的 JFR 数据"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "Argument_Start_ShortDescr",
+    "source": "start JFR of the provided process",
+    "translation": "启动所提供进程的 JFR"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "Argument_Stop_ShortDescr",
+    "source": "stop JFR of the provided process",
+    "translation": "停止所提供进程的 JFR"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "CAPTION_Remote_JFR_Dump",
+    "source": "Remote JFR Dump",
+    "translation": "远程 JFR 转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "LBL_Add_VM_Coredump",
+    "source": "Add &JFR Snapshot...",
+    "translation": "添加 JFR 快照(&J)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "LBL_Browse",
+    "source": "&Browse...",
+    "translation": "浏览(&B)..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "LBL_Core_Dumps",
+    "source": "JFR Snapshots",
+    "translation": "JFR 快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "LBL_Creating_JFR_Dump",
+    "source": "Creating JFR Dump...",
+    "translation": "正在创建 JFR 转储..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "LBL_Delete_source_file",
+    "source": "&Delete source file",
+    "translation": "删除源文件(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "LBL_Display_name",
+    "source": "Display &name:",
+    "translation": "显示名称(&N)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "LBL_Inspecting_core_dump",
+    "source": "Inspecting JFR Snapshot",
+    "translation": "正在检查 JFR 快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "LBL_JFR_Dump",
+    "source": "Dump JFR Data",
+    "translation": "转储 JFR 数据"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "LBL_JFR_Start",
+    "source": "Start JFR Recording",
+    "translation": "启动 JFR 记录"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "LBL_JFR_Stop",
+    "source": "Stop JFR Recording",
+    "translation": "停止 JFR 记录"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "LBL_Loading_JFR_Dump",
+    "source": "Loading JFR dump...",
+    "translation": "正在加载 JFR 转储..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "LBL_Loading_JFR_Dump_failed",
+    "source": "Loading JFR Dump failed.",
+    "translation": "加载 JFR 转储失败。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "LBL_Loading_JFR_Dump_failed2",
+    "source": "Loading failed: {0}",
+    "translation": "加载失败：{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "LBL_OK",
+    "source": "OK",
+    "translation": "确定"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "LBL_Select_VM_Coredump",
+    "source": "Select JFR Snapshot",
+    "translation": "选择 JFR 快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "LBL_Starting_JFR_Recording",
+    "source": "Starting JFR Recording...",
+    "translation": "正在启动 JFR 记录..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "LBL_Stopping_JFR_Recording",
+    "source": "Stopping JFR Recording...",
+    "translation": "正在停止 JFR 记录..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "LBL_VM_Coredump_file",
+    "source": "&JFR Snapshot file:",
+    "translation": "JFR 快照文件(&J)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "MSG_Adding",
+    "source": "Adding {0}...",
+    "translation": "正在添加 {0}..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "MSG_Cannot_Stop_JFR",
+    "source": "Cannot stop JFR recording for {0}",
+    "translation": "无法停止 {0} 的 JFR 记录"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "MSG_Cannot_Take_JFR_dump",
+    "source": "Cannot take JFR dump for {0}",
+    "translation": "无法为 {0} 获取 JFR 转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "MSG_Core_dump_already_added",
+    "source": "<html>JFR snapshot {0} already added as {1}</html>",
+    "translation": "<html>JFR 快照 {0} 已添加为 {1}</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "MSG_Dump_failed",
+    "source": "Failed to take remote JFR dump for this application.",
+    "translation": "无法为此应用程序获取远程 JFR 转储。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "MSG_Dump_ok",
+    "source": "JFR dump has been created and saved on the remote system:\n{0}\n\nMove the file to the local system and use File | Load... action to open it.",
+    "translation": "JFR 转储已创建并保存在远程系统上：\n{0}\n\n请将该文件移至本地系统，然后使用“文件 | 加载...”操作打开它。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "MSG_Dump_save_failed",
+    "source": "Failed to create remote JFR dump and save it:\n{0}",
+    "translation": "无法创建远程 JFR 转储并保存：\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "MSG_JFR_Dump",
+    "source": "&Dump JFR",
+    "translation": "转储 JFR(&D)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "MSG_JFR_Start",
+    "source": "Start &JFR",
+    "translation": "启动 JFR(&J)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "MSG_JFR_Stop",
+    "source": "Stop J&FR",
+    "translation": "停止 JFR(&F)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "MSG_NO_APP_PID",
+    "source": "Cannot find application with pid {0}.",
+    "translation": "找不到 pid 为 {0} 的应用程序。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "MSG_Opening_JFR_Dump",
+    "source": "Opening JFR Dump...",
+    "translation": "正在打开 JFR 转储..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "MSG_Opening_JFR_dump_failed",
+    "source": "Opening JFR dump failed.",
+    "translation": "打开 JFR 转储失败。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "MSG_Remote_JFR_dump",
+    "source": "&JFR dump file to be created on the remote system:",
+    "translation": "要在远程系统上创建的 JFR 转储文件(&J)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "MSG_Unresolved_CoreDumps",
+    "source": "<html><b>These JFR snapshots could not be found:</b><br>Do you want to load them on next VisualVM session?<br><br></html>",
+    "translation": "<html><b>找不到以下 JFR 快照：</b><br>是否在下次 VisualVM 会话中加载它们？<br><br></html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "MSG_not_valid_core_dump",
+    "source": "{0} is not a valid JFR snapshot!",
+    "translation": "{0} 不是有效的 JFR 快照！"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "Title_Add_VM_Coredump",
+    "source": "Add JFR Snapshot",
+    "translation": "添加 JFR 快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "Title_Unresolved_CoreDumps",
+    "source": "Could Not Load JFR Snapshot",
+    "translation": "无法加载 JFR 快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/impl/Bundle.properties",
+    "key": "ToolTip_Add_VM_Coredump",
+    "source": "Add JFR Snapshot",
+    "translation": "添加 JFR 快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/view/Bundle.properties",
+    "key": "LBL_JFR_Snapshot",
+    "source": "JFR Snapshot",
+    "translation": "JFR 快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "FORMAT_hms",
+    "source": "{0} hrs {1} min {2} sec",
+    "translation": "{0} 小时 {1} 分 {2} 秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "FORMAT_ms",
+    "source": "{0} min {1} sec",
+    "translation": "{0} 分 {1} 秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Classes",
+    "source": "Classes",
+    "translation": "类"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Cpu",
+    "source": "CPU",
+    "translation": "CPU"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Cpu_Usage",
+    "source": "CPU usage",
+    "translation": "CPU 使用率"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Daemon_threads",
+    "source": "Daemon",
+    "translation": "守护线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Daemon_threads_leg",
+    "source": "Daemon threads",
+    "translation": "守护线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Gc_Usage",
+    "source": "GC activity",
+    "translation": "GC 活动"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Heap",
+    "source": "Heap",
+    "translation": "堆"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Heap_Dump",
+    "source": "Heap Dump",
+    "translation": "堆转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Heap_size",
+    "source": "Size",
+    "translation": "大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Heap_size_leg",
+    "source": "{0} size",
+    "translation": "{0} 大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Live_threads",
+    "source": "Live",
+    "translation": "活动"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Live_threads_leg",
+    "source": "Live threads",
+    "translation": "活动线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Live_threads_peak",
+    "source": "Live peak",
+    "translation": "活动峰值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Max_Heap",
+    "source": "Max",
+    "translation": "最大"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Max_PermGen_size",
+    "source": "Max",
+    "translation": "最大"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Memory",
+    "source": "Memory",
+    "translation": "内存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Monitor",
+    "source": "Monitor",
+    "translation": "监控"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Perform_GC",
+    "source": "Perform GC",
+    "translation": "执行 GC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_PermGen",
+    "source": "PermGen",
+    "translation": "PermGen"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_PermGen_size",
+    "source": "Size",
+    "translation": "大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_PermGen_size_leg",
+    "source": "{0} size",
+    "translation": "{0} 大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Shared_loaded_classes",
+    "source": "Shared loaded",
+    "translation": "共享已加载"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Shared_loaded_classes_leg",
+    "source": "Shared loaded classes",
+    "translation": "共享已加载类"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Shared_unloaded_classes",
+    "source": "Shared unloaded",
+    "translation": "共享已卸载"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Started_threads_total",
+    "source": "Total started",
+    "translation": "总启动数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Threads",
+    "source": "Threads",
+    "translation": "线程数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Total_loaded_classes",
+    "source": "Total loaded",
+    "translation": "总加载"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Total_loaded_classes_leg",
+    "source": "Total loaded classes",
+    "translation": "已加载类总数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Total_unloaded_classes",
+    "source": "Total unloaded",
+    "translation": "已卸载总数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Unknown",
+    "source": "&lt;unknown&gt;",
+    "translation": "&lt;未知&gt;"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Uptime",
+    "source": "<nobr><b>Uptime:</b> {0}</nobr>",
+    "translation": "<nobr><b>运行时间：</b>{0}</nobr>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Used_PermGen",
+    "source": "Used",
+    "translation": "已使用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Used_PermGen_leg",
+    "source": "Used {0}",
+    "translation": "已使用 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Used_heap",
+    "source": "Used",
+    "translation": "已使用"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "LBL_Used_heap_leg",
+    "source": "Used {0}",
+    "translation": "已使用 {0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/monitor/Bundle.properties",
+    "key": "TXT_Perform_GC_failed",
+    "source": "Perform GC action failed.\n{0}",
+    "translation": "执行 GC 操作失败。\n{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/overview/Bundle.properties",
+    "key": "LBL_Arguments",
+    "source": "Arguments",
+    "translation": "参数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/overview/Bundle.properties",
+    "key": "LBL_Details",
+    "source": "Details",
+    "translation": "详细信息"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/overview/Bundle.properties",
+    "key": "LBL_JVM",
+    "source": "JVM",
+    "translation": "JVM"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/overview/Bundle.properties",
+    "key": "LBL_JVM_Flags",
+    "source": "JVM Flags",
+    "translation": "JVM 标志"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/overview/Bundle.properties",
+    "key": "LBL_JVM_arguments",
+    "source": "JVM arguments",
+    "translation": "JVM 参数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/overview/Bundle.properties",
+    "key": "LBL_Java",
+    "source": "Java",
+    "translation": "Java"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/overview/Bundle.properties",
+    "key": "LBL_Java_Home",
+    "source": "Java Home",
+    "translation": "Java 主目录"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/overview/Bundle.properties",
+    "key": "LBL_Java_Vendor",
+    "source": "vendor",
+    "translation": "供应商"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/overview/Bundle.properties",
+    "key": "LBL_Java_Version",
+    "source": "version",
+    "translation": "版本"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/overview/Bundle.properties",
+    "key": "LBL_Main_class",
+    "source": "Main class",
+    "translation": "主类"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/overview/Bundle.properties",
+    "key": "LBL_Overview",
+    "source": "Overview",
+    "translation": "概览"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/overview/Bundle.properties",
+    "key": "LBL_Saved_data",
+    "source": "Saved data",
+    "translation": "已保存的数据"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/overview/Bundle.properties",
+    "key": "LBL_System_properties",
+    "source": "System properties",
+    "translation": "系统属性"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/overview/Bundle.properties",
+    "key": "LBL_Unknown",
+    "source": "&lt;unknown&gt;",
+    "translation": "&lt;未知&gt;"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/overview/Bundle.properties",
+    "key": "LBL_none",
+    "source": "&lt;none&gt;",
+    "translation": "&lt;无&gt;"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/overview/Bundle.properties",
+    "key": "MSG_JFR_Failed_General",
+    "source": "<p><b>Failed to read the JFR snapshot.</b></p><br><p>Check the VisualVM logfile ({0}).</p>",
+    "translation": "<p><b>无法读取 JFR 快照。</b></p><br><p>请检查 VisualVM 日志文件（{0}）。</p>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/overview/Bundle.properties",
+    "key": "MSG_JFR_Failed_Install_Generic",
+    "source": "<p><b>Failed to read the JFR snapshot.</b></p><br><p>Please install the <b>VisualVM-JFR-Generic</b> snapshot loader using Tools | Plugins | Available Plugins and try again.</p>",
+    "translation": "<p><b>无法读取 JFR 快照。</b></p><br><p>请使用“工具 | 插件 | 可用插件”安装 <b>VisualVM-JFR-Generic</b> 快照加载器，然后重试。</p>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/overview/Bundle.properties",
+    "key": "MSG_JFR_Failed_No_Loader",
+    "source": "<p><b>Failed to read the JFR snapshot.</b></p><br><p>Please install at least one of the following JFR loaders using Tools | Plugins | Available Plugins and try again:</p><ul><li><b>VisualVM-JFR-Generic:</b> Generic JFR loader reading all JFR snapshots (slightly worse performance and higher memory consumption than the other loaders).</li><br><li><b>VisualVM-JFR-JDK9:</b> Support for the JFR loader bundled with JDK 9 and JDK 10 (requires running VisualVM on JDK 9/10) reading JFR snapshots created from JDK 9 and JDK 10.</li><br><li><b>VisualVM-JFR-JDK11:</b> Support for the JFR loader bundled with JDK 11 and newer (requires running VisualVM on JDK 11+) reading JFR snapshots created from JDK 9 and newer. Requires VisualVM-JFR-JDK9 to be installed as well.</li></ul>",
+    "translation": "<p><b>无法读取 JFR 快照。</b></p><br><p>请使用“工具 | 插件 | 可用插件”安装以下至少一个 JFR 加载器，然后重试：</p><ul><li><b>VisualVM-JFR-Generic：</b>通用 JFR 加载器，可读取所有 JFR 快照（性能略差，内存占用高于其他加载器）。</li><br><li><b>VisualVM-JFR-JDK9：</b>支持 JDK 9 和 JDK 10 自带的 JFR 加载器（需要在 JDK 9/10 上运行 VisualVM），可读取由 JDK 9 和 JDK 10 创建的 JFR 快照。</li><br><li><b>VisualVM-JFR-JDK11：</b>支持 JDK 11 及更新版本自带的 JFR 加载器（需要在 JDK 11+ 上运行 VisualVM），可读取由 JDK 9 及更新版本创建的 JFR 快照。还需要安装 VisualVM-JFR-JDK9。</li></ul>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/recording/Bundle.properties",
+    "key": "FORMAT_hms",
+    "source": "{0} hrs {1} min {2} sec",
+    "translation": "{0} 小时 {1} 分 {2} 秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/recording/Bundle.properties",
+    "key": "FORMAT_ms",
+    "source": "{0} min {1} sec",
+    "translation": "{0} 分 {1} 秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/recording/Bundle.properties",
+    "key": "FORMAT_s",
+    "source": "{0} sec",
+    "translation": "{0} 秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "COL_ABytes",
+    "source": "Allocated Bytes",
+    "translation": "分配字节数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "COL_ABytes_Sec",
+    "source": "Allocated Bytes / sec",
+    "translation": "分配字节数 / 秒"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "COL_ABytes_rel",
+    "source": "Allocated Bytes [%]",
+    "translation": "分配字节数 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "COL_Bytes",
+    "source": "Live Bytes",
+    "translation": "存活字节数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "COL_Bytes_rel",
+    "source": "Bytes [%]",
+    "translation": "字节数 [%]"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "COL_Class_name",
+    "source": "Name",
+    "translation": "名称"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "COL_Instances",
+    "source": "Live Objects",
+    "translation": "存活对象数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "COL_Thread_name",
+    "source": "Name",
+    "translation": "名称"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "DESCR_Sample",
+    "source": "Analysis by sampling profiler",
+    "translation": "通过采样性能分析器进行分析"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_ABytes",
+    "source": "<b>Total Allocated Bytes: </b>{0}",
+    "translation": "<b>分配总字节数： </b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Bytes",
+    "source": "<b>Bytes: </b>{0}",
+    "translation": "<b>字节数： </b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_CPUTime",
+    "source": "<b>Total CPU Time [ms]: </b>{0}",
+    "translation": "<b>总 CPU 时间 [ms]： </b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Class_filter",
+    "source": "Class Name Filter",
+    "translation": "类名过滤器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Classes",
+    "source": "<b>Classes: </b>{0}",
+    "translation": "<b>类数： </b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Cpu",
+    "source": "CPU",
+    "translation": "CPU"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Cpu_samples",
+    "source": "CPU samples",
+    "translation": "CPU 样本"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Cpu_sampling",
+    "source": "<b>CPU sampling:</b><br>",
+    "translation": "<b>CPU 采样：</b><br>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Cpu_settings",
+    "source": "CPU settings",
+    "translation": "CPU 设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Deltas",
+    "source": "Deltas",
+    "translation": "增量"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Gc",
+    "source": "Perform GC",
+    "translation": "执行 GC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_HeapDump",
+    "source": "Heap Dump",
+    "translation": "堆转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Heap_histogram",
+    "source": "Heap histogram",
+    "translation": "堆直方图"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Information",
+    "source": "Information",
+    "translation": "信息"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Instances",
+    "source": "<b>Instances: </b>{0}",
+    "translation": "<b>实例： </b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Memory",
+    "source": "Memory",
+    "translation": "内存"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Memory_samples",
+    "source": "Memory samples",
+    "translation": "内存样本"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Memory_sampling",
+    "source": "<br><br><b>Memory sampling:</b><br>",
+    "translation": "<br><br><b>内存采样：</b><br>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Memory_settings",
+    "source": "Memory settings",
+    "translation": "内存设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_No_data",
+    "source": "<No Data>",
+    "translation": "<无数据>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_PermGen_histogram",
+    "source": "PermGen histogram",
+    "translation": "PermGen 直方图"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Profile",
+    "source": "Profile:",
+    "translation": "性能分析："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Refreshing",
+    "source": "refreshing...",
+    "translation": "正在刷新..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Sample",
+    "source": "Display:",
+    "translation": "显示："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Sampler",
+    "source": "Sampler",
+    "translation": "采样器"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Settings",
+    "source": "Settings",
+    "translation": "设置"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Snapshot",
+    "source": "Snapshot",
+    "translation": "快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Status",
+    "source": "Status:",
+    "translation": "状态："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Stop",
+    "source": "Stop",
+    "translation": "停止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Summary",
+    "source": "Summary",
+    "translation": "摘要"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_ThreadAlloc",
+    "source": "Thread CPU load",
+    "translation": "线程 CPU 负载"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_ThreadAlloc_M",
+    "source": "Per thread allocations",
+    "translation": "每个线程的分配"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Thread_dump",
+    "source": "Thread Dump",
+    "translation": "线程转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Thread_filter",
+    "source": "Thread Name Filter",
+    "translation": "线程名称过滤"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Threads",
+    "source": "<b>Threads: </b>{0}",
+    "translation": "<b>线程：</b>{0}"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "LBL_Undefined",
+    "source": "<undefined>",
+    "translation": "<未定义>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Application_terminated",
+    "source": "application terminated",
+    "translation": "应用已终止"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Available",
+    "source": "Available.",
+    "translation": "可用。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Available_details",
+    "source": "Available ({0}).",
+    "translation": "可用（{0}）。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Available_details2",
+    "source": "Available ({0}, {1}).",
+    "translation": "可用（{0}，{1}）。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Available_details3",
+    "source": "Available ({0}, {1}, {2}).",
+    "translation": "可用（{0}，{1}，{2}）。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Checking_Availability",
+    "source": "Checking availability...",
+    "translation": "正在检查可用性..."
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Cpu_progress",
+    "source": "CPU sampling in progress",
+    "translation": "正在进行 CPU 采样"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Gc_unsupported",
+    "source": "perform GC not supported",
+    "translation": "不支持执行 GC"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_HeapDump_unsupported",
+    "source": "heap dump not supported",
+    "translation": "不支持堆转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Incorrect_CPU_settings",
+    "source": "Provided CPU settings are invalid.",
+    "translation": "提供的 CPU 设置无效。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Incorrect_Memory_settings",
+    "source": "Provided Memory settings are invalid.",
+    "translation": "提供的内存设置无效。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Memory_progress",
+    "source": "memory sampling in progress",
+    "translation": "正在进行内存采样"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_No_save_data_cpu",
+    "source": "<html><b>No data to save</b><br><br>Make sure the application performs some code<br>and the selected filter is not filtering out the calls.</html>",
+    "translation": "<html><b>没有可保存的数据</b><br><br>请确保应用执行了一些代码，<br>并且所选过滤器没有过滤掉这些调用。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_No_save_data_memory",
+    "source": "<html><b>No data to save</b><br><br>Make sure the application performs some code.</html>",
+    "translation": "<html><b>没有可保存的数据</b><br><br>请确保应用执行了一些代码。</html>"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Press_cpu",
+    "source": "Press the 'CPU' button to start collecting performance data.",
+    "translation": "点击“CPU”按钮开始收集性能数据。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Press_mem",
+    "source": "Press the 'Memory' button to start collecting memory data.",
+    "translation": "点击“内存”按钮开始收集内存数据。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Sample",
+    "source": "&Sample",
+    "translation": "采样(&S)"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Sampling_inactive",
+    "source": "sampling inactive",
+    "translation": "采样未激活"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_ThreadCPU_unsupported",
+    "source": "thread CPU time not supported",
+    "translation": "不支持线程 CPU 时间"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_ThreadMemory_unsupported",
+    "source": "thread memory allocation not supported",
+    "translation": "不支持线程内存分配"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Thread_dump_unsupported",
+    "source": "thread dump not supported",
+    "translation": "不支持线程转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Unavailable",
+    "source": "Not available.",
+    "translation": "不可用。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Unavailable_connect_jdk",
+    "source": "Not available. Cannot connect to target application. Make sure the application is running on a supported Java 6+.",
+    "translation": "不可用。无法连接到目标应用程序。请确保应用程序运行在支持的 Java 6+ 上。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Unavailable_connect_log",
+    "source": "Not available. Cannot connect to target application. Check the VisualVM logfile ({0}).",
+    "translation": "不可用。无法连接到目标应用程序。请查看 VisualVM 日志文件（{0}）。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Unavailable_read_log",
+    "source": "Not available. Failed to read objects in target application. Check the VisualVM logfile ({0}).",
+    "translation": "不可用。无法读取目标应用程序中的对象。请查看 VisualVM 日志文件（{0}）。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_Unavailable_remote",
+    "source": "Not available. Remote sampling is only supported for Java 8+ applications.",
+    "translation": "不可用。远程采样仅支持 Java 8+ 应用程序。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_unavailable",
+    "source": "Not available.",
+    "translation": "不可用。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_unavailable_create_jmx",
+    "source": "Not available. Failed to create JMX connection to target application. Use 'Add JMX Connection' action to attach to the application.",
+    "translation": "不可用。无法创建到目标应用程序的 JMX 连接。请使用“添加 JMX 连接”操作附加到该应用程序。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_unavailable_init_jmx",
+    "source": "Not available. Cannot initialize JMX connection to target application. Use 'Add JMX Connection' action to attach to the application.",
+    "translation": "不可用。无法初始化到目标应用程序的 JMX 连接。请使用“添加 JMX 连接”操作附加到该应用程序。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MSG_unavailable_threads",
+    "source": "Not available. Cannot access threads in target application. Check the VisualVM logfile ({0}).",
+    "translation": "不可用。无法访问目标应用程序中的线程。请查看 VisualVM 日志文件（{0}）。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MemoryView_Context_GoToSource",
+    "source": "Go to Source",
+    "translation": "转到源代码"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MemoryView_LBL_Data",
+    "source": "Collected data:",
+    "translation": "收集的数据："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MemoryView_LBL_Results",
+    "source": "Results:",
+    "translation": "结果："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MemoryView_LBL_Snapshot",
+    "source": "Snapshot",
+    "translation": "快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MemoryView_TOOLTIP_Col_count",
+    "source": "Number of live instances",
+    "translation": "存活实例数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MemoryView_TOOLTIP_Col_name",
+    "source": "Class name",
+    "translation": "类名"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "MemoryView_TOOLTIP_Col_size",
+    "source": "Size of live instances",
+    "translation": "存活实例大小"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "TOOLTIP_Deltas",
+    "source": "Show delta values",
+    "translation": "显示增量值"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "TOOLTIP_Gc",
+    "source": "Perform garbage collection in target application",
+    "translation": "在目标应用程序中执行垃圾回收"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "TOOLTIP_HeapDump",
+    "source": "Take heap dump",
+    "translation": "生成堆转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "TOOLTIP_Pause_results",
+    "source": "Pause live results",
+    "translation": "暂停实时结果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "TOOLTIP_Snapshot",
+    "source": "Take snapshot of collected results",
+    "translation": "对收集的结果生成快照"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "TOOLTIP_Thread_dump",
+    "source": "Take thread dump",
+    "translation": "生成线程转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "TOOLTIP_Update_results",
+    "source": "Update live results now",
+    "translation": "立即更新实时结果"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "ThreadsCPUView_LBL_Statistics",
+    "source": "Statistics:",
+    "translation": "统计信息："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "ThreadsCPUView_LBL_TCount",
+    "source": "Threads Count:",
+    "translation": "线程数："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "ThreadsCPUView_LBL_Total_time",
+    "source": "Total Time (CPU):",
+    "translation": "总时间 (CPU)："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "ThreadsCPUView_TOOLTIP_Col_name",
+    "source": "Thread name",
+    "translation": "线程名称"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "ThreadsCPUView_TOOLTIP_Col_time",
+    "source": "Total thread CPU time",
+    "translation": "线程总 CPU 时间"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "ThreadsCPUView_TOOLTIP_Col_timesec",
+    "source": "Thread CPU time in last 1 second",
+    "translation": "最近 1 秒的线程 CPU 时间"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "ThreadsMemoryView_LBL_Results",
+    "source": "Results:",
+    "translation": "结果："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "ThreadsMemoryView_LBL_Statistics",
+    "source": "Statistics:",
+    "translation": "统计信息："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "ThreadsMemoryView_LBL_TCount",
+    "source": "Threads Count:",
+    "translation": "线程数："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "ThreadsMemoryView_LBL_Total_bytes",
+    "source": "Total Allocated Bytes:",
+    "translation": "总分配字节数："
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "ThreadsMemoryView_TOOLTIP_Col_bytes",
+    "source": "Total bytes allocated by thread",
+    "translation": "线程分配的总字节数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "ThreadsMemoryView_TOOLTIP_Col_bytessec",
+    "source": "Bytes allocated by thread in last 1 second",
+    "translation": "线程在最近 1 秒内分配的字节数"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/sampler/Bundle.properties",
+    "key": "ThreadsMemoryView_TOOLTIP_Col_name",
+    "source": "Thread name",
+    "translation": "线程名称"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/threads/Bundle.properties",
+    "key": "Deadlock_Alert_Text",
+    "source": "<b>Deadlock detected!</b><br>Take a thread dump to get more info.",
+    "translation": "<b>检测到死锁！</b><br>请执行线程转储以获取更多信息。"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/threads/Bundle.properties",
+    "key": "LBL_Daemon_threads",
+    "source": "Daemon threads",
+    "translation": "守护线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/threads/Bundle.properties",
+    "key": "LBL_Details",
+    "source": "Details",
+    "translation": "详细信息"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/threads/Bundle.properties",
+    "key": "LBL_Live_threads",
+    "source": "Live threads",
+    "translation": "活动线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/threads/Bundle.properties",
+    "key": "LBL_Table",
+    "source": "Table",
+    "translation": "表格"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/threads/Bundle.properties",
+    "key": "LBL_Thread_Dump",
+    "source": "Thread Dump",
+    "translation": "线程转储"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/threads/Bundle.properties",
+    "key": "LBL_Threads",
+    "source": "Threads",
+    "translation": "线程"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/threads/Bundle.properties",
+    "key": "LBL_Threads_visualization",
+    "source": "Threads visualization",
+    "translation": "线程可视化"
+  },
+  {
+    "bundle": "org/graalvm/visualvm/jfr/views/threads/Bundle.properties",
+    "key": "LBL_Timeline",
+    "source": "Timeline",
+    "translation": "时间线"
+  }
+]

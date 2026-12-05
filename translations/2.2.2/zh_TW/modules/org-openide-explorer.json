@@ -1,0 +1,938 @@
+[
+  {
+    "bundle": "org/netbeans/modules/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObject",
+    "source": "Are you sure you want to delete {0}?",
+    "translation": "確定要刪除 {0} 嗎？"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObjectTitle",
+    "source": "Confirm Object Deletion",
+    "translation": "確認刪除物件"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObjects",
+    "source": "Are you sure you want to delete these {0} items?",
+    "translation": "確定要刪除這 {0} 個項目嗎？"
+  },
+  {
+    "bundle": "org/netbeans/modules/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObjectsTitle",
+    "source": "Confirm Multiple Object Deletion",
+    "translation": "確認刪除多個物件"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_CannotHaveNullRootContext",
+    "source": "Cannot have null root context.",
+    "translation": "根情境不能為 null。"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_ContextMustBeWithinRootContext",
+    "source": "An explored context ({0}) must be within the root context ({1}).",
+    "translation": "已展開的情境 ({0}) 必須位於根情境 ({1}) 內。"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_MustNotVetoEmptySelection",
+    "source": "An Explorer view must not veto the empty selection.",
+    "translation": "Explorer 檢視不得否決空選取範圍。"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_NoElementOfNodeSelectionMayBeNull",
+    "source": "No element of a node selection may be null.",
+    "translation": "節點選取範圍的任何元素都不得為 null。"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_NodeCannotBeNull",
+    "source": "Cannot use null for node selection.",
+    "translation": "節點選取範圍不能使用 null。"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_NodeSelectionCannotContainNodes",
+    "source": "A node selection cannot contain nodes ({0}) not underneath the root ({1}).",
+    "translation": "節點選取範圍不能包含不在根 ({1}) 底下的節點 ({0})。"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "EXC_handle_failed",
+    "source": "Could not restore Explorer window; the root node \"{0}\" could not be restored correctly.",
+    "translation": "無法還原 Explorer 視窗；根節點「{0}」無法正確還原。"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteFolder",
+    "source": "Are you sure you want to delete {0} and all of its contents?",
+    "translation": "確定要刪除 {0} 及其所有內容嗎？"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteFolderTitle",
+    "source": "Confirm Package Deletion",
+    "translation": "確認刪除套件"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObject",
+    "source": "Are you sure you want to delete {0}?",
+    "translation": "確定要刪除 {0} 嗎？"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObjectTitle",
+    "source": "Confirm Object Deletion",
+    "translation": "確認刪除物件"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObjects",
+    "source": "Are you sure you want to delete these {0} items?",
+    "translation": "確定要刪除這 {0} 個項目嗎？"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteObjectsTitle",
+    "source": "Confirm Multiple Object Deletion",
+    "translation": "確認刪除多個物件"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteShadow",
+    "source": "Are you sure you want to delete {0} (link to {3})?",
+    "translation": "確定要刪除 {0}（連結至 {3}）嗎？"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "MSG_ConfirmDeleteShadowTitle",
+    "source": "Confirm Link Deletion",
+    "translation": "確認刪除連結"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Infrastructure",
+    "translation": "基礎架構"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "Allows definition of new views that display structures created using Nodes API.",
+    "translation": "允許定義新的檢視，用來顯示以 Nodes API 建立的結構。"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "Explorer & Property Sheet API",
+    "translation": "Explorer & Property Sheet API"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "Various view for displaying node structures.",
+    "translation": "用於顯示節點結構的各種檢視。"
+  },
+  {
+    "bundle": "org/openide/explorer/Bundle.properties",
+    "key": "explorerTitle",
+    "source": "Explorer [{0}]",
+    "translation": "Explorer [{0}]"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_CTL_Help",
+    "source": "Provides help about the object whose properties are displayed in the property sheet",
+    "translation": "提供屬性表中所顯示物件相關的說明"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_Description",
+    "source": "Description of the currently selected property",
+    "translation": "目前選取屬性的說明"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_DescriptionTitle",
+    "source": "Name of the property currently being edited",
+    "translation": "目前正在編輯之屬性的名稱"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_PropertyPanelReadComponent",
+    "source": "{0} Type: {1}{2,choice,0#|1# Bean: {3}|2# Beans: {3}}",
+    "translation": "{0} 類型：{1}{2,choice,0#|1# Bean：{3}|2# Beans：{3}}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_SHEET_TABBED_PANE",
+    "source": "Can select different sets of properties of the current object to display in the property sheet",
+    "translation": "可選取目前物件的不同屬性集，顯示於屬性表中"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_SHEET_TABLE",
+    "source": "Table of editable properties representing the current object",
+    "translation": "代表目前物件的可編輯屬性表格"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSD_Splitter",
+    "source": "Visual divider between the properties table and the description area.",
+    "translation": "屬性表格與說明區域之間的視覺分隔線。"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSN_SHEET_TABBED_PANE",
+    "source": "Property categories",
+    "translation": "屬性類別"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACSN_SHEET_TABLE",
+    "source": "Properties table",
+    "translation": "屬性表格"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACST_No_Selection",
+    "source": "Nothing selected",
+    "translation": "未選取任何項目"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_CTL_AlphaSort",
+    "source": "Sort by Name",
+    "translation": "依名稱排序"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_CTL_Customize",
+    "source": "Customizer",
+    "translation": "自訂器"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_CTL_Help",
+    "source": "Help",
+    "translation": "說明"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_CTL_NoSort",
+    "source": "Sort by Category",
+    "translation": "依類別排序"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_CTL_TypeSort",
+    "source": "Sort by Type",
+    "translation": "依類型排序"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_CTL_VisibleWritableOnly",
+    "source": "Show Editable Properties Only",
+    "translation": "僅顯示可編輯的屬性"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_Description",
+    "source": "Description",
+    "translation": "說明"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_DescriptionTitle",
+    "source": "Property name",
+    "translation": "屬性名稱"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_SheetButton",
+    "source": "{0,choice,0#Invalid value {1}|1#{1}}",
+    "translation": "{0,choice,0#無效值 {1}|1#{1}}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ACS_Splitter",
+    "source": "Splitter",
+    "translation": "分隔線"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "COLUMN_NAMES",
+    "source": "Names",
+    "translation": "名稱"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "COLUMN_VALUES",
+    "source": "Values",
+    "translation": "值"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_AlphaSort",
+    "source": "Sort by Name",
+    "translation": "依名稱排序"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Cancel",
+    "source": "Cancel",
+    "translation": "取消"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Close",
+    "source": "Close",
+    "translation": "關閉"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Customize",
+    "source": "Customizer",
+    "translation": "自訂器"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Default",
+    "source": "Reset to &Default",
+    "translation": "重設為預設值(&D)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Delete",
+    "source": "&Delete",
+    "translation": "刪除(&D)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Desc_Different_Values",
+    "source": "The selected nodes have different values for this property.",
+    "translation": "選取的節點在此屬性上具有不同的值。"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Different_Values",
+    "source": "<Different Values>",
+    "translation": "<不同的值>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_EDBUTTON_TIP",
+    "source": "Click, or select and press CTRL-SPACE to open custom editor; right click for menu",
+    "translation": "按一下，或選取後按 CTRL-SPACE 開啟自訂編輯器；按滑鼠右鍵顯示功能表"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_ElipsisHint",
+    "source": "Invokes customizer.",
+    "translation": "叫用自訂器。"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Help",
+    "source": "Help",
+    "translation": "說明"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_HideDescription",
+    "source": "Hide Description Area",
+    "translation": "隱藏說明區域"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_HideDetails",
+    "source": "&Hide Details",
+    "translation": "隱藏詳細資料(&H)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Index",
+    "source": "Property Index:",
+    "translation": "屬性索引："
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_InvalidValue",
+    "source": "Invalid value: {0}",
+    "translation": "無效值：{0}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_MoveDown",
+    "source": "Move &down",
+    "translation": "下移(&D)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_MoveUp",
+    "source": "Move &up",
+    "translation": "上移(&U)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Multiple_Selection",
+    "source": "Multiple objects selected",
+    "translation": "已選取多個物件"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_NO_DESCRIPTION",
+    "source": "No description available.",
+    "translation": "沒有可用的說明。"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_NO_SELECTION",
+    "source": "Nothing selected",
+    "translation": "未選取任何項目"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_New",
+    "source": "&New",
+    "translation": "新增(&N)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_NoItem",
+    "source": "No Item Available",
+    "translation": "沒有可用的項目"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_NoProperties",
+    "source": "<No Properties>",
+    "translation": "<沒有屬性>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_NoPropertyEditor",
+    "source": "(No Property Editor)",
+    "translation": "(沒有屬性編輯器)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_NoSort",
+    "source": "Sort by Category",
+    "translation": "依類別排序"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_No_custom_editor",
+    "source": "<no custom editor>",
+    "translation": "<沒有自訂編輯器>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_No_properties",
+    "source": "<No Properties>",
+    "translation": "<沒有屬性>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_No_property_editor",
+    "source": "<no property editor>",
+    "translation": "<沒有屬性編輯器>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_No_type",
+    "source": "<No type>",
+    "translation": "<沒有類型>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_No_value",
+    "source": "<No Value>",
+    "translation": "<沒有值>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_OK",
+    "source": "OK",
+    "translation": "確定"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Paste",
+    "source": "Paste",
+    "translation": "貼上"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Properties",
+    "source": "&Properties",
+    "translation": "屬性(&P)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_PropertiesNoMnemonic",
+    "source": "Properties",
+    "translation": "屬性"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Property_Read_Yes",
+    "source": "(r/",
+    "translation": "(讀/"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Property_Write_Yes",
+    "source": "w)",
+    "translation": "寫)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Property_sheet_option",
+    "source": "Property Sheet",
+    "translation": "屬性表"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_RestoreDefaultValue",
+    "source": "Restore Default Value",
+    "translation": "還原預設值"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_ShowDescription",
+    "source": "Show Description Area",
+    "translation": "顯示描述區域"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_ShowDetails",
+    "source": "&Show Details",
+    "translation": "顯示詳細資料(&S)"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_TypeSort",
+    "source": "Sort by Type",
+    "translation": "依類型排序"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Unknown",
+    "source": "Unknown",
+    "translation": "未知"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_Unnamed_Property",
+    "source": "The property",
+    "translation": "屬性"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "CTL_VisibleWritableOnly",
+    "source": "Show Editable Properties Only",
+    "translation": "僅顯示可編輯的屬性"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ERRDLG_TITLE",
+    "source": "Error setting value",
+    "translation": "設定值時發生錯誤"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "EXC_DesignTimeUse",
+    "source": "[PropertyPanel:UserInfo]Using property >>{0}<< at design time throws an exception.",
+    "translation": "[PropertyPanel:UserInfo]在設計階段使用屬性 >>{0}<< 會擲回例外狀況。"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "EXC_ErrorInIndexedSetter",
+    "source": "Indexed property value cannot be set",
+    "translation": "無法設定索引屬性值"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "EXC_Setter",
+    "source": "Exception in setter method of property: {0}",
+    "translation": "屬性的 setter 方法發生例外狀況：{0}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "EXC_Setter_localized",
+    "source": "Exception in setter method of property {0}:\n{1}",
+    "translation": "屬性 {0} 的 setter 方法發生例外狀況：\n{1}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "EXC_Unknown_sorting_mode",
+    "source": "Unknown Sorting Mode",
+    "translation": "未知的排序模式"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "FMT_ACST_SheetProperty",
+    "source": "{0} equals {1}",
+    "translation": "{0} 等於 {1}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "FMT_ACST_SheetSet",
+    "source": "Property group {0}",
+    "translation": "屬性群組 {0}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "FMT_BAD_NUMBER_FORMAT",
+    "source": "Illegal number format: \"{0}\"",
+    "translation": "非法的數字格式：「{0}」"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "FMT_CUSTOM_DLG_NOPROPNAME_TITLE",
+    "source": "Custom editor: {0}",
+    "translation": "自訂編輯器：{0}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "FMT_CannotUpdateProperty",
+    "source": "{0} is not a valid value for {1}.",
+    "translation": "{0} 不是 {1} 的有效值。"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "FMT_ErrorSettingProperty",
+    "source": "The property could not be set. {0} is not a valid value for {1}.",
+    "translation": "無法設定屬性。{0} 不是 {1} 的有效值。"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "LBL_BasicTab",
+    "source": "Properties",
+    "translation": "屬性"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "LBL_QUICKSEARCH",
+    "source": "Quick Search:",
+    "translation": "快速搜尋："
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "MSG_SetAsText_InvalidValue",
+    "source": "Invalid value: {0}",
+    "translation": "無效的值：{0}"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "MSG_unknown_property_name",
+    "source": "this property",
+    "translation": "此屬性"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "PS_ArrayOf",
+    "source": "Array of",
+    "translation": "陣列，元素類型為"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "PS_Editor",
+    "source": "Property Editor",
+    "translation": "屬性編輯器"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "PS_ExcIn",
+    "source": "Exception in",
+    "translation": "發生例外狀況於"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "UNREADABLE",
+    "source": "<unreadable>",
+    "translation": "<無法讀取>"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "cancel",
+    "source": "Cancel",
+    "translation": "取消"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "close",
+    "source": "Close",
+    "translation": "關閉"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "default",
+    "source": "Restore default value",
+    "translation": "還原預設值"
+  },
+  {
+    "bundle": "org/openide/explorer/propertysheet/Bundle.properties",
+    "key": "ok",
+    "source": "Ok",
+    "translation": "確定"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACD_ColumnsSelector",
+    "source": "Select visible columns",
+    "translation": "選取可見的欄"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACN_ColumnsSelector",
+    "source": "Columns Selector",
+    "translation": "欄選擇器"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACSD_ColumnDialog",
+    "source": "Choose the Columns to Display in the List",
+    "translation": "選擇要在清單中顯示的欄"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACSD_NullPanel",
+    "source": "No property. Bean: {0}",
+    "translation": "沒有屬性。Bean：{0}"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACSD_PropertyPanelRenderer",
+    "source": "{0} Type: {1} Bean: {2}",
+    "translation": "{0} 類型：{1} Bean：{2}"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACSD_TreeViewCellEditor",
+    "source": "In-place editor of node name in the tree view",
+    "translation": "樹狀檢視中節點名稱的就地編輯器"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACSN_ColumnDialog",
+    "source": "Change Visible Columns",
+    "translation": "變更可見的欄"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACSN_TreeViewCellEditor",
+    "source": "Rename editor",
+    "translation": "重新命名編輯器"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACS_NullPanel",
+    "source": "No property",
+    "translation": "沒有屬性"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ACS_TableSheet",
+    "source": "Table of properties",
+    "translation": "屬性表"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "CTL_ColumnsSelector",
+    "source": "Change Visible Columns",
+    "translation": "變更可見欄"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "CTL_ColumnsToSearch",
+    "source": "Select Columns to Search in:",
+    "translation": "選取要搜尋的欄："
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "CTL_MatchCase",
+    "source": "Match Case",
+    "translation": "大小寫須相符"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "CTL_No_type",
+    "source": "<No type>",
+    "translation": "<無類型>"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "CTL_No_value",
+    "source": "<No Value>",
+    "translation": "<無值>"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "ColumnsSelectorHint",
+    "source": "Choose the Columns to Display in the List",
+    "translation": "選擇要在清單中顯示的欄"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "EmptySubMenu",
+    "source": "Empty",
+    "translation": "空白"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "FMT_BAD_NUMBER_FORMAT",
+    "source": "Illegal number format: \"{0}\"",
+    "translation": "非法的數字格式：「{0}」"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "FMT_ErrorSettingValue",
+    "source": "The value could not be set. {0} is not a valid value for {1}.",
+    "translation": "無法設定此值。{0} 不是 {1} 的有效值。"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_Ascending",
+    "source": "Ascending",
+    "translation": "遞增"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_ChangeColumns",
+    "source": "Change Visible Columns...",
+    "translation": "變更可見欄..."
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_ColsMenu",
+    "source": "Column",
+    "translation": "欄"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_ColumnDialogDesc",
+    "source": "Choose the Columns to Display in the List",
+    "translation": "選擇要在清單中顯示的欄"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_ColumnDialogTitle",
+    "source": "Change Visible Columns",
+    "translation": "變更可見欄"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_Descending",
+    "source": "Descending",
+    "translation": "遞減"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_ListOptions",
+    "source": "List Options",
+    "translation": "清單選項"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_MoveLeft",
+    "source": "Move Left",
+    "translation": "左移"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_MoveRight",
+    "source": "Move Right",
+    "translation": "右移"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_NoSort",
+    "source": "None",
+    "translation": "無"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_QUICKSEARCH",
+    "source": "Search:",
+    "translation": "搜尋："
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_QuickFilter",
+    "source": "Show only rows where",
+    "translation": "僅顯示符合下列條件的資料列"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LBL_SortMenu",
+    "source": "Sort",
+    "translation": "排序"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "LOG_NO_READ_ACCESS",
+    "source": "Accessing {0} without Children.MUTEX read access",
+    "translation": "在沒有 Children.MUTEX 讀取權限的情況下存取 {0}"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "MSG_ABORT",
+    "source": "Cancel",
+    "translation": "取消"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "MSG_NoColumnsToChange",
+    "source": "There are no columns to change their visibility.",
+    "translation": "沒有可變更可見性的欄。"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "MSG_NoPasteTypes",
+    "source": "Target did not accept the content of the transfer.",
+    "translation": "目標未接受傳輸的內容。"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "MenuViewStartFromCurrent",
+    "source": "Browse from current point",
+    "translation": "從目前點瀏覽"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "MenuViewStartFromRoot",
+    "source": "Browse from root",
+    "translation": "從根瀏覽"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "NodeOutlineModel_NodesColumnLabel",
+    "source": "Nodes",
+    "translation": "節點"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "RenameFailed",
+    "source": "This object cannot be renamed from {0} to {1}.",
+    "translation": "此物件無法從 {0} 重新命名為 {1}。"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "TabView_RootTab",
+    "source": "Root",
+    "translation": "根"
+  },
+  {
+    "bundle": "org/openide/explorer/view/Bundle.properties",
+    "key": "VetoSelectedNodes",
+    "source": "Selected Nodes",
+    "translation": "選取的節點"
+  }
+]

@@ -1,0 +1,302 @@
+[
+  {
+    "bundle": "net/java/dev/tda/Bundle.properties",
+    "key": "OpenIDE-Module-Display-Category",
+    "source": "Tools",
+    "translation": "工具"
+  },
+  {
+    "bundle": "net/java/dev/tda/Bundle.properties",
+    "key": "OpenIDE-Module-Long-Description",
+    "source": "VisualVM TDA Library Component, needed by TDA Module",
+    "translation": "VisualVM TDA 程式庫元件，TDA 模組所需"
+  },
+  {
+    "bundle": "net/java/dev/tda/Bundle.properties",
+    "key": "OpenIDE-Module-Name",
+    "source": "VisualVM-TDA-Library-Component",
+    "translation": "VisualVM-TDA-Library-Component"
+  },
+  {
+    "bundle": "net/java/dev/tda/Bundle.properties",
+    "key": "OpenIDE-Module-Short-Description",
+    "source": "TDALibraryComponent",
+    "translation": "TDALibraryComponent"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "cancel.button",
+    "source": "Cancel",
+    "translation": "取消"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "customcategory.add.button",
+    "source": "< Add",
+    "translation": "< 新增"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "customcategory.availfilter.label",
+    "source": "Available Filters",
+    "translation": "可用篩選器"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "customcategory.catfilter.label",
+    "source": "Category Filters",
+    "translation": "類別篩選器"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "customcategory.name.label",
+    "source": "Name",
+    "translation": "名稱"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "customcategory.remove.button",
+    "source": "Remove >",
+    "translation": "移除 >"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.close",
+    "source": "Close...",
+    "translation": "關閉..."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.close.description",
+    "source": "Close currently selected dump file.",
+    "translation": "關閉目前選取的傾印檔案。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.closeall",
+    "source": "Close all...",
+    "translation": "全部關閉..."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.closeall.description",
+    "source": "Close all open dump files.",
+    "translation": "關閉所有開啟的傾印檔案。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.exit",
+    "source": "Exit TDA",
+    "translation": "結束 TDA"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.exit.description",
+    "source": "Exit TDA.",
+    "translation": "結束 TDA。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.getfromclipboard",
+    "source": "Get Logfile from clipboard",
+    "translation": "從剪貼簿取得記錄檔"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.getfromclipboard.description",
+    "source": "Fetch a logfile with dumps from clipboard",
+    "translation": "從剪貼簿取得含有傾印的記錄檔"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.menu",
+    "source": "File",
+    "translation": "檔案"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.menu.description",
+    "source": "File Menu",
+    "translation": "檔案功能表"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.open",
+    "source": "Open...",
+    "translation": "開啟..."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.open.description",
+    "source": "Open Log File with dumps.",
+    "translation": "開啟含有傾印的記錄檔。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.opensession",
+    "source": "Open Session...",
+    "translation": "開啟工作階段..."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.opensession.description",
+    "source": "Open a stored session of logfiles.",
+    "translation": "開啟已儲存的記錄檔工作階段。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.preferences",
+    "source": "Preferences",
+    "translation": "偏好設定"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.preferences.description",
+    "source": "Set Preferences.",
+    "translation": "設定偏好設定。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.recentfiles",
+    "source": "Open recent file",
+    "translation": "開啟最近的檔案"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.recentfiles.description",
+    "source": "Open recent file.",
+    "translation": "開啟最近的檔案。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.recentsessions",
+    "source": "Open recent session",
+    "translation": "開啟最近的工作階段"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.recentsessions.description",
+    "source": "Open recent session.",
+    "translation": "開啟最近的工作階段。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.savesession",
+    "source": "Save Session...",
+    "translation": "儲存工作階段..."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "file.savesession.description",
+    "source": "Save the current session of loaded log files.",
+    "translation": "儲存目前已載入記錄檔的工作階段。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "help.contents",
+    "source": "Contents",
+    "translation": "內容"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "help.contents.description",
+    "source": "Help Contents",
+    "translation": "說明內容"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "help.menu",
+    "source": "Help",
+    "translation": "說明"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "help.menu.description",
+    "source": "Help Menu",
+    "translation": "說明功能表"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "ok.button",
+    "source": "Ok",
+    "translation": "確定"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "tools.filters",
+    "source": "Filters",
+    "translation": "篩選器"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "tools.filters.description",
+    "source": "Thread Filters.",
+    "translation": "執行緒篩選器。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "tools.longrunning",
+    "source": "Find long running threads...",
+    "translation": "尋找長時間執行的執行緒..."
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "tools.longrunning.description",
+    "source": "Find long running threads.",
+    "translation": "尋找長時間執行的執行緒。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "tools.menu",
+    "source": "Tools",
+    "translation": "工具"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "tools.menu.description",
+    "source": "Tools Menu",
+    "translation": "工具功能表"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.collapse",
+    "source": "Collapse all Dump nodes",
+    "translation": "收合所有傾印節點"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.collapse.description",
+    "source": "Collapse all Dump nodes.",
+    "translation": "收合所有傾印節點。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.expand",
+    "source": "Expand all Dump nodes",
+    "translation": "展開所有傾印節點"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.expand.description",
+    "source": "Expand all Dump nodes.",
+    "translation": "展開所有傾印節點。"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.menu",
+    "source": "View",
+    "translation": "檢視"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.menu.description",
+    "source": "View Menu",
+    "translation": "檢視功能表"
+  },
+  {
+    "bundle": "de/grimmfrost/tda/locale.properties",
+    "key": "view.showtoolbar",
+    "source": "Show Toolbar",
+    "translation": "顯示工具列"
+  }
+]
