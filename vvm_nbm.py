@@ -101,6 +101,7 @@ def build_nbm(vm, output, version):
     }
     assets, dependencies = import_plugin(vm)
     attributes["OpenIDE-Module-Layer"] = f"{IMPORT_PACKAGE}layer.xml"
+    attributes["OpenIDE-Module-Install"] = f"{IMPORT_PACKAGE}LanguageStartup.class"
     manager = {"visualvm": vm.version, "core": attributes["OpenIDE-Module-Module-Dependencies"]}
     assets[f"{IMPORT_PACKAGE}manager.properties"] = javaproperties.dumps(manager, timestamp=None).encode("ascii")
     for notice in ("LICENSE", "THIRD_PARTY_NOTICES.md"):

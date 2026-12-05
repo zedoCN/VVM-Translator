@@ -358,7 +358,9 @@ class TranslationTests(unittest.TestCase):
         with ZipFile(output) as nbm, ZipFile(BytesIO(nbm.read(marker))) as jar:
             info = javaproperties.loads(jar.read("dev/zedo/visualvm/languages/manager.properties"))
             self.assertEqual(info, {"visualvm": "2.2.2", "core": "org.graalvm.visualvm.core/2 = 260831"})
-            self.assertIn(b"OpenIDE-Module-Specification-Version: 1.0", jar.read("META-INF/MANIFEST.MF"))
+            manifest = jar.read("META-INF/MANIFEST.MF").replace(b"\r\n ", b"")
+            self.assertIn(b"OpenIDE-Module-Specification-Version: 1.0", manifest)
+            self.assertIn(b"OpenIDE-Module-Install: dev/zedo/visualvm/languages/LanguageStartup.class", manifest)
             self.assertFalse(any("/locale/" in name for name in nbm.namelist()))
 
     def test_pack_requires_language_file_extension(self):
