@@ -9,6 +9,7 @@ import signal
 from zipfile import BadZipFile
 
 from dotenv import dotenv_values
+from openai import DEFAULT_MAX_RETRIES
 
 from vvm_llm import (
     DEFAULT_BATCH_CHAR_LIMIT,
@@ -107,10 +108,12 @@ def translate_command(args):
         char_limit = numeric_setting(
             args.batch_char_limit, env, "VVM_BATCH_CHAR_LIMIT", DEFAULT_BATCH_CHAR_LIMIT, nonnegative,
         )
+        max_retries = numeric_setting(args.max_retries, env, "VVM_API_MAX_RETRIES", DEFAULT_MAX_RETRIES, nonnegative)
         client = LLMTranslator(
             env.get("OPENAI_BASE_URL") or "https://api.openai.com/v1", env.get("OPENAI_API_KEY"),
             model, language or locale, locale, system_prompt(args, env, config_dir, locale), args.timeout,
             args.api_protocol or env.get("VVM_API_PROTOCOL"), args.reasoning_effort or env.get("VVM_REASONING_EFFORT"),
+            max_retries=max_retries,
         )
         done = 0
         work = batches(entries, args.batch_size, char_limit)
@@ -136,16 +139,26 @@ def build_command(args):
 def install_command(args):
     vm = VisualVM.from_path(args.visualvm)
     userdir = profile_directory(vm, args.userdir)
+    cachedir = cache_directory(vm, userdir, args)
     manifest, payloads = read_pack(args.pack)
     if manifest["visualvm_version"] != vm.version:
         raise ValueError(f"The pack targets VisualVM {manifest['visualvm_version']}; this install is {vm.version}.")
     modules = vm.modules(userdir)
-    missing = {entry["module"] for entry in manifest["files"].values()} - modules.keys()
+    missing = {entry["module"] for entry in manifest["files"].values()
+               if not entry.get("optional") and entry["module"] not in modules}
     if missing:
         raise ValueError(f"Required modules are missing: {', '.join(sorted(missing))}")
+    available = {name: entry for name, entry in manifest["files"].items() if entry["module"] in modules}
+    deferred = {entry["module"] for name, entry in manifest["files"].items() if name not in available}
+    if deferred:
+        print(f"Deferred translations for {len(deferred)} optional modules. Reinstall this pack after adding them.")
+    if not available:
+        return
+    manifest["files"] = available
+    payloads = {name: payloads[name] for name in available}
     check_pack_sources(vm, modules, manifest, payloads)
     locale = manifest["locale"]
-    count = apply_pack(userdir, locale, manifest, payloads)
+    count = apply_pack(userdir, locale, manifest, payloads, cachedir=cachedir)
     print(f"Installed {count} locale JARs for {locale} in {userdir}. Restart VisualVM.")
 
 
@@ -154,7 +167,8 @@ def uninstall_command(args):
     locale = target_locale(args, env)
     vm = VisualVM.from_path(args.visualvm)
     userdir = profile_directory(vm, args.userdir)
-    count = apply_pack(userdir, locale)
+    cachedir = cache_directory(vm, userdir, args)
+    count = apply_pack(userdir, locale, cachedir=cachedir)
     print(f"Removed {count} managed locale JARs for {locale} from {userdir}.")
 
 
@@ -162,6 +176,14 @@ def profile_directory(vm, option):
     path = (option or vm.default_userdir()).expanduser().resolve()
     if path.is_relative_to(vm.root) or any(parent.suffix == ".app" for parent in (path, *path.parents)):
         raise ValueError("Specify a user directory outside the VisualVM installation and app bundle.")
+    return path
+
+
+def cache_directory(vm, userdir, args):
+    default = userdir / "var/cache" if args.userdir else None
+    path = (args.cachedir or default or vm.default_cachedir()).expanduser().resolve()
+    if path == userdir or path.is_relative_to(vm.root) or any(parent.suffix == ".app" for parent in (path, *path.parents)):
+        raise ValueError("Specify a cache directory separate from the user directory and installation.")
     return path
 
 
@@ -219,6 +241,8 @@ def build_parser():
                                   help="Split batches around this many record characters; 0 disables this rule")
     translate_parser.add_argument("--concurrency", type=positive, help="Total parallel API requests (default: VVM_CONCURRENCY or 1)")
     translate_parser.add_argument("--timeout", default=120, type=positive, help="Request timeout in seconds")
+    translate_parser.add_argument("--max-retries", type=nonnegative,
+                                  help="Retries for transient API failures (default: VVM_API_MAX_RETRIES or the SDK default)")
     translate_parser.add_argument("--limit", type=positive, help="Translate at most this many pending entries")
     translate_parser.set_defaults(run=translate_command)
 
@@ -232,12 +256,14 @@ def build_parser():
     installer.add_argument("visualvm", type=Path)
     installer.add_argument("pack", type=Path)
     installer.add_argument("--userdir", type=Path, help="VisualVM profile (default: its standard versioned profile)")
+    installer.add_argument("--cachedir", type=Path, help="Same cache directory used to launch VisualVM")
     installer.set_defaults(run=install_command)
 
     uninstaller = commands.add_parser("uninstall", help="Remove this tool's locale JARs from a VisualVM profile")
     uninstaller.add_argument("visualvm", type=Path)
     uninstaller.add_argument("--locale")
     uninstaller.add_argument("--userdir", type=Path, help="Same profile used for install")
+    uninstaller.add_argument("--cachedir", type=Path, help="Same cache directory used to launch VisualVM")
     uninstaller.set_defaults(run=uninstall_command)
     return parser
 

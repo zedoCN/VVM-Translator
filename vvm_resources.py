@@ -16,10 +16,13 @@ SCHEMA = 1
 LOCALE = re.compile(r"[a-z]{2,3}(?:_(?:[A-Z]{2}|[0-9]{3}))?")
 JAR_NAME = re.compile(r"[A-Za-z0-9][A-Za-z0-9_.-]*[.]jar")
 BUNDLE_NAME = re.compile(r"Bundle(?:_visualvm)?[.]properties")
+TDA_BUNDLE = "de/grimmfrost/tda/locale.properties"
 VERSION = re.compile(r"\d+(?:[.]\d+)+")
 MODULE_FOLDERS = ("modules", "lib", "core")
 PRODUCT_BUNDLE = "org/netbeans/core/startup/Bundle_visualvm.properties"
-NON_TEXT_KEY = re.compile(r"(?:[._-](?:icon(?:[._-]?base)?|image|mnemonic|blacklist|whitelist|mime(?:type)?))$", re.I)
+NON_TEXT_KEY = re.compile(
+    r"(?:[._-](?:icon(?:[._-]?base)?|image|mnemonic|mnem|accel|blacklist|whitelist|mime(?:type)?))$", re.I,
+)
 NON_LOCALIZABLE_KEYS = frozenset({
     "ALLOWED_PAC_ENGINES",
     "DefaulNoProxyHosts",
@@ -56,7 +59,7 @@ def logical_jar(value):
 def resource_path(value):
     path = PurePosixPath(value)
     if (path.is_absolute() or ".." in path.parts or "\\" in value or str(path) != value
-            or not BUNDLE_NAME.fullmatch(path.name)):
+            or (not BUNDLE_NAME.fullmatch(path.name) and value != TDA_BUNDLE)):
         raise ValueError(f"Invalid bundle path: {value!r}")
     return path
 
@@ -97,6 +100,7 @@ class VisualVM:
     version: str
     clusters: tuple[Path, ...]
     userdir_template: str
+    cachedir_template: str
 
     @classmethod
     def from_path(cls, path):
@@ -116,7 +120,8 @@ class VisualVM:
         roots = tuple(path / cluster for cluster in dict.fromkeys(clusters))
         version = product_version(roots, settings)
         userdir = settings.get("visualvm_default_userdir") or f"${{DEFAULT_USERDIR_ROOT}}/{version}"
-        return cls(path, version, roots, userdir)
+        cachedir = settings.get("visualvm_default_cachedir") or f"${{DEFAULT_CACHEDIR_ROOT}}/{version}"
+        return cls(path, version, roots, userdir, cachedir)
 
     def default_userdir(self):
         import sys
@@ -127,10 +132,25 @@ class VisualVM:
             root = Path(os.environ.get("APPDATA", Path.home() / "AppData/Roaming")) / "VisualVM"
         else:
             root = Path.home() / ".visualvm"
-        value = self.userdir_template.replace("${DEFAULT_USERDIR_ROOT}", str(root)).replace("${HOME}", str(Path.home()))
+        return self.launcher_directory(self.userdir_template, "userdir", root)
+
+    def default_cachedir(self):
+        import sys
+
+        if sys.platform == "darwin":
+            root = Path.home() / "Library/Caches/VisualVM"
+        elif sys.platform == "win32":
+            root = Path(os.environ.get("LOCALAPPDATA", Path.home() / "AppData/Local")) / "VisualVM/Cache"
+        else:
+            root = Path.home() / ".cache/visualvm"
+        return self.launcher_directory(self.cachedir_template, "cachedir", root)
+
+    @staticmethod
+    def launcher_directory(template, name, root):
+        value = template.replace(f"${{DEFAULT_{name.upper()}_ROOT}}", str(root)).replace("${HOME}", str(Path.home()))
         path = Path(value).expanduser()
         if not path.is_absolute():
-            raise ValueError("VisualVM's user directory is not absolute. Specify the profile using --userdir.")
+            raise ValueError(f"VisualVM's {name} is not absolute. Specify it using --{name}.")
         return path
 
     def modules(self, userdir=None):
@@ -151,6 +171,9 @@ class VisualVM:
         branding = next((path for path in candidates if path.is_file()), None)
         if branding is not None:
             archives["Bundle_visualvm.properties"] = branding
+        if jar.name == "net-java-dev-tda.jar" and (library := jar.parent / "ext/tda.jar").is_file():
+            # The module's Class-Path shares this nested library's ResourceBundle with its locale JAR.
+            archives[TDA_BUNDLE] = library
         return archives
 
 
@@ -215,6 +238,11 @@ def read_catalog(path):
         translation = entry.get("translation")
         if translation is not None and not isinstance(translation, str):
             raise ValueError(f"Invalid translation at {entry_id}")
+    plugins = catalog.get("plugin_modules", [])
+    if not isinstance(plugins, list) or not all(isinstance(module, str) for module in plugins):
+        raise ValueError(f"Invalid plugin modules in catalog: {path}")
+    for module in plugins:
+        logical_jar(module)
     return catalog
 
 
@@ -238,14 +266,19 @@ def extract(vm, locale, userdir=None):
         for bundle_name, archive_path in vm.module_archives(jar).items():
             with ZipFile(archive_path) as archive:
                 for bundle in sorted(archive.namelist()):
-                    if PurePosixPath(bundle).name != bundle_name:
+                    selector = bundle if "/" in bundle_name else PurePosixPath(bundle).name
+                    if selector != bundle_name:
                         continue
                     for key, source in sorted(javaproperties.loads(archive.read(bundle)).items()):
                         if is_text(key, source):
                             entries.append({"module": module, "bundle": bundle, "key": key, "source": source})
     if not entries:
         raise ValueError(f"No VisualVM resource bundles found under {vm.root}")
-    return {"schema": SCHEMA, "visualvm_version": vm.version, "locale": locale, "entries": entries}
+    catalog = {"schema": SCHEMA, "visualvm_version": vm.version, "locale": locale, "entries": entries}
+    if userdir is not None:
+        core_modules = vm.modules()
+        catalog["plugin_modules"] = sorted({entry["module"] for entry in entries} - core_modules.keys())
+    return catalog
 
 
 def reuse(catalog, previous):

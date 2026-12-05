@@ -31,7 +31,7 @@ uv run python vvm_translate.py build work/zh_CN.json dist/visualvm-zh_CN.zip
 uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-zh_CN.zip
 ```
 
-重启 VisualVM。如果界面仍显示其他语言，启动 VisualVM 时加 `--locale zh:CN`。更新语言包后如果仍看到旧译文，可以用 `--cachedir` 指定一个新的缓存目录再启动。如果平时用自定义的 `--userdir` 启动，安装和卸载也用同一个目录。
+重启 VisualVM。如果界面仍显示其他语言，启动 VisualVM 时加 `--locale zh:CN`。如果启动时指定了 `--userdir` 或 `--cachedir`，安装和卸载时传入同样的参数，让脚本刷新对应的资源缓存。
 
 要移除语言包，先退出 VisualVM，再执行下面的命令。
 
@@ -47,8 +47,8 @@ uv run python vvm_translate.py uninstall "VISUALVM_PATH" --locale zh_CN
 
 ## 按需调整
 
-- **模型配置**。两种 API 路径都支持，`/responses` 和 `/chat/completions` 可按 URL 后缀自动选择。并发、思考强度和自定义提示词见 [`.env.example`](.env.example)。要使用内置术语表，把自定义提示词配置留空。
+- **模型配置**。两种 API 路径都支持，`/responses` 和 `/chat/completions` 可按 URL 后缀自动选择。并发、临时错误重试、思考强度和自定义提示词见 [`.env.example`](.env.example)。要使用内置术语表，把自定义提示词配置留空。
 - **续跑和预览**。重新运行 `translate` 会跳过已有译文。打包试译结果时加 `build --allow-partial`，未译文案继续显示原文。
-- **插件和升级**。提取时用 `--plugins 用户目录` 加上已安装的插件，用 `--reuse 旧词表.json` 沿用同一语言、资源键和原文均匹配的译文。
+- **插件和升级**。提取时用 `--plugins 用户目录` 加上已安装的插件，用 `--reuse 旧词表.json` 沿用同一语言、资源键和原文均匹配的译文。插件尚未安装时，语言包会先安装主程序和已有插件的译文。以后装好插件，重新安装同一个语言包即可补上译文。
 
 欢迎补充术语表或纠正译文。

@@ -25,7 +25,7 @@ uv run python vvm_translate.py build work/ja.json dist/visualvm-ja.zip
 uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-ja.zip
 ```
 
-VisualVM を再起動します。別の言語で表示される場合は、起動時に `--locale ja` を指定します。普段 `--userdir` を指定して起動している場合は、言語パックのインストールと削除にも同じディレクトリを指定します。
+VisualVM を再起動します。別の言語で表示される場合は、起動時に `--locale ja` を指定します。起動時に `--userdir` や `--cachedir` を指定する場合は、対応するリソースキャッシュを更新できるよう、言語パックのインストールと削除にも同じオプションを指定します。
 
 言語パックを削除するには、VisualVM を終了してから次のコマンドを実行します。
 

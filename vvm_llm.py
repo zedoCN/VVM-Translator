@@ -6,7 +6,7 @@ import json
 import re
 from urllib.parse import urlsplit
 
-from openai import APIConnectionError, APIError, APIStatusError, DefaultHttpxClient, Omit, OpenAI, omit
+from openai import DEFAULT_MAX_RETRIES, APIConnectionError, APIError, APIStatusError, DefaultHttpxClient, Omit, OpenAI, omit
 
 CONTRACT = (
     "Each group supplies the module and resource bundle for its items. Items are "
@@ -14,7 +14,8 @@ CONTRACT = (
     "Translate only the source text. Return a JSON object "
     "whose keys are exactly the supplied IDs and whose values are translated strings. "
     "Include an output for every ID, including entries whose source stays unchanged. "
-    "Preserve Java formatting placeholders, HTML tags and attributes, entities, and line breaks. "
+    "Preserve Java formatting placeholders, named placeholders such as {URL} and ${name}, "
+    "HTML tags and attributes, entities, and line breaks. "
     "Keep literal line breaks even in HTML and preserve the order and selectors of MessageFormat choice expressions. "
     "Translate plain UI labels inside angle brackets, such as <no references>, keeping the brackets. "
     "Preserve command-line argument markers such as <arg> and <arg1> verbatim. "
@@ -25,6 +26,7 @@ CONTRACT = (
     "Return only the JSON object."
 )
 MESSAGE = re.compile(r"\{\s*\d+\s*(?:,(?!\s*choice\s*,)[^{}]*?)?\}")
+NAMED_ARGUMENT = re.compile(r"\$?\{[A-Za-z_][A-Za-z0-9_.-]*\}")
 CHOICE = re.compile(r"\{\s*\d+\s*,\s*choice\s*,|[|,]\s*-?(?:\d+(?:[.]\d+)?|∞)[#<≤]")
 PRINTF = re.compile(r"%(?:\d+\$)?[-#+ 0,(<]*\d*(?:[.]\d+)?(?:[tT][a-zA-Z]|[bBhHsScCdoxXeEfgGaA%n])")
 HTML_NAME = (
@@ -86,10 +88,16 @@ def mnemonic_keys(text):
 def validate_translation(source, translation):
     if not isinstance(translation, str) or not translation.strip():
         raise ValueError("Expected a nonempty translation")
-    # Ignore a percentage followed by a word, such as "100% of heap".
     def printf_tokens(text):
-        return [match[0] for match in PRINTF.finditer(text)
-                if not (match[0].startswith("% ") and match.start() and text[match.start() - 1].isdigit())]
+        tokens = []
+        for match in PRINTF.finditer(text):
+            # A literal percent before prose can resemble a space flag, as in "% for {0}".
+            previous = text[match.start() - 1:match.start()] if match.start() else ""
+            following = text[match.end():match.end() + 1]
+            if match[0].startswith("% ") and (previous.isdigit() or (following.isascii() and following.isalpha())):
+                continue
+            tokens.append(match[0])
+        return tokens
 
     # Some upstream English strings leave contractions unescaped. Keep their intended arguments.
     source_args, source_choices, _ = message_signature(source, prose_apostrophes(source))
@@ -98,6 +106,8 @@ def validate_translation(source, translation):
         raise ValueError("Java MessageFormat placeholders changed")
     if (source_args or source_choices) and (target_unclosed_quote or prose_apostrophes(translation)):
         raise ValueError("Literal apostrophes in Java MessageFormat must be doubled")
+    if Counter(NAMED_ARGUMENT.findall(source)) != Counter(NAMED_ARGUMENT.findall(translation)):
+        raise ValueError("Named placeholders changed")
     source_printf = printf_tokens(source)
     target_printf = printf_tokens(translation)
     if (Counter(source_printf) != Counter(target_printf)
@@ -150,7 +160,8 @@ def grouped_batch_input(entries):
 
 
 class LLMTranslator:
-    def __init__(self, api_url, api_key, model, language, locale, prompt, timeout, protocol, reasoning_effort=None):
+    def __init__(self, api_url, api_key, model, language, locale, prompt, timeout, protocol, reasoning_effort=None,
+                 *, max_retries=DEFAULT_MAX_RETRIES):
         api_root, self.protocol = resolve_api_route(api_url, protocol)
         if reasoning_effort and reasoning_effort not in REASONING_EFFORTS:
             raise ValueError(f"VVM_REASONING_EFFORT must be one of: {', '.join(REASONING_EFFORTS)}.")
@@ -164,7 +175,7 @@ class LLMTranslator:
             api_key=api_key or "unused",
             base_url=api_root,
             timeout=timeout,
-            max_retries=0,
+            max_retries=max_retries,
             http_client=DefaultHttpxClient(follow_redirects=False),
         )
 
@@ -214,14 +225,17 @@ class LLMTranslator:
             translated = json.loads(content, object_pairs_hook=unique_keys)
         except json.JSONDecodeError:
             raise BatchFormatError("The model did not return a JSON object.") from None
-        if not isinstance(translated, dict) or translated.keys() != {str(index) for index in range(len(entries))}:
-            raise BatchFormatError("The model returned incomplete or unexpected translation IDs")
+        if not isinstance(translated, dict):
+            raise BatchFormatError("The model did not return a JSON object.")
         accepted = []
         rejected = []
         first_error = None
         for index, entry in enumerate(entries):
-            value = translated[str(index)]
+            entry_id = str(index)
             try:
+                if entry_id not in translated:
+                    raise ValueError(f"The model did not return translation ID {entry_id}")
+                value = translated[entry_id]
                 validate_translation(entry["source"], value)
             except ValueError as exc:
                 rejected.append(entry)

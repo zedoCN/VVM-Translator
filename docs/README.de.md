@@ -25,7 +25,7 @@ uv run python vvm_translate.py build work/de.json dist/visualvm-de.zip
 uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-de.zip
 ```
 
-Starte VisualVM neu. Falls die Oberfläche in einer anderen Sprache erscheint, starte es mit `--locale de`. Wenn du VisualVM mit `--userdir` startest, verwende bei der Installation und beim Entfernen dasselbe Verzeichnis.
+Starte VisualVM neu. Falls die Oberfläche in einer anderen Sprache erscheint, starte es mit `--locale de`. Wenn du beim Start `--userdir` oder `--cachedir` angibst, verwende bei der Installation und beim Entfernen dieselben Optionen. So aktualisiert das Skript den richtigen Ressourcen-Cache.
 
 Um das Sprachpaket zu entfernen, beende VisualVM und führe diesen Befehl aus.
 

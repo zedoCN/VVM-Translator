@@ -25,7 +25,7 @@ uv run python vvm_translate.py build work/zh_TW.json dist/visualvm-zh_TW.zip
 uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-zh_TW.zip
 ```
 
-重新啟動 VisualVM。如果介面仍顯示其他語言，啟動時加上 `--locale zh:TW`。如果平時以 `--userdir` 指定自訂目錄，安裝和解除安裝也請使用同一個目錄。
+重新啟動 VisualVM。如果介面仍顯示其他語言，啟動時加上 `--locale zh:TW`。若啟動時指定了 `--userdir` 或 `--cachedir`，安裝和解除安裝時請帶入相同的參數，讓指令碼更新對應的資源快取。
 
 如要移除語言套件，請先關閉 VisualVM，再執行以下命令。
 

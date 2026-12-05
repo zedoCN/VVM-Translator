@@ -98,6 +98,22 @@ class TranslationTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             validate_translation("{0} and {1}", "{0} et '{1}'")
 
+    def test_named_placeholders_are_kept_verbatim(self):
+        source = "Hint: {URL} = URL of the page to be loaded by the web browser"
+        validate_translation(source, "提示：{URL} = 浏览器要打开的地址")
+        for target in ("提示：{网址} = 浏览器要打开的地址", "提示：${URL}", "提示：{url}", "提示：地址"):
+            with self.subTest(target=target), self.assertRaisesRegex(ValueError, "Named placeholders changed"):
+                validate_translation(source, target)
+        validate_translation("Save ${project.root} or {file-name}", "保存 {file-name} 或 ${project.root}")
+
+    def test_percent_signs_before_prose_are_not_printf_placeholders(self):
+        validate_translation("Total Thread Util % for {0}", "{0} 的总线程利用率（%）")
+        validate_translation("Generated thread dump {0} of {1} ({2}% complete)", "已生成线程转储 {0}/{1}（{2}%）")
+        validate_translation("Less than 15% free memory", "可用内存不足 15%")
+        validate_translation("Amount: % f", "金额：% f")
+        with self.assertRaisesRegex(ValueError, "printf placeholders changed"):
+            validate_translation("Amount: % f", "金额：%d")
+
     def test_angle_labels_are_translatable_but_markup_and_cli_arguments_are_preserved(self):
         for source, target in [
             ("<no references>", "<无引用>"),
@@ -236,8 +252,8 @@ class TranslationTests(unittest.TestCase):
                 formatted = {key: replies[row["source"]] for key, row in rows.items()}
                 if len(sources) == 4:
                     del formatted["3"]
-                if len(sources) == 2 and sources[1] == "&File":
                     formatted["1"] = "文件(&X)"
+                    formatted["99"] = "模型多返回的条目"
                 return json.dumps(formatted)
 
         results = {
@@ -248,9 +264,8 @@ class TranslationTests(unittest.TestCase):
         self.assertEqual(results, replies)
         self.assertEqual(requests, [
             [entry["source"] for entry in entries],
-            ["Loaded {0} files in %s", "&File"],
-            ["VisualVM Profiler", "Overview"],
             ["&File"],
+            ["Overview"],
         ])
 
     def test_batch_shares_paths_and_retains_original_ids_and_context(self):
@@ -356,6 +371,48 @@ else:
         self.run_cli("uninstall", self.app)
         self.assertFalse(jar.exists())
 
+    def test_install_and_uninstall_invalidate_only_the_selected_resource_cache(self):
+        default_profile = self.root / "default-profile"
+        other_profile = self.root / "other-profile"
+        default_cache = self.root / "default-cache"
+        other_cache = other_profile / "var/cache"
+        explicit_cache = self.root / "explicit-cache"
+        (self.app / "etc/visualvm.conf").write_text(
+            f'visualvm_default_userdir="{default_profile.as_posix()}"\n'
+            f'visualvm_default_cachedir="{default_cache.as_posix()}"\n', encoding="ascii",
+        )
+        self.add_jar("visualvm/core/locale/core_visualvm.jar", "org/netbeans/core/startup/Bundle_visualvm.properties", {
+            "currentVersion": "VisualVM 2.2.2",
+        })
+        pack = self.build_file_menu_pack()
+        generated = ("all-resources.dat", "all-files.dat", "all-modules.dat", "localeVariants")
+        for directory in (default_cache, other_cache, explicit_cache):
+            directory.mkdir(parents=True)
+            (directory / "catalog-cache").write_bytes(b"keep")
+
+        def seed(directory):
+            for name in generated:
+                (directory / name).write_bytes(b"stale")
+
+        for selected, options in (
+            (default_cache, ()),
+            (other_cache, ("--userdir", other_profile)),
+            (explicit_cache, ("--userdir", other_profile, "--cachedir", explicit_cache)),
+        ):
+            with self.subTest(selected=selected):
+                for directory in (default_cache, other_cache, explicit_cache):
+                    seed(directory)
+                self.run_cli("install", self.app, pack, *options)
+                self.assertFalse(any((selected / name).exists() for name in generated))
+                for command in (("install", self.app, pack), ("uninstall", self.app)):
+                    seed(selected)
+                    self.run_cli(*command, *options)
+                    self.assertFalse(any((selected / name).exists() for name in generated))
+                for directory in (default_cache, other_cache, explicit_cache):
+                    self.assertEqual((directory / "catalog-cache").read_bytes(), b"keep")
+                    if directory != selected:
+                        self.assertTrue(all((directory / name).exists() for name in generated))
+
     def test_pack_rejects_a_changed_plugin_source(self):
         profile = self.root / "profile"
         plugin = profile / "modules/plugin.jar"
@@ -381,6 +438,54 @@ else:
         write_plugin({"export": "Export {0}", "other": "New side label"})
         self.run_cli("install", self.app, pack, "--userdir", profile)
         self.assertTrue(jar.is_file())
+
+    def test_one_pack_defers_absent_plugins_and_can_install_them_later(self):
+        profile = self.root / "profile"
+        plugin = profile / "modules/plugin.jar"
+        plugin.parent.mkdir(parents=True)
+        with ZipFile(plugin, "w") as jar:
+            jar.writestr("plugin/Bundle.properties", "Export=Export\n")
+        catalog = extract(VisualVM.from_path(self.app), "zh_CN", profile)
+        self.assertEqual(catalog["plugin_modules"], ["modules/plugin.jar"])
+        for entry in catalog["entries"]:
+            if entry["source"] in ("&File", "Export"):
+                entry["translation"] = {"&File": "文件(&F)", "Export": "导出"}[entry["source"]]
+        pack = self.root / "combined.zip"
+        build_pack(catalog, pack, allow_partial=True)
+        plugin_mount = profile / "modules/locale/plugin_zh_CN.jar"
+        core_mount = profile / "modules/locale/platform-ui_zh_CN.jar"
+        original = plugin.read_bytes()
+        plugin.unlink()
+        result = self.run_cli("install", self.app, pack, "--userdir", profile)
+        self.assertIn("Deferred translations for 1 optional modules", result.stdout)
+        self.assertTrue(core_mount.is_file())
+        self.assertFalse(plugin_mount.exists())
+        plugin.write_bytes(original)
+        self.run_cli("install", self.app, pack, "--userdir", profile)
+        self.assertTrue(plugin_mount.is_file())
+        self.run_cli("uninstall", self.app, "--userdir", profile)
+        self.assertFalse(core_mount.exists() or plugin_mount.exists())
+        self.assertEqual(plugin.read_bytes(), original)
+
+    def test_tda_locale_bundle_is_packaged_for_its_owning_module(self):
+        profile = self.root / "profile"
+        modules = profile / "modules"
+        (modules / "ext").mkdir(parents=True)
+        with ZipFile(modules / "net-java-dev-tda.jar", "w") as jar:
+            jar.writestr("net/java/dev/tda/Bundle.properties", "Label=Thread Dump Analyzer\n")
+        with ZipFile(modules / "ext/tda.jar", "w") as jar:
+            jar.writestr("de/grimmfrost/tda/locale.properties", "file.open=Open\nfile.open.mnem=O\nfile.open.accel=alt O\n")
+        catalog = extract(VisualVM.from_path(self.app), "zh_CN", profile)
+        tda = [entry for entry in catalog["entries"] if entry["module"] == "modules/net-java-dev-tda.jar"]
+        self.assertEqual({entry["key"] for entry in tda}, {"Label", "file.open"})
+        for entry in tda:
+            entry["translation"] = {"Label": "线程转储分析器", "file.open": "打开"}[entry["key"]]
+        pack = self.root / "tda.zip"
+        build_pack(catalog, pack, allow_partial=True)
+        self.run_cli("install", self.app, pack, "--userdir", profile)
+        with ZipFile(modules / "locale/net-java-dev-tda_zh_CN.jar") as jar:
+            resource = javaproperties.loads(jar.read("de/grimmfrost/tda/locale_zh_CN.properties"))
+            self.assertEqual(resource, {"file.open": "打开"})
 
     def test_cli_dotenv_batches_resume_and_roundtrip(self):
         replies = {
@@ -468,7 +573,7 @@ else:
                 requests.append((self.path, self.headers.get("Authorization"), payload["model"], "reasoning_effort" in payload))
                 concurrent_requests.wait()
                 failed = inputs["0"]["source"] == "Loaded {0} files in %s"
-                self.send_response(503 if failed else 200)
+                self.send_response(401 if failed else 200)
                 self.send_header("Content-Type", "application/json")
                 self.end_headers()
                 if not failed:
@@ -490,10 +595,48 @@ else:
         catalog = self.root / "catalog.json"
         self.run_cli("extract", self.app, catalog)
         result = self.run_cli("translate", catalog, "--batch-size", 1, "--limit", 2, expected=1)
-        self.assertIn("Batch 1: Translation API returned HTTP 503", result.stderr)
+        self.assertIn("Batch 1: Translation API returned HTTP 401", result.stderr)
         self.assertEqual(requests, [("/v1/chat/completions", "Bearer test-key", "test-model", False)] * 2)
         translated = [entry for entry in json.loads(catalog.read_text())["entries"] if "translation" in entry]
         self.assertEqual([entry["translation"] for entry in translated], ["文件(&F)"])
+
+    def test_transient_api_errors_retry_before_dispatching_the_next_batch(self):
+        attempts = []
+
+        class Handler(BaseHTTPRequestHandler):
+            def do_POST(self):
+                payload = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+                source = request_rows(payload["messages"][1]["content"])["0"]["source"]
+                attempts.append(source)
+                status = {1: 429, 2: 503}.get(len(attempts), 200)
+                self.send_response(status)
+                self.send_header("Content-Type", "application/json")
+                self.send_header("Retry-After", "0.001")
+                self.end_headers()
+                if status == 200:
+                    text = json.dumps({"0": source})
+                    self.wfile.write(json.dumps({"choices": [{"message": {"content": text}}]}).encode())
+
+            def log_message(self, *_args):
+                pass
+
+        server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+        Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        (self.root / ".env").write_text(
+            f"OPENAI_BASE_URL=http://127.0.0.1:{server.server_port}/v1\n"
+            "VVM_LLM_MODEL=test-model\nVVM_API_MAX_RETRIES=2\n", encoding="utf-8",
+        )
+        catalog = self.root / "catalog.json"
+        self.run_cli("extract", self.app, catalog)
+        failed = self.run_cli("translate", catalog, "--batch-size", 1, "--limit", 2, "--max-retries", 0, expected=1)
+        self.assertIn("HTTP 429", failed.stderr)
+        self.assertEqual(attempts, ["Loaded {0} files in %s"])
+        attempts.clear()
+        self.run_cli("translate", catalog, "--batch-size", 1, "--limit", 2)
+        self.assertEqual(attempts, ["Loaded {0} files in %s"] * 3 + ["&File"])
+        self.assertEqual(len([e for e in json.loads(catalog.read_text())["entries"] if e.get("translation")]), 2)
 
     @unittest.skipUnless(os.name == "posix", "Requires delivery of SIGINT to a child process")
     def test_ctrl_c_saves_in_flight_batches_and_stops_dispatch(self):

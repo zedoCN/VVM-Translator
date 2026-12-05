@@ -2,6 +2,7 @@
 
 from base64 import b64decode, b64encode
 from collections import defaultdict
+from contextlib import ExitStack
 from hashlib import sha256
 from io import BytesIO
 import json
@@ -14,6 +15,8 @@ from vvm_llm import validate_translation
 from vvm_resources import (
     NON_LOCALIZABLE_KEYS, SCHEMA, VERSION, atomic_write, exclusive, logical_jar, normalize_locale, resource_path, save_json,
 )
+
+CACHED_RESOURCE_FILES = ("all-resources.dat", "all-files.dat", "all-modules.dat", "localeVariants")
 
 
 def locale_jar(module, locale, branded):
@@ -28,6 +31,7 @@ def write_member(archive, name, contents):
 
 def build_pack(catalog, output, allow_partial):
     locale = catalog["locale"]
+    plugins = set(catalog.get("plugin_modules", []))
     modules = defaultdict(dict)
     sources = defaultdict(dict)
     missing = 0
@@ -66,6 +70,8 @@ def build_pack(catalog, output, allow_partial):
                 "sha256": digest(data),
                 "source_digests": {resource: source_digest(values) for resource, values in sources[name].items()},
             }
+            if module in plugins:
+                manifest["files"][name]["optional"] = True
         write_member(pack, "manifest.json", json.dumps(manifest, indent=2) + "\n")
     atomic_write(output, result.getvalue())
     return len(modules), missing
@@ -99,6 +105,8 @@ def checked_manifest(manifest):
             raise ValueError(f"Unexpected language-pack path: {name}")
         if not is_digest(record.get("sha256")):
             raise ValueError(f"Invalid language-pack checksum: {name}")
+        if "optional" in record and not isinstance(record["optional"], bool):
+            raise ValueError(f"Invalid optional-module flag: {name}")
     return manifest
 
 
@@ -115,14 +123,13 @@ def read_pack(path):
             if digest(data) != record["sha256"]:
                 raise ValueError(f"Incorrect file checksum: {name}")
             # Locale JARs are data-only. Never install executable classes or JAR manifests.
-            suffix = "_visualvm_" if name == locale_jar(record["module"], manifest["locale"], True) else "_"
-            resource_name = f"Bundle{suffix}{manifest['locale']}.properties"
+            branded = name == locale_jar(record["module"], manifest["locale"], True)
             with ZipFile(BytesIO(data)) as jar:
                 resources = jar.namelist()
-                if not resources or len(set(resources)) != len(resources) or any(
-                    PurePosixPath(entry).name != resource_name for entry in resources
-                ):
+                if not resources or len(set(resources)) != len(resources):
                     raise ValueError(f"Invalid resources inside locale JAR: {name}")
+                for resource in resources:
+                    original_bundle(resource, manifest["locale"], branded)
                 source_digests = record.get("source_digests")
                 if not isinstance(source_digests, dict) or set(source_digests) != set(resources) or not all(
                     is_digest(value) for value in source_digests.values()
@@ -132,20 +139,34 @@ def read_pack(path):
     return manifest, payloads
 
 
+def original_bundle(resource, locale, branded):
+    path = PurePosixPath(resource)
+    suffix = f"_{locale}.properties"
+    if str(path) != resource or not path.name.endswith(suffix):
+        raise ValueError(f"Invalid localized resource: {resource}")
+    source = resource_path(str(path.with_name(path.name.removesuffix(suffix) + ".properties")))
+    if source.stem.endswith("_visualvm") != branded:
+        raise ValueError(f"Localized resource has the wrong branding: {resource}")
+    return source
+
+
 def check_pack_sources(vm, modules, manifest, payloads):
     locale = manifest["locale"]
     for name, record in manifest["files"].items():
         module = record["module"]
         archives = vm.module_archives(modules[module])
         branded = name == locale_jar(module, locale, True)
-        base_name = "Bundle_visualvm.properties" if branded else "Bundle.properties"
-        if base_name not in archives:
-            raise ValueError(f"Source bundle archive is missing for {name}. Re-extract and rebuild the pack.")
-        with ZipFile(archives[base_name]) as source, ZipFile(BytesIO(payloads[name])) as translated:
+        with ExitStack() as stack, ZipFile(BytesIO(payloads[name])) as translated:
+            source_archives = {}
             for resource, expected in record["source_digests"].items():
-                origin = str(resource_path(str(PurePosixPath(resource).with_name(base_name))))
+                origin = original_bundle(resource, locale, branded)
+                source_file = archives.get(str(origin)) or archives.get(origin.name)
+                if source_file is None:
+                    raise ValueError(f"Source bundle archive is missing for {name}. Re-extract and rebuild the pack.")
+                if source_file not in source_archives:
+                    source_archives[source_file] = stack.enter_context(ZipFile(source_file))
                 try:
-                    current = javaproperties.loads(source.read(origin))
+                    current = javaproperties.loads(source_archives[source_file].read(str(origin)))
                     keys = javaproperties.loads(translated.read(resource))
                     values = {key: current[key] for key in keys}
                 except KeyError:
@@ -161,6 +182,13 @@ def safe_userpath(root, name):
         if path.is_symlink():
             raise ValueError(f"Refusing to write through a symbolic link: {path}")
     return path
+
+
+def invalidate_resource_cache(cachedir):
+    # These NetBeans indexes can retain old resource bytes or locale JAR paths after the pack changes.
+    files = [safe_userpath(cachedir, name) for name in CACHED_RESOURCE_FILES]
+    for file in files:
+        file.unlink(missing_ok=True)
 
 
 def record_install(root, pending, locale, changes):
@@ -184,7 +212,7 @@ def recovery_target(root, name, locale):
     return safe_userpath(root, name)
 
 
-def recover_install(root, pending, marker):
+def recover_install(root, pending, marker, cachedir):
     if not pending.exists():
         return
     journal = json.loads(pending.read_bytes())
@@ -207,22 +235,25 @@ def recover_install(root, pending, marker):
         if (digest(current) if current is not None else None) != after:
             raise ValueError(f"Cannot recover installation because this file was changed: {target}")
         restore.append((target, original))
+    invalidate_resource_cache(cachedir)
     for target, original in restore:
         write_or_delete(target, original)
     marker.touch()
     pending.unlink()
 
 
-def apply_pack(userdir, locale, replacement=None, data=None):
+def apply_pack(userdir, locale, replacement=None, data=None, *, cachedir=None):
     # The same state file tracks install, upgrade and uninstall ownership.
     root = Path(userdir).expanduser().resolve()
+    if cachedir is None:
+        cachedir = safe_userpath(root, "var/cache")
     state_dir = safe_userpath(root, ".vvm-translator")
     with exclusive(state_dir / "lock"):
         marker = safe_userpath(root, ".lastModified")
         if marker.exists() and not marker.is_file():
             raise ValueError(f"VisualVM cache marker is not a file: {marker}")
         pending = safe_userpath(root, ".vvm-translator/pending.json")
-        recover_install(root, pending, marker)
+        recover_install(root, pending, marker, cachedir)
         state_file = safe_userpath(root, f".vvm-translator/{locale}.json")
         old_state = state_file.read_bytes() if state_file.exists() else None
         installed = checked_manifest(json.loads(old_state)) if old_state is not None else None
@@ -245,15 +276,15 @@ def apply_pack(userdir, locale, replacement=None, data=None):
         new_state = (json.dumps(replacement, indent=2) + "\n").encode("utf-8") if replacement else None
         if new_state != old_state:
             targets[state_file] = (old_state, new_state)
+        invalidate_resource_cache(cachedir)
         if targets:
             record_install(root, pending, locale, targets)
             try:
                 for target, (_, after) in targets.items():
                     write_or_delete(target, after)
-                # NetBeans uses this file to invalidate module/locale lookup caches.
                 marker.touch()
             except (OSError, KeyboardInterrupt):
-                recover_install(root, pending, marker)
+                recover_install(root, pending, marker, cachedir)
                 raise
             pending.unlink()
     return len(new_files) if replacement else len(old_files)

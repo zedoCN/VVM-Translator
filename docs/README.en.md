@@ -25,7 +25,7 @@ uv run python vvm_translate.py build work/zh_CN.json dist/visualvm-zh_CN.zip
 uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-zh_CN.zip
 ```
 
-Restart VisualVM. If it opens in another language, launch it with `--locale zh:CN`. If you normally launch with `--userdir`, use that same directory when installing or removing the pack.
+Restart VisualVM. If it opens in another language, launch it with `--locale zh:CN`. If you launch with `--userdir` or `--cachedir`, pass the same options when installing or removing the pack so the script refreshes the right resource cache.
 
 To remove the pack, quit VisualVM and run the following command.
 
