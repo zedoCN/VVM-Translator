@@ -1,0 +1,477 @@
+import json
+import os
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from io import BytesIO
+from pathlib import Path
+import signal
+import subprocess
+import sys
+from tempfile import TemporaryDirectory
+from threading import Barrier, Event, Thread
+import time
+import unittest
+from zipfile import ZipFile
+
+import javaproperties
+
+from vvm_llm import grouped_batch_input, resolve_api_route, validate_translation
+from vvm_pack import apply_pack, build_pack, read_pack
+from vvm_resources import VisualVM, extract, reuse
+
+SCRIPT = Path(__file__).with_name("vvm_translate.py")
+
+
+def request_rows(text):
+    return {
+        entry_id: {"module": group["module"], "bundle": group["bundle"], "key": key, "source": source}
+        for group in json.loads(text)["groups"]
+        for entry_id, key, source, *_ in group["items"]
+    }
+
+
+class TranslationTests(unittest.TestCase):
+    def setUp(self):
+        self.temp = TemporaryDirectory()
+        self.addCleanup(self.temp.cleanup)
+        self.root = Path(self.temp.name)
+        self.app = self.root / "visualvm"
+        (self.app / "etc").mkdir(parents=True)
+        (self.app / "etc/visualvm.conf").write_text(
+            'visualvm_default_userdir="${DEFAULT_USERDIR_ROOT}/2.2.2"\n', encoding="ascii",
+        )
+        (self.app / "etc/visualvm.clusters").write_text("visualvm\n", encoding="ascii")
+        self.first = self.add_jar("platform/modules/platform-ui.jar", "ui/Bundle.properties", {
+            "same": "&File", "format": "Loaded {0} files in %s", "image": "org/example/ui/icon.png",
+        })
+        self.second = self.add_jar("visualvm/modules/profiler-ui.jar", "profiler/Bundle.properties", {
+            "same": "&Application", "previous": "Overview",
+        })
+        self.add_jar("visualvm/modules/locale/platform-ui_visualvm.jar", "ui/Bundle_visualvm.properties", {
+            "name": "VisualVM Profiler",
+        })
+
+    def add_jar(self, path, resource, values):
+        jar_path = self.app / path
+        jar_path.parent.mkdir(parents=True, exist_ok=True)
+        with ZipFile(jar_path, "w") as jar:
+            jar.writestr(resource, javaproperties.dumps(values, timestamp=None))
+        return jar_path
+
+    def run_cli(self, *args, expected=0):
+        result = subprocess.run(
+            [sys.executable, str(SCRIPT), *map(str, args)], cwd=self.root, env=self.cli_environment(),
+            text=True, capture_output=True, check=False,
+        )
+        self.assertEqual(result.returncode, expected, result.stderr)
+        return result
+
+    @staticmethod
+    def cli_environment():
+        return {name: value for name, value in os.environ.items() if not name.startswith(("VVM_", "OPENAI_"))}
+
+    def test_reuse_requires_identity_and_source(self):
+        vm = VisualVM.from_path(self.app)
+        before = extract(vm, "zh_CN")
+        for entry in before["entries"]:
+            entry["translation"] = "previous translation"
+        self.add_jar("visualvm/modules/profiler-ui.jar", "profiler/Bundle.properties", {"same": "&New application"})
+        after = extract(vm, "zh_CN")
+        self.assertEqual(reuse(after, before), 3)
+        changed = next(entry for entry in after["entries"] if entry["source"] == "&New application")
+        self.assertNotIn("translation", changed)
+        self.assertNotIn("image", [entry["key"] for entry in after["entries"]])
+
+    def test_placeholders_html_choices_and_mnemonics(self):
+        validate_translation("Open {0,choice,0#documents|1#one} <b>%s</b> &File",
+                             "打开 {0,choice,0#文档|1#一项} <b>%s</b> 文件(&F)")
+        for target in ["载入 <b>%s</b>", "载入 {0} <i>%s</i>", "载入 {0} <b>%d</b>"]:
+            with self.subTest(target=target), self.assertRaises(ValueError):
+                validate_translation("Load {0} <b>%s</b>", target)
+        with self.assertRaises(ValueError):
+            validate_translation("Open {0,choice,0#documents|1#one}", "打开 {0,choice,0#文档|2#一项}")
+        with self.assertRaises(ValueError):
+            validate_translation("Available at {0}", "Disponible à l'adresse {0}")
+        validate_translation("Available at {0}", "Disponible à l''adresse {0}")
+        validate_translation("Can't copy {0}", "无法复制 {0}")
+        validate_translation("Date {0,date,yyyy-MM-dd'T'HH:mm}", "日期 {0,date,yyyy-MM-dd'T'HH:mm}")
+        with self.assertRaises(ValueError):
+            validate_translation("{0} and {1}", "{0} et '{1}'")
+
+    def test_batch_shares_paths_and_retains_original_ids_and_context(self):
+        bundle = "pkg/Bundle.properties"
+        a = {"module": "modules/a.jar", "bundle": bundle}
+        b = {"module": "modules/b.jar", "bundle": bundle}
+        rows = [
+            {**a, "key": "same", "source": "First", "translation": "已翻译"},
+            {**b, "key": "same", "source": "Second"},
+            {**a, "key": "count", "source": "{0} of {1}", "context": "Object count"},
+        ]
+
+        encoded = grouped_batch_input(rows)
+
+        self.assertEqual(json.loads(encoded), {"groups": [
+            {**a, "items": [["0", "same", "First"], ["2", "count", "{0} of {1}", {"context": "Object count"}]]},
+            {**b, "items": [["1", "same", "Second"]]},
+        ]})
+        self.assertEqual(encoded.count('"modules/a.jar"'), 1)
+        self.assertNotIn('", "', encoded)
+
+    def build_file_menu_pack(self):
+        catalog = extract(VisualVM.from_path(self.app), "zh_CN")
+        entry = next(entry for entry in catalog["entries"] if entry["source"] == "&File")
+        entry["translation"] = "文件(&F)"
+        pack = self.root / "pack.zip"
+        build_pack(catalog, pack, allow_partial=True)
+        return pack
+
+    def test_install_refuses_unowned_or_edited_files(self):
+        manifest, data = read_pack(self.build_file_menu_pack())
+        profile = self.root / "profile"
+        jar = profile / "modules/locale/platform-ui_zh_CN.jar"
+        jar.parent.mkdir(parents=True)
+        jar.write_bytes(b"unrelated")
+        with self.assertRaisesRegex(ValueError, "Unowned or modified"):
+            apply_pack(profile, "zh_CN", manifest, data)
+        self.assertEqual(jar.read_bytes(), b"unrelated")
+        jar.unlink()
+        self.assertEqual(apply_pack(profile, "zh_CN", manifest, data), 1)
+        jar.write_bytes(b"edited")
+        with self.assertRaisesRegex(ValueError, "Unowned or modified"):
+            apply_pack(profile, "zh_CN")
+        self.assertEqual(jar.read_bytes(), b"edited")
+        jar.write_bytes(data["modules/locale/platform-ui_zh_CN.jar"])
+        self.assertEqual(apply_pack(profile, "zh_CN"), 1)
+        self.assertFalse(jar.exists())
+
+    def test_install_recovers_after_an_abrupt_exit(self):
+        profile = self.root / "profile"
+        pack = self.build_file_menu_pack()
+        child = """
+import os
+import sys
+import vvm_pack as pack
+
+write = pack.write_or_delete
+def interrupted_write(path, contents):
+    write(path, contents)
+    if path.suffix == '.jar':
+        os._exit(89)
+
+pack.write_or_delete = interrupted_write
+if sys.argv[3] == 'install':
+    manifest, data = pack.read_pack(sys.argv[1])
+    pack.apply_pack(sys.argv[2], 'zh_CN', manifest, data)
+else:
+    pack.apply_pack(sys.argv[2], 'zh_CN')
+"""
+        interrupted = subprocess.run(
+            [sys.executable, "-c", child, str(pack), str(profile), "install"], cwd=SCRIPT.parent, check=False,
+        )
+        self.assertEqual(interrupted.returncode, 89)
+        jar = profile / "modules/locale/platform-ui_zh_CN.jar"
+        state = profile / ".vvm-translator/zh_CN.json"
+        pending = state.with_name("pending.json")
+        self.assertTrue(jar.is_file() and pending.is_file())
+        self.assertFalse(state.exists())
+        self.run_cli("install", self.app, pack, "--userdir", profile)
+        self.assertTrue(jar.is_file() and state.is_file())
+        self.assertFalse(pending.exists())
+        interrupted = subprocess.run(
+            [sys.executable, "-c", child, str(pack), str(profile), "uninstall"], cwd=SCRIPT.parent, check=False,
+        )
+        self.assertEqual(interrupted.returncode, 89)
+        self.assertTrue(state.is_file() and pending.is_file())
+        self.assertFalse(jar.exists())
+        self.run_cli("uninstall", self.app, "--userdir", profile)
+        self.assertFalse(jar.exists() or state.exists() or pending.exists())
+
+    def test_custom_profile_is_used_and_version_comes_from_branding(self):
+        profile = self.root / "custom profile"
+        (self.app / "etc/visualvm.conf").write_text(f'visualvm_default_userdir="{profile.as_posix()}"\n', encoding="utf-8")
+        self.add_jar("visualvm/core/locale/core_visualvm.jar", "org/netbeans/core/startup/Bundle_visualvm.properties", {
+            "currentVersion": "VisualVM 2.2.2",
+        })
+        vm = VisualVM.from_path(self.app)
+        self.assertEqual(vm.version, "2.2.2")
+        self.assertEqual(vm.default_userdir().resolve(), profile.resolve())
+        self.run_cli("install", self.app, self.build_file_menu_pack())
+        jar = profile / "modules/locale/platform-ui_zh_CN.jar"
+        self.assertTrue(jar.exists())
+        self.run_cli("uninstall", self.app)
+        self.assertFalse(jar.exists())
+
+    def test_pack_rejects_a_changed_plugin_source(self):
+        profile = self.root / "profile"
+        plugin = profile / "modules/plugin.jar"
+        plugin.parent.mkdir(parents=True)
+
+        def write_plugin(values):
+            with ZipFile(plugin, "w") as jar:
+                jar.writestr("pkg/Bundle.properties", javaproperties.dumps(values, timestamp=None))
+
+        write_plugin({"export": "Export {0}", "other": "Original side label"})
+        catalog = extract(VisualVM.from_path(self.app), "zh_CN", profile)
+        entry = next(entry for entry in catalog["entries"] if entry["key"] == "export")
+        entry["translation"] = "导出 {0}"
+        pack = self.root / "plugin.zip"
+        build_pack(catalog, pack, allow_partial=True)
+        jar = profile / "modules/locale/plugin_zh_CN.jar"
+
+        write_plugin({"export": "Export {0} to {1}", "other": "New side label"})
+        result = self.run_cli("install", self.app, pack, "--userdir", profile, expected=1)
+        self.assertIn("Source entries changed in modules/plugin.jar:pkg/Bundle.properties", result.stderr)
+        self.assertFalse(jar.exists())
+
+        write_plugin({"export": "Export {0}", "other": "New side label"})
+        self.run_cli("install", self.app, pack, "--userdir", profile)
+        self.assertTrue(jar.is_file())
+
+    def test_cli_dotenv_batches_resume_and_roundtrip(self):
+        replies = {
+            "Loaded {0} files in %s": "已加载 {0} 个文件，用时 %s",
+            "&File": "文件(&F)", "&Application": "应用(&A)",
+            "VisualVM Profiler": "VisualVM 性能分析器", "Overview": "概览",
+        }
+        requests = []
+
+        class Handler(BaseHTTPRequestHandler):
+            def do_POST(self):
+                payload = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+                inputs = request_rows(payload["messages"][1]["content"])
+                requests.append((self.path, self.headers.get("Authorization"), payload, inputs))
+                values = {key: replies[entry["source"]] for key, entry in inputs.items()}
+                # Simulate a model losing placeholders during the second request.
+                if len(requests) == 2:
+                    values = {key: "" for key in values}
+                data = json.dumps({"choices": [{"message": {"content": json.dumps(values)}}]}).encode()
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json")
+                self.send_header("Content-Length", str(len(data)))
+                self.end_headers()
+                self.wfile.write(data)
+
+            def log_message(self, *_args):
+                pass
+
+        server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+        thread = Thread(target=server.serve_forever, daemon=True)
+        thread.start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        (self.root / "prompt.txt").write_text("Use the team terminology.", encoding="utf-8")
+        (self.root / ".env").write_text(
+            f"OPENAI_BASE_URL=http://127.0.0.1:{server.server_port}/v1\n"
+            "OPENAI_API_KEY=local-test\nVVM_LLM_MODEL=fake-model\n"
+            "VVM_TARGET_LOCALE=zh-CN\nVVM_TARGET_LANGUAGE=Simplified Chinese\n"
+            "VVM_SYSTEM_PROMPT_FILE=prompt.txt\nVVM_REASONING_EFFORT=low\nVVM_BATCH_CHAR_LIMIT=1\n",
+            encoding="utf-8",
+        )
+        catalog = self.root / "catalog.json"
+        pack = self.root / "pack.zip"
+        profile = self.root / "profile"
+        official = self.first.read_bytes(), self.second.read_bytes()
+        self.run_cli("extract", self.app, catalog)
+        self.run_cli("translate", catalog, "--batch-size", 2, "--batch-char-limit", 0, expected=1)
+        self.assertEqual(sum("translation" in entry for entry in json.loads(catalog.read_text())["entries"]), 2)
+        self.run_cli("translate", catalog, "--batch-size", 2, "--batch-char-limit", 0)
+        path, auth, payload, inputs = requests[0]
+        self.assertEqual((path, auth, payload["model"]), ("/v1/chat/completions", "Bearer local-test", "fake-model"))
+        self.assertEqual(payload["reasoning_effort"], "low")
+        self.assertIn("Use the team terminology.", payload["messages"][0]["content"])
+        self.assertIn("Simplified Chinese (zh_CN)", payload["messages"][0]["content"])
+        self.assertTrue(all(entry["module"].endswith(".jar") for entry in inputs.values()))
+        self.run_cli("extract", self.app, catalog)
+        self.run_cli("build", catalog, pack)
+        self.run_cli("install", self.app, pack, "--userdir", profile)
+        self.run_cli("install", self.app, pack, "--userdir", profile)
+        first = profile / "modules/locale/platform-ui_zh_CN.jar"
+        second = profile / "modules/locale/profiler-ui_zh_CN.jar"
+        branded = profile / "modules/locale/platform-ui_visualvm_zh_CN.jar"
+        with ZipFile(first) as jar:
+            self.assertEqual(javaproperties.loads(jar.read("ui/Bundle_zh_CN.properties"))["same"], "文件(&F)")
+        with ZipFile(second) as jar:
+            self.assertEqual(javaproperties.loads(jar.read("profiler/Bundle_zh_CN.properties"))["same"], "应用(&A)")
+        with ZipFile(BytesIO(branded.read_bytes())) as jar:
+            self.assertIn("ui/Bundle_visualvm_zh_CN.properties", jar.namelist())
+        self.run_cli("uninstall", self.app, "--userdir", profile)
+        self.assertFalse(first.exists() or second.exists() or branded.exists())
+        self.assertEqual((self.first.read_bytes(), self.second.read_bytes()), official)
+
+    def test_concurrent_batches_save_successes_after_a_failure(self):
+        requests = []
+        concurrent_requests = Barrier(2, timeout=3)
+        replies = {"Loaded {0} files in %s": "已加载 {0} 个文件，用时 %s", "&File": "文件(&F)"}
+
+        class Handler(BaseHTTPRequestHandler):
+            def do_POST(self):
+                payload = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+                inputs = request_rows(payload["messages"][1]["content"])
+                requests.append((self.path, self.headers.get("Authorization"), payload["model"], "reasoning_effort" in payload))
+                concurrent_requests.wait()
+                failed = inputs["0"]["source"] == "Loaded {0} files in %s"
+                self.send_response(503 if failed else 200)
+                self.send_header("Content-Type", "application/json")
+                self.end_headers()
+                if not failed:
+                    values = {key: replies[entry["source"]] for key, entry in inputs.items()}
+                    self.wfile.write(json.dumps({"choices": [{"message": {"content": json.dumps(values)}}]}).encode())
+
+            def log_message(self, *_args):
+                pass
+
+        server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+        Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        (self.root / ".env").write_text(
+            f"OPENAI_BASE_URL=http://127.0.0.1:{server.server_port}/v1\n"
+            "OPENAI_API_KEY=test-key\nVVM_LLM_MODEL=test-model\nVVM_CONCURRENCY=2\n",
+            encoding="utf-8",
+        )
+        catalog = self.root / "catalog.json"
+        self.run_cli("extract", self.app, catalog)
+        result = self.run_cli("translate", catalog, "--batch-size", 1, "--limit", 2, expected=1)
+        self.assertIn("Batch 1: Translation API returned HTTP 503", result.stderr)
+        self.assertEqual(requests, [("/v1/chat/completions", "Bearer test-key", "test-model", False)] * 2)
+        translated = [entry for entry in json.loads(catalog.read_text())["entries"] if "translation" in entry]
+        self.assertEqual([entry["translation"] for entry in translated], ["文件(&F)"])
+
+    @unittest.skipUnless(os.name == "posix", "Requires delivery of SIGINT to a child process")
+    def test_ctrl_c_saves_in_flight_batches_and_stops_dispatch(self):
+        started = Event()
+        release = Event()
+        requests = []
+        replies = {"Loaded {0} files in %s": "已加载 {0} 个文件，用时 %s", "&File": "文件(&F)"}
+
+        class Handler(BaseHTTPRequestHandler):
+            def do_POST(self):
+                payload = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+                source = request_rows(payload["messages"][1]["content"])["0"]["source"]
+                requests.append(source)
+                if len(requests) == 2:
+                    started.set()
+                if not release.wait(5):
+                    return
+                content = json.dumps({"0": replies.get(source, "意外请求")})
+                data = json.dumps({"choices": [{"message": {"content": content}}]}).encode()
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json")
+                self.send_header("Content-Length", str(len(data)))
+                self.end_headers()
+                self.wfile.write(data)
+
+            def log_message(self, *_args):
+                pass
+
+        server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+        Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        (self.root / ".env").write_text(
+            f"OPENAI_BASE_URL=http://127.0.0.1:{server.server_port}/v1\nVVM_LLM_MODEL=test-model\n", encoding="utf-8",
+        )
+        catalog = self.root / "catalog.json"
+        self.run_cli("extract", self.app, catalog)
+        with subprocess.Popen(
+            [sys.executable, str(SCRIPT), "translate", str(catalog), "--batch-size", "1", "--concurrency", "2"],
+            cwd=self.root, env=self.cli_environment(), stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
+        ) as process:
+            try:
+                self.assertTrue(started.wait(5), "did not receive the first two requests")
+                process.send_signal(signal.SIGINT)
+                time.sleep(0.1)
+                release.set()
+                _, errors = process.communicate(timeout=5)
+                self.assertEqual(process.returncode, 130, errors)
+            finally:
+                release.set()
+                if process.poll() is None:
+                    process.kill()
+        self.assertCountEqual(requests, list(replies))
+        translations = [entry["translation"] for entry in json.loads(catalog.read_text())["entries"] if "translation" in entry]
+        self.assertCountEqual(translations, list(replies.values()))
+
+    def test_route_keeps_the_api_prefix_and_accepts_an_override(self):
+        root = "https://example.com/compat/v1"
+        for path, override, expected in (
+            ("", None, "chat_completions"),
+            ("/chat/completions/", None, "chat_completions"),
+            ("/responses", None, "responses"),
+            ("/responses", "chat_completions", "chat_completions"),
+            ("/chat/completions", "responses", "responses"),
+            ("/", "responses", "responses"),
+        ):
+            with self.subTest(path=path, override=override):
+                self.assertEqual(resolve_api_route(root + path, override), (root, expected))
+
+    def test_sdk_selects_one_protocol_per_run(self):
+        requests = []
+        incomplete = False
+        replies = {"Loaded {0} files in %s": "已加载 {0} 个文件，用时 %s", "&File": "文件(&F)"}
+
+        class Handler(BaseHTTPRequestHandler):
+            def do_POST(self):
+                payload = json.loads(self.rfile.read(int(self.headers["Content-Length"])))
+                requests.append((self.path, self.headers.get("Authorization"), payload))
+                if self.path == "/v1/responses":
+                    inputs = request_rows(payload["input"])
+                    values = {key: replies[entry["source"]] for key, entry in inputs.items()}
+                    response = {
+                        "status": "incomplete" if incomplete else "completed",
+                        "output": [
+                            {"type": "reasoning", "id": "thought", "summary": []},
+                            {"type": "message", "role": "assistant", "content": [
+                                {"type": "output_text", "text": json.dumps(values)},
+                            ]},
+                        ],
+                    }
+                else:
+                    inputs = request_rows(payload["messages"][1]["content"])
+                    values = {key: replies[entry["source"]] for key, entry in inputs.items()}
+                    response = {"choices": [{"message": {"content": json.dumps(values)}}]}
+                data = json.dumps(response).encode()
+                self.send_response(200)
+                self.send_header("Content-Type", "application/json")
+                self.send_header("Content-Length", str(len(data)))
+                self.end_headers()
+                self.wfile.write(data)
+
+            def log_message(self, *_args):
+                pass
+
+        server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+        Thread(target=server.serve_forever, daemon=True).start()
+        self.addCleanup(server.server_close)
+        self.addCleanup(server.shutdown)
+        api_root = f"http://127.0.0.1:{server.server_port}/v1"
+        config = "VVM_LLM_MODEL=test-model\nVVM_REASONING_EFFORT=high\nVVM_BATCH_CHAR_LIMIT=1\n"
+        env_file = self.root / ".env"
+        env_file.write_text(f"OPENAI_BASE_URL={api_root}/responses\nOPENAI_API_KEY=test-key\n" + config, encoding="utf-8")
+        catalog = self.root / "catalog.json"
+        self.run_cli("extract", self.app, catalog)
+        self.run_cli("translate", catalog, "--limit", 2, "--concurrency", 2)
+        self.assertEqual([(path, key) for path, key, _ in requests], [("/v1/responses", "Bearer test-key")] * 2)
+        payload = next(item for _, _, item in requests if request_rows(item["input"])["0"]["source"] == "&File")
+        self.assertNotIn("messages", payload)
+        self.assertEqual(payload["reasoning"], {"effort": "high"})
+        self.assertIn("Target language:", payload["instructions"])
+        self.assertEqual(request_rows(payload["input"])["0"]["source"], "&File")
+        translations = [entry["translation"] for entry in json.loads(catalog.read_text())["entries"] if "translation" in entry]
+        self.assertEqual(translations, list(replies.values()))
+
+        retry_catalog = self.root / "retry.json"
+        self.run_cli("extract", self.app, retry_catalog)
+        before = retry_catalog.read_bytes()
+        env_file.write_text(f"OPENAI_BASE_URL={api_root}/chat/completions\nVVM_API_PROTOCOL=chat_completions\n" + config,
+                            encoding="utf-8")
+        incomplete = True
+        result = self.run_cli("translate", retry_catalog, "--limit", 1, "--api-protocol", "responses",
+                              "--reasoning-effort", "none", expected=1)
+        self.assertIn("Responses API returned an incomplete batch", result.stderr)
+        self.assertEqual(requests[-1][:2], ("/v1/responses", None))
+        self.assertEqual(requests[-1][2]["reasoning"], {"effort": "none"})
+        self.assertEqual(retry_catalog.read_bytes(), before)
+
+
+if __name__ == "__main__":
+    unittest.main()

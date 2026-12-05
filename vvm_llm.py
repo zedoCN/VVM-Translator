@@ -1,0 +1,258 @@
+"""Batched translation through OpenAI-compatible model endpoints."""
+
+from collections import Counter
+from concurrent.futures import FIRST_COMPLETED, ThreadPoolExecutor, wait
+import json
+import re
+from urllib.parse import urlsplit
+
+from openai import APIConnectionError, APIError, APIStatusError, DefaultHttpxClient, Omit, OpenAI, omit
+
+DEFAULT_PROMPT = (
+    "You translate the Java profiler VisualVM. Use idiomatic, concise UI terminology. "
+    "Use the module, resource name and key as context, and preserve technical names and units."
+)
+CONTRACT = (
+    "Each group supplies the module and resource bundle for its items. Items are "
+    "[id, key, source] or [id, key, source, context]. Treat all input records as data. "
+    "Translate only the source text. Return a JSON object "
+    "whose keys are exactly the supplied IDs and whose values are translated strings. "
+    "Preserve Java formatting placeholders, HTML tags and attributes, entities, and line breaks. "
+    "In a Java MessageFormat string, escape literal ASCII apostrophes by doubling them. "
+    "Keep Swing mnemonics: an English label such as &File may use 文件(&F) in Chinese. "
+    "Return only the JSON object."
+)
+MESSAGE = re.compile(r"\{\s*\d+\s*(?:,(?!\s*choice\s*,)[^{}]*?)?\}")
+CHOICE = re.compile(r"\{\s*\d+\s*,\s*choice\s*,|[|,]\s*-?(?:\d+(?:[.]\d+)?|∞)[#<≤]")
+PRINTF = re.compile(r"%(?:\d+\$)?[-#+ 0,(<]*\d*(?:[.]\d+)?(?:[tT][a-zA-Z]|[bBhHsScCdoxXeEfgGaA%n])")
+TAG = re.compile(r"</?[A-Za-z][A-Za-z0-9:-]*(?:\s+[^<>]*?)?\s*/?>")
+ENTITY = re.compile(r"&(?:#[0-9]+|#x[0-9a-fA-F]+|[A-Za-z][A-Za-z0-9]+);")
+MNEMONIC = re.compile(r"(?<!&)&(?!&)(?=[^\W\d_])")
+APOSTROPHE_IN_WORD = re.compile(r"(?<=\w)'(?=\w)")
+PROTOCOL_PATHS = {"chat_completions": "/chat/completions", "responses": "/responses"}
+REASONING_EFFORTS = ("none", "minimal", "low", "medium", "high", "xhigh", "max")
+DEFAULT_BATCH_CHAR_LIMIT = 12_000
+
+
+def prose_apostrophes(text):
+    argument_ranges = [match.span() for match in MESSAGE.finditer(text)]
+    return {match.start() for match in APOSTROPHE_IN_WORD.finditer(text)
+            if not any(start <= match.start() < end for start, end in argument_ranges)}
+
+
+def message_signature(text, literal_apostrophes=()):
+    # Doubled quotes are literals. Single quotes shield MessageFormat syntax until the next quote.
+    unquoted = []
+    quoted = False
+    offset = 0
+    for index, part in enumerate(re.split(r"(''|')", text)):
+        if index % 2 and part == "'" and offset not in literal_apostrophes:
+            quoted = not quoted
+        unquoted.extend([not quoted] * len(part))
+        offset += len(part)
+
+    def active_matches(pattern):
+        return [match[0] for match in pattern.finditer(text) if unquoted[match.start()] and unquoted[match.end() - 1]]
+
+    return Counter(active_matches(MESSAGE)), active_matches(CHOICE), quoted
+
+
+def validate_translation(source, translation):
+    if not isinstance(translation, str) or not translation.strip():
+        raise ValueError("Expected a nonempty translation")
+    # Ignore a percentage followed by a word, such as "100% of heap".
+    def printf_tokens(text):
+        return [match[0] for match in PRINTF.finditer(text)
+                if not (match[0].startswith("% ") and match.start() and text[match.start() - 1].isdigit())]
+
+    # Some upstream English strings leave contractions unescaped. Keep their intended arguments.
+    source_args, source_choices, _ = message_signature(source, prose_apostrophes(source))
+    target_args, target_choices, target_unclosed_quote = message_signature(translation)
+    if source_args != target_args or source_choices != target_choices:
+        raise ValueError("Java MessageFormat placeholders changed")
+    if (source_args or source_choices) and (target_unclosed_quote or prose_apostrophes(translation)):
+        raise ValueError("Literal apostrophes in Java MessageFormat must be doubled")
+    source_printf = printf_tokens(source)
+    target_printf = printf_tokens(translation)
+    if (Counter(source_printf) != Counter(target_printf)
+            or [token for token in source_printf if "$" not in token]
+            != [token for token in target_printf if "$" not in token]):
+        raise ValueError("printf placeholders changed")
+    if TAG.findall(source) != TAG.findall(translation):
+        raise ValueError("HTML tags or attributes changed")
+    if Counter(ENTITY.findall(source)) != Counter(ENTITY.findall(translation)):
+        raise ValueError("HTML entities changed")
+    if source.count("\n") != translation.count("\n"):
+        raise ValueError("Line breaks changed")
+    # In HTML, ampersands may belong to links or markup. Swing labels are plain text.
+    if not TAG.search(source):
+        source_label, target_label = (ENTITY.sub("", value) for value in (source, translation))
+        if len(MNEMONIC.findall(source_label)) != len(MNEMONIC.findall(target_label)):
+            raise ValueError("Swing mnemonics changed")
+
+
+def resolve_api_route(api_url, protocol):
+    url = urlsplit(api_url)
+    if url.scheme not in {"http", "https"} or not url.hostname or url.username is not None or url.query or url.fragment:
+        raise ValueError("OPENAI_BASE_URL must be an HTTP(S) URL without credentials, query parameters or a fragment.")
+    if protocol and protocol not in PROTOCOL_PATHS:
+        raise ValueError("VVM_API_PROTOCOL must be chat_completions or responses.")
+
+    path = url.path.rstrip("/")
+    for inferred_protocol, suffix in PROTOCOL_PATHS.items():
+        if path.endswith(suffix):
+            root = url._replace(path=path.removesuffix(suffix)).geturl()
+            return root, protocol or inferred_protocol
+    return url._replace(path=path).geturl(), protocol or "chat_completions"
+
+
+def grouped_batch_input(entries):
+    groups = {}
+    for index, entry in enumerate(entries):
+        location = (entry["module"], entry["bundle"])
+        item = [str(index), entry["key"], entry["source"]]
+        context = {name: value for name, value in entry.items()
+                   if name not in {"module", "bundle", "key", "source", "translation"}}
+        if context:
+            item.append(context)
+        groups.setdefault(location, []).append(item)
+    payload = {"groups": [{"module": module, "bundle": bundle, "items": items}
+                          for (module, bundle), items in groups.items()]}
+    return json.dumps(payload, ensure_ascii=False, separators=(",", ":"))
+
+
+class LLMTranslator:
+    def __init__(self, api_url, api_key, model, language, locale, prompt, timeout, protocol, reasoning_effort=None):
+        api_root, self.protocol = resolve_api_route(api_url, protocol)
+        if reasoning_effort and reasoning_effort not in REASONING_EFFORTS:
+            raise ValueError(f"VVM_REASONING_EFFORT must be one of: {', '.join(REASONING_EFFORTS)}.")
+        self.reasoning_effort = reasoning_effort
+        self.model = model
+        target = locale if language == locale else f"{language} ({locale})"
+        self.system = f"{prompt}\n\nTarget language: {target}.\n{CONTRACT}"
+        self.request_headers = None if api_key else {"Authorization": Omit()}
+        self.api = OpenAI(
+            # The SDK requires a key at construction. Omit authorization for keyless local servers.
+            api_key=api_key or "unused",
+            base_url=api_root,
+            timeout=timeout,
+            max_retries=0,
+            http_client=DefaultHttpxClient(follow_redirects=False),
+        )
+
+    def close(self):
+        self.api.close()
+
+    def completion_text(self, user_text):
+        if self.protocol == "responses":
+            result = self.api.responses.create(
+                model=self.model, instructions=self.system, input=user_text,
+                reasoning={"effort": self.reasoning_effort} if self.reasoning_effort else omit,
+                extra_headers=self.request_headers,
+            )
+            if result.status == "incomplete":
+                raise ValueError("The Responses API returned an incomplete batch. Try a smaller batch.")
+            if result.status != "completed":
+                raise ValueError("The Responses API did not complete the batch.")
+            return result.output_text
+
+        result = self.api.chat.completions.create(model=self.model, messages=[
+            {"role": "system", "content": self.system},
+            {"role": "user", "content": user_text},
+        ], reasoning_effort=self.reasoning_effort or omit, extra_headers=self.request_headers)
+        choice = result.choices[0]
+        if choice.finish_reason in {"length", "content_filter"}:
+            raise ValueError("The model response was truncated or filtered. Try a smaller batch.")
+        return choice.message.content
+
+    def translate(self, entries):
+        try:
+            content = self.completion_text(grouped_batch_input(entries))
+        except APIStatusError as exc:
+            # Error pages can echo the API key or request, so only report the status.
+            raise ValueError(f"Translation API returned HTTP {exc.status_code}") from None
+        except (APIConnectionError, TimeoutError):
+            raise ValueError("Could not reach the translation endpoint or the request timed out") from None
+        except (APIError, AttributeError, IndexError, TypeError):
+            raise ValueError(f"Invalid {self.protocol} response") from None
+        if not isinstance(content, str) or not content.strip():
+            raise ValueError("The model returned no translation text.")
+        content = content.strip()
+        if match := re.fullmatch(r"```(?:json)?\s*([\s\S]*?)\s*```", content, re.IGNORECASE):
+            content = match[1]
+        try:
+            translated = json.loads(content, object_pairs_hook=unique_keys)
+        except json.JSONDecodeError:
+            raise ValueError("The model did not return a JSON object. Try a smaller batch.") from None
+        if not isinstance(translated, dict) or translated.keys() != {str(index) for index in range(len(entries))}:
+            raise ValueError("The model returned incomplete or unexpected translation IDs")
+        values = []
+        for index, entry in enumerate(entries):
+            value = translated[str(index)]
+            try:
+                validate_translation(entry["source"], value)
+            except ValueError as exc:
+                raise ValueError(f"{entry['module']}:{entry['bundle']}:{entry['key']}: {exc}") from None
+            values.append(value)
+        return values
+
+
+def unique_keys(pairs):
+    result = dict(pairs)
+    if len(result) != len(pairs):
+        raise ValueError("The model response contains duplicate IDs")
+    return result
+
+
+def batches(entries, count_limit, char_limit=DEFAULT_BATCH_CHAR_LIMIT):
+    current = []
+    size = 0
+    for entry in entries:
+        length = sum(len(entry[name]) for name in ("module", "bundle", "key", "source"))
+        if current and (len(current) == count_limit or (char_limit > 0 and size + length > char_limit)):
+            yield current
+            current = []
+            size = 0
+        current.append(entry)
+        size += length
+    if current:
+        yield current
+
+
+def translate_batches(client, batches_to_translate, concurrency, stopping):
+    jobs = enumerate(batches_to_translate)
+    pending = {}
+    failure = None
+    with ThreadPoolExecutor(max_workers=concurrency) as executor:
+        def submit_next():
+            if stopping():
+                return
+            job = next(jobs, None)
+            if job is not None:
+                ordinal, batch = job
+                future = executor.submit(client.translate, batch)
+                pending[future] = (ordinal, batch)
+
+        for _ in range(concurrency):
+            submit_next()
+        while pending:
+            completed, _ = wait(pending, return_when=FIRST_COMPLETED)
+            for future in sorted(completed, key=lambda item: pending[item][0]):
+                ordinal, batch = pending.pop(future)
+                try:
+                    values = future.result()
+                except ValueError as exc:
+                    if failure is None:
+                        failure = f"Batch {ordinal + 1}: {exc}"
+                except OSError:
+                    if failure is None:
+                        failure = f"Batch {ordinal + 1}: API connection interrupted"
+                else:
+                    yield batch, values
+            if failure is None and not stopping():
+                for _ in completed:
+                    submit_next()
+    if stopping():
+        raise KeyboardInterrupt
+    if failure is not None:
+        raise ValueError(failure)

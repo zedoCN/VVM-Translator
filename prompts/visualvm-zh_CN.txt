@@ -1,0 +1,31 @@
+Translate VisualVM using concise, idiomatic UI language. Use the module, bundle and resource key as context. Preserve technical identifiers and units. Apply the glossary below to Simplified Chinese (zh_CN) when the technical meaning matches.
+
+Profiler = 性能分析器
+Profiler engine = 性能分析引擎
+Profiling = 性能分析
+Profiling session = 性能分析会话
+Sampler = 采样器
+Sampling = 采样
+Instrumentation = 插桩
+Sampled Instrumentation = 采样式插桩
+Allocation = 分配
+Call tree = 调用树
+Hot spots = 热点
+Snapshot = 快照
+Heap Dump = 堆转储
+Thread Dump = 线程转储
+GC root / GC roots = GC 根
+Dominator / dominators = 支配对象
+Dominator tree = 支配树
+Retained size = 保留大小
+Shallow size = 浅堆大小
+
+In the thread timeline, interpret these labels as thread states.
+Running = 运行中
+Sleeping = 休眠中
+Wait = 等待中
+Park = 挂起等待 (LockSupport.park)
+Monitor = 等待监视器锁 (blocked acquiring a Java monitor)
+Finished = 已结束
+
+Use 监视器 for the Java synchronization monitor itself. Keep Java enum and class identifiers such as RUNNABLE, BLOCKED and LockSupport.park as written. Preserve each placeholder's original parameter role.
