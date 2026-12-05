@@ -19,6 +19,7 @@ from vvm_llm import (
     batches,
     translate_batches,
 )
+from vvm_nbm import build_nbm
 from vvm_pack import apply_pack, build_pack, check_pack_sources, read_pack
 from vvm_resources import NON_LOCALIZABLE_KEYS, VisualVM, exclusive, extract, normalize_locale, read_catalog, reuse, save_json
 
@@ -136,6 +137,12 @@ def build_command(args):
     print(f"Built {args.output}: {jars} locale JARs for {catalog['locale']}, {missing} untranslated entries.")
 
 
+def build_nbm_command(args):
+    vm = VisualVM.from_path(args.visualvm)
+    languages, jars = build_nbm(vm, args.packs, args.output, args.version, args.plugins, args.external)
+    print(f"Built {args.output}: {jars} locale JARs for {languages}.")
+
+
 def install_command(args):
     vm = VisualVM.from_path(args.visualvm)
     userdir = profile_directory(vm, args.userdir)
@@ -251,6 +258,15 @@ def build_parser():
     builder.add_argument("output", type=Path)
     builder.add_argument("--allow-partial", action="store_true", help="Let untranslated entries fall back to VisualVM's defaults")
     builder.set_defaults(run=build_command)
+
+    nbm = commands.add_parser("build-nbm", help="Package language ZIPs for VisualVM's Plugin Manager")
+    nbm.add_argument("visualvm", type=Path)
+    nbm.add_argument("output", type=Path)
+    nbm.add_argument("packs", type=Path, nargs="+")
+    nbm.add_argument("--version", default="1.0", help="NetBeans module version for updates")
+    nbm.add_argument("--plugins", type=Path, metavar="USERDIR", help="Verify sources of installed optional plugins")
+    nbm.add_argument("--external", action="store_true", help="Build a separately installable additional language")
+    nbm.set_defaults(run=build_nbm_command)
 
     installer = commands.add_parser("install", help="Add a pack to a VisualVM user directory")
     installer.add_argument("visualvm", type=Path)

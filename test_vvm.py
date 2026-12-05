@@ -15,6 +15,7 @@ from zipfile import ZipFile
 import javaproperties
 
 from vvm_llm import LLMTranslator, grouped_batch_input, resolve_api_route, translate_batches, validate_translation
+from vvm_nbm import MODULE_ID, build_nbm
 from vvm_pack import apply_pack, build_pack, read_pack
 from vvm_resources import VisualVM, extract, reuse
 from vvm_translate import build_parser, system_prompt
@@ -294,6 +295,39 @@ class TranslationTests(unittest.TestCase):
         pack = self.root / "pack.zip"
         build_pack(catalog, pack, allow_partial=True)
         return pack
+
+    def test_build_nbm_reuses_locale_jars_and_supports_additional_languages(self):
+        with ZipFile(self.app / "visualvm/modules/org-graalvm-visualvm-core.jar", "w") as jar:
+            jar.writestr("META-INF/MANIFEST.MF", "OpenIDE-Module: org.graalvm.visualvm.core/2\n"
+                         "OpenIDE-Module-Implementation-Version: 260831\n")
+        vm = VisualVM.from_path(self.app)
+        chinese = self.build_file_menu_pack()
+        other = extract(vm, "de")
+        other["entries"] = [entry for entry in other["entries"] if entry["source"] == "&File"]
+        other["entries"][0]["translation"] = "Datei (&F)"
+        german = self.root / "de.zip"
+        build_pack(other, german, allow_partial=False)
+        output = self.root / "languages.nbm"
+        self.assertEqual(build_nbm(vm, [chinese, german], output, "1.1"), ("de, zh_CN", 2))
+        marker = f"netbeans/modules/{MODULE_ID.replace('.', '-')}.jar"
+        with ZipFile(output) as nbm:
+            for pack in (chinese, german):
+                _, data = read_pack(pack)
+                for name, payload in data.items():
+                    self.assertEqual(nbm.read(f"netbeans/{name}"), payload)
+            with ZipFile(BytesIO(nbm.read(marker))) as jar:
+                self.assertEqual(jar.namelist(), ["META-INF/MANIFEST.MF"])
+                mf = jar.read("META-INF/MANIFEST.MF").replace(b"\r\n ", b"")
+                self.assertIn(b"OpenIDE-Module-Module-Dependencies: org.graalvm.visualvm.core/2 = 260831", mf)
+            self.assertIn(b'needsrestart="true" global="false"', nbm.read("Info/info.xml"))
+        external = self.root / "external.nbm"
+        self.assertEqual(build_nbm(vm, [german], external, "1.0", external=True), ("de", 1))
+        with ZipFile(external) as nbm:
+            self.assertIn(b'codenamebase="dev.zedo.visualvm.languages.de"', nbm.read("Info/info.xml"))
+        with self.assertRaisesRegex(ValueError, "More than one ZIP for zh_CN"):
+            build_nbm(vm, [chinese, chinese], output, "1.0")
+        with self.assertRaisesRegex(ValueError, "exactly one language ZIP"):
+            build_nbm(vm, [chinese, german], output, "1.0", external=True)
 
     def test_install_refuses_unowned_or_edited_files(self):
         manifest, data = read_pack(self.build_file_menu_pack())

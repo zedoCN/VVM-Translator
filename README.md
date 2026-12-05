@@ -10,7 +10,11 @@
 
 ![VisualVM 2.2.2 在 macOS 上的简体中文线程界面](docs/screenshots/visualvm-2.2.2-zh-cn-threads.png)
 
-## 使用方法
+## 用插件管理器安装
+
+有 `.nbm` 成品时，在 VisualVM 里打开「工具 → 插件 → 已下载」，添加文件并安装，随后重启。译文跟随 VisualVM 的启动语言，例如简体中文用 `--locale zh:CN`。此方式只需要 VisualVM。
+
+## 用脚本生成与安装
 
 准备 Python 3.10+、[uv](https://docs.astral.sh/uv/) 和一份干净的 [VisualVM](https://visualvm.github.io/download.html)。可以用解压目录，macOS 也可以直接用 `VisualVM.app`。
 
@@ -38,6 +42,16 @@ uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-zh_CN.zip
 ```sh
 uv run python vvm_translate.py uninstall "VISUALVM_PATH" --locale zh_CN
 ```
+
+## 打包为 NBM
+
+维护者可以把一个或多个语言 ZIP 打成同一个 NBM。输入的 ZIP 各自对应一种语言，`--version` 用于区分同一个 NBM 的更新。
+
+```sh
+uv run python vvm_translate.py build-nbm "VISUALVM_PATH" dist/visualvm-languages.nbm dist/visualvm-zh_CN.zip --version 1.0
+```
+
+社区可以用 `build-nbm --external` 将一种额外语言的 ZIP 转成单独的 NBM，再用同一个插件管理器安装。给已有语言修订译文时，从修订后的词表重建该语言 ZIP，再更新原有 NBM。同一种语言的资源文件应只由一个安装方式管理。已经通过 Python 脚本安装过该语言的用户，切换到 NBM 前先用脚本卸载。
 
 ## 翻译成其他语言
 
