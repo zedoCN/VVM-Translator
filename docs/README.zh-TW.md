@@ -4,7 +4,13 @@
 
 用 LLM 翻譯 VisualVM 的介面。指令碼從 JAR 擷取文字，再把譯文打包成可以單獨安裝和解除安裝的語言套件。語言套件存放在 VisualVM 使用者目錄，原有的程式 JAR 保持原樣。
 
-## 使用方法
+## 使用外掛管理員安裝
+
+在 VisualVM 的 **Tools → Plugins → Downloaded** 加入語言管理外掛 `.nbm`，安裝後重新啟動。到 **Tools → Language Settings** 匯入本機 `.vvm-lang`，選擇語言並按 **Save and Restart**。
+
+預設關閉線上下載。啟用後可自訂語言索引網址與下載位置，並手動檢查更新。預設下載位置為 VisualVM 使用者目錄下的 `vvm-translator/packs`。
+
+## 用指令碼翻譯與安裝
 
 準備 Python 3.10+、[uv](https://docs.astral.sh/uv/) 和一份乾淨的 [VisualVM](https://visualvm.github.io/download.html)。可以使用解壓縮後的目錄，macOS 也可以直接選用 `VisualVM.app`。
 
@@ -21,8 +27,8 @@ uv run python vvm_translate.py translate work/zh_TW.json --limit 12
 
 ```sh
 uv run python vvm_translate.py translate work/zh_TW.json
-uv run python vvm_translate.py build work/zh_TW.json dist/visualvm-zh_TW.zip
-uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-zh_TW.zip
+uv run python vvm_translate.py build work/zh_TW.json dist/visualvm-zh_TW.vvm-lang
+uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-zh_TW.vvm-lang
 ```
 
 重新啟動 VisualVM。如果介面仍顯示其他語言，啟動時加上 `--locale zh:TW`。若啟動時指定了 `--userdir` 或 `--cachedir`，安裝和解除安裝時請帶入相同的參數，讓指令碼更新對應的資源快取。

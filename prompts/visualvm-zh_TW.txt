@@ -24,6 +24,7 @@ Shallow Size = 淺層大小
 Monitor (application metrics view or tab) = 監控
 Monitor (Java synchronization object) = 監視器
 Monitor (thread status, including resource keys containing ThreadStatusMonitor) = 等待監視器鎖
+Blocked (thread status or lock contention) = 阻塞
 Running (thread status) = 執行中
 Sleeping (thread status) = 休眠中
 Wait (thread status) = 等待中

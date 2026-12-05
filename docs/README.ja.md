@@ -4,7 +4,13 @@
 
 LLM を使って VisualVM の画面表示を翻訳するツールです。JAR からテキストを抽出し、個別にインストール・削除できる言語パックを作成します。言語パックは VisualVM のユーザーディレクトリに置かれるので、アプリ本体の JAR はそのまま使えます。
 
-## 使い方
+## プラグインマネージャーでインストールする
+
+VisualVM の **Tools → Plugins → Downloaded** で言語管理プラグインの `.nbm` を追加してインストールし、再起動します。**Tools → Language Settings** でローカルの `.vvm-lang` ファイルを読み込み、言語を選んで **Save and Restart** を押します。
+
+オンラインダウンロードは初期設定で無効です。有効にすると、インデックスの URL と保存先を指定して更新を手動で確認できます。既定の保存先は VisualVM のユーザーディレクトリ内にある `vvm-translator/packs` です。
+
+## スクリプトで翻訳する
 
 Python 3.10 以上、[uv](https://docs.astral.sh/uv/)、および未変更の [VisualVM](https://visualvm.github.io/download.html) を用意します。展開したインストールディレクトリを指定できます。macOS では `VisualVM.app` も使えます。
 
@@ -21,8 +27,8 @@ uv run python vvm_translate.py translate work/ja.json --limit 12
 
 ```sh
 uv run python vvm_translate.py translate work/ja.json
-uv run python vvm_translate.py build work/ja.json dist/visualvm-ja.zip
-uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-ja.zip
+uv run python vvm_translate.py build work/ja.json dist/visualvm-ja.vvm-lang
+uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-ja.vvm-lang
 ```
 
 VisualVM を再起動します。別の言語で表示される場合は、起動時に `--locale ja` を指定します。起動時に `--userdir` や `--cachedir` を指定する場合は、対応するリソースキャッシュを更新できるよう、言語パックのインストールと削除にも同じオプションを指定します。

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE filesystem PUBLIC "-//NetBeans//DTD Filesystem 1.2//EN" "http://www.netbeans.org/dtds/filesystem-1_2.dtd">
+<filesystem>
+    <folder name="Menu">
+        <folder name="Tools">
+            <file name="dev-zedo-visualvm-languages-ImportAction.instance">
+                <attr name="instanceClass" stringvalue="dev.zedo.visualvm.languages.ImportAction"/>
+                <attr name="position" intvalue="1700"/>
+            </file>
+            <file name="dev-zedo-visualvm-languages-Settings.instance">
+                <attr name="instanceClass" stringvalue="dev.zedo.visualvm.languages.LanguageOptions$OpenAction"/>
+                <attr name="position" intvalue="1690"/>
+            </file>
+        </folder>
+    </folder>
+    <folder name="OptionsDialog">
+        <file name="dev-zedo-visualvm-languages-LanguageOptions.instance">
+            <attr name="instanceClass" stringvalue="dev.zedo.visualvm.languages.LanguageOptions"/>
+            <attr name="position" intvalue="3900"/>
+        </file>
+    </folder>
+</filesystem>

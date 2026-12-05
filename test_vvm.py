@@ -10,11 +10,15 @@ from tempfile import TemporaryDirectory
 from threading import Barrier, Event, Thread
 import time
 import unittest
+from unittest.mock import patch
 from zipfile import ZipFile
 
 import javaproperties
 
-from vvm_llm import LLMTranslator, grouped_batch_input, resolve_api_route, translate_batches, validate_translation
+from vvm_llm import (
+    BatchFormatError, LLMTranslator, grouped_batch_input, repair_mnemonic, resolve_api_route, translate_batches,
+    validate_translation,
+)
 from vvm_nbm import MODULE_ID, build_nbm
 from vvm_pack import apply_pack, build_pack, read_pack
 from vvm_resources import VisualVM, extract, reuse
@@ -109,6 +113,7 @@ class TranslationTests(unittest.TestCase):
 
     def test_percent_signs_before_prose_are_not_printf_placeholders(self):
         validate_translation("Total Thread Util % for {0}", "{0} 的总线程利用率（%）")
+        validate_translation("Total Thread Util % for {0}", "Gesamte Thread-Auslastung in % für {0}")
         validate_translation("Generated thread dump {0} of {1} ({2}% complete)", "已生成线程转储 {0}/{1}（{2}%）")
         validate_translation("Less than 15% free memory", "可用内存不足 15%")
         validate_translation("Amount: % f", "金额：% f")
@@ -158,6 +163,27 @@ class TranslationTests(unittest.TestCase):
         ]:
             with self.subTest(target=target), self.assertRaisesRegex(ValueError, "Swing mnemonic keys changed"):
                 validate_translation(source, target)
+
+    def test_corrects_single_mnemonics_in_plain_labels(self):
+        for source, target, expected in (
+            ("&Browse...", "Durch&suchen...", "Durchsuchen(&B)..."),
+            ("&Replace:", "E&rsetzen:", "E&rsetzen:"),
+            ("&Apply", "&Anwenden", "&Anwenden"),
+            ("&File", "Datei", "Datei(&F)"),
+            ("Snapshot &1:", "快照(&2)：", "快照(&1)："),
+            ("&Name", "Na&&N", "&Na&&N"),
+        ):
+            with self.subTest(source=source, target=target):
+                actual = repair_mnemonic(source, target)
+                self.assertEqual(actual, expected)
+                validate_translation(source, actual)
+        for source, target in (
+            ("<b>&Copy</b>", "<b>&Kopieren</b>"),
+            ("&Copy {0}", "&Kopieren {0}"),
+            ("&Cut and &Paste", "Ausschneiden und &Einfügen"),
+        ):
+            with self.subTest(source=source, target=target):
+                self.assertEqual(repair_mnemonic(source, target), target)
 
     def test_prompt_selection_uses_catalog_locale_and_preserves_overrides(self):
         parser = build_parser()
@@ -253,6 +279,7 @@ class TranslationTests(unittest.TestCase):
                 formatted = {key: replies[row["source"]] for key, row in rows.items()}
                 if len(sources) == 4:
                     del formatted["3"]
+                    formatted["0"] = "已加载文件，用时 %s"
                     formatted["1"] = "文件(&X)"
                     formatted["99"] = "模型多返回的条目"
                 return json.dumps(formatted)
@@ -265,7 +292,7 @@ class TranslationTests(unittest.TestCase):
         self.assertEqual(results, replies)
         self.assertEqual(requests, [
             [entry["source"] for entry in entries],
-            ["&File"],
+            ["Loaded {0} files in %s"],
             ["Overview"],
         ])
 
@@ -287,6 +314,18 @@ class TranslationTests(unittest.TestCase):
         ]})
         self.assertEqual(encoded.count('"modules/a.jar"'), 1)
         self.assertNotIn('", "', encoded)
+
+    def test_an_invalid_singleton_does_not_stop_later_translation_batches(self):
+        class Translator:
+            def translate(self, entries):
+                if entries == ["broken"]:
+                    raise BatchFormatError("placeholders changed")
+                return ["translated"]
+
+        updates = translate_batches(Translator(), [["broken"], ["other"]], 1, lambda: False)
+        self.assertEqual(next(updates), (["other"], ["translated"]))
+        with self.assertRaisesRegex(ValueError, r"1 entries remain.*placeholders changed"):
+            next(updates)
 
     def build_file_menu_pack(self):
         catalog = extract(VisualVM.from_path(self.app), "zh_CN")
@@ -328,6 +367,38 @@ class TranslationTests(unittest.TestCase):
             build_nbm(vm, [chinese, chinese], output, "1.0")
         with self.assertRaisesRegex(ValueError, "exactly one language ZIP"):
             build_nbm(vm, [chinese, german], output, "1.0", external=True)
+        assets = {"dev/zedo/visualvm/languages/layer.xml": b"<filesystem/>"}
+        with patch("vvm_nbm.import_plugin", return_value=(assets, "org.openide.modules")):
+            build_nbm(vm, [chinese, german], output, "1.2", zip_import=True)
+        with ZipFile(output) as nbm, ZipFile(BytesIO(nbm.read(marker))) as jar:
+            index = json.loads(jar.read("dev/zedo/visualvm/languages/index.json"))
+            self.assertEqual(index["version"], "1.2")
+            installed = javaproperties.loads(jar.read("dev/zedo/visualvm/languages/installed.properties"))
+            self.assertEqual(installed["locales"], "de,zh_CN")
+            lines = index["sources"]["modules/platform-ui.jar"]["ui/Bundle.properties"]
+            self.assertEqual(lines["same"], javaproperties.dumps({"same": "&File"}, timestamp=None))
+            self.assertIn(b'OpenIDE-Module-Specification-Version="1.2"',
+                          jar.read("dev/zedo/visualvm/languages/info.xml"))
+        with patch("vvm_nbm.import_plugin", return_value=(assets, "org.openide.modules")):
+            self.assertEqual(build_nbm(vm, [], output, "1.3", zip_import=True), ("", 0))
+        with ZipFile(output) as nbm, ZipFile(BytesIO(nbm.read(marker))) as jar:
+            index = json.loads(jar.read("dev/zedo/visualvm/languages/index.json"))
+            self.assertIn("modules/platform-ui.jar", index["sources"])
+            self.assertFalse(any("/locale/" in name for name in nbm.namelist()))
+
+    def test_build_language_index_identifies_published_assets_and_checksums(self):
+        pack = self.build_file_menu_pack()
+        index = self.root / "languages.json"
+        url = "https://example.com/releases/zh_CN.vvm-lang"
+        self.run_cli("build-language-index", index, "--asset", pack, url, "简体中文", "1.0")
+        releases = json.loads(index.read_text())["releases"]
+        self.assertEqual(len(releases), 1)
+        self.assertEqual(releases[0]["locale"], "zh_CN")
+        self.assertEqual(releases[0]["visualvm"], "2.2.2")
+        self.assertEqual(releases[0]["url"], url)
+        self.assertEqual(len(releases[0]["sha256"]), 64)
+        self.run_cli("build-language-index", index, "--asset", pack, url, "简体中文", "1.0",
+                     "--asset", pack, url, "简体中文", "1.1", expected=1)
 
     def test_install_refuses_unowned_or_edited_files(self):
         manifest, data = read_pack(self.build_file_menu_pack())
@@ -569,7 +640,7 @@ else:
         official = self.first.read_bytes(), self.second.read_bytes()
         self.run_cli("extract", self.app, catalog)
         self.run_cli("translate", catalog, "--batch-size", 2, "--batch-char-limit", 0, expected=1)
-        self.assertEqual(sum("translation" in entry for entry in json.loads(catalog.read_text())["entries"]), 2)
+        self.assertEqual(sum("translation" in entry for entry in json.loads(catalog.read_text())["entries"]), 3)
         broken = False
         self.run_cli("translate", catalog, "--batch-size", 2, "--batch-char-limit", 0)
         path, auth, payload, inputs = requests[0]

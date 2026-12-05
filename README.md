@@ -12,7 +12,11 @@
 
 ## 用插件管理器安装
 
-有 `.nbm` 成品时，在 VisualVM 里打开「工具 → 插件 → 已下载」，添加文件并安装，随后重启。译文跟随 VisualVM 的启动语言，例如简体中文用 `--locale zh:CN`。此方式只需要 VisualVM。
+在 VisualVM 里打开「工具 → 插件 → 已下载」，添加语言管理插件 `.nbm`，安装并重启。这个流程只需要 VisualVM。
+
+打开「工具 → 语言设置」，可以在「跟随系统」、英语和已安装语言之间选择，再点「保存并重启」。显式传入的 `--locale` 仍会优先于配置。
+
+可以离线导入 `.vvm-lang` 或旧版 `.zip`，补充新语言或覆盖现有语言的部分词条。在线下载默认关闭。启用后可自定义索引地址和下载目录，再点「检查语言更新」。下载文件默认存放在 VisualVM 用户目录下的 `vvm-translator/packs`，选项由 VisualVM 的模块偏好设置保存。
 
 ## 用脚本生成与安装
 
@@ -31,8 +35,8 @@ uv run python vvm_translate.py translate work/zh_CN.json --limit 12
 
 ```sh
 uv run python vvm_translate.py translate work/zh_CN.json
-uv run python vvm_translate.py build work/zh_CN.json dist/visualvm-zh_CN.zip
-uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-zh_CN.zip
+uv run python vvm_translate.py build work/zh_CN.json dist/visualvm-zh_CN.vvm-lang
+uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-zh_CN.vvm-lang
 ```
 
 重启 VisualVM。如果界面仍显示其他语言，启动 VisualVM 时加 `--locale zh:CN`。如果启动时指定了 `--userdir` 或 `--cachedir`，安装和卸载时传入同样的参数，让脚本刷新对应的资源缓存。
@@ -45,13 +49,24 @@ uv run python vvm_translate.py uninstall "VISUALVM_PATH" --locale zh_CN
 
 ## 打包为 NBM
 
-维护者可以把一个或多个语言 ZIP 打成同一个 NBM。输入的 ZIP 各自对应一种语言，`--version` 用于区分同一个 NBM 的更新。
+维护者可以把一个或多个语言文件 打成同一个 NBM。输入的语言文件 各自对应一种语言，`--version` 用于区分同一个 NBM 的更新。
 
 ```sh
-uv run python vvm_translate.py build-nbm "VISUALVM_PATH" dist/visualvm-languages.nbm dist/visualvm-zh_CN.zip --version 1.0
+uv run python vvm_translate.py build-nbm "VISUALVM_PATH" dist/visualvm-languages.nbm dist/visualvm-zh_CN.vvm-lang --version 1.0
 ```
 
-社区可以用 `build-nbm --external` 将一种额外语言的 ZIP 转成单独的 NBM，再用同一个插件管理器安装。给已有语言修订译文时，从修订后的词表重建该语言 ZIP，再更新原有 NBM。同一种语言的资源文件应只由一个安装方式管理。已经通过 Python 脚本安装过该语言的用户，切换到 NBM 前先用脚本卸载。
+构建时加 `--language-manager` 可启用语言设置和导入功能，构建机需要安装 JDK。也可以省略语言文件，只构建管理插件。如果要支持可选插件的译文，用 `--plugins 用户目录` 将这些插件的原文加入校验索引。发布新版 NBM 时提高主版本号或次版本号，让插件管理器能识别新版。更新管理插件后，可以用下载目录里保留的语言文件重新导入额外语言。
+
+社区可以用 `build-nbm --external` 将一种额外语言的文件 转成单独的 NBM，再用同一个插件管理器安装。给已有语言修订译文时，从修订后的词表重建该语言文件，再更新原有 NBM。同一种语言的资源文件应只由一个安装方式管理。已经通过 Python 脚本安装过该语言的用户，切换到 NBM 前先用脚本卸载。
+
+### 在线语言索引
+
+[`languages.json`](languages.json) 为每个 VisualVM 版本和语言列出一份当前译文。先将 `.vvm-lang` 上传到版本化的发布地址，再生成索引。命令会写入包的 SHA-256，可以重复传入 `--asset` 收录多个语言。
+
+```sh
+uv run python vvm_translate.py build-language-index languages.json \
+  --asset dist/visualvm-de.vvm-lang 'https://example.org/releases/visualvm-de.vvm-lang' Deutsch 1.0
+```
 
 ## 翻译成其他语言
 

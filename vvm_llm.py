@@ -85,6 +85,35 @@ def mnemonic_keys(text):
     return Counter(key.casefold() for key in MNEMONIC.findall(label))
 
 
+def repair_mnemonic(source, translation):
+    if not isinstance(translation, str) or not translation.strip():
+        return translation
+    if any(re.search(r"[{}<>\r\n]", label) or ENTITY.search(label) for label in (source, translation)):
+        return translation
+    original = list(MNEMONIC.finditer(source))
+    translated = list(MNEMONIC.finditer(translation))
+    if len(original) != 1 or len(translated) > 1:
+        return translation
+    key = original[0][1]
+    if not key.isascii() or (translated and translated[0][1].casefold() == key.casefold()):
+        return translation
+    label_end = r"[.:…!?。：！？]*\s*$"
+    if translated:
+        position = translated[0].start()
+        suffix = re.search(rf" ?\(&[A-Za-z0-9]\)(?={label_end})", translation)
+        if suffix and suffix.start() < position < suffix.end():
+            translation = translation[:suffix.start()] + translation[suffix.end():]
+        else:
+            translation = translation[:position] + translation[position + 1:]
+    # A matching character keeps Western labels compact. Other scripts can show the key as a suffix.
+    candidate = re.search("(?<!&)" + re.escape(key), translation, flags=re.IGNORECASE | re.ASCII)
+    if candidate:
+        position = candidate.start()
+        return translation[:position] + "&" + translation[position:]
+    position = re.search(label_end, translation).start()
+    return translation[:position] + f"(&{key.upper()})" + translation[position:]
+
+
 def validate_translation(source, translation):
     if not isinstance(translation, str) or not translation.strip():
         raise ValueError("Expected a nonempty translation")
@@ -94,7 +123,7 @@ def validate_translation(source, translation):
             # A literal percent before prose can resemble a space flag, as in "% for {0}".
             previous = text[match.start() - 1:match.start()] if match.start() else ""
             following = text[match.end():match.end() + 1]
-            if match[0].startswith("% ") and (previous.isdigit() or (following.isascii() and following.isalpha())):
+            if match[0].startswith("% ") and (previous.isdigit() or following.isalpha()):
                 continue
             tokens.append(match[0])
         return tokens
@@ -235,7 +264,7 @@ class LLMTranslator:
             try:
                 if entry_id not in translated:
                     raise ValueError(f"The model did not return translation ID {entry_id}")
-                value = translated[entry_id]
+                value = repair_mnemonic(entry["source"], translated[entry_id])
                 validate_translation(entry["source"], value)
             except ValueError as exc:
                 rejected.append(entry)
@@ -275,6 +304,7 @@ def translate_batches(client, batches_to_translate, concurrency, stopping):
     retries = deque()
     pending = {}
     failure = None
+    invalid_entries = []
     with ThreadPoolExecutor(max_workers=concurrency) as executor:
         def submit_next():
             if stopping():
@@ -298,8 +328,7 @@ def translate_batches(client, batches_to_translate, concurrency, stopping):
                         entries, values = zip(*exc.accepted)
                         yield entries, values
                     if len(batch) == 1:
-                        if failure is None:
-                            failure = f"Batch {ordinal + 1}: {exc}"
+                        invalid_entries.append(f"Batch {ordinal + 1}: {exc}")
                     else:
                         remaining = exc.rejected or batch
                         middle = (len(remaining) + 1) // 2
@@ -321,3 +350,5 @@ def translate_batches(client, batches_to_translate, concurrency, stopping):
         raise KeyboardInterrupt
     if failure is not None:
         raise ValueError(failure)
+    if invalid_entries:
+        raise ValueError(f"{len(invalid_entries)} entries remain after format validation. First: {invalid_entries[0]}")

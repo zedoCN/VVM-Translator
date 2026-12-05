@@ -4,7 +4,13 @@
 
 Übersetze die Oberfläche von VisualVM mit einem LLM. Das Skript liest Texte aus den JAR-Dateien und erstellt ein Sprachpaket, das du separat installieren und wieder entfernen kannst. Das Paket liegt im VisualVM-Benutzerverzeichnis. Die JAR-Dateien der Anwendung bleiben unverändert.
 
-## Verwendung
+## Über die Plugin-Verwaltung installieren
+
+Öffne in VisualVM **Tools → Plugins → Downloaded**, füge die `.nbm`-Datei der Sprachverwaltung hinzu, installiere sie und starte VisualVM neu. Importiere unter **Tools → Language Settings** eine lokale `.vvm-lang`-Datei, wähle die Sprache und klicke auf **Save and Restart**.
+
+Online-Downloads sind standardmäßig deaktiviert. Wenn du sie aktivierst, kannst du die Index-URL und den Speicherort wählen und manuell nach Updates suchen. Der Standardordner ist `vvm-translator/packs` im VisualVM-Benutzerverzeichnis.
+
+## Mit dem Skript übersetzen
 
 Du brauchst Python 3.10 oder neuer, [uv](https://docs.astral.sh/uv/) und eine unveränderte Kopie von [VisualVM](https://visualvm.github.io/download.html). Gib das entpackte Installationsverzeichnis an. Unter macOS kannst du auch `VisualVM.app` verwenden.
 
@@ -21,8 +27,8 @@ Prüfe die Übersetzungen in `work/de.json` und passe die `translation`-Felder b
 
 ```sh
 uv run python vvm_translate.py translate work/de.json
-uv run python vvm_translate.py build work/de.json dist/visualvm-de.zip
-uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-de.zip
+uv run python vvm_translate.py build work/de.json dist/visualvm-de.vvm-lang
+uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-de.vvm-lang
 ```
 
 Starte VisualVM neu. Falls die Oberfläche in einer anderen Sprache erscheint, starte es mit `--locale de`. Wenn du beim Start `--userdir` oder `--cachedir` angibst, verwende bei der Installation und beim Entfernen dieselben Optionen. So aktualisiert das Skript den richtigen Ressourcen-Cache.

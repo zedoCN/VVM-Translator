@@ -6,6 +6,7 @@ from contextlib import closing, contextmanager
 import os
 from pathlib import Path
 import signal
+from urllib.parse import urlsplit
 from zipfile import BadZipFile
 
 from dotenv import dotenv_values
@@ -20,7 +21,7 @@ from vvm_llm import (
     translate_batches,
 )
 from vvm_nbm import build_nbm
-from vvm_pack import apply_pack, build_pack, check_pack_sources, read_pack
+from vvm_pack import apply_pack, build_pack, check_pack_sources, digest, read_pack
 from vvm_resources import NON_LOCALIZABLE_KEYS, VisualVM, exclusive, extract, normalize_locale, read_catalog, reuse, save_json
 
 PROMPTS = Path(__file__).resolve().parent / "prompts"
@@ -139,8 +140,30 @@ def build_command(args):
 
 def build_nbm_command(args):
     vm = VisualVM.from_path(args.visualvm)
-    languages, jars = build_nbm(vm, args.packs, args.output, args.version, args.plugins, args.external)
-    print(f"Built {args.output}: {jars} locale JARs for {languages}.")
+    languages, jars = build_nbm(vm, args.packs, args.output, args.version, args.plugins, args.external, args.language_manager)
+    summary = f"{jars} locale JARs for {languages}" if languages else "language manager without bundled translations"
+    print(f"Built {args.output}: {summary}.")
+
+
+def build_language_index_command(args):
+    releases = {}
+    for filename, url, name, version in args.asset:
+        pack = Path(filename)
+        if pack.resolve() == args.output.resolve():
+            raise ValueError("Use a separate path for the repository index.")
+        address = urlsplit(url)
+        if address.scheme != "https" or not address.hostname or address.username is not None or address.fragment:
+            raise ValueError(f"Expected an HTTPS release asset URL for {pack}.")
+        manifest, _ = read_pack(pack)
+        visualvm, locale = manifest["visualvm_version"], manifest["locale"]
+        if (visualvm, locale) in releases:
+            raise ValueError(f"More than one release for VisualVM {visualvm}, locale {locale}.")
+        releases[visualvm, locale] = {
+            "visualvm": visualvm, "locale": locale, "name": name, "version": version,
+            "url": url, "sha256": digest(pack.read_bytes()),
+        }
+    save_json(args.output, {"schema": 1, "releases": [releases[key] for key in sorted(releases)]})
+    print(f"Built {args.output}: {len(releases)} compatible language releases.")
 
 
 def install_command(args):
@@ -262,11 +285,18 @@ def build_parser():
     nbm = commands.add_parser("build-nbm", help="Package language ZIPs for VisualVM's Plugin Manager")
     nbm.add_argument("visualvm", type=Path)
     nbm.add_argument("output", type=Path)
-    nbm.add_argument("packs", type=Path, nargs="+")
+    nbm.add_argument("packs", type=Path, nargs="*", help="Optional bundled language ZIPs for a language manager")
     nbm.add_argument("--version", default="1.0", help="NetBeans module version for updates")
     nbm.add_argument("--plugins", type=Path, metavar="USERDIR", help="Verify sources of installed optional plugins")
     nbm.add_argument("--external", action="store_true", help="Build a separately installable additional language")
+    nbm.add_argument("--language-manager", "--import-zip", action="store_true",
+                     help="Include VisualVM's language manager (requires a JDK to build)")
     nbm.set_defaults(run=build_nbm_command)
+
+    index = commands.add_parser("build-language-index", help="Index published language assets by VisualVM version and locale")
+    index.add_argument("output", type=Path)
+    index.add_argument("--asset", action="append", nargs=4, required=True, metavar=("PACK", "URL", "NAME", "VERSION"))
+    index.set_defaults(run=build_language_index_command)
 
     installer = commands.add_parser("install", help="Add a pack to a VisualVM user directory")
     installer.add_argument("visualvm", type=Path)
