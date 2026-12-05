@@ -15,6 +15,7 @@ import java.util.HashSet;
 import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
 import java.util.List;
+import java.util.Locale;
 import java.util.Map;
 import java.util.Properties;
 import java.util.Set;
@@ -73,6 +74,8 @@ final class Overlay {
     }
 
     Import prepare(Path input, Path output, String checksum, String expectedLocale) throws IOException {
+        check(input.getFileName().toString().toLowerCase(Locale.ROOT).endsWith(".vvm-lang"),
+              "Use a .vvm-lang language file.");
         byte[] data = readFile(input);
         check(checksum == null || checksum.equals(sha256(data)), "The language download checksum does not match.");
         Map<String, byte[]> entries = unzip(data);

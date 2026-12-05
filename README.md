@@ -16,7 +16,7 @@
 
 打开「工具 → 语言设置」，可以在「跟随系统」、英语和已安装语言之间选择，点「应用」，然后照平常的方式重新打开 VisualVM。显式传入的 `--locale` 优先于配置。
 
-可以离线导入 `.vvm-lang` 或旧版 `.zip`，补充新语言或覆盖现有语言的部分词条。在线下载默认关闭。启用后可自定义索引地址和下载目录，再点「检查语言更新」。下载文件默认存放在 VisualVM 用户目录下的 `vvm-translator/packs`，选项由 VisualVM 的模块偏好设置保存。
+可以离线导入 `.vvm-lang`，补充新语言或覆盖现有语言的部分词条。在线下载默认关闭。启用后可自定义索引地址和下载目录，再点「检查语言更新」。下载文件默认存放在 VisualVM 用户目录下的 `vvm-translator/packs`，选项由 VisualVM 的模块偏好设置保存。
 
 ## 用脚本生成与安装
 
@@ -49,16 +49,12 @@ uv run python vvm_translate.py uninstall "VISUALVM_PATH" --locale zh_CN
 
 ## 打包为 NBM
 
-每种语言通过独立的 NetBeans 模块安装，可在「工具 → 插件 → 已安装」中单独卸载。如果装过 1.4 或更早的管理器，升级前先退出 VisualVM，导出已安装的译文。Windows 的更新器可能清理旧管理器的语言 JAR。安装新版后，导入备份的 `.vvm-lang` 文件即可迁移到独立模块。
-
-```sh
-uv run python vvm_translate.py backup-legacy "VISUALVM_PATH" work/legacy-backup
-```
+每种语言通过独立的 NetBeans 模块安装，可在「工具 → 插件 → 已安装」中单独卸载。
 
 构建语言管理器需要 JDK。
 
 ```sh
-uv run python vvm_translate.py build-nbm "VISUALVM_PATH" dist/visualvm-language-manager.nbm --version 1.5 --language-manager
+uv run python vvm_translate.py build-nbm "VISUALVM_PATH" dist/visualvm-language-manager.nbm --version 1.0 --language-manager
 ```
 
 社区也可以用 `build-nbm --external` 把单个语言文件转为独立 NBM。把所有可选插件的译文打入这种 NBM 时，用 `--plugins 用户目录` 指向装有这些插件的 VisualVM 配置。

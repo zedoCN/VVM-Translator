@@ -4,7 +4,6 @@ from argparse import ArgumentParser
 import os
 from pathlib import Path
 from subprocess import run
-import sys
 from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 
@@ -53,10 +52,9 @@ def main():
         japanese, german = work / "ja.vvm-lang", work / "de.vvm-lang"
         pack(vm, japanese, "ja", None)
         pack(vm, german, "de", fixture)
-        legacy, manager, upgrade = (work / f"{name}.nbm" for name in ("legacy", "manager", "upgrade"))
-        build_nbm(vm, [japanese], legacy, "1.4")
-        build_nbm(vm, [], manager, "1.5", zip_import=True)
-        build_nbm(vm, [], upgrade, "1.6", zip_import=True)
+        manager, upgrade = work / "manager.nbm", work / "upgrade.nbm"
+        build_nbm(vm, manager, "1.0")
+        build_nbm(vm, upgrade, "1.1")
         marker = work / "manager.jar"
         with ZipFile(upgrade) as archive:
             marker.write_bytes(archive.read("netbeans/modules/dev-zedo-visualvm-languages.jar"))
@@ -66,8 +64,7 @@ def main():
             str(java_bin / "java"), "-Djava.awt.headless=true",
             f"-Dnetbeans.user={profile}", f"-Dnetbeans.home={fake_platform}", "-cp", classpath,
             "dev.zedo.visualvm.languages.NativeLanguageLifecycle", profile, *vm.clusters[:2],
-            legacy, manager, upgrade, german, optional, modified,
-            sys.executable, root / "vvm_translate.py", args.visualvm.resolve(),
+            manager, upgrade, japanese, german, optional, modified,
         ], capture_output=True, text=True, errors="replace")
         if result.returncode:
             raise SystemExit(result.stdout + result.stderr)

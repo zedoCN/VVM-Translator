@@ -10,7 +10,7 @@ In VisualVM, open **Tools → Plugins → Downloaded**, add the [language manage
 
 Open **Tools → Language Settings** to choose the system language, English, or an installed language, then select **Apply** and reopen VisualVM using your usual launcher. An explicit `--locale` launch argument takes precedence.
 
-Import a `.vvm-lang` file or an existing ZIP offline to install another locale or override selected entries. To use a repository, enable online downloads, choose an index URL and download directory, and select **Check for language updates**. Online checks are off by default. The default download directory is `vvm-translator/packs` under the VisualVM user directory.
+Import a `.vvm-lang` file offline to install another locale or override selected entries. To use a repository, enable online downloads, choose an index URL and download directory, and select **Check for language updates**. Online checks are off by default. The default download directory is `vvm-translator/packs` under the VisualVM user directory.
 
 ## Getting started
 
@@ -43,16 +43,12 @@ uv run python vvm_translate.py uninstall "VISUALVM_PATH" --locale zh_CN
 
 ## Build an NBM
 
-Each imported language has its own NetBeans module and can be removed from **Tools → Plugins → Installed**. If you're upgrading a manager from version 1.4 or earlier, quit VisualVM and export the installed translations before upgrading. The Windows updater may remove the old manager's language JARs. Import the exported `.vvm-lang` files after upgrading to move them into independent modules.
-
-```sh
-uv run python vvm_translate.py backup-legacy "VISUALVM_PATH" work/legacy-backup
-```
+Each imported language has its own NetBeans module and can be removed from **Tools → Plugins → Installed**.
 
 A JDK is required to build the manager.
 
 ```sh
-uv run python vvm_translate.py build-nbm "VISUALVM_PATH" dist/visualvm-language-manager.nbm --version 1.5 --language-manager
+uv run python vvm_translate.py build-nbm "VISUALVM_PATH" dist/visualvm-language-manager.nbm --version 1.0 --language-manager
 ```
 
 Use `build-nbm --external` to build a standalone NBM for one language. When you want to include optional plugin translations in that NBM, pass `--plugins USERDIR` from a profile that contains those plugins.

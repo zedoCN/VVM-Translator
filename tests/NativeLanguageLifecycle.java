@@ -16,28 +16,27 @@ public final class NativeLanguageLifecycle {
     public static void main(String[] arguments) throws Exception {
         Path profile = Paths.get(arguments[0]);
         List<Path> clusters = Arrays.asList(Paths.get(arguments[1]), Paths.get(arguments[2]));
-        Path legacy = Paths.get(arguments[3]);
-        Path manager = Paths.get(arguments[4]);
-        Path managerUpgrade = Paths.get(arguments[5]);
+        Path manager = Paths.get(arguments[3]);
+        Path managerUpgrade = Paths.get(arguments[4]);
+        Path japanese = Paths.get(arguments[5]);
         Path german = Paths.get(arguments[6]);
         Path optional = Paths.get(arguments[7]);
         Path changedOptional = Paths.get(arguments[8]);
-        Path backup = profile.getParent().resolve("backup");
         Path update = profile.getParent().resolve("language-update.nbm");
 
-        install(profile, legacy);
-        Process exporter = new ProcessBuilder(arguments[9], arguments[10], "backup-legacy", arguments[11],
-                backup.toString(), "--userdir", profile.toString()).inheritIO().start();
-        require(exporter.waitFor() == 0, "Could not export the legacy installation");
         install(profile, manager);
         Overlay overlay = new Overlay(profile, clusters);
-        Path savedJapanese = backup.resolve("visualvm-" + overlay.visualvmVersion() + "-legacy-ja.vvm-lang");
-        require(Files.isRegularFile(savedJapanese), "The legacy language was not backed up");
-        if (!System.getProperty("os.name").startsWith("Windows")) {
-            require(overlay.languages().equals(Collections.singleton("ja")), "Legacy locale was lost");
+        require(overlay.languages().isEmpty(), "A fresh manager contains a language");
+        Path zip = profile.getParent().resolve("ja.zip");
+        Files.copy(japanese, zip);
+        try {
+            overlay.prepare(zip, update, null, null);
+            throw new AssertionError("Accepted a .zip import");
+        } catch (IOException error) {
+            require(error.getMessage().contains(".vvm-lang"), error.getMessage());
         }
-        Overlay.Import adoption = overlay.prepare(savedJapanese, update, null, null);
-        require(adoption.changes > 0 && adoption.module.endsWith(".ja"), "Legacy locale did not migrate");
+        Overlay.Import installedJapanese = overlay.prepare(japanese, update, null, null);
+        require(installedJapanese.changes > 0 && installedJapanese.module.endsWith(".ja"), "Japanese import failed");
         install(profile, update);
         Path germanModule = profile.resolve("modules/dev-zedo-visualvm-languages-de.jar");
         Path japaneseModule = profile.resolve("modules/dev-zedo-visualvm-languages-ja.jar");
@@ -71,7 +70,7 @@ public final class NativeLanguageLifecycle {
         install(profile, update);
         require(new Overlay(profile, clusters).hasDownload("de", checksum), "Language update did not become current");
         require(Arrays.equals(japaneseBefore, Files.readAllBytes(japaneseModule)), "Updating German changed Japanese");
-        System.out.println("Native manager upgrade, legacy adoption, optional plugin validation and independent updates passed.");
+        System.out.println("Native manager installation and upgrade, optional plugin validation and independent updates passed.");
     }
 
     private static void install(Path profile, Path artifact) throws Exception {

@@ -21,7 +21,7 @@ from vvm_llm import (
     batches,
     translate_batches,
 )
-from vvm_nbm import backup_legacy_languages, build_nbm
+from vvm_nbm import build_nbm
 from vvm_pack import apply_pack, build_pack, check_pack_sources, digest, read_pack
 from vvm_resources import NON_LOCALIZABLE_KEYS, VisualVM, exclusive, extract, normalize_locale, read_catalog, reuse, save_json
 
@@ -140,20 +140,14 @@ def build_command(args):
 
 
 def build_nbm_command(args):
+    if args.language_manager and args.pack is not None:
+        raise ValueError("Build the manager separately and import a language after installation.")
+    if args.external and args.pack is None:
+        raise ValueError("Supply one .vvm-lang file to build a standalone language NBM.")
     vm = VisualVM.from_path(args.visualvm)
-    languages, jars = build_nbm(vm, args.packs, args.output, args.version, args.plugins, args.external, args.language_manager)
-    summary = f"{jars} locale JARs for {languages}" if languages else "language manager without bundled translations"
+    locale, jars = build_nbm(vm, args.output, args.version, pack=args.pack, plugins=args.plugins)
+    summary = f"{jars} locale JARs for {locale}" if locale else "language manager without bundled translations"
     print(f"Built {args.output}: {summary}.")
-
-
-def backup_legacy_command(args):
-    vm = VisualVM.from_path(args.visualvm)
-    userdir = profile_directory(vm, args.userdir)
-    files = backup_legacy_languages(vm, userdir, args.output)
-    for path in files:
-        print(f"Backed up {path}")
-    if not files:
-        print("No installed language files from the legacy manager were found.")
 
 
 def build_language_index_command(args):
@@ -305,28 +299,22 @@ def build_parser():
     translate_parser.add_argument("--limit", type=positive, help="Translate at most this many pending entries")
     translate_parser.set_defaults(run=translate_command)
 
-    builder = commands.add_parser("build", help="Generate a ZIP containing locale JARs")
+    builder = commands.add_parser("build", help="Generate a .vvm-lang file containing locale JARs")
     builder.add_argument("catalog", type=Path)
     builder.add_argument("output", type=Path)
     builder.add_argument("--allow-partial", action="store_true", help="Let untranslated entries fall back to VisualVM's defaults")
     builder.set_defaults(run=build_command)
 
-    nbm = commands.add_parser("build-nbm", help="Package language ZIPs for VisualVM's Plugin Manager")
+    nbm = commands.add_parser("build-nbm", help="Build an NBM for VisualVM's Plugin Manager")
     nbm.add_argument("visualvm", type=Path)
     nbm.add_argument("output", type=Path)
-    nbm.add_argument("packs", type=Path, nargs="*", help="Optional bundled language ZIPs for a language manager")
+    nbm.add_argument("pack", type=Path, nargs="?", help="Language file for --external")
     nbm.add_argument("--version", default="1.0", help="NetBeans module version for updates")
     nbm.add_argument("--plugins", type=Path, metavar="USERDIR", help="Verify sources of installed optional plugins")
-    nbm.add_argument("--external", action="store_true", help="Build a separately installable additional language")
-    nbm.add_argument("--language-manager", "--import-zip", action="store_true",
-                     help="Include VisualVM's language manager (requires a JDK to build)")
+    mode = nbm.add_mutually_exclusive_group(required=True)
+    mode.add_argument("--external", action="store_true", help="Build a separately installable language")
+    mode.add_argument("--language-manager", action="store_true", help="Build the language manager (requires a JDK)")
     nbm.set_defaults(run=build_nbm_command)
-
-    backup = commands.add_parser("backup-legacy", help="Save a legacy manager's installed languages before an upgrade")
-    backup.add_argument("visualvm", type=Path)
-    backup.add_argument("output", type=Path, help="Directory for the exported language files")
-    backup.add_argument("--userdir", type=Path, help="VisualVM profile directory")
-    backup.set_defaults(run=backup_legacy_command)
 
     index = commands.add_parser("build-language-index", help="Index published language assets by VisualVM version and locale")
     index.add_argument("output", type=Path)

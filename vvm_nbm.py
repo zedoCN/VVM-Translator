@@ -1,21 +1,19 @@
-"""Package VisualVM language ZIPs for the NetBeans Plugin Manager."""
+"""Build the VisualVM language manager or a standalone language NBM."""
 
 from io import BytesIO
-import json
 import os
-from pathlib import Path, PurePosixPath
+from pathlib import Path
 import re
 from shutil import which
 from subprocess import CalledProcessError, run
 from tempfile import TemporaryDirectory
-from xml.etree.ElementTree import Element, ParseError, SubElement, parse, tostring
+from xml.etree.ElementTree import Element, SubElement, tostring
 from zipfile import ZipFile
-from zlib import crc32
 
 import javaproperties
 
-from vvm_pack import build_pack, check_pack_sources, original_bundle, read_pack, safe_userpath, write_member
-from vvm_resources import LOCALE, SCHEMA, VERSION, atomic_write, logical_jar
+from vvm_pack import check_pack_sources, read_pack, write_member
+from vvm_resources import VERSION, atomic_write
 
 MODULE_ID = "dev.zedo.visualvm.languages"
 CORE_JAR = "modules/org-graalvm-visualvm-core.jar"
@@ -61,10 +59,10 @@ def import_plugin(vm):
     platform = vm.root / "platform"
     flatlaf = next((platform / "modules/ext").glob("flatlaf-*.jar"), None)
     if flatlaf is None or not re.fullmatch(r"flatlaf-[0-9.]+\.jar", flatlaf.name):
-        raise ValueError("ZIP import requires VisualVM's bundled FlatLaf library.")
+        raise ValueError("The language manager requires VisualVM's bundled FlatLaf library.")
     compiler = (Path(os.environ["JAVA_HOME"]) / "bin/javac") if os.environ.get("JAVA_HOME") else which("javac")
     if compiler is None:
-        raise ValueError("Install a JDK to build the ZIP import plugin.")
+        raise ValueError("Install a JDK to build the language manager.")
     classpath = os.pathsep.join(str(path) for path in (platform / "lib/*", platform / "modules/*", flatlaf))
     with TemporaryDirectory(prefix="vvm-java-") as directory:
         classes = Path(directory)
@@ -72,7 +70,7 @@ def import_plugin(vm):
             run([compiler, "--release", "8", "-proc:none", "-encoding", "UTF-8", "-classpath", classpath,
                  "-d", classes, *sorted(IMPORT_SOURCE.rglob("*.java"))], check=True)
         except CalledProcessError as error:
-            raise ValueError("Could not compile the ZIP import plugin.") from error
+            raise ValueError("Could not compile the language manager.") from error
         assets = {p.relative_to(classes).as_posix(): p.read_bytes() for p in classes.rglob("*.class")}
     assets.update({p.relative_to(IMPORT_SOURCE).as_posix(): p.read_bytes()
                    for p in IMPORT_SOURCE.rglob("*") if p.is_file() and p.suffix in {".png", ".properties", ".xml"}})
@@ -85,48 +83,35 @@ def import_plugin(vm):
     return assets, dependencies
 
 
-def build_nbm(vm, packs, output, version, plugins=None, external=False, zip_import=False):
-    if output.suffix.lower() != ".nbm" or any(pack.resolve() == output.resolve() for pack in packs):
+def build_nbm(vm, output, version, *, pack=None, plugins=None):
+    if output.suffix.lower() != ".nbm" or (pack is not None and pack.resolve() == output.resolve()):
         raise ValueError("Use a separate .nbm output file.")
     if not VERSION.fullmatch(version):
         raise ValueError("The NBM version must contain dot-separated numbers, such as 1.0.")
-    if external and len(packs) != 1:
-        raise ValueError("An external NBM adds one language. Supply exactly one language ZIP.")
-    if external and zip_import:
-        raise ValueError("Use --language-manager for the manager or --external for one language.")
-    if zip_import and packs:
-        raise ValueError("Build the manager separately and import languages after installation.")
-
-    modules = vm.modules(plugins)
-    locales = set()
+    locale = None
     resources = {}
-    for pack in packs:
+    if pack is not None:
+        modules = vm.modules(plugins)
         manifest, payloads = read_pack(pack)
         locale = manifest["locale"]
         if manifest["visualvm_version"] != vm.version:
             raise ValueError(f"{pack} targets VisualVM {manifest['visualvm_version']}, expected {vm.version}.")
-        if locale in locales:
-            raise ValueError(f"More than one ZIP for {locale}. Build one catalog for this language first.")
-        locales.add(locale)
         files = manifest["files"]
         missing = {entry["module"] for entry in files.values() if not entry.get("optional") and entry["module"] not in modules}
         if missing:
             raise ValueError(f"Required modules are missing: {', '.join(sorted(missing))}")
         available = {name: entry for name, entry in files.items() if entry["module"] in modules}
         check_pack_sources(vm, modules, {**manifest, "files": available}, payloads)
-        if resources.keys() & payloads.keys():
-            raise ValueError("The language ZIPs contain overlapping locale JAR paths.")
-        resources.update({name: payloads[name] for name in available})
-    if not resources and not zip_import:
-        raise ValueError("Supply at least one language pack.")
+        resources = {name: payloads[name] for name in available}
+        if not resources:
+            raise ValueError("The language file has no resources for installed modules.")
 
-    languages = ", ".join(sorted(locales))
-    module = f"{MODULE_ID}.{languages.lower()}" if external else MODULE_ID
+    module = f"{MODULE_ID}.{locale.lower()}" if locale else MODULE_ID
     name = module.replace(".", "-")
     module_path = f"modules/{name}.jar"
     attributes = {
         "OpenIDE-Module": module,
-        "OpenIDE-Module-Name": f"VisualVM Language Pack ({languages})" if languages else "VisualVM Languages",
+        "OpenIDE-Module-Name": f"VisualVM Language Pack ({locale})" if locale else "VisualVM Languages",
         "OpenIDE-Module-Display-Category": "Localization",
         "OpenIDE-Module-Specification-Version": version,
         "OpenIDE-Module-Module-Dependencies": core_dependency(vm),
@@ -134,7 +119,7 @@ def build_nbm(vm, packs, output, version, plugins=None, external=False, zip_impo
         "AutoUpdate-Show-In-Client": "true",
     }
     assets = {}
-    if zip_import:
+    if locale is None:
         assets, dependencies = import_plugin(vm)
         attributes["OpenIDE-Module-Layer"] = f"{IMPORT_PACKAGE}layer.xml"
         manager = {"visualvm": vm.version, "core": attributes["OpenIDE-Module-Module-Dependencies"]}
@@ -159,76 +144,4 @@ def build_nbm(vm, packs, output, version, plugins=None, external=False, zip_impo
         for path, payload in sorted(resources.items()):
             write_member(nbm, f"netbeans/{path}", payload)
     atomic_write(output, result.getvalue())
-    return languages, len(resources)
-
-
-def backup_legacy_languages(vm, profile, output):
-    """Export verified files owned by the old manager before an NBM upgrade."""
-    name = MODULE_ID.replace(".", "-")
-    tracking = safe_userpath(profile, f"update_tracking/{name}.xml")
-    if not tracking.exists():
-        return []
-    try:
-        module = parse(tracking).getroot()
-    except ParseError as exc:
-        raise ValueError(f"Invalid VisualVM update tracking: {tracking}") from exc
-    if module.get("codename") != MODULE_ID:
-        raise ValueError(f"Unexpected VisualVM module in {tracking}")
-    marker = safe_userpath(profile, f"modules/{name}.jar")
-    saved_sources = {}
-    if marker.is_file():
-        with ZipFile(marker) as jar:
-            if f"{IMPORT_PACKAGE}index.json" in jar.namelist():
-                index = json.loads(jar.read(f"{IMPORT_PACKAGE}index.json"))
-                if index.get("visualvm") == vm.version:
-                    saved_sources = index["sources"]
-
-    tracked = {}
-    for file in module.findall("module_version/file"):
-        path = file.get("name", "").replace("\\", "/")
-        match = re.fullmatch(r"(modules|core|lib)/locale/([A-Za-z0-9][A-Za-z0-9_.-]*?)_(" + LOCALE.pattern + r")\.jar", path)
-        if match:
-            tracked.setdefault((path, *match.groups()), set()).add(int(file.get("crc", "-1")))
-
-    available = vm.modules(profile)
-    core = vm.modules()
-    catalogs = {}
-    for (path, folder, stem, locale), checksums in sorted(tracked.items()):
-        target = safe_userpath(profile, path)
-        if not target.is_file():
-            continue
-        raw = target.read_bytes()
-        if crc32(raw) not in checksums:
-            raise ValueError(f"Legacy locale JAR differs from the installation record: {target}")
-        branded = stem.endswith("_visualvm")
-        owner = str(logical_jar(f"{folder}/{stem.removesuffix('_visualvm') if branded else stem}.jar"))
-        catalog = catalogs.setdefault(locale, {
-            "schema": SCHEMA, "locale": locale, "visualvm_version": vm.version, "entries": [], "plugin_modules": set(),
-        })
-        if owner not in core:
-            catalog["plugin_modules"].add(owner)
-        with ZipFile(BytesIO(raw)) as jar:
-            for resource in jar.namelist():
-                source = str(original_bundle(resource, locale, branded))
-                if (lines := saved_sources.get(owner, {}).get(source)) is not None:
-                    original = {key: javaproperties.loads(line)[key] for key, line in lines.items()}
-                else:
-                    archives = vm.module_archives(available[owner]) if owner in available else {}
-                    source_jar = archives.get(source) or archives.get(PurePosixPath(source).name)
-                    if source_jar is None:
-                        raise ValueError(f"Cannot recover source of {owner}:{source}. Keep the original language file.")
-                    with ZipFile(source_jar) as jar_source:
-                        original = javaproperties.loads(jar_source.read(source))
-                for key, translation in javaproperties.loads(jar.read(resource)).items():
-                    if key not in original:
-                        raise ValueError(f"No original text recorded for {owner}:{source}:{key}")
-                    catalog["entries"].append({
-                        "module": owner, "bundle": source, "key": key, "source": original[key], "translation": translation,
-                    })
-
-    files = [(output / f"visualvm-{vm.version}-legacy-{locale}.vvm-lang", catalog) for locale, catalog in catalogs.items()]
-    if any(path.exists() for path, _ in files):
-        raise ValueError("Use a new backup directory to keep previous language backups.")
-    for path, catalog in files:
-        build_pack(catalog, path, allow_partial=False)
-    return [path for path, _ in files]
+    return locale, len(resources)

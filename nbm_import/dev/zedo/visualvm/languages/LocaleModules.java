@@ -9,7 +9,6 @@ import java.nio.file.DirectoryStream;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.LinkedHashMap;
-import java.util.LinkedHashSet;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Properties;
@@ -44,11 +43,6 @@ final class LocaleModules {
 
     Set<String> languages() throws IOException {
         Set<String> result = new java.util.TreeSet<>();
-        Map<String, Set<Long>> trackedChecksums = trackedFiles(MODULE, true);
-        for (String file : trackedChecksums.keySet()) {
-            String code = localeOf(file);
-            if (code != null && !result.contains(code) && hasTrustedFile(file, trackedChecksums)) result.add(code);
-        }
         Path modules = userdir.resolve("modules");
         if (Files.isDirectory(modules)) {
             try (DirectoryStream<Path> jars = Files.newDirectoryStream(modules, STEM + "-*.jar")) {
@@ -57,7 +51,7 @@ final class LocaleModules {
                     String suffix = filename.substring(STEM.length() + 1, filename.length() - 4);
                     String[] parts = suffix.split("_", 2);
                     String code = parts.length == 1 ? parts[0] : parts[0] + "_" + parts[1].toUpperCase(Locale.ROOT);
-                    if (Overlay.validLocale(code) && !trackedFiles(codeName(code), false).isEmpty()) result.add(code);
+                    if (Overlay.validLocale(code) && !trackedFiles(codeName(code)).isEmpty()) result.add(code);
                 }
             }
         }
@@ -74,17 +68,13 @@ final class LocaleModules {
 
     Map<String, byte[]> ownedJars(String locale) throws IOException {
         Map<String, byte[]> result = new LinkedHashMap<>();
-        Map<String, Set<Long>> nativeFiles = trackedFiles(codeName(locale), false);
-        Map<String, Set<Long>> legacy = trackedFiles(MODULE, true);
-        Set<String> names = new LinkedHashSet<>(nativeFiles.keySet());
-        names.addAll(legacy.keySet());
-        for (String name : names) {
+        for (Map.Entry<String, Long> file : trackedFiles(codeName(locale)).entrySet()) {
+            String name = file.getKey();
             if (!locale.equals(localeOf(name))) continue;
             Path path = userdir.resolve(name);
             if (Files.notExists(path, java.nio.file.LinkOption.NOFOLLOW_LINKS)) continue;
             byte[] data = Overlay.readFile(ownedFile(path));
-            Set<Long> checksums = nativeFiles.getOrDefault(name, legacy.get(name));
-            Overlay.check(checksums.contains(crc(data)), "A managed locale JAR was modified: " + name);
+            Overlay.check(file.getValue() == crc(data), "A managed locale JAR was modified: " + name);
             result.put(name, data);
         }
         return result;
@@ -165,9 +155,9 @@ final class LocaleModules {
         return xml.getBytes(StandardCharsets.UTF_8);
     }
 
-    private Map<String, Set<Long>> trackedFiles(String module, boolean history) throws IOException {
+    private Map<String, Long> trackedFiles(String module) throws IOException {
         Path path = userdir.resolve("update_tracking/" + module.replace('.', '-') + ".xml");
-        Map<String, Set<Long>> files = new LinkedHashMap<>();
+        Map<String, Long> files = new LinkedHashMap<>();
         if (Files.notExists(path)) return files;
         DocumentBuilderFactory factory = DocumentBuilderFactory.newInstance();
         try (InputStream input = Files.newInputStream(ownedFile(path))) {
@@ -178,13 +168,13 @@ final class LocaleModules {
             NodeList versions = root.getElementsByTagName("module_version");
             for (int i = 0; i < versions.getLength(); i++) {
                 Element version = (Element) versions.item(i);
-                if (!history && !"true".equals(version.getAttribute("last"))) continue;
+                if (!"true".equals(version.getAttribute("last"))) continue;
                 NodeList candidates = version.getElementsByTagName("file");
                 for (int j = 0; j < candidates.getLength(); j++) {
                     Element file = (Element) candidates.item(j);
                     String name = file.getAttribute("name").replace('\\', '/');
                     if (localeOf(name) != null) {
-                        files.computeIfAbsent(name, key -> new LinkedHashSet<>()).add(Long.parseLong(file.getAttribute("crc")));
+                        files.put(name, Long.parseLong(file.getAttribute("crc")));
                     }
                 }
             }
@@ -197,11 +187,6 @@ final class LocaleModules {
     private static String localeOf(String path) {
         Matcher match = LOCALE_JAR.matcher(path);
         return match.matches() ? match.group(1) : null;
-    }
-
-    private boolean hasTrustedFile(String name, Map<String, Set<Long>> checksums) throws IOException {
-        Path file = userdir.resolve(name);
-        return Files.isRegularFile(file) && checksums.get(name).contains(crc(Overlay.readFile(ownedFile(file))));
     }
 
     private Path ownedFile(Path path) throws IOException {

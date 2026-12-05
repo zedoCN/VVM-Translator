@@ -1,6 +1,6 @@
 [project]
 name = "vvm-translator"
-version = "0.1.0"
+version = "1.0.0"
 description = "Extract, translate, and install VisualVM language packs"
 requires-python = ">=3.10"
 dependencies = [

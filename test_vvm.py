@@ -250,7 +250,7 @@ class TranslationTests(unittest.TestCase):
             "source": "default", "translation": "默认",
         })
 
-        pack = self.root / "appearance.zip"
+        pack = self.root / "appearance.vvm-lang"
         build_pack(catalog, pack, allow_partial=True)
         _, payloads = read_pack(pack)
         self.assertNotIn("modules/locale/org-openide-awt_zh_CN.jar", payloads)
@@ -331,51 +331,52 @@ class TranslationTests(unittest.TestCase):
         catalog = extract(VisualVM.from_path(self.app), "zh_CN")
         entry = next(entry for entry in catalog["entries"] if entry["source"] == "&File")
         entry["translation"] = "文件(&F)"
-        pack = self.root / "pack.zip"
+        pack = self.root / "pack.vvm-lang"
         build_pack(catalog, pack, allow_partial=True)
         return pack
 
-    def test_build_nbm_reuses_locale_jars_and_supports_additional_languages(self):
+    def test_build_nbm_separates_manager_and_language_modules(self):
         with ZipFile(self.app / "visualvm/modules/org-graalvm-visualvm-core.jar", "w") as jar:
             jar.writestr("META-INF/MANIFEST.MF", "OpenIDE-Module: org.graalvm.visualvm.core/2\n"
                          "OpenIDE-Module-Implementation-Version: 260831\n")
         vm = VisualVM.from_path(self.app)
-        chinese = self.build_file_menu_pack()
-        other = extract(vm, "de")
-        other["entries"] = [entry for entry in other["entries"] if entry["source"] == "&File"]
-        other["entries"][0]["translation"] = "Datei (&F)"
-        german = self.root / "de.zip"
-        build_pack(other, german, allow_partial=False)
-        output = self.root / "languages.nbm"
-        self.assertEqual(build_nbm(vm, [chinese, german], output, "1.1"), ("de, zh_CN", 2))
-        marker = f"netbeans/modules/{MODULE_ID.replace('.', '-')}.jar"
-        with ZipFile(output) as nbm:
-            for pack in (chinese, german):
-                _, data = read_pack(pack)
-                for name, payload in data.items():
-                    self.assertEqual(nbm.read(f"netbeans/{name}"), payload)
-            with ZipFile(BytesIO(nbm.read(marker))) as jar:
-                self.assertEqual(jar.namelist(), ["META-INF/MANIFEST.MF"])
-                mf = jar.read("META-INF/MANIFEST.MF").replace(b"\r\n ", b"")
-                self.assertIn(b"OpenIDE-Module-Module-Dependencies: org.graalvm.visualvm.core/2 = 260831", mf)
-            self.assertIn(b'needsrestart="true" global="false"', nbm.read("Info/info.xml"))
+        pack = self.build_file_menu_pack()
         external = self.root / "external.nbm"
-        self.assertEqual(build_nbm(vm, [german], external, "1.0", external=True), ("de", 1))
+        self.assertEqual(build_nbm(vm, external, "1.0", pack=pack), ("zh_CN", 1))
         with ZipFile(external) as nbm:
-            self.assertIn(b'codenamebase="dev.zedo.visualvm.languages.de"', nbm.read("Info/info.xml"))
-        with self.assertRaisesRegex(ValueError, "More than one ZIP for zh_CN"):
-            build_nbm(vm, [chinese, chinese], output, "1.0")
-        with self.assertRaisesRegex(ValueError, "exactly one language ZIP"):
-            build_nbm(vm, [chinese, german], output, "1.0", external=True)
+            self.assertIn(b'codenamebase="dev.zedo.visualvm.languages.zh_cn"', nbm.read("Info/info.xml"))
+            self.assertIn(b'needsrestart="true" global="false"', nbm.read("Info/info.xml"))
+            _, data = read_pack(pack)
+            for name, payload in data.items():
+                self.assertEqual(nbm.read(f"netbeans/{name}"), payload)
+
+        output = self.root / "manager.nbm"
         assets = {"dev/zedo/visualvm/languages/layer.xml": b"<filesystem/>"}
         with patch("vvm_nbm.import_plugin", return_value=(assets, "org.openide.modules")):
-            with self.assertRaisesRegex(ValueError, "Build the manager separately"):
-                build_nbm(vm, [chinese, german], output, "1.2", zip_import=True)
-            self.assertEqual(build_nbm(vm, [], output, "1.3", zip_import=True), ("", 0))
+            self.assertEqual(build_nbm(vm, output, "1.0"), (None, 0))
+        marker = f"netbeans/modules/{MODULE_ID.replace('.', '-')}.jar"
         with ZipFile(output) as nbm, ZipFile(BytesIO(nbm.read(marker))) as jar:
             info = javaproperties.loads(jar.read("dev/zedo/visualvm/languages/manager.properties"))
             self.assertEqual(info, {"visualvm": "2.2.2", "core": "org.graalvm.visualvm.core/2 = 260831"})
+            self.assertIn(b"OpenIDE-Module-Specification-Version: 1.0", jar.read("META-INF/MANIFEST.MF"))
             self.assertFalse(any("/locale/" in name for name in nbm.namelist()))
+
+    def test_legacy_nbm_and_import_entry_points_are_rejected(self):
+        pack = self.build_file_menu_pack()
+        output = self.root / "manager.nbm"
+        zip_path = pack.with_suffix(".zip")
+        zip_path.write_bytes(pack.read_bytes())
+        with self.assertRaisesRegex(ValueError, r"\.vvm-lang"):
+            read_pack(zip_path)
+        for args in (
+            ("build-nbm", self.app, output, "--import-zip"),
+            ("build-nbm", self.app, output, pack),
+            ("build-nbm", self.app, output, pack, pack, "--external"),
+            ("backup-legacy", self.app, self.root),
+        ):
+            with self.subTest(args=args):
+                self.run_cli(*args, expected=2)
+        self.run_cli("build-nbm", self.app, output, pack, "--language-manager", expected=1)
 
     def test_build_language_index_identifies_published_assets_and_checksums(self):
         pack = self.build_file_menu_pack()
@@ -531,7 +532,7 @@ else:
         catalog = extract(VisualVM.from_path(self.app), "zh_CN", profile)
         entry = next(entry for entry in catalog["entries"] if entry["key"] == "export")
         entry["translation"] = "导出 {0}"
-        pack = self.root / "plugin.zip"
+        pack = self.root / "plugin.vvm-lang"
         build_pack(catalog, pack, allow_partial=True)
         jar = profile / "modules/locale/plugin_zh_CN.jar"
 
@@ -555,7 +556,7 @@ else:
         for entry in catalog["entries"]:
             if entry["source"] in ("&File", "Export"):
                 entry["translation"] = {"&File": "文件(&F)", "Export": "导出"}[entry["source"]]
-        pack = self.root / "combined.zip"
+        pack = self.root / "combined.vvm-lang"
         build_pack(catalog, pack, allow_partial=True)
         plugin_mount = profile / "modules/locale/plugin_zh_CN.jar"
         core_mount = profile / "modules/locale/platform-ui_zh_CN.jar"
@@ -585,7 +586,7 @@ else:
         self.assertEqual({entry["key"] for entry in tda}, {"Label", "file.open"})
         for entry in tda:
             entry["translation"] = {"Label": "线程转储分析器", "file.open": "打开"}[entry["key"]]
-        pack = self.root / "tda.zip"
+        pack = self.root / "tda.vvm-lang"
         build_pack(catalog, pack, allow_partial=True)
         self.run_cli("install", self.app, pack, "--userdir", profile)
         with ZipFile(modules / "locale/net-java-dev-tda_zh_CN.jar") as jar:
@@ -635,7 +636,7 @@ else:
             encoding="utf-8",
         )
         catalog = self.root / "catalog.json"
-        pack = self.root / "pack.zip"
+        pack = self.root / "pack.vvm-lang"
         profile = self.root / "profile"
         official = self.first.read_bytes(), self.second.read_bytes()
         self.run_cli("extract", self.app, catalog)

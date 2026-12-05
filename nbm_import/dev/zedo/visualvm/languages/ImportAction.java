@@ -37,7 +37,7 @@ public final class ImportAction extends AbstractAction {
         JFileChooser chooser = new JFileChooser();
         chooser.setDialogTitle(LABELS.getString("action"));
         chooser.setAcceptAllFileFilterUsed(false);
-        chooser.setFileFilter(new FileNameExtensionFilter(LABELS.getString("filter"), "vvm-lang", "zip"));
+        chooser.setFileFilter(new FileNameExtensionFilter(LABELS.getString("filter"), "vvm-lang"));
         if (chooser.showOpenDialog(WindowManager.getDefault().getMainWindow()) != JFileChooser.APPROVE_OPTION) return;
         importPack(chooser.getSelectedFile().toPath(), null);
     }

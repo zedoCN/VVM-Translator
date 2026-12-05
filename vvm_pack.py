@@ -29,7 +29,13 @@ def write_member(archive, name, contents):
     archive.writestr(ZipInfo(name), contents, compress_type=ZIP_DEFLATED)
 
 
+def require_language_file(path):
+    if Path(path).suffix.lower() != ".vvm-lang":
+        raise ValueError("Use a .vvm-lang language file.")
+
+
 def build_pack(catalog, output, allow_partial):
+    require_language_file(output)
     locale = catalog["locale"]
     plugins = set(catalog.get("plugin_modules", []))
     modules = defaultdict(dict)
@@ -111,6 +117,7 @@ def checked_manifest(manifest):
 
 
 def read_pack(path):
+    require_language_file(path)
     with ZipFile(path) as archive:
         manifest = checked_manifest(json.loads(archive.read("manifest.json")))
         files = manifest["files"]
