@@ -21,7 +21,7 @@ from vvm_llm import (
 )
 from vvm_nbm import MODULE_ID, build_nbm
 from vvm_pack import apply_pack, build_pack, read_pack
-from vvm_resources import VisualVM, extract, reuse
+from vvm_resources import VisualVM, extract, read_catalog, reuse
 from vvm_translate import build_parser, system_prompt
 
 SCRIPT = Path(__file__).with_name("vvm_translate.py")
@@ -86,6 +86,15 @@ class TranslationTests(unittest.TestCase):
         changed = next(entry for entry in after["entries"] if entry["source"] == "&New application")
         self.assertNotIn("translation", changed)
         self.assertNotIn("image", [entry["key"] for entry in after["entries"]])
+
+    def test_catalog_requires_each_listed_module(self):
+        catalog = self.root / "catalog"
+        self.run_cli("extract", self.app, catalog)
+        self.assertEqual({entry["module"] for entry in read_catalog(catalog)["entries"]},
+                         {"modules/platform-ui.jar", "modules/profiler-ui.jar"})
+        (catalog / "modules" / "platform-ui.json").unlink()
+        result = self.run_cli("build", catalog, self.root / "broken.vvm-lang", "--allow-partial", expected=1)
+        self.assertIn("platform-ui.json", result.stderr)
 
     def test_placeholders_html_choices_and_mnemonics(self):
         validate_translation("Open {0,choice,0#documents|1#one} <b>%s</b> &File",
@@ -635,13 +644,13 @@ else:
             "VVM_SYSTEM_PROMPT_FILE=prompt.txt\nVVM_REASONING_EFFORT=low\nVVM_BATCH_CHAR_LIMIT=1\n",
             encoding="utf-8",
         )
-        catalog = self.root / "catalog.json"
+        catalog = self.root / "catalog"
         pack = self.root / "pack.vvm-lang"
         profile = self.root / "profile"
         official = self.first.read_bytes(), self.second.read_bytes()
         self.run_cli("extract", self.app, catalog)
         self.run_cli("translate", catalog, "--batch-size", 2, "--batch-char-limit", 0, expected=1)
-        self.assertEqual(sum("translation" in entry for entry in json.loads(catalog.read_text())["entries"]), 3)
+        self.assertEqual(sum("translation" in entry for entry in read_catalog(catalog)["entries"]), 3)
         broken = False
         self.run_cli("translate", catalog, "--batch-size", 2, "--batch-char-limit", 0)
         path, auth, payload, inputs = requests[0]
@@ -650,8 +659,9 @@ else:
         self.assertIn("Use the team terminology.", payload["messages"][0]["content"])
         self.assertIn("Simplified Chinese (zh_CN)", payload["messages"][0]["content"])
         self.assertTrue(all(entry["module"].endswith(".jar") for entry in inputs.values()))
-        self.run_cli("extract", self.app, catalog)
-        self.run_cli("build", catalog, pack)
+        refreshed = self.root / "refreshed-catalog"
+        self.run_cli("extract", self.app, refreshed, "--reuse", catalog)
+        self.run_cli("build", refreshed, pack)
         self.run_cli("install", self.app, pack, "--userdir", profile)
         self.run_cli("install", self.app, pack, "--userdir", profile)
         first = profile / "modules/locale/platform-ui_zh_CN.jar"
@@ -698,12 +708,12 @@ else:
             "OPENAI_API_KEY=test-key\nVVM_LLM_MODEL=test-model\nVVM_CONCURRENCY=2\n",
             encoding="utf-8",
         )
-        catalog = self.root / "catalog.json"
+        catalog = self.root / "catalog"
         self.run_cli("extract", self.app, catalog)
         result = self.run_cli("translate", catalog, "--batch-size", 1, "--limit", 2, expected=1)
         self.assertIn("Batch 1: Translation API returned HTTP 401", result.stderr)
         self.assertEqual(requests, [("/v1/chat/completions", "Bearer test-key", "test-model", False)] * 2)
-        translated = [entry for entry in json.loads(catalog.read_text())["entries"] if "translation" in entry]
+        translated = [entry for entry in read_catalog(catalog)["entries"] if "translation" in entry]
         self.assertEqual([entry["translation"] for entry in translated], ["文件(&F)"])
 
     def test_transient_api_errors_retry_before_dispatching_the_next_batch(self):
@@ -734,7 +744,7 @@ else:
             f"OPENAI_BASE_URL=http://127.0.0.1:{server.server_port}/v1\n"
             "VVM_LLM_MODEL=test-model\nVVM_API_MAX_RETRIES=2\n", encoding="utf-8",
         )
-        catalog = self.root / "catalog.json"
+        catalog = self.root / "catalog"
         self.run_cli("extract", self.app, catalog)
         failed = self.run_cli("translate", catalog, "--batch-size", 1, "--limit", 2, "--max-retries", 0, expected=1)
         self.assertIn("HTTP 429", failed.stderr)
@@ -742,7 +752,7 @@ else:
         attempts.clear()
         self.run_cli("translate", catalog, "--batch-size", 1, "--limit", 2)
         self.assertEqual(attempts, ["Loaded {0} files in %s"] * 3 + ["&File"])
-        self.assertEqual(len([e for e in json.loads(catalog.read_text())["entries"] if e.get("translation")]), 2)
+        self.assertEqual(len([e for e in read_catalog(catalog)["entries"] if e.get("translation")]), 2)
 
     @unittest.skipUnless(os.name == "posix", "Requires delivery of SIGINT to a child process")
     def test_ctrl_c_saves_in_flight_batches_and_stops_dispatch(self):
@@ -778,7 +788,7 @@ else:
         (self.root / ".env").write_text(
             f"OPENAI_BASE_URL=http://127.0.0.1:{server.server_port}/v1\nVVM_LLM_MODEL=test-model\n", encoding="utf-8",
         )
-        catalog = self.root / "catalog.json"
+        catalog = self.root / "catalog"
         self.run_cli("extract", self.app, catalog)
         with subprocess.Popen(
             [sys.executable, str(SCRIPT), "translate", str(catalog), "--batch-size", "1", "--concurrency", "2"],
@@ -796,7 +806,7 @@ else:
                 if process.poll() is None:
                     process.kill()
         self.assertCountEqual(requests, list(replies))
-        translations = [entry["translation"] for entry in json.loads(catalog.read_text())["entries"] if "translation" in entry]
+        translations = [entry["translation"] for entry in read_catalog(catalog)["entries"] if "translation" in entry]
         self.assertCountEqual(translations, list(replies.values()))
 
     def test_route_keeps_the_api_prefix_and_accepts_an_override(self):
@@ -855,7 +865,7 @@ else:
         config = "VVM_LLM_MODEL=test-model\nVVM_REASONING_EFFORT=high\nVVM_BATCH_CHAR_LIMIT=1\n"
         env_file = self.root / ".env"
         env_file.write_text(f"OPENAI_BASE_URL={api_root}/responses\nOPENAI_API_KEY=test-key\n" + config, encoding="utf-8")
-        catalog = self.root / "catalog.json"
+        catalog = self.root / "catalog"
         self.run_cli("extract", self.app, catalog)
         self.run_cli("translate", catalog, "--limit", 2, "--concurrency", 2)
         self.assertEqual([(path, key) for path, key, _ in requests], [("/v1/responses", "Bearer test-key")] * 2)
@@ -864,12 +874,12 @@ else:
         self.assertEqual(payload["reasoning"], {"effort": "high"})
         self.assertIn("Target language:", payload["instructions"])
         self.assertEqual(request_rows(payload["input"])["0"]["source"], "&File")
-        translations = [entry["translation"] for entry in json.loads(catalog.read_text())["entries"] if "translation" in entry]
+        translations = [entry["translation"] for entry in read_catalog(catalog)["entries"] if "translation" in entry]
         self.assertEqual(translations, list(replies.values()))
 
-        retry_catalog = self.root / "retry.json"
+        retry_catalog = self.root / "retry-catalog"
         self.run_cli("extract", self.app, retry_catalog)
-        before = retry_catalog.read_bytes()
+        before = {p: p.read_bytes() for p in retry_catalog.rglob("*.json")}
         env_file.write_text(f"OPENAI_BASE_URL={api_root}/chat/completions\nVVM_API_PROTOCOL=chat_completions\n" + config,
                             encoding="utf-8")
         incomplete = True
@@ -878,7 +888,7 @@ else:
         self.assertIn("Responses API returned an incomplete batch", result.stderr)
         self.assertEqual(requests[-1][:2], ("/v1/responses", None))
         self.assertEqual(requests[-1][2]["reasoning"], {"effort": "none"})
-        self.assertEqual(retry_catalog.read_bytes(), before)
+        self.assertEqual({p: p.read_bytes() for p in retry_catalog.rglob("*.json")}, before)
 
 
 if __name__ == "__main__":

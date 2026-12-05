@@ -23,7 +23,10 @@ from vvm_llm import (
 )
 from vvm_nbm import build_nbm
 from vvm_pack import apply_pack, build_pack, check_pack_sources, digest, read_pack
-from vvm_resources import NON_LOCALIZABLE_KEYS, VisualVM, exclusive, extract, normalize_locale, read_catalog, reuse, save_json
+from vvm_resources import (
+    NON_LOCALIZABLE_KEYS, VisualVM, exclusive, extract, group_catalog_entries, normalize_locale, read_catalog, reuse,
+    save_catalog_module, save_json, write_catalog,
+)
 
 PROMPTS = Path(__file__).resolve().parent / "prompts"
 
@@ -45,9 +48,8 @@ def extract_command(args):
     vm = VisualVM.from_path(args.visualvm)
     with exclusive(args.output.with_name(args.output.name + ".lock")):
         catalog = extract(vm, target_locale(args, env), args.plugins)
-        prior = args.reuse or (args.output if args.output.is_file() else None)
-        reused = reuse(catalog, read_catalog(prior)) if prior else 0
-        save_json(args.output, catalog)
+        reused = reuse(catalog, read_catalog(args.reuse)) if args.reuse else 0
+        write_catalog(args.output, catalog)
     print(f"VisualVM {vm.version}: {len(catalog['entries'])} entries for {catalog['locale']}, "
           f"{reused} reused. Saved to {args.output}.")
 
@@ -93,6 +95,7 @@ def translate_command(args):
     env, config_dir = settings(args)
     with exclusive(args.catalog.with_name(args.catalog.name + ".lock")):
         catalog = read_catalog(args.catalog)
+        modules = group_catalog_entries(catalog["entries"])
         pending = [entry for entry in catalog["entries"]
                    if entry["key"] not in NON_LOCALIZABLE_KEYS and not entry.get("translation")]
         entries = pending[:args.limit]
@@ -125,7 +128,8 @@ def translate_command(args):
             for batch, values in translate_batches(client, work, min(concurrency, len(entries)), stopping):
                 for entry, value in zip(batch, values, strict=True):
                     entry["translation"] = value
-                save_json(args.catalog, catalog)
+                for module in dict.fromkeys(entry["module"] for entry in batch):
+                    save_catalog_module(args.catalog, module, modules[module])
                 done += len(batch)
                 print(f"Saved {done}/{len(entries)} selected translations.", flush=True)
         print(f"{len(pending) - done} entries still need translation.")
@@ -272,14 +276,14 @@ def build_parser():
     commands = parser.add_subparsers(dest="command", required=True)
     extract_parser = commands.add_parser("extract", help="Read a VisualVM installation into an editable catalog")
     extract_parser.add_argument("visualvm", type=Path)
-    extract_parser.add_argument("output", type=Path)
+    extract_parser.add_argument("output", type=Path, help="A new catalog directory")
     extract_parser.add_argument("--locale", help="Java language/region such as zh_CN or pt_BR")
     extract_parser.add_argument("--plugins", type=Path, metavar="USERDIR", help="Also read modules from this profile")
-    extract_parser.add_argument("--reuse", type=Path, help="Keep translations of unchanged entries from a catalog")
+    extract_parser.add_argument("--reuse", type=Path, help="Reuse unchanged entries from a catalog directory")
     extract_parser.set_defaults(run=extract_command)
 
     translate_parser = commands.add_parser("translate", help="Translate pending catalog entries through an LLM")
-    translate_parser.add_argument("catalog", type=Path)
+    translate_parser.add_argument("catalog", type=Path, help="Catalog directory")
     translate_parser.add_argument("--model")
     translate_parser.add_argument("--api-protocol", choices=PROTOCOL_PATHS,
                                   help="Override the protocol inferred from the API URL")
@@ -300,7 +304,7 @@ def build_parser():
     translate_parser.set_defaults(run=translate_command)
 
     builder = commands.add_parser("build", help="Generate a .vvm-lang file containing locale JARs")
-    builder.add_argument("catalog", type=Path)
+    builder.add_argument("catalog", type=Path, help="Catalog directory")
     builder.add_argument("output", type=Path)
     builder.add_argument("--allow-partial", action="store_true", help="Let untranslated entries fall back to VisualVM's defaults")
     builder.set_defaults(run=build_command)

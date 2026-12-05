@@ -6,7 +6,7 @@ import json
 import os
 from pathlib import Path, PurePosixPath
 import re
-from tempfile import NamedTemporaryFile
+from tempfile import NamedTemporaryFile, TemporaryDirectory
 from zipfile import ZipFile
 
 import javaproperties
@@ -215,35 +215,82 @@ def identity(entry):
     return tuple(entry[name] for name in ("module", "bundle", "key"))
 
 
-def read_catalog(path):
-    catalog = json.loads(Path(path).read_text(encoding="utf-8"))
-    if not isinstance(catalog, dict) or catalog.get("schema") != SCHEMA:
-        raise ValueError(f"Unsupported catalog format: {path}")
-    version, locale, entries = (catalog.get(name) for name in ("visualvm_version", "locale", "entries"))
-    if (not isinstance(version, str) or not VERSION.fullmatch(version) or not isinstance(locale, str)
-            or normalize_locale(locale) != locale or not isinstance(entries, list)):
-        raise ValueError(f"Invalid catalog header: {path}")
-    seen = set()
+def read_catalog(directory):
+    directory = Path(directory)
+    if not directory.is_dir():
+        raise ValueError(f"Expected a catalog directory: {directory}")
+    header = json.loads((directory / "catalog.json").read_text(encoding="utf-8"))
+    if not isinstance(header, dict) or header.get("schema") != SCHEMA:
+        raise ValueError(f"Unsupported catalog format: {directory}")
+    version, locale, modules = (header.get(key) for key in ("visualvm_version", "locale", "modules"))
+    if (not isinstance(version, str) or not VERSION.fullmatch(version)
+            or not isinstance(locale, str) or normalize_locale(locale) != locale
+            or not isinstance(modules, list) or not modules or not all(isinstance(module, str) for module in modules)):
+        raise ValueError(f"Invalid catalog header: {directory}")
+    plugins = header.get("plugin_modules", [])
+    if (not isinstance(plugins, list) or not all(isinstance(module, str) for module in plugins)
+            or set(plugins) - set(modules)):
+        raise ValueError(f"Invalid plugin module list: {directory}")
+    if len(set(modules)) != len(modules):
+        raise ValueError(f"Duplicate modules in catalog: {directory}")
+
+    entries = []
+    paths = {directory / logical_jar(module).with_suffix(".json"): module for module in modules}
+    actual = {path for folder in MODULE_FOLDERS for path in (directory / folder).glob("*.json")}
+    if actual - paths.keys():
+        extra = min(actual - paths.keys())
+        raise ValueError(f"Module file is absent from the catalog manifest: {extra}")
+    for path, module in paths.items():
+        rows = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(rows, list) or not rows:
+            raise ValueError(f"Expected a nonempty list of translations in {path}")
+        seen = set()
+        for row in rows:
+            if not isinstance(row, dict) or "module" in row or not all(
+                isinstance(row.get(field), str) for field in ("bundle", "key", "source")
+            ):
+                raise ValueError(f"Invalid catalog entry in {path}: {row!r}")
+            resource_path(row["bundle"])
+            key = row["bundle"], row["key"]
+            if key in seen:
+                raise ValueError(f"Duplicate string in {path}: {key}")
+            seen.add(key)
+            translation = row.get("translation")
+            if translation is not None and not isinstance(translation, str):
+                raise ValueError(f"Invalid translation in {path}: {key}")
+            entries.append({"module": module, **row})
+    return {"schema": SCHEMA, "visualvm_version": version, "locale": locale, "plugin_modules": plugins, "entries": entries}
+
+
+def group_catalog_entries(entries):
+    modules = {}
     for entry in entries:
-        if not isinstance(entry, dict) or not all(
-            isinstance(entry.get(field), str) for field in ("module", "bundle", "key", "source")
-        ):
-            raise ValueError(f"Invalid catalog entry: {entry!r}")
-        logical_jar(entry["module"])
-        resource_path(entry["bundle"])
-        entry_id = identity(entry)
-        if entry_id in seen:
-            raise ValueError(f"Duplicate catalog entry: {entry_id}")
-        seen.add(entry_id)
-        translation = entry.get("translation")
-        if translation is not None and not isinstance(translation, str):
-            raise ValueError(f"Invalid translation at {entry_id}")
-    plugins = catalog.get("plugin_modules", [])
-    if not isinstance(plugins, list) or not all(isinstance(module, str) for module in plugins):
-        raise ValueError(f"Invalid plugin modules in catalog: {path}")
-    for module in plugins:
-        logical_jar(module)
-    return catalog
+        modules.setdefault(entry["module"], []).append(entry)
+    return modules
+
+
+def save_catalog_module(directory, module, entries):
+    path = directory / logical_jar(module).with_suffix(".json")
+    save_json(path, [{field: value for field, value in entry.items() if field != "module"} for entry in entries])
+
+
+def write_catalog(directory, catalog):
+    directory = Path(directory)
+    modules = group_catalog_entries(catalog["entries"])
+    if not modules:
+        raise ValueError("The catalog has no entries.")
+    if directory.exists() or directory.is_symlink():
+        raise ValueError(f"Choose a new catalog directory: {directory}")
+    directory.parent.mkdir(parents=True, exist_ok=True)
+    header = {key: catalog[key] for key in ("schema", "visualvm_version", "locale")}
+    header["modules"] = sorted(modules)
+    header["plugin_modules"] = sorted(set(catalog.get("plugin_modules", [])) & modules.keys())
+    with TemporaryDirectory(prefix=".vvm-catalog-", dir=directory.parent) as temporary:
+        staged = Path(temporary) / "catalog"
+        save_json(staged / "catalog.json", header)
+        for name, entries in sorted(modules.items()):
+            save_catalog_module(staged, name, entries)
+        staged.rename(directory)
 
 
 def is_text(key, value):

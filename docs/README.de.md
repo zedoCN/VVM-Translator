@@ -4,6 +4,8 @@
 
 Übersetze die Oberfläche von VisualVM mit einem LLM. Das Skript liest Texte aus den JAR-Dateien und erstellt ein Sprachpaket, das du separat installieren und wieder entfernen kannst. Das Paket liegt im VisualVM-Benutzerverzeichnis. Die JAR-Dateien der Anwendung bleiben unverändert.
 
+Bearbeite für Korrekturen den [deutschen Übersetzungskatalog](../translations/2.2.2/de) und öffne einen Pull Request. Einzelheiten findest du im [Leitfaden für Beiträge](../CONTRIBUTING.md).
+
 ## Über die Plugin-Verwaltung installieren
 
 Öffne in VisualVM **Tools → Plugins → Downloaded**, füge die [`.nbm`](https://github.com/zedoCN/VVM-Translator/releases)-Datei der Sprachverwaltung hinzu, installiere sie und starte VisualVM neu. Importiere unter **Tools → Language Settings** eine lokale `.vvm-lang`-Datei, wähle die Sprache und bestätige mit **Apply**. Starte VisualVM anschließend wie gewohnt neu.
@@ -19,15 +21,15 @@ Kopiere beim ersten Einsatz im Projektverzeichnis [`.env.example`](../.env.examp
 Ersetze `VISUALVM_PATH` durch deinen Installationspfad. Das Beispiel erstellt einen deutschen Katalog und übersetzt zunächst 12 Einträge zur Kontrolle.
 
 ```sh
-uv run python vvm_translate.py extract "VISUALVM_PATH" work/de.json --locale de
-uv run python vvm_translate.py translate work/de.json --limit 12
+uv run python vvm_translate.py extract "VISUALVM_PATH" work/de --locale de
+uv run python vvm_translate.py translate work/de --limit 12
 ```
 
-Prüfe die Übersetzungen in `work/de.json` und passe die `translation`-Felder bei Bedarf an. Übersetze danach die restlichen Einträge, erstelle das Paket und beende VisualVM vor der Installation.
+Prüfe die Übersetzungen in `work/de` und passe die `translation`-Felder bei Bedarf an. Übersetze danach die restlichen Einträge, erstelle das Paket und beende VisualVM vor der Installation.
 
 ```sh
-uv run python vvm_translate.py translate work/de.json
-uv run python vvm_translate.py build work/de.json dist/visualvm-de.vvm-lang
+uv run python vvm_translate.py translate work/de
+uv run python vvm_translate.py build work/de dist/visualvm-de.vvm-lang
 uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-de.vvm-lang
 ```
 
@@ -49,6 +51,4 @@ Glossare sind für [vereinfachtes Chinesisch `zh_CN`](../prompts/visualvm-zh_CN.
 
 - **Modelleinstellungen.** Die API-URL kann auf `/responses` oder `/chat/completions` enden. [`.env.example`](../.env.example) beschreibt parallele Anfragen, die Reasoning-Stufe und eigene Prompts. Lass die Einstellungen für eigene Prompts leer, um das mitgelieferte Glossar zu verwenden.
 - **Fortsetzen und Vorschau.** Starte `translate` erneut, um die noch offenen Einträge zu übersetzen. `build --allow-partial` erstellt ein Vorschaupaket, in dem unübersetzte Einträge im Original angezeigt werden.
-- **Plugins und Upgrades.** `--plugins USERDIR` bezieht bei der Extraktion installierte Plugins ein. Mit `--reuse OLD_CATALOG.json` übernimmst du Übersetzungen, wenn Sprache, Ressourcenschlüssel und Ausgangstext übereinstimmen.
-
-Ergänzungen zu den Glossaren und Korrekturen an den Übersetzungen sind willkommen.
+- **Plugins und Upgrades.** `--plugins USERDIR` bezieht bei der Extraktion installierte Plugins ein. Mit `--reuse PREVIOUS_CATALOG_DIR` übernimmst du Übersetzungen, wenn Sprache, Ressourcenschlüssel und Ausgangstext übereinstimmen.

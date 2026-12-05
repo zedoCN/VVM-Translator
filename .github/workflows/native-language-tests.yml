@@ -15,15 +15,15 @@ jobs:
         os: [ubuntu-latest, windows-latest, macos-latest]
     runs-on: ${{ matrix.os }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7.0.1
+      - uses: actions/setup-python@v7.1.0
         with:
           python-version: '3.12'
-      - uses: actions/setup-java@v4
+      - uses: actions/setup-java@v6.3.0
         with:
           distribution: temurin
           java-version: '21'
-      - uses: astral-sh/setup-uv@v6
+      - uses: astral-sh/setup-uv@v10.4.2
       - run: uv sync --locked
       - name: Download VisualVM 2.2.2
         shell: python
@@ -44,5 +44,14 @@ jobs:
       - name: Python tests
         if: runner.os != 'Windows'
         run: uv run --locked python -m unittest -q test_vvm
+      - name: Validate and build translation previews
+        if: runner.os == 'Linux'
+        run: uv run --locked python -m tests.check_translations work/upstream/visualvm_222 translations/2.2.2 work/translation-packs
+      - uses: actions/upload-artifact@v7.0.2
+        if: runner.os == 'Linux'
+        with:
+          name: translation-packs
+          path: work/translation-packs/*.vvm-lang
+          if-no-files-found: error
       - name: Native installation and upgrade
         run: uv run --locked python -m tests.check_native work/upstream/visualvm_222

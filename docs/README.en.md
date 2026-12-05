@@ -4,6 +4,8 @@ English · [简体中文](../README.md) · [繁體中文](README.zh-TW.md) · [�
 
 Translate the VisualVM interface with an LLM. The script extracts text from JARs and builds a language pack you can install and remove separately. The pack lives in your VisualVM user directory, so the original application JARs stay intact.
 
+Edit a language in the [translation catalogs](../translations/2.2.2) and open a pull request. See the [contribution guide](../CONTRIBUTING.md) to find a string or build a preview.
+
 ## Install with the Plugin Manager
 
 In VisualVM, open **Tools → Plugins → Downloaded**, add the [language manager `.nbm`](https://github.com/zedoCN/VVM-Translator/releases), install it, and restart.
@@ -21,15 +23,15 @@ For first-time setup, copy [`.env.example`](../.env.example) to `.env` in the re
 Replace `VISUALVM_PATH` with your installation path. This example extracts a Simplified Chinese catalog and translates 12 entries for review.
 
 ```sh
-uv run python vvm_translate.py extract "VISUALVM_PATH" work/zh_CN.json --locale zh_CN
-uv run python vvm_translate.py translate work/zh_CN.json --limit 12
+uv run python vvm_translate.py extract "VISUALVM_PATH" work/zh_CN --locale zh_CN
+uv run python vvm_translate.py translate work/zh_CN --limit 12
 ```
 
-Review the `translation` fields in `work/zh_CN.json` and edit them if needed. Finish translating, build the pack, then quit VisualVM before installing.
+Review the `translation` fields in `work/zh_CN` and edit them if needed. Finish translating, build the pack, then quit VisualVM before installing.
 
 ```sh
-uv run python vvm_translate.py translate work/zh_CN.json
-uv run python vvm_translate.py build work/zh_CN.json dist/visualvm-zh_CN.vvm-lang
+uv run python vvm_translate.py translate work/zh_CN
+uv run python vvm_translate.py build work/zh_CN dist/visualvm-zh_CN.vvm-lang
 uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-zh_CN.vvm-lang
 ```
 
@@ -72,8 +74,6 @@ Built-in glossaries cover [Simplified Chinese `zh_CN`](../prompts/visualvm-zh_CN
 
 - **Model settings.** The API URL can end in `/responses` or `/chat/completions`. [`.env.example`](../.env.example) lists concurrency, reasoning effort, and custom prompt options. Leave custom prompts blank to use the built-in glossary.
 - **Resume and preview.** Run `translate` again to continue from the remaining entries. Use `build --allow-partial` to preview a pack with untranslated entries still shown in the source language.
-- **Plugins and upgrades.** During extraction, `--plugins USERDIR` includes installed plugins. Use `--reuse OLD_CATALOG.json` to carry over translations for the same locale when the resource key and source text match.
+- **Plugins and upgrades.** During extraction, `--plugins USERDIR` includes installed plugins. Use `--reuse PREVIOUS_CATALOG_DIR` to carry over translations for the same locale when the resource key and source text match.
 
-Glossary additions and translation corrections are welcome.
-
-Release assets include editable catalogs and upstream notices. See the [MIT license](../LICENSE) and [upstream sources and notices](../THIRD_PARTY_NOTICES.md).
+See the [MIT license](../LICENSE) and [upstream sources and notices](../THIRD_PARTY_NOTICES.md).

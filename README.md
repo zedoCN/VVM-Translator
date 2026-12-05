@@ -4,6 +4,8 @@
 
 用 LLM 翻译 VisualVM 的界面。脚本从 JAR 提取文案，把译文打成可以单独安装和卸载的语言包。语言包放在 VisualVM 的用户目录，程序本体的 JAR 保持原样。
 
+修正译文可以直接编辑[简体中文词表](translations/2.2.2/zh_CN)并提 PR。其他语言和本地预览的方法见[贡献指南](CONTRIBUTING.md)。
+
 ## 界面截图
 
 ![VisualVM 2.2.2 在 macOS 上的简体中文监控界面](docs/screenshots/visualvm-2.2.2-zh-cn-macos.png)
@@ -27,15 +29,15 @@
 把下面的 `VISUALVM_PATH` 换成你的安装路径。先提取简中词表，再试译 12 条。
 
 ```sh
-uv run python vvm_translate.py extract "VISUALVM_PATH" work/zh_CN.json --locale zh_CN
-uv run python vvm_translate.py translate work/zh_CN.json --limit 12
+uv run python vvm_translate.py extract "VISUALVM_PATH" work/zh_CN --locale zh_CN
+uv run python vvm_translate.py translate work/zh_CN --limit 12
 ```
 
-在 `work/zh_CN.json` 里看看译文，也可以直接改 `translation`。确认后继续翻完，打包，再退出 VisualVM 并安装。
+在 `work/zh_CN` 里看看译文，也可以直接改 `translation`。确认后继续翻完，打包，再退出 VisualVM 并安装。
 
 ```sh
-uv run python vvm_translate.py translate work/zh_CN.json
-uv run python vvm_translate.py build work/zh_CN.json dist/visualvm-zh_CN.vvm-lang
+uv run python vvm_translate.py translate work/zh_CN
+uv run python vvm_translate.py build work/zh_CN dist/visualvm-zh_CN.vvm-lang
 uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-zh_CN.vvm-lang
 ```
 
@@ -78,6 +80,6 @@ uv run python vvm_translate.py build-language-index languages.json \
 
 - **模型配置**。两种 API 路径都支持，`/responses` 和 `/chat/completions` 可按 URL 后缀自动选择。并发、临时错误重试、思考强度和自定义提示词见 [`.env.example`](.env.example)。要使用内置术语表，把自定义提示词配置留空。
 - **续跑和预览**。重新运行 `translate` 会跳过已有译文。打包试译结果时加 `build --allow-partial`，未译文案继续显示原文。
-- **插件和升级**。提取时用 `--plugins 用户目录` 加上已安装的插件，用 `--reuse 旧词表.json` 沿用同一语言、资源键和原文均匹配的译文。插件尚未安装时，语言包会先安装主程序和已有插件的译文。以后装好插件，重新导入同一个语言文件即可校验并安装对应译文。
+- **插件和升级**。提取时用 `--plugins 用户目录` 加上已安装的插件，用 `--reuse 旧词表目录` 沿用同一语言、资源键和原文均匹配的译文。插件尚未安装时，语言包会先安装主程序和已有插件的译文。以后装好插件，重新导入同一个语言文件即可校验并安装对应译文。
 
-发布附件包含可编辑词表和上游许可说明。欢迎补充术语表或纠正译文。见 [MIT 许可](LICENSE)和[上游来源与声明](THIRD_PARTY_NOTICES.md)。
+见 [MIT 许可](LICENSE)和[上游来源与声明](THIRD_PARTY_NOTICES.md)。
