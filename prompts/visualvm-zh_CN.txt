@@ -15,6 +15,8 @@ Hot spots = 热点
 Snapshot = 快照
 Heap Dump = 堆转储
 Thread Dump = 线程转储
+Core Dump = 核心转储
+VM Core Dump = 虚拟机核心转储
 GC root / GC roots = GC 根
 Dominator / dominators = 支配对象
 Dominator tree = 支配树
@@ -32,9 +34,17 @@ Finished = 已结束
 Monitor (application metrics view or tab) = 监控
 Monitor (Java synchronization object) = 监视器
 
+Follow Simplified Chinese spacing in UI text. Do not copy English word spaces between Chinese words or between Chinese text and a placeholder that expands to a Chinese label. Keep meaningful spaces around Latin terms and units, and preserve whitespace needed for formatting or joining strings.
+
+In `org/graalvm/visualvm/application/views/monitor/Bundle.properties`, `{0}` is a localized memory label such as `堆` or `元空间` in these legends:
+
+- `LBL_Heap_size_leg` and `LBL_PermGen_size_leg`: `{0} size` → `{0}大小`
+- `LBL_Used_heap_leg` and `LBL_Used_PermGen_leg`: `Used {0}` → `已用{0}`
+
 Style examples
 
 - Menu action — `&Thread Dump` → `线程转储(&T)`
+- Menu action — `Add VM C&oredump...` → `添加虚拟机核心转储(&O)...`
 - Progress — `Loading heap dump...` → `正在加载堆转储...`
 - Tooltip — `Unselect to profile all created objects (including already released)` → `取消勾选后，将对所有创建过的对象进行性能分析，包括已释放的对象`
 - Error — `Cannot delete the existing file: {0}` → `无法删除现有文件：{0}`

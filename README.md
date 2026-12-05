@@ -4,6 +4,12 @@
 
 用 LLM 翻译 VisualVM 的界面。脚本从 JAR 提取文案，把译文打成可以单独安装和卸载的语言包。语言包放在 VisualVM 的用户目录，程序本体的 JAR 保持原样。
 
+## 界面截图
+
+![VisualVM 2.2.2 在 macOS 上的简体中文监控界面](docs/screenshots/visualvm-2.2.2-zh-cn-macos.png)
+
+![VisualVM 2.2.2 在 macOS 上的简体中文线程界面](docs/screenshots/visualvm-2.2.2-zh-cn-threads.png)
+
 ## 使用方法
 
 准备 Python 3.10+、[uv](https://docs.astral.sh/uv/) 和一份干净的 [VisualVM](https://visualvm.github.io/download.html)。可以用解压目录，macOS 也可以直接用 `VisualVM.app`。
@@ -25,7 +31,7 @@ uv run python vvm_translate.py build work/zh_CN.json dist/visualvm-zh_CN.zip
 uv run python vvm_translate.py install "VISUALVM_PATH" dist/visualvm-zh_CN.zip
 ```
 
-重启 VisualVM。如果界面仍显示其他语言，启动 VisualVM 时加 `--locale zh:CN`。如果平时用自定义的 `--userdir` 启动，安装和卸载也用同一个目录。
+重启 VisualVM。如果界面仍显示其他语言，启动 VisualVM 时加 `--locale zh:CN`。更新语言包后如果仍看到旧译文，可以用 `--cachedir` 指定一个新的缓存目录再启动。如果平时用自定义的 `--userdir` 启动，安装和卸载也用同一个目录。
 
 要移除语言包，先退出 VisualVM，再执行下面的命令。
 
